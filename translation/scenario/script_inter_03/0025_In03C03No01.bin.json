@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0025_In03C03No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0025_In03C03No01.bin/payload.json",
+    "en_sha256": "5f44c6fd196c6f977170761826e5b6491b17d7c3c2bcc0406dd4aecd15d17001",
+    "jp_sha256": "5738673fda26f3db012a915c2996e48bd383606ef95489db4a5f78b962cae20a",
+    "archive": "script_inter_03.cat",
+    "entry": "0025_In03C03No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "抜忍の生活に不満はないけど……\nでも自分だけの空間が欲しい、かな……。",
+      "en_original": "I'm a renegade, so I guess I don't really have grounds to\ncomplain, but it would be nice if I had a little more\npersonal space.",
+      "en": "I'm a renegade, so I guess I don't really have grounds to\ncomplain, but it would be nice if I had a little more\npersonal space."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "じゃないと続きが……。",
+      "en_original": "Then I could focus on writing my story...",
+      "en": "Then I could focus on writing my story..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "あ、ううん！\nなんでもないの！\n今の忘れて！",
+      "en_original": "Ah, no! Nothing! Never mind!",
+      "en": "Ah, no! Nothing! Never mind!"
+    }
+  ]
+}

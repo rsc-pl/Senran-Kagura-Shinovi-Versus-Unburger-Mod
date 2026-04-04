@@ -1,0 +1,984 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0029_script_sto_00_011_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0029_script_sto_00_011_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "9ca761e39d345c87d366d66ea5f40eb05f3a3bc8358a36cbddadbd9a8390115b",
+    "jp_sha256": "73b8ef680252694b9934f5589dd2da5072032ae24c6d22e1ef6b3e75cd49d4ee",
+    "archive": "script_story_00.cat",
+    "entry": "0029_script_sto_00_011_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "はあ、はあ。",
+      "en_original": "*gasp* *gasp*",
+      "en": "*gasp* *gasp*"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……ダメだ。\r\nもう体が……動かない。",
+      "en_original": "...I can't. I can't even...move anymore...",
+      "en": "...I can't. I can't even...move anymore..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "至極当然。\r\nあまりに情けなし。",
+      "en_original": "No surprise. So pathetic.",
+      "en": "No surprise. So pathetic."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "みんな……ごめんね。\r\nたいした時間稼ぎもできなくて……。",
+      "en_original": "I'm sorry, everyone... I couldn't buy enough time for you\nguys...",
+      "en": "I'm sorry, everyone... I couldn't buy enough time for you\nguys..."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "その言葉、その想い、届くことなし。\r\n……死ね。",
+      "en_original": "Those words and feelings will never reach them. And now\nyou will die, alone.",
+      "en": "Those words and feelings will never reach them. And now\nyou will die, alone."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "待ちなさい！",
+      "en_original": "Stop right there!",
+      "en": "Stop right there!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "えっ！？",
+      "en_original": "What?!",
+      "en": "What?!"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "飛鳥さん！\r\n大丈夫ですか？",
+      "en_original": "Asuka! Are you all right?",
+      "en": "Asuka! Are you all right?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "斑鳩さん？",
+      "en_original": "Ikaruga?",
+      "en": "Ikaruga?"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "話は霧夜先生から聞きました。",
+      "en_original": "Master Kiriya told us everything.",
+      "en": "Master Kiriya told us everything."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "飛鳥、水臭いぜ！\r\n無茶して１人で格好つけるんじゃないよ！",
+      "en_original": "Sneaking off to play hero? What're you, some kinda ninja?",
+      "en": "Sneaking off to play hero? What're you, some kinda ninja?"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "そうだよ！\r\nひばりたちはいつでもみんな一緒だよ！",
+      "en_original": "Yeah, come on! We always fight together!",
+      "en": "Yeah, come on! We always fight together!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "みんな……体はもう大丈夫なの？",
+      "en_original": "Are you guys... You're sure you're okay to be out here?",
+      "en": "Are you guys... You're sure you're okay to be out here?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "オレたちのことより、自分のことを心配しろ。",
+      "en_original": "You worry about yourself.",
+      "en": "You worry about yourself."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "う、うん。\r\nちょっとやられたけど大丈夫だよ。",
+      "en_original": "I-I'm fine. Just took a little scratch.",
+      "en": "I-I'm fine. Just took a little scratch."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "まったく。飛鳥は真面目すぎるんだよ。\r\nもっと先輩と後輩を信じろって！",
+      "en_original": "You always push yourself too hard. Put a little more trust\nin your friends, yeah?",
+      "en": "You always push yourself too hard. Put a little more trust\nin your friends, yeah?"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "そうだよ、そうだよ！",
+      "en_original": "Yeah, your friends!",
+      "en": "Yeah, your friends!"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "信じる者は揉まれます。\r\nもみもみ！　もみもみ！",
+      "en_original": "We're here to watch your back, and...every other part of\nyou! Squeezy squeezy!",
+      "en": "We're here to watch your back, and...every other part of\nyou! Squeezy squeezy!"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "もみもみ！　もみもみ！",
+      "en_original": "Squeezy squeezy!",
+      "en": "Squeezy squeezy!"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "ひばり、葛城の影響を受けるな。",
+      "en_original": "Stop imitating her, Hibari.",
+      "en": "Stop imitating her, Hibari."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……そうだよね。みんな、ごめん。\r\n私、つい焦っちゃって……。",
+      "en_original": "...Sorry, guys. Just trying to get everything done, you\nknow?",
+      "en": "...Sorry, guys. Just trying to get everything done, you\nknow?"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "わかればいい。\r\nそれよりも問題はこいつだ。",
+      "en_original": "As long as we all understand each other... Now what do we\ndo with her?",
+      "en": "As long as we all understand each other... Now what do we\ndo with her?"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "といっても、アタイたちも病み上がりだし。\r\nさて、どーしたもんか。",
+      "en_original": "None of us are in tip-top shape. What's the plan?",
+      "en": "None of us are in tip-top shape. What's the plan?"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "み……み……み……。",
+      "en_original": "Don't... Don't.... Don't...",
+      "en": "Don't... Don't.... Don't..."
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "くるぞ！",
+      "en_original": "Here she comes!",
+      "en": "Here she comes!"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "見ないでください！　\nこんなに大勢の人に顔を見られるなんて……。\nいや、恥ずかしい！　もうダメ！　ムリ！",
+      "en_original": "Don't look at me!! Stop looking at my face, all of you!\nI can't stand this many people! It's so humiliating! Stop!!",
+      "en": "Don't look at me!! Stop looking at my face, all of you!\nI can't stand this many people! It's so humiliating! Stop!!"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ええ？",
+      "en_original": "Whaa...?",
+      "en": "Whaa...?"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "恥ずかしい？　見られるのが？",
+      "en_original": "Just...looking at you makes you embarrassed?",
+      "en": "Just...looking at you makes you embarrassed?"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "いしししし。\r\nこりゃあ、おじさんの出番だねえ。",
+      "en_original": "Hee hee hee, looks like it's my time to shine!",
+      "en": "Hee hee hee, looks like it's my time to shine!"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "あんたのあーんなところやこーんなところ、\nぜーんぶ見てやろうかな。",
+      "en_original": "Look at those legs! And WOW, those boobs! How do you\neven stand up?",
+      "en": "Look at those legs! And WOW, those boobs! How do you\neven stand up?"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "い、いやあ！　こないでください！　\n触らないでください！　嗅がないでください！",
+      "en_original": "N-nooo! Don't come any closer! Don't touch me! Don't\nSNIFF me!",
+      "en": "N-nooo! Don't come any closer! Don't touch me! Don't\nSNIFF me!"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "いっしっしっしっし。",
+      "en_original": "Hee hee hee.",
+      "en": "Hee hee hee."
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "も、もう、いやあ！",
+      "en_original": "I-I can't take this anymore!",
+      "en": "I-I can't take this anymore!"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "あっ、逃げちゃった。",
+      "en_original": "Oh, she ran away.",
+      "en": "Oh, she ran away."
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "見たか！\r\nアタイのセクハラ地獄！",
+      "en_original": "And that's called sexual kicked-her-assment!",
+      "en": "And that's called sexual kicked-her-assment!"
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "……最低だな。",
+      "en_original": "...Disgusting.",
+      "en": "...Disgusting."
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "で、でも、とりあえず危機は脱したみたいですね。",
+      "en_original": "B-But it looks like we've survived yet another crisis.",
+      "en": "B-But it looks like we've survived yet another crisis."
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "じゃ、\u0007y000n04半蔵学院に戻ろ。",
+      "en_original": "Do we wanna head back to Hanzō?",
+      "en": "Do we wanna head back to Hanzō?"
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "そうだな。\r\n帰ってひとっぷろでも浴びようぜ！",
+      "en_original": "Yes. Let's all go back and take a hot bath.",
+      "en": "Yes. Let's all go back and take a hot bath."
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "疲れや怪我を癒すには\u0007y000n04半蔵学院の風呂が一番だ。",
+      "en_original": "The \u0007y000n13Hanzō Academy bathhouse is the best place to rest up\nand heal.",
+      "en": "The \u0007y000n13Hanzō Academy bathhouse is the best place to rest up\nand heal."
+    },
+    {
+      "index": 41,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "うん！\r\nお風呂、お風呂！",
+      "en_original": "Ooh, hot bath! I'm in!",
+      "en": "Ooh, hot bath! I'm in!"
+    },
+    {
+      "index": 42,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "飛鳥さん、あなたは頑張りました。\r\n胸を張って\u0007y000n04半蔵学院に帰りましょう。",
+      "en_original": "Asuka, you did great. Come on. Let's go home.",
+      "en": "Asuka, you did great. Come on. Let's go home."
+    },
+    {
+      "index": 43,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "はい！",
+      "en_original": "Sure thing.",
+      "en": "Sure thing."
+    }
+  ]
+}

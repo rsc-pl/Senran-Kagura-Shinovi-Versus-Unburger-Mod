@@ -1,0 +1,456 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0009_script_sto_03_303_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0009_script_sto_03_303_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "d76a98133fb8b2a322a57e8ac353a1f48e746ff9d47c16001a72514a15a3ab51",
+    "jp_sha256": "65e48be3149c2762ad180bf0891ecf3552637d5c4bf206fc8c9ead75311f7e1a",
+    "archive": "script_story_03.cat",
+    "entry": "0009_script_sto_03_303_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "どう？\r\n満足してもらえたかしら？",
+      "en_original": "How was that? You satisfied?",
+      "en": "How was that? You satisfied?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "きゃいんきゃいん！\r\nまだまだだよ！　もっともっと絶対痛くして！",
+      "en_original": "Ah...AAAH!! Not even close! Please, please hurt me some\nmore!",
+      "en": "Ah...AAAH!! Not even close! Please, please hurt me some\nmore!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "両奈、今日はここまでだ。\r\n退くぞ。",
+      "en_original": "Ryōna. That's enough for today. We're leaving.",
+      "en": "Ryōna. That's enough for today. We're leaving."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "ほら、両奈。\r\n行くわよ。",
+      "en_original": "C'mon, Ryōna. Let's go.",
+      "en": "C'mon, Ryōna. Let's go."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "…………よ、よかった。\r\n…………早く帰りましょ。",
+      "en_original": "...Finally. I just want...to get back home...",
+      "en": "...Finally. I just want...to get back home..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ふっ。\r\n逃げるのか？",
+      "en_original": "Hmph. So you're running away, are you?",
+      "en": "Hmph. So you're running away, are you?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "逃げる？\r\nボクたちの本当のターゲットはお前たちだ。",
+      "en_original": "Running away? From them? Of course not. Our real targets\nwere you guys all along.",
+      "en": "Running away? From them? Of course not. Our real targets\nwere you guys all along."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "何？",
+      "en_original": "What?",
+      "en": "What?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私たちも半蔵の連中と戦った後でベストとは言えない。\r\nだから、今日のところは見逃してやる。",
+      "en_original": "We're not in top form since we fought the Hanzō for so\nlong before you got here. That's why I'm letting you off\nthe hook for the moment.",
+      "en": "We're not in top form since we fought the Hanzō for so\nlong before you got here. That's why I'm letting you off\nthe hook for the moment."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "しかし、蛇女の誇りを貶めた罪は死で償ってもらう。\r\n覚悟することだな。",
+      "en_original": "But the punishment for disgracing the Hebijo name is\nnothing short of death. So I hope you're all prepared for\nwhat awaits you.",
+      "en": "But the punishment for disgracing the Hebijo name is\nnothing short of death. So I hope you're all prepared for\nwhat awaits you."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "……抜忍に対する制裁、か。",
+      "en_original": "...Our punishment...for being renegades...",
+      "en": "...Our punishment...for being renegades..."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ごめんね、焔ちゃん。\r\n私がもっとしっかりしてれば……。",
+      "en_original": "I'm sorry, Homura. If only I were a little stronger...",
+      "en": "I'm sorry, Homura. If only I were a little stronger..."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "いや、謝るのは私の方だ。\r\n私たちの問題にお前たちを巻き込んでしまった。",
+      "en_original": "No, I should be the one apologizing. We dragged you into\nthis.",
+      "en": "No, I should be the one apologizing. We dragged you into\nthis."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "しかし、二度と私以外の人間にやられることは許さん\r\nぞ！\r\nもっともっと強くなれ飛鳥！",
+      "en_original": "But you'd better not lose to anyone else ever again, you\nhear?! Don't let me down, Asuka!",
+      "en": "But you'd better not lose to anyone else ever again, you\nhear?! Don't let me down, Asuka!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "そしたら私がまた、お前を倒してやる！",
+      "en_original": "I still want my chance to defeat you one on one!",
+      "en": "I still want my chance to defeat you one on one!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "謝ったり怒ったり……焔ちゃんはホント素直じゃないわね。",
+      "en_original": "Apologetic and now aggressive...You're just all over the\nplace, Homura.",
+      "en": "Apologetic and now aggressive...You're just all over the\nplace, Homura."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "春花！\r\nいちいちちゃちゃを入れるな！",
+      "en_original": "Haruka! This is not the time!",
+      "en": "Haruka! This is not the time!"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "はいはい。",
+      "en_original": "Sorry, sorry.",
+      "en": "Sorry, sorry."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……それにしても……雅緋か。",
+      "en_original": "...So...Miyabi, was it?",
+      "en": "...So...Miyabi, was it?"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "いつでもこい。\r\n返り討ちにしてやる。",
+      "en_original": "Bring it on. I'll make you regret you ever crossed me...",
+      "en": "Bring it on. I'll make you regret you ever crossed me..."
+    }
+  ]
+}

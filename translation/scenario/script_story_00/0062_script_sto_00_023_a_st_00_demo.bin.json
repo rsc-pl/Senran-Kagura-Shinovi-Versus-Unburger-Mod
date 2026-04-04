@@ -1,0 +1,698 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0062_script_sto_00_023_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0062_script_sto_00_023_a_st_00_demo.bin/payload.json",
+    "en_sha256": "ea2d78541682e0b6e323d51030ced14ae6b744bb2f5014b1215fcbdb24005e57",
+    "jp_sha256": "e8ebc76ba0a5fad862e8cdd648ed2634159cf3ece433bcf2a2b247235eb78f94",
+    "archive": "script_story_00.cat",
+    "entry": "0062_script_sto_00_023_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……きたようですね。",
+      "en_original": "...And here we are.",
+      "en": "...And here we are."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "うん。",
+      "en_original": "Here we are.",
+      "en": "Here we are."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "あなたを倒すことで、おじい様の大願が成就します。",
+      "en_original": "Time to sweep you out of the way of my grandfather's\nwish.",
+      "en": "Time to sweep you out of the way of my grandfather's\nwish."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "白も黒もない、善だけの世界。\r\n皆が笑って過ごせる世界……。",
+      "en_original": "A world without evil, without conflict, where all good\npeople live together in peace and happiness.",
+      "en": "A world without evil, without conflict, where all good\npeople live together in peace and happiness."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……雪泉ちゃん。もし、善だけの世界があったら、\nどんな人でも笑っていられるのかな？",
+      "en_original": "...Yumi, let's say you could make that happen. You really\nthink everybody in the world would be happy there?",
+      "en": "...Yumi, let's say you could make that happen. You really\nthink everybody in the world would be happy there?"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ええ、私はそう信じています。",
+      "en_original": "I certainly believe so, yes.",
+      "en": "I certainly believe so, yes."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "善と悪があるから争いが生まれ、争いから\n悲しみと憎しみが生まれるのです。",
+      "en_original": "Good and evil cannot coexist. They're at constant war.\nAnd war breeds sorrow and hatred.",
+      "en": "Good and evil cannot coexist. They're at constant war.\nAnd war breeds sorrow and hatred."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "善のみ、善だけの世界。\r\nそれこそが完全なる世界の形。",
+      "en_original": "Evil has no place in a perfect world. Only good has the\nright to exist.",
+      "en": "Evil has no place in a perfect world. Only good has the\nright to exist."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……わたしはそうは思わない。\r\n善悪の区別は必要だよ。",
+      "en_original": "...I don't think so. I think you need both.",
+      "en": "...I don't think so. I think you need both."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……それはなぜです？",
+      "en_original": "Oh, and why is that?",
+      "en": "Oh, and why is that?"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "善として生きられない忍だっているんだよ。\r\nそういう人たちはどうすればいいの？",
+      "en_original": "Not everyone can be good all the time, even if they want\nto be. What about them?",
+      "en": "Not everyone can be good all the time, even if they want\nto be. What about them?"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "生きられないのなら滅ぶのみです。",
+      "en_original": "They have no place in a perfect world.",
+      "en": "They have no place in a perfect world."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "生き方が合わないなら滅べなんて……。\r\nそんなの絶対におかしいよ！",
+      "en_original": "So anyone who doesn't fit into YOUR utopia has to die?\nThat doesn't make any sense!",
+      "en": "So anyone who doesn't fit into YOUR utopia has to die?\nThat doesn't make any sense!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "おかしいのはそちらです。\r\n悪を滅ぼすことを否定する意味がわかりません。",
+      "en_original": "You're the one not making any sense. I don't understand\nhow you can be against ridding the world of evil.",
+      "en": "You're the one not making any sense. I don't understand\nhow you can be against ridding the world of evil."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉ちゃん、これは善と悪だけの問題じゃないんだよ。",
+      "en_original": "Listen, Yumi. It's not just about good and evil.",
+      "en": "Listen, Yumi. It's not just about good and evil."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "光と影、善と悪、陽と陰……どれも対になって\n存在している。その意味がわかる？",
+      "en_original": "Light and shadow, good and evil, Yin and yang...\nEverything has its counterpart. Do you know why?",
+      "en": "Light and shadow, good and evil, Yin and yang...\nEverything has its counterpart. Do you know why?"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私のじっちゃんが言っていたんだ。\r\n光と影があるからこそ世の中は成り立つって。",
+      "en_original": "My grandpa told me. So there can be balance between\nthem.",
+      "en": "My grandpa told me. So there can be balance between\nthem."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私もそう思う。",
+      "en_original": "And I feel the same way.",
+      "en": "And I feel the same way."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "この世界にはいろんな人がいるんだ。\nどっちか片方だけ\rじゃ、誰もが笑顔になんて\nならないんだよ！",
+      "en_original": "There are so many different people. You going to start\npicking favorites? Force everyone else to be just like\nthem? No one'll be happy that way!",
+      "en": "There are so many different people. You going to start\npicking favorites? Force everyone else to be just like\nthem? No one'll be happy that way!"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "善と悪の争いで両親を失った者に、\nその理屈が通用すると思いますか？　\n理屈では人の心は動かないのです。",
+      "en_original": "My, how rich. The 'balance' between good and evil. Tell me\nwhat that 'balance' did for my parents, would you?",
+      "en": "My, how rich. The 'balance' between good and evil. Tell me\nwhat that 'balance' did for my parents, would you?"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "私の両親は\u0007y009n02善忍でしたが、\u0007y010n02悪忍との戦いで命を\n落としました。",
+      "en_original": "They were \u0007y009n12good shinobi, and they both lost their lives\ndoing battle against \u0007y010n12evil shinobi.",
+      "en": "They were \u0007y009n12good shinobi, and they both lost their lives\ndoing battle against \u0007y010n12evil shinobi."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "四季も、美野里も、夜桜も、叢も同じです。\r\n善と悪の戦いとやらに両親を奪われました。",
+      "en_original": "Shiki, Minori, Yozakura and Murakumo lost their parents\ntoo, just as I did. The very evil you defend took them all\naway!",
+      "en": "Shiki, Minori, Yozakura and Murakumo lost their parents\ntoo, just as I did. The very evil you defend took them all\naway!"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "もうそんな悲しみを増やしてはならない！",
+      "en_original": "I can NEVER let it happen again. Not to ANYONE.",
+      "en": "I can NEVER let it happen again. Not to ANYONE."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "だから、私は忍の世界を統一する！",
+      "en_original": "I will stop at nothing to unify the world of shinobi!",
+      "en": "I will stop at nothing to unify the world of shinobi!"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……雪泉ちゃん。",
+      "en_original": "...Oh, Yumi...",
+      "en": "...Oh, Yumi..."
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "飛鳥さん、私とおじい様の悲願のために\n死んでください！",
+      "en_original": "For my grandfather's wish — my wish — you have to die!",
+      "en": "For my grandfather's wish — my wish — you have to die!"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉ちゃん、私は死なない！\r\n絶対に死なない！",
+      "en_original": "I'm not dying for your wish, Yumi!",
+      "en": "I'm not dying for your wish, Yumi!"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "忍の道を極めるまでは！",
+      "en_original": "Not until I master the Path of the Shinobi!",
+      "en": "Not until I master the Path of the Shinobi!"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "きましたね！　その力、私が打ち砕きます！",
+      "en_original": "That power of yours! It's time for me to destroy it!",
+      "en": "That power of yours! It's time for me to destroy it!"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "飛鳥さん！　\r\nいざ尋常に！",
+      "en_original": "Prepare yourself, Asuka!",
+      "en": "Prepare yourself, Asuka!"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "勝負！",
+      "en_original": "Let's go!",
+      "en": "Let's go!"
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0058_script_sto_01_122_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0058_script_sto_01_122_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "fe9a1a2802dd67135081c71bc4c0a018f8f41ca3da757d42f514d2df3fb6d664",
+    "jp_sha256": "546d7ec7808154173fe6b5820f067c24781eed45b94ff1b026c6300afd5fdfd8",
+    "archive": "script_story_01.cat",
+    "entry": "0058_script_sto_01_122_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "わ、我の……勝ちだ。",
+      "en_original": "I-I...won.",
+      "en": "I-I...won."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "くっ……。\r\nまだ……まだ……。",
+      "en_original": "Ugh... No... Not yet...",
+      "en": "Ugh... No... Not yet..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "私は負けるわけにはいかない。\r\n詠さんの故郷を守るためにも負けるわけには……。",
+      "en_original": "I can't lose. I have to win this fight to protect Yomi's\nhometown...",
+      "en": "I can't lose. I have to win this fight to protect Yomi's\nhometown..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……。\r\n……斑鳩、もう充分だ。",
+      "en_original": "...Ikaruga. That's enough.",
+      "en": "...Ikaruga. That's enough."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "貧民街の再開発は中止にするよう父に頼んでみる。",
+      "en_original": "I'll ask my father to stop the reconstruction project.",
+      "en": "I'll ask my father to stop the reconstruction project."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "ほ、本当ですか？",
+      "en_original": "R-really?!",
+      "en": "R-really?!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……あの場所は我にとっても故郷だ。",
+      "en_original": "...The slums are my hometown as well.",
+      "en": "...The slums are my hometown as well."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "それに言うことを聞かなければ、\nお前は死ぬまで立ち続けそうだしな。",
+      "en_original": "Plus, if I don't give in, you won't stop fighting until you\ndie.",
+      "en": "Plus, if I don't give in, you won't stop fighting until you\ndie."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "我はお前を殺したくない。",
+      "en_original": "And I don't want to kill you.",
+      "en": "And I don't want to kill you."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "叢さん……。",
+      "en_original": "Murakumo...",
+      "en": "Murakumo..."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "我はもっと戦ってみたいのだ。\r\nお前や詠ともっと戦ってみたいのだ。",
+      "en_original": "I want to fight against you again. You and Yomi both.",
+      "en": "I want to fight against you again. You and Yomi both."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……ええ。そうですね。\r\nわたくしも同じ気持ちです。",
+      "en_original": "...Yes. I'd like that as well.",
+      "en": "...Yes. I'd like that as well."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "それに戦うだけじゃなく、たまには一緒に\n食事をしたり、ゆっくりお話もしたいです。",
+      "en_original": "And I'd like not only to fight, but to join you both for\ndinner and conversation every now and again.",
+      "en": "And I'd like not only to fight, but to join you both for\ndinner and conversation every now and again."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "ダメですか？",
+      "en_original": "Or is that too much to ask?",
+      "en": "Or is that too much to ask?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "いいえ。ぜひお願いします。",
+      "en_original": "No, it sounds lovely.",
+      "en": "No, it sounds lovely."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……叢さん。",
+      "en_original": "...Murakumo.",
+      "en": "...Murakumo."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "善も悪も関係なく、同じ忍の友として、\n今度は３人で会\rいましょう。",
+      "en_original": "Regardless of good or evil, we three should spend time\ntogether...as fellow shinobi!",
+      "en": "Regardless of good or evil, we three should spend time\ntogether...as fellow shinobi!"
+    }
+  ]
+}

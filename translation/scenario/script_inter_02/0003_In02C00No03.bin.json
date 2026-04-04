@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0003_In02C00No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0003_In02C00No03.bin/payload.json",
+    "en_sha256": "36e78fe4d80af88f4a56ca8ee6b0f61ded51ca7674c29f9023b9c3acab85850b",
+    "jp_sha256": "7decf2a8f8e2a5f5e3a34ea3dfa03114d6c27ac862a5de0aeace1933b078162c",
+    "archive": "script_inter_02.cat",
+    "entry": "0003_In02C00No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "弱さは罪だ。\n守りたいものを守れない……。\nそれだけで立派な大罪なんだ。",
+      "en_original": "Weakness is a crime. The weak cannot protect what\nothers inevitably take and destroy. That makes them just\nas guilty.",
+      "en": "Weakness is a crime. The weak cannot protect what\nothers inevitably take and destroy. That makes them just\nas guilty."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "奴らには蛇女の強さが\nどれ程か思い知らせ、自らの弱さを恥じてもらおう。",
+      "en_original": "Homura and the others must be taught the full depths of\ntheir weakness, and the magnitude of their crimes.",
+      "en": "Homura and the others must be taught the full depths of\ntheir weakness, and the magnitude of their crimes."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "仇討つ時は来た！\nさあ、いくぞ！",
+      "en_original": "The time has come! Let's go!",
+      "en": "The time has come! Let's go!"
+    }
+  ]
+}

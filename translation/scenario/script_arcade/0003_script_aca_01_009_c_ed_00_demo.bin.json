@@ -1,0 +1,261 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0003_script_aca_01_009_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0003_script_aca_01_009_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "6a9364cb83d449da98a49b347ab02a58925f7846681aa9c3bcd8f8715c8726d7",
+    "jp_sha256": "a9f21f6f17fc8ec4433855b69555540f93b191dd0711828abc66c1a078e77714",
+    "archive": "script_arcade.cat",
+    "entry": "0003_script_aca_01_009_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "なんとも激しい戦いでした。\n少々ムキになったせいで、今も頭と体が火照っています。▽\n\nしかし、私は全ての戦いを勝利し、己の正義を\n貫き通しました。□",
+      "en_original": "It was intense out there. My heart's still pounding. I can barely\nbreathe.▽\n\nBut I won every battle in the name of morality and justice.□",
+      "en": "It was intense out there. My heart's still pounding. I can barely\nbreathe.▽\n\nBut I won every battle in the name of morality and justice.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "清く。▽\n\n正しく。▽\n\n美しく。▽\n\n日本の女性はかくあるべし。\r□",
+      "en_original": "With honesty.▽\n\nWith propriety.▽\n\nAnd with beauty.▽\n\nJust the way a Japanese woman should be.□",
+      "en": "With honesty.▽\n\nWith propriety.▽\n\nAnd with beauty.▽\n\nJust the way a Japanese woman should be.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031738",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031910",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031739",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ikaruga",
+        "Imu"
+      ],
+      "jp": "\u0007v2031738斑鳩「さあ！　忌夢さんもわたくしのルールに従って\n　　　いただき\rますよ！」\r▽\n\n\u0007v2031910忌夢「何がルールだ！　自分の格好をよく見てから言え！」\r▽\n\n\u0007v2031739斑鳩「……え？」\r□",
+      "en_original": "\u0007v2031738\"Now, Imu! You have to follow the rules!\"▽\n\n\u0007v2031910\"Are you out of your mind?!! Look at yourself before you talk\nabout the rules!\"▽\n\n\u0007v2031739\"...What?\"□",
+      "en": "\u0007v2031738\"Now, Imu! You have to follow the rules!\"▽\n\n\u0007v2031910\"Are you out of your mind?!! Look at yourself before you talk\nabout the rules!\"▽\n\n\u0007v2031739\"...What?\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "自分の格好？\r\nわたくしの格好がどうしたと言うのでしょう。▽\r\n\r\n……わたくしは自分の姿を見てみました。\r□",
+      "en_original": "Look at myself? I have no idea what she means.▽\n\n...So I look down.□",
+      "en": "Look at myself? I have no idea what she means.▽\n\n...So I look down.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031740",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "\u0007v2031740斑鳩「……ああっ！？」\r▽\n\nわたくしの服はビリビリに破れ、\nほぼすっぽんぽんの状態でし\rた。\r□",
+      "en_original": "\u0007v2031740\"...Whaaat?!\"▽\n\nMy clothes are completely torn off. I'm butt naked.□",
+      "en": "\u0007v2031740\"...Whaaat?!\"▽\n\nMy clothes are completely torn off. I'm butt naked.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031741",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031911",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ikaruga",
+        "Imu"
+      ],
+      "jp": "\u0007v2031741斑鳩「きゃ、きゃああああああ！」\r▽\n\n\u0007v2031911忌夢「そんなハレンチな格好の奴に風紀どうこう言われたく\n　　　な\rい！」□",
+      "en_original": "\u0007v2031741\"N-NOOO!\"▽\n\n\u0007v2031911\"Yeah, which part of your 'moral code' lets you dress like\nthat?\"□",
+      "en": "\u0007v2031741\"N-NOOO!\"▽\n\n\u0007v2031911\"Yeah, which part of your 'moral code' lets you dress like\nthat?\"□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "なんということでしょう。\r▽\n\n戦いと指導に夢中になりすぎて、服が破れていたことに\n気が回\rりませんでした。□",
+      "en_original": "How could this happen?▽\n\nI was handing out discipline so fervently that I somehow\nmissed my clothes being ripped completely off.□",
+      "en": "How could this happen?▽\n\nI was handing out discipline so fervently that I somehow\nmissed my clothes being ripped completely off.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031742",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "\n\n\n\n\n\n\n\n\n\n\u0007m\u0007v2031742斑鳩「こ、こんなはずでは\u0007w010…\u0007w010…\u0007w010ひ、\u0007w010ひーん！」□",
+      "en_original": "\u0007m\u0007v2031742\"Th-this wasn't supposed to happen\u0007w010... \u0007w010W-wahhh!\"□",
+      "en": "\u0007m\u0007v2031742\"Th-this wasn't supposed to happen\u0007w010... \u0007w010W-wahhh!\"□"
+    }
+  ]
+}

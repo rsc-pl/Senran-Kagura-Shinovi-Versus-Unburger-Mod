@@ -1,0 +1,588 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0060_script_sto_00_022_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0060_script_sto_00_022_a_st_00_demo.bin/payload.json",
+    "en_sha256": "55700106cb8462aa45c3e2bb6951ca4e8238ec604666665299ab12456604a13f",
+    "jp_sha256": "5e777a445d76ed5ea3850b45bc6702100107fbef70a18ceeb7b72be66d8ae7dd",
+    "archive": "script_story_00.cat",
+    "entry": "0060_script_sto_00_022_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……きたか。",
+      "en_original": "...And here you are.",
+      "en": "...And here you are."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "やっと……。\r\nやっと復讐できる。",
+      "en_original": "Finally... Finally, I can take vengeance.",
+      "en": "Finally... Finally, I can take vengeance."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "わたくしにはあなたにそこまで恨まれる心当たりは\nござ\rいません。",
+      "en_original": "I have no idea why you hate me so much.",
+      "en": "I have no idea why you hate me so much."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "いい加減、事情をお話しして頂けないでしょうか？\r\n恨まれている理由もわからずに戦うことはできません。",
+      "en_original": "Could you just tell me the reason already? I can't fight you\nif I have no idea what makes you angry at me.",
+      "en": "Could you just tell me the reason already? I can't fight you\nif I have no idea what makes you angry at me."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……いいだろう。",
+      "en_original": "...Very well.",
+      "en": "...Very well."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "お前は……我の時間を奪った。",
+      "en_original": "You...stole my time.",
+      "en": "You...stole my time."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "時間ですか？",
+      "en_original": "Your time?",
+      "en": "Your time?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "然り。\r\nお前のせいで我は\u0007y014n02黒影様から引き離されたのだ。",
+      "en_original": "Indeed. Because of you, I was separated from Master\n\u0007y014n08Kurokage.",
+      "en": "Indeed. Because of you, I was separated from Master\n\u0007y014n08Kurokage."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "どういうことですか？",
+      "en_original": "What are you talking about?",
+      "en": "What are you talking about?"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "幼少時に両親を失った我は、\u0007y014n02黒影様に育ててもらった。\r\n本物の家族のように……。",
+      "en_original": "I lost both my mother and father when I was small. But\nMaster \u0007y014n08Kurokage took care of me as if I were family.",
+      "en": "I lost both my mother and father when I was small. But\nMaster \u0007y014n08Kurokage took care of me as if I were family."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "\u0007y014n02黒影様や仲間と共に過ごした日々は、\n我にとってはかけがいのないものだった。",
+      "en_original": "The days I spent with him and the others were so precious\nto me.",
+      "en": "The days I spent with him and the others were so precious\nto me."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "しかし、ある日突然に、大狼財閥は我を\u0007y014n02黒影様の元から\r\n奪ったのだ。",
+      "en_original": "One day, without warning, the Tairō family corporation\ntook me away from him.",
+      "en": "One day, without warning, the Tairō family corporation\ntook me away from him."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "大狼財閥が叢さんを？",
+      "en_original": "They took you away? Why?",
+      "en": "They took you away? Why?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "我の遠縁が経営しているとはいえ、それまで疎遠だった\r\n財閥が急に我を奪った理由……それがお前だ。",
+      "en_original": "They are distantly related to me, though I had never met\nthem. You are the reason they came for me.",
+      "en": "They are distantly related to me, though I had never met\nthem. You are the reason they came for me."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "わたくしが？",
+      "en_original": "Why me?",
+      "en": "Why me?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "大狼財閥には優秀な跡取りがいなかったのだ。\r\nだから……ライバルである鳳凰財閥を真似たのだ。",
+      "en_original": "Tairō Corporation had no worthy heirs. So they copied\ntheir rivals at the Houou Organization. ",
+      "en": "Tairō Corporation had no worthy heirs. So they copied\ntheir rivals at the Houou Organization. "
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "鳳凰財閥が優秀な忍である斑鳩を迎えたように、\n大狼財閥は我を財閥に養女として引き入れたのだ。",
+      "en_original": "As the Houou family organization adopted you, they\nadopted me.",
+      "en": "As the Houou family organization adopted you, they\nadopted me."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "なるほど……。\r\nだから叢さんはわたくしを？",
+      "en_original": "I see... So that's why you blame me.",
+      "en": "I see... So that's why you blame me."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "お前が養女の話さえ受けなければ、\n我は\u0007y014n02黒影様の元にいられたはずだ。",
+      "en_original": "If you had not accepted the adoption, I could have stayed\nwith Master \u0007y014n08Kurokage.",
+      "en": "If you had not accepted the adoption, I could have stayed\nwith Master \u0007y014n08Kurokage."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "八つ当たりと笑いたければ笑え。\r\nそれでもお前が原因であることに変わりはない。",
+      "en_original": "If you think my excuse is laughable then go ahead and\nlaugh. But regardless, you are the source of my pain.",
+      "en": "If you think my excuse is laughable then go ahead and\nlaugh. But regardless, you are the source of my pain."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "\u0007y014n02黒影様の元に戻ろうとは考えなかったのですか？",
+      "en_original": "Why didn't you just go back to \u0007y014n08Kurokage yourself?",
+      "en": "Why didn't you just go back to \u0007y014n08Kurokage yourself?"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "何度も試みたに決まっている！\r\nだが、やっと戻れたときにはもう遅かった……。",
+      "en_original": "I tried! I tried so many times! But when I finally made it, it\nwas too late...",
+      "en": "I tried! I tried so many times! But when I finally made it, it\nwas too late..."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "遅かった？",
+      "en_original": "What do you mean, 'too late'?",
+      "en": "What do you mean, 'too late'?"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "もはや議論の余地なし。\r\n我は復讐するのみ。",
+      "en_original": "Enough. I've waited too long for this already!",
+      "en": "Enough. I've waited too long for this already!"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "わたくしが恨まれている理由はわかりました。\r\n大切な人と引き離された悲しみもわかります。",
+      "en_original": "Now I know why you hate me. I know how sad it is to be\nseparated from someone precious to you.",
+      "en": "Now I know why you hate me. I know how sad it is to be\nseparated from someone precious to you."
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "でも、わたくしも黙ってやられるわけには\nいかないのです。",
+      "en_original": "But that doesn't mean I'm going to stand by and let you\nwin.",
+      "en": "But that doesn't mean I'm going to stand by and let you\nwin."
+    }
+  ]
+}

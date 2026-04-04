@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0038_In03C04No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0038_In03C04No06.bin/payload.json",
+    "en_sha256": "51cb3f56f04884fbca5254142695e7bc5abccd98ab3c73759bb7df22afec4d74",
+    "jp_sha256": "ca348566eba753b5900ee333bcd5f06d1eea33ba6c9fc341358915542847528b",
+    "archive": "script_inter_03.cat",
+    "entry": "0038_In03C04No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "陽乱属性だとSタイプに、\n陰乱属性だとMタイプに、\n性格が変化するって知ってた？",
+      "en_original": "Sadism comes from the attribute of Yang, and masochism\ncomes from the attribute of Yin. Did you know that?",
+      "en": "Sadism comes from the attribute of Yang, and masochism\ncomes from the attribute of Yin. Did you know that?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "陽乱の激しい声もいいけど、\n陰乱の悩ましい声もたまらないわよねぇ♪",
+      "en_original": "Consider Yang's passionate roar, and Yin's seductive\nwhisper.",
+      "en": "Consider Yang's passionate roar, and Yin's seductive\nwhisper."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "戦闘中のわたしたちを、\nもっともっともぉ～っと奥の奥まで、\nよく観察してみてね！",
+      "en_original": "Battle is more than a physical contest. It's a spiritual\nwhirlwind!",
+      "en": "Battle is more than a physical contest. It's a spiritual\nwhirlwind!"
+    }
+  ]
+}

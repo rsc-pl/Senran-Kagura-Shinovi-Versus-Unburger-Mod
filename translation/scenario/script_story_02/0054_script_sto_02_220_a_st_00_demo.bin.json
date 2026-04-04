@@ -1,0 +1,1226 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0054_script_sto_02_220_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0054_script_sto_02_220_a_st_00_demo.bin/payload.json",
+    "en_sha256": "a323d4e70dcce310a475d1e87260d55298b88bf879fac4eba54b072671904b3b",
+    "jp_sha256": "fe1cd62199ae582fa5a9abba6bb1ba209eb82b345a1b8b368ccaabd41f965c1c",
+    "archive": "script_story_02.cat",
+    "entry": "0054_script_sto_02_220_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "……雅緋は完全に油断している。\r\n今なら必ず計画はうまくいくはずよ。",
+      "en_original": "...Miyabi's completely off guard. Now's our best shot.",
+      "en": "...Miyabi's completely off guard. Now's our best shot."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "両備は雅緋をやる。",
+      "en_original": "Time to blow the bitch's head off.",
+      "en": "Time to blow the bitch's head off."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "……両奈ちゃんは忌夢ちゃんをやればいいんだね。",
+      "en_original": "...Then I should take out Imu.",
+      "en": "...Then I should take out Imu."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "そう。うまくやってよね。",
+      "en_original": "Yeah. Make sure you finish her off, good and hard.",
+      "en": "Yeah. Make sure you finish her off, good and hard."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "……２人ともここにいたか。",
+      "en_original": "...There you are, you two.",
+      "en": "...There you are, you two."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "す、鈴音先生？",
+      "en_original": "M-Master Suzune?",
+      "en": "M-Master Suzune?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "どうしたんですか～？",
+      "en_original": "Is something wrong?",
+      "en": "Is something wrong?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "よく雅緋とともに任務を達成した。\nこれでお前たちも雅\r緋という人間が\n少しはわかったことだろう。",
+      "en_original": "You did well completing your mission with Miyabi. And\nlearned a little about what it's like for her in the process, I\ntrust.",
+      "en": "You did well completing your mission with Miyabi. And\nlearned a little about what it's like for her in the process, I\ntrust."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "え、ええ。",
+      "en_original": "Y-yeah...",
+      "en": "Y-yeah..."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "その上で、お前たちに話しておくべきことがある。",
+      "en_original": "Well, there's something I need to discuss with you.",
+      "en": "Well, there's something I need to discuss with you."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "話しておくべきこと……ですか？",
+      "en_original": "Hmm? What's that?",
+      "en": "Hmm? What's that?"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "ああ。\r\n両姫の死についてだ。",
+      "en_original": "...It's about what happened to Ryōki.",
+      "en": "...It's about what happened to Ryōki."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "姉さんの死？",
+      "en_original": "To Sis? What about her?",
+      "en": "To Sis? What about her?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "両姫は雅緋に殺されたのではない。\r\n\u0007y011n02妖魔に殺されたのだ。",
+      "en_original": "Miyabi didn't kill her. A \u0007y011n04yōma did.",
+      "en": "Miyabi didn't kill her. A \u0007y011n04yōma did."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "\u0007y011n02妖魔？\r\n何、それ？",
+      "en_original": "Huh? What's a \u0007y011n04yōma?",
+      "en": "Huh? What's a \u0007y011n04yōma?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "どうして雅緋が暴走してしまったのか。\r\nその理由を雅緋はお前たちに話したか？",
+      "en_original": "It's the reason why Miyabi went berserk. Did she tell you\nanything about it?",
+      "en": "It's the reason why Miyabi went berserk. Did she tell you\nanything about it?"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "い、いえ。",
+      "en_original": "N-no.",
+      "en": "N-no."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "任務の現場に突然、\u0007y011n02妖魔という化け物が現れ、\n\u0007y009n02善忍も悪忍も関係なく殺されていった。",
+      "en_original": "During a mission, a \u0007y011n04yōma — a demon — came out of\nnowhere and killed everything in sight, good and evil.",
+      "en": "During a mission, a \u0007y011n04yōma — a demon — came out of\nnowhere and killed everything in sight, good and evil."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "そこで、雅緋は\u0007y020n04深淵血塊を発動して、\n\u0007y011n02妖魔と戦ったのだ。",
+      "en_original": "Miyabi tried to fight it by invoking \u0007y020n10Blood Riot. That's\nwhen she went berserk.",
+      "en": "Miyabi tried to fight it by invoking \u0007y020n10Blood Riot. That's\nwhen she went berserk."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "……そ、それじゃ、雅緋ちゃんが暴走したときには、\nすでにお姉ちゃんは\u0007y011n02妖魔ってのに殺されてたの？",
+      "en_original": "...S-so she went berserk after our sis was already dead?\nAfter the...\u0007y011n04yōma killed her, you mean?",
+      "en": "...S-so she went berserk after our sis was already dead?\nAfter the...\u0007y011n04yōma killed her, you mean?"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "そういうことだ。",
+      "en_original": "That's right.",
+      "en": "That's right."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "嘘だ！\r\nそんな話、信じられない！",
+      "en_original": "No. You're lying. Why should I believe you?",
+      "en": "No. You're lying. Why should I believe you?"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "だいたい、どうしてそんな話を鈴音先生が\n知っているんですか！？",
+      "en_original": "How the hell would you even know that story?!",
+      "en": "How the hell would you even know that story?!"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "雅緋が封印した記憶を知るために、\n催眠療法を行ったことがあるからだ。",
+      "en_original": "I used a little hypnosis to pull it out of Miyabi's repressed\nmemories.",
+      "en": "I used a little hypnosis to pull it out of Miyabi's repressed\nmemories."
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "それなら、どうしてもっと早く\n教えてくれなかったんですか！",
+      "en_original": "Right, and then you picked NOW to tell us?!",
+      "en": "Right, and then you picked NOW to tell us?!"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "伝えればお前たちはすぐにでも\u0007y011n02妖魔討伐に\n向かっただろう。",
+      "en_original": "If I'd told you before, you would've gone out to kill the\nbeast yourselves.",
+      "en": "If I'd told you before, you would've gone out to kill the\nbeast yourselves."
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "そもそも\u0007y011n02妖魔のことは\u0007y006n03忍学校を\n卒業した者にしか教えない決まりになっている。",
+      "en_original": "More than that, all information on \u0007y011n04yōma is strictly\nconfidential until a student graduates from \u0007y006n14shinobi school.",
+      "en": "More than that, all information on \u0007y011n04yōma is strictly\nconfidential until a student graduates from \u0007y006n14shinobi school."
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "未熟な忍を\u0007y011n02妖魔の元へ向かわせる訳には\nいかないからな。",
+      "en_original": "No amateur shinobi stands a chance against a \u0007y011n04yōma. Period.",
+      "en": "No amateur shinobi stands a chance against a \u0007y011n04yōma. Period."
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "しかし、抜忍狩りの任務を成功させたお前たちなら、\nこ\rの真実を伝えても大丈夫だと思ったのだ。",
+      "en_original": "But since you successfully completed the renegade\nmission, I thought it might be all right to let you in on the\ntruth.",
+      "en": "But since you successfully completed the renegade\nmission, I thought it might be all right to let you in on the\ntruth."
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "……両備ちゃん。",
+      "en_original": "...Ryōbi.",
+      "en": "...Ryōbi."
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "……信じない。\r\n……今更、そんな話、信じない。",
+      "en_original": "...No. No, she's covering for Miyabi, and I'm NOT going to\nbelieve her.",
+      "en": "...No. No, she's covering for Miyabi, and I'm NOT going to\nbelieve her."
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "仮に本当だとしても、もう後戻りはできないんだ！",
+      "en_original": "Even if it were true, it's way too late to turn back now!",
+      "en": "Even if it were true, it's way too late to turn back now!"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "両備ちゃん！\r\n待って！",
+      "en_original": "Ryōbi! Wait!",
+      "en": "Ryōbi! Wait!"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "両備ちゃん……どこにいるの？",
+      "en_original": "Ryōbi...where are you?",
+      "en": "Ryōbi...where are you?"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "まさか……もう雅緋ちゃんのところに？\r\nだったら、両奈ちゃんも急がないと……。",
+      "en_original": "Could she... Could she have gone after Miyabi? I've got to\nhurry...",
+      "en": "Could she... Could she have gone after Miyabi? I've got to\nhurry..."
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……どこへ行くつもりですか？",
+      "en_original": "...Hurry where?",
+      "en": "...Hurry where?"
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "紫ちゃん？",
+      "en_original": "Murasaki?!",
+      "en": "Murasaki?!"
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "わたし……気づいてました……。\r\nあなたたちからはずっと危険な匂いがしてましたから。",
+      "en_original": "I... I could tell from the start. You smelled like danger.",
+      "en": "I... I could tell from the start. You smelled like danger."
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……雅緋さんとお姉ちゃんを殺す気なんですね。",
+      "en_original": "...You're planning on...killing Miyabi. And Sis.",
+      "en": "...You're planning on...killing Miyabi. And Sis."
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "……。\r\n……だったらどうするの？",
+      "en_original": "...What are you going to do about it?",
+      "en": "...What are you going to do about it?"
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "お姉ちゃんはわたしが守る！",
+      "en_original": "Protect Sis, that's what...!",
+      "en": "Protect Sis, that's what...!"
+    },
+    {
+      "index": 41,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "……。\r\n…………。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 42,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "……紫ちゃんにできる？",
+      "en_original": "...Do you think you can?",
+      "en": "...Do you think you can?"
+    },
+    {
+      "index": 43,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……できる……できるよ。",
+      "en_original": "...Yes...I can do it.",
+      "en": "...Yes...I can do it."
+    },
+    {
+      "index": 44,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "わたし……今、はっきりとわかった。\r\nわたしの力がなんのためにあったのか。",
+      "en_original": "I get it now. I finally know...what my power is for.",
+      "en": "I get it now. I finally know...what my power is for."
+    },
+    {
+      "index": 45,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "わたしの力はお姉ちゃんを守るための力だ。",
+      "en_original": "It's for protecting the one person I love.",
+      "en": "It's for protecting the one person I love."
+    },
+    {
+      "index": 46,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "お姉ちゃんの心を傷付けた力で、\n今度はお姉ちゃんを守ってみせる。",
+      "en_original": "This power scarred her once...but now, it's going to keep\nher alive.",
+      "en": "This power scarred her once...but now, it's going to keep\nher alive."
+    },
+    {
+      "index": 47,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "そうしたら……わたしとお姉ちゃんは昔みたいに……\n小\rさかった頃みたいに仲良くなれるはずだ。",
+      "en_original": "And then, we'll be close again...like we were when we\nwere little.",
+      "en": "And then, we'll be close again...like we were when we\nwere little."
+    },
+    {
+      "index": 48,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……わたし、頑張る。\r\n両奈ちゃんを止めてみせる。",
+      "en_original": "I won't let you hurt her, Ryōna. No matter what.",
+      "en": "I won't let you hurt her, Ryōna. No matter what."
+    },
+    {
+      "index": 49,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "……。\r\n…………そっか。",
+      "en_original": "...I see.",
+      "en": "...I see."
+    },
+    {
+      "index": 50,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "……もう遅いんだね。\r\n歯車はもう回り出しちゃったんだね。",
+      "en_original": "I guess we're too late. The wheel of fate is already in mid-\nspin.",
+      "en": "I guess we're too late. The wheel of fate is already in mid-\nspin."
+    },
+    {
+      "index": 51,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……何…言ってるの？",
+      "en_original": "...W-what are you saying?",
+      "en": "...W-what are you saying?"
+    },
+    {
+      "index": 52,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "紫ちゃんが忌夢ちゃんを大事なように、\n両奈ちゃんも両備ちゃんのことが大事なんだよ。",
+      "en_original": "The way you feel about Imu? That's how I feel about\nRyōbi.",
+      "en": "The way you feel about Imu? That's how I feel about\nRyōbi."
+    },
+    {
+      "index": 53,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "だから、ごめんね！",
+      "en_original": "So all I can say is...I'm sorry!",
+      "en": "So all I can say is...I'm sorry!"
+    },
+    {
+      "index": 54,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "わたしは、やってみせる！",
+      "en_original": "Yeah...well, I'm not!",
+      "en": "Yeah...well, I'm not!"
+    }
+  ]
+}

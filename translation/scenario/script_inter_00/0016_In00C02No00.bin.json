@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0016_In00C02No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0016_In00C02No00.bin/payload.json",
+    "en_sha256": "38c96d2af6dd6cd04a51955df7669de95ffe568c5e679823051ac70e3f3967d0",
+    "jp_sha256": "bdc1368ab38a825a61f476b4d6a384dd7e33107984b31bd84020da3798818a66",
+    "archive": "script_inter_00.cat",
+    "entry": "0016_In00C02No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "よく闘い、\nよく笑い、\nよく揉んで！",
+      "en_original": "I fought a lot, laughed a lot and squeezed a lot.",
+      "en": "I fought a lot, laughed a lot and squeezed a lot."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "アタイらしい悔いの無い３年間だったぜ！",
+      "en_original": "I'm proud of the past three years. No regrets!",
+      "en": "I'm proud of the past three years. No regrets!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "ただ可愛い後輩たちをモミモミできなくなるのは\nちーっとばかし心残りだけどな！",
+      "en_original": "But it is a shame that I won't be able to jiggle my lovely\njuniors anymore!",
+      "en": "But it is a shame that I won't be able to jiggle my lovely\njuniors anymore!"
+    }
+  ]
+}

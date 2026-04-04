@@ -1,0 +1,434 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0042_script_sto_01_115_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0042_script_sto_01_115_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "5f26bb3d3fe912d1ab899c1a6e1a62ddaa4d736364851f4c58bc8893dfcc33fc",
+    "jp_sha256": "7be75395896c8476473d0bc178750eea59411936d5143326aa3edd3c35051c94",
+    "archive": "script_story_01.cat",
+    "entry": "0042_script_sto_01_115_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "よし！\r\n戦いおわり！",
+      "en_original": "And...stop! Fight's over!",
+      "en": "And...stop! Fight's over!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "じゃあ、ひかげちゃん遊ぼ！",
+      "en_original": "Now we can play!",
+      "en": "Now we can play!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "……。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "……。\r\n……あれ？　どうしたの？",
+      "en_original": "...Hmm? What's wrong?",
+      "en": "...Hmm? What's wrong?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "……すまんのう。\r\nわし、少し休憩が必要みたいや。",
+      "en_original": "...Sorry. Seems I need to rest a little.",
+      "en": "...Sorry. Seems I need to rest a little."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ああっ。\r\nみ、みのり……やりすぎちゃった……。",
+      "en_original": "I didn't hurt you too bad, did I? Oh, no...",
+      "en": "I didn't hurt you too bad, did I? Oh, no..."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ご、ごめんね。ひかげちゃん！",
+      "en_original": "I-I'm sorry, Hikage!",
+      "en": "I-I'm sorry, Hikage!"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "別に気にせんでええで。\r\n戦ったんやから当然やん。",
+      "en_original": "Don't apologize. It was a fight. We both agreed to it.",
+      "en": "Don't apologize. It was a fight. We both agreed to it."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "でも……でも……！\r\nひかげちゃん、しっかりして！",
+      "en_original": "But...! But...! Hikage, please don't die!",
+      "en": "But...! But...! Hikage, please don't die!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "なんかずいぶんとおかしな感じやね。\r\nわしは美野里さんの敵やなかったんかい？",
+      "en_original": "...What a weird thing to say. I mean, you're supposed to be\nthe enemy...",
+      "en": "...What a weird thing to say. I mean, you're supposed to be\nthe enemy..."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "……\u0007y010n02悪忍は敵だけど。\r\n……でも……ひかげちゃんは違うよ。",
+      "en_original": "...You're an \u0007y010n12evil shinobi, but...but...you're different.",
+      "en": "...You're an \u0007y010n12evil shinobi, but...but...you're different."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "こんなにみのりと遊んでくれたのは、\nくろかげおじい\rちゃん以外では初めてだもん。",
+      "en_original": "I mean, you're the first person to play with me a lot since\nGrandpa Kurokage.",
+      "en": "I mean, you're the first person to play with me a lot since\nGrandpa Kurokage."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "……でも、くろかげおじいちゃんは\u0007y010n02悪忍が嫌い。\r\n……でも、みのりはひかげちゃんが好き。",
+      "en_original": "He always said \u0007y010n12evil shinobi are bad. ...But I like you.",
+      "en": "He always said \u0007y010n12evil shinobi are bad. ...But I like you."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "……\u0007y010n02悪忍と遊んだら、\nくろかげおじいちゃんはきっと悲しむ。",
+      "en_original": "He'd be sad if I played with you, though...",
+      "en": "He'd be sad if I played with you, though..."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "……みのりは……どうしたらいいの？",
+      "en_original": "...What should I do?",
+      "en": "...What should I do?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "……そうか。\r\n……それは難しい問題やな。",
+      "en_original": "Ooh. You've got yourself a stumper, kid.",
+      "en": "Ooh. You've got yourself a stumper, kid."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "どっちにしても……わしはこの体じゃしばらくは\n美野里さんとは遊べんわ。",
+      "en_original": "Either way, I think I'm too banged up to play right now.",
+      "en": "Either way, I think I'm too banged up to play right now."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "その間にゆっくりと考えればええんとちゃうか？",
+      "en_original": "How about you take some time and sort stuff out while I\nrecover?",
+      "en": "How about you take some time and sort stuff out while I\nrecover?"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "う、うん。そうだね。\r\nみのり……ゆっくり考えてみる。",
+      "en_original": "Y-yeah, okay! I'll, um, I'll go think about it!",
+      "en": "Y-yeah, okay! I'll, um, I'll go think about it!"
+    }
+  ]
+}

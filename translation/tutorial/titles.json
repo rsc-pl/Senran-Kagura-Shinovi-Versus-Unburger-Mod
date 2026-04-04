@@ -1,0 +1,488 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "tutorial_titles",
+  "source": {
+    "en_json": "archives/script/cmn/tutorial.cat.d/entries/0001.json",
+    "jp_json": "archives/script/cmn/tutorial_jp.cat.d/entries/0001.json",
+    "en_sha256": "45ed78155a5d5c08c064d475b9571d5cdf9f18783628e9fc63e97dcbc3794476",
+    "jp_sha256": "bb9800f6c710d550e73e84f89a71d507674c78c5736e01807ed9056c98c19299"
+  },
+  "records": [
+    {
+      "index": 0,
+      "jp": "忍部屋とは……？",
+      "en_original": "The Ninja Room",
+      "en": "The Ninja Room"
+    },
+    {
+      "index": 1,
+      "jp": "クラスメイトとの会話",
+      "en_original": "Speaking with Classmates",
+      "en": "Speaking with Classmates"
+    },
+    {
+      "index": 2,
+      "jp": "任務メニューについて",
+      "en_original": "The Mission Menu",
+      "en": "The Mission Menu"
+    },
+    {
+      "index": 3,
+      "jp": "任務選択画面について",
+      "en_original": "The Mission Select Screen",
+      "en": "The Mission Select Screen"
+    },
+    {
+      "index": 4,
+      "jp": "訓練選択画面について",
+      "en_original": "The Training Select Screen",
+      "en": "The Training Select Screen"
+    },
+    {
+      "index": 5,
+      "jp": "忍道場とは……？",
+      "en_original": "The Shinobi Dōjō",
+      "en": "The Shinobi Dōjō"
+    },
+    {
+      "index": 6,
+      "jp": "パッチのバージョンに関する注意",
+      "en_original": "Patch Version Warning",
+      "en": "Patch Version Warning"
+    },
+    {
+      "index": 7,
+      "jp": "挑戦状とは……？",
+      "en_original": "Challenges",
+      "en": "Challenges"
+    },
+    {
+      "index": 8,
+      "jp": "挑戦状作成（対戦部屋作成）",
+      "en_original": "Issuing a New Challenge",
+      "en": "Issuing a New Challenge"
+    },
+    {
+      "index": 9,
+      "jp": "挑戦状検索（対戦部屋検索）",
+      "en_original": "Accepting a Challenge",
+      "en": "Accepting a Challenge"
+    },
+    {
+      "index": 10,
+      "jp": "使用キャラの変更",
+      "en_original": "Selecting a Character",
+      "en": "Selecting a Character"
+    },
+    {
+      "index": 11,
+      "jp": "本気度",
+      "en_original": "Selecting Difficulty",
+      "en": "Selecting Difficulty"
+    },
+    {
+      "index": 12,
+      "jp": "ルール編集/確認",
+      "en_original": "Rule Confirmation",
+      "en": "Rule Confirmation"
+    },
+    {
+      "index": 13,
+      "jp": "衣装変更",
+      "en_original": "Getting Changed",
+      "en": "Getting Changed"
+    },
+    {
+      "index": 14,
+      "jp": "CPU追加",
+      "en_original": "Adding AI Opponents",
+      "en": "Adding AI Opponents"
+    },
+    {
+      "index": 15,
+      "jp": "準備完了/対戦開始",
+      "en_original": "Beginning the Fight",
+      "en": "Beginning the Fight"
+    },
+    {
+      "index": 16,
+      "jp": "ザコのON/OFF機能",
+      "en_original": "Toggling Grunts",
+      "en": "Toggling Grunts"
+    },
+    {
+      "index": 17,
+      "jp": "対戦ルールについて",
+      "en_original": "Match Rules",
+      "en": "Match Rules"
+    },
+    {
+      "index": 18,
+      "jp": "ポイント争奪戦",
+      "en_original": "Deathmatch",
+      "en": "Deathmatch"
+    },
+    {
+      "index": 19,
+      "jp": "脱がし合い戦",
+      "en_original": "Strip Battle",
+      "en": "Strip Battle"
+    },
+    {
+      "index": 20,
+      "jp": "パンツ争奪戦",
+      "en_original": "Understorm",
+      "en": "Understorm"
+    },
+    {
+      "index": 21,
+      "jp": "対戦で勝つには？",
+      "en_original": "How to Win",
+      "en": "How to Win"
+    },
+    {
+      "index": 22,
+      "jp": "番付表",
+      "en_original": "The Honor Roll",
+      "en": "The Honor Roll"
+    },
+    {
+      "index": 23,
+      "jp": "更衣室",
+      "en_original": "The Dressing Room",
+      "en": "The Dressing Room"
+    },
+    {
+      "index": 24,
+      "jp": "資料室",
+      "en_original": "The Library",
+      "en": "The Library"
+    },
+    {
+      "index": 25,
+      "jp": "購買部",
+      "en_original": "The Store",
+      "en": "The Store"
+    },
+    {
+      "index": 26,
+      "jp": "交代画面",
+      "en_original": "The Character Screen",
+      "en": "The Character Screen"
+    },
+    {
+      "index": 27,
+      "jp": "記録画面",
+      "en_original": "The Records Menu",
+      "en": "The Records Menu"
+    },
+    {
+      "index": 28,
+      "jp": "設定画面",
+      "en_original": "The Settings Screen",
+      "en": "The Settings Screen"
+    },
+    {
+      "index": 29,
+      "jp": "飛鳥の特徴",
+      "en_original": "Strategic Analysis: Asuka",
+      "en": "Strategic Analysis: Asuka"
+    },
+    {
+      "index": 30,
+      "jp": "斑鳩の特徴",
+      "en_original": "Strategic Analysis: Ikaruga",
+      "en": "Strategic Analysis: Ikaruga"
+    },
+    {
+      "index": 31,
+      "jp": "葛城の特徴",
+      "en_original": "Strategic Analysis: Katsuragi",
+      "en": "Strategic Analysis: Katsuragi"
+    },
+    {
+      "index": 32,
+      "jp": "柳生の特徴",
+      "en_original": "Strategic Analysis: Yagyū",
+      "en": "Strategic Analysis: Yagyū"
+    },
+    {
+      "index": 33,
+      "jp": "雲雀の特徴",
+      "en_original": "Strategic Analysis: Hibari",
+      "en": "Strategic Analysis: Hibari"
+    },
+    {
+      "index": 34,
+      "jp": "焔の特徴",
+      "en_original": "Strategic Analysis: Homura",
+      "en": "Strategic Analysis: Homura"
+    },
+    {
+      "index": 35,
+      "jp": "詠の特徴",
+      "en_original": "Strategic Analysis: Yomi",
+      "en": "Strategic Analysis: Yomi"
+    },
+    {
+      "index": 36,
+      "jp": "日影の特徴",
+      "en_original": "Strategic Analysis: Hikage",
+      "en": "Strategic Analysis: Hikage"
+    },
+    {
+      "index": 37,
+      "jp": "未来の特徴",
+      "en_original": "Strategic Analysis: Mirai",
+      "en": "Strategic Analysis: Mirai"
+    },
+    {
+      "index": 38,
+      "jp": "春花の特徴",
+      "en_original": "Strategic Analysis: Haruka",
+      "en": "Strategic Analysis: Haruka"
+    },
+    {
+      "index": 39,
+      "jp": "雪泉の特徴",
+      "en_original": "Strategic Analysis: Yumi",
+      "en": "Strategic Analysis: Yumi"
+    },
+    {
+      "index": 40,
+      "jp": "叢の特徴",
+      "en_original": "Strategic Analysis: Murakumo",
+      "en": "Strategic Analysis: Murakumo"
+    },
+    {
+      "index": 41,
+      "jp": "夜桜の特徴",
+      "en_original": "Strategic Analysis: Yozakura",
+      "en": "Strategic Analysis: Yozakura"
+    },
+    {
+      "index": 42,
+      "jp": "四季の特徴",
+      "en_original": "Strategic Analysis: Shiki",
+      "en": "Strategic Analysis: Shiki"
+    },
+    {
+      "index": 43,
+      "jp": "美野里の特徴",
+      "en_original": "Strategic Analysis: Minori",
+      "en": "Strategic Analysis: Minori"
+    },
+    {
+      "index": 44,
+      "jp": "雅緋の特徴",
+      "en_original": "Strategic Analysis: Miyabi",
+      "en": "Strategic Analysis: Miyabi"
+    },
+    {
+      "index": 45,
+      "jp": "紫の特徴",
+      "en_original": "Strategic Analysis: Murasaki",
+      "en": "Strategic Analysis: Murasaki"
+    },
+    {
+      "index": 46,
+      "jp": "忌夢の特徴",
+      "en_original": "Strategic Analysis: Imu",
+      "en": "Strategic Analysis: Imu"
+    },
+    {
+      "index": 47,
+      "jp": "両備の特徴",
+      "en_original": "Strategic Analysis: Ryōbi",
+      "en": "Strategic Analysis: Ryōbi"
+    },
+    {
+      "index": 48,
+      "jp": "両奈の特徴",
+      "en_original": "Strategic Analysis: Ryōna",
+      "en": "Strategic Analysis: Ryōna"
+    },
+    {
+      "index": 49,
+      "jp": "大道寺先輩の特徴",
+      "en_original": "Strategic Analysis: Daidōji",
+      "en": "Strategic Analysis: Daidōji"
+    },
+    {
+      "index": 50,
+      "jp": "凛の特徴",
+      "en_original": "Strategic Analysis: Rin",
+      "en": "Strategic Analysis: Rin"
+    },
+    {
+      "index": 51,
+      "jp": "連閃攻撃（コンボ）について",
+      "en_original": "Combos",
+      "en": "Combos"
+    },
+    {
+      "index": 52,
+      "jp": "遁術（特殊技）について",
+      "en_original": "Breach Arts",
+      "en": "Breach Arts"
+    },
+    {
+      "index": 53,
+      "jp": "注視（ロックオン）について",
+      "en_original": "Lock-On",
+      "en": "Lock-On"
+    },
+    {
+      "index": 54,
+      "jp": "ジャンプ攻撃について",
+      "en_original": "Aerial Attack",
+      "en": "Aerial Attack"
+    },
+    {
+      "index": 55,
+      "jp": "ジャンプ弱攻撃について",
+      "en_original": "Weak Aerial Attack",
+      "en": "Weak Aerial Attack"
+    },
+    {
+      "index": 56,
+      "jp": "ジャンプ強攻撃について",
+      "en_original": "Strong Aerial Attack",
+      "en": "Strong Aerial Attack"
+    },
+    {
+      "index": 57,
+      "jp": "ショートダッシュについて",
+      "en_original": "Short Dash",
+      "en": "Short Dash"
+    },
+    {
+      "index": 58,
+      "jp": "ロングダッシュについて",
+      "en_original": "Long Dash",
+      "en": "Long Dash"
+    },
+    {
+      "index": 59,
+      "jp": "飛翔乱舞について",
+      "en_original": "Aerial Rave",
+      "en": "Aerial Rave"
+    },
+    {
+      "index": 60,
+      "jp": "飛翔乱舞合閃について",
+      "en_original": "Aerial Rave Battle",
+      "en": "Aerial Rave Battle"
+    },
+    {
+      "index": 61,
+      "jp": "リミットブレイクについて",
+      "en_original": "Limit Break",
+      "en": "Limit Break"
+    },
+    {
+      "index": 62,
+      "jp": "ガードについて",
+      "en_original": "Guard",
+      "en": "Guard"
+    },
+    {
+      "index": 63,
+      "jp": "弾きについて",
+      "en_original": "Parry",
+      "en": "Parry"
+    },
+    {
+      "index": 64,
+      "jp": "空中受け身について",
+      "en_original": "Aerial Recover",
+      "en": "Aerial Recover"
+    },
+    {
+      "index": 65,
+      "jp": "挑発について",
+      "en_original": "Taunt",
+      "en": "Taunt"
+    },
+    {
+      "index": 66,
+      "jp": "忍法ゲージについて",
+      "en_original": "Ninja Art Gauge",
+      "en": "Ninja Art Gauge"
+    },
+    {
+      "index": 67,
+      "jp": "忍転身について",
+      "en_original": "Shinobi Transformation",
+      "en": "Shinobi Transformation"
+    },
+    {
+      "index": 68,
+      "jp": "命駆について",
+      "en_original": "Going Frantic",
+      "en": "Going Frantic"
+    },
+    {
+      "index": 69,
+      "jp": "秘伝忍法について",
+      "en_original": "Secret Ninja Arts",
+      "en": "Secret Ninja Arts"
+    },
+    {
+      "index": 70,
+      "jp": "衣装破壊について",
+      "en_original": "Clothing Damage",
+      "en": "Clothing Damage"
+    },
+    {
+      "index": 71,
+      "jp": "陰陽変華について",
+      "en_original": "Flower of Balance",
+      "en": "Flower of Balance"
+    },
+    {
+      "index": 72,
+      "jp": "閃属性について",
+      "en_original": "Flash Status",
+      "en": "Flash Status"
+    },
+    {
+      "index": 73,
+      "jp": "陽属性について",
+      "en_original": "Yang Status",
+      "en": "Yang Status"
+    },
+    {
+      "index": 74,
+      "jp": "陰属性について",
+      "en_original": "Yin Status",
+      "en": "Yin Status"
+    },
+    {
+      "index": 75,
+      "jp": "任務の評価方式について",
+      "en_original": "Mission Evaluation",
+      "en": "Mission Evaluation"
+    },
+    {
+      "index": 76,
+      "jp": "高評価を得るためには",
+      "en_original": "Getting the Best Grade",
+      "en": "Getting the Best Grade"
+    },
+    {
+      "index": 77,
+      "jp": "経験値と銭の取得方法について",
+      "en_original": "Experience and Zeni",
+      "en": "Experience and Zeni"
+    },
+    {
+      "index": 78,
+      "jp": "銭の用途について ",
+      "en_original": "Using Zeni",
+      "en": "Using Zeni"
+    }
+  ]
+}

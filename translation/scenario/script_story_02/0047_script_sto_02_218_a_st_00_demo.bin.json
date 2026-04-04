@@ -1,0 +1,412 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0047_script_sto_02_218_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0047_script_sto_02_218_a_st_00_demo.bin/payload.json",
+    "en_sha256": "ac7502b2d8ab7754595ea2f756cf6abe9ce2109c3e5b4f8f6e956184533bed3d",
+    "jp_sha256": "77ef80f2b852e1941c42e5f19accacf9152ddccd02d967ef7bc572a8843670ea",
+    "archive": "script_story_02.cat",
+    "entry": "0047_script_sto_02_218_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "お前が春花だな。\r\n蛇女の誇りを貶めた罪、償ってもらうぞ。",
+      "en_original": "You must be Haruka. You've tainted the Hebijo name, and\nnow it's time to pay for your sins.",
+      "en": "You must be Haruka. You've tainted the Hebijo name, and\nnow it's time to pay for your sins."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "ふふふ。罪を償うのもいいんだけど、\nまずはお互いによく知り合うのが先じゃない？",
+      "en_original": "My, aren't we dramatic? I'd welcome being punished, of\ncourse, but shouldn't we get to know each other first?",
+      "en": "My, aren't we dramatic? I'd welcome being punished, of\ncourse, but shouldn't we get to know each other first?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "じっくりと時間をかけてね。うふふ。",
+      "en_original": "There's so much you and I could do together. Hee hee\nhee...",
+      "en": "There's so much you and I could do together. Hee hee\nhee..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "な、何を言っている？",
+      "en_original": "W-what the hell's that mean?",
+      "en": "W-what the hell's that mean?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "あら。きめ細かい綺麗な肌ね。",
+      "en_original": "Oh, my. What beautiful skin you have. So...taut.",
+      "en": "Oh, my. What beautiful skin you have. So...taut."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "やめろ！　ボクに触れるな！",
+      "en_original": "Stop it! Don't touch me!",
+      "en": "Stop it! Don't touch me!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "素敵ね。\r\nいつまでも触っていたくなるわ。",
+      "en_original": "How splendid. I could touch you forever.",
+      "en": "How splendid. I could touch you forever."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "やめろ！\r\nエ、エッチなことはやめるんだ！",
+      "en_original": "C-cut it out, you pervert! Stop it, right now!",
+      "en": "C-cut it out, you pervert! Stop it, right now!"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "戦いなんかやめて、ずっとこうしていない？",
+      "en_original": "There's no need to fight it. Let's just stay like this\nforever, shall we?",
+      "en": "There's no need to fight it. Let's just stay like this\nforever, shall we?"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "だから、やめろって言ってるだろ！\r\nどこまでもふざけた奴め！",
+      "en_original": "I told you, cut it out! Think you're getting out of this just\nby fooling around?",
+      "en": "I told you, cut it out! Think you're getting out of this just\nby fooling around?"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "もういい！\r\n戦う気がないならそこを通せ！",
+      "en_original": "Fine! You don't want to fight? Then step aside!",
+      "en": "Fine! You don't want to fight? Then step aside!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "先に焔を始末してやる！",
+      "en_original": "I'll take Homura first, then get back to you!",
+      "en": "I'll take Homura first, then get back to you!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "……。\r\n……残念だけどここは通せないわ。",
+      "en_original": "...I'm afraid I'm not going anywhere.",
+      "en": "...I'm afraid I'm not going anywhere."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "焔ちゃんはわたしたちの大事なリーダーだから。\r\n全力で守ってみせるわ。",
+      "en_original": "Homura's our leading lady, you see. I could never let you\nlay a finger on her.",
+      "en": "Homura's our leading lady, you see. I could never let you\nlay a finger on her."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "それはボクも同じだ。\r\n雅緋の目的を邪魔する奴は容赦しない。",
+      "en_original": "Well, Miyabi's my leading lady, and I can't let you get in\nher way.",
+      "en": "Well, Miyabi's my leading lady, and I can't let you get in\nher way."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "だったら戦うしかないわね。\r\nお互いのリーダーを守るために。",
+      "en_original": "Then I suppose we have no choice. \"For the honor of our\nladies,\" and all that.",
+      "en": "Then I suppose we have no choice. \"For the honor of our\nladies,\" and all that."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ああ、望むところだ！",
+      "en_original": "That works for me!",
+      "en": "That works for me!"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "私たちの蛇女がお前たちとは違うところを\n思い知らせてやる！",
+      "en_original": "Time to show you just how much of a gap there is between\nyou and the proper Hebijo!",
+      "en": "Time to show you just how much of a gap there is between\nyou and the proper Hebijo!"
+    }
+  ]
+}

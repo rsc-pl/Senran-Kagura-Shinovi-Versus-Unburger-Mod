@@ -1,0 +1,742 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0000_script_sto_02_200_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0000_script_sto_02_200_a_st_00_demo.bin/payload.json",
+    "en_sha256": "799f2331f5663bcbfa208ab49f736114c69280568a4437328596c2c08479afa6",
+    "jp_sha256": "93776bd09e166fb79f1e43c99b0ebe42523dffbf51496ccbf4ac556c8e3bfdaa",
+    "archive": "script_story_02.cat",
+    "entry": "0000_script_sto_02_200_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 30,
+        "speaker_key": "narrator",
+        "speaker": "Narrator",
+        "speaker_jp": "地の文",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Narrator"
+      ],
+      "jp": "雅緋が目覚めてから数か月後……。\r\n\u0007y001n07秘立蛇女子学園は新たな校舎を得て再出発していた。",
+      "en_original": "It's been several months since Miyabi awakened...and the\n\u0007y001n33Hebijo Clandestine Girls' Academy is in session again with\na new school building.",
+      "en": "It's been several months since Miyabi awakened...and the\n\u0007y001n33Hebijo Clandestine Girls' Academy is in session again with\na new school building."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "では、これより、学園の意向を伝える。",
+      "en_original": "All right, pay attention. These are the school's orders.",
+      "en": "All right, pay attention. These are the school's orders."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "選抜メンバーが抜忍となり、今の蛇女には\n学園の代表が\rいない。",
+      "en_original": "Hebijo's former Elites have all gone renegade. We have no\none left to represent us.",
+      "en": "Hebijo's former Elites have all gone renegade. We have no\none left to represent us."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "そこで、抜忍狩りを成し遂げた者たちを、\n新しい選抜メンバーとすることになった。",
+      "en_original": "As such, whoever can successfully eliminate the\nrenegades will become our new Elite class.",
+      "en": "As such, whoever can successfully eliminate the\nrenegades will become our new Elite class."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "新しい選抜メンバー……。",
+      "en_original": "A new Elite class...",
+      "en": "A new Elite class..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "なんだか悔しいな。",
+      "en_original": "This is so frustrating. ",
+      "en": "This is so frustrating. "
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "雅緋が眠りにつかなければ、\nボクらが選抜メンバーのはずなのに。",
+      "en_original": "If...what happened to you hadn't happened, Miyabi, we'd\nstill be part of Hebijo's Elite like we used to be.",
+      "en": "If...what happened to you hadn't happened, Miyabi, we'd\nstill be part of Hebijo's Elite like we used to be."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "忌夢、過去のことを嘆くのはよせ。\r\n今更、何もはじまらん。",
+      "en_original": "Enough talk of the past. It won't help us now.",
+      "en": "Enough talk of the past. It won't help us now."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "う、うん。",
+      "en_original": "S-sorry.",
+      "en": "S-sorry."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "雅緋よ。まずはともに行動するメンバーを５人集めろ。",
+      "en_original": "Miyabi, you're in charge. Put together a five-member\nteam.",
+      "en": "Miyabi, you're in charge. Put together a five-member\nteam."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "わかりました。",
+      "en_original": "Understood.",
+      "en": "Understood."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "選抜メンバーでもない者が蛇女の復権を\n謳っても意味がない。",
+      "en_original": "You're a former Elite. You know the honor and pride this\nschool had always carried.",
+      "en": "You're a former Elite. You know the honor and pride this\nschool had always carried."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "地に落ちた蛇女の誇りを取り戻したいのであれば、\n抜忍の焔たち５人を始末することだ。",
+      "en_original": "The renegade Homura and her co-conspirators have spat\non that honor. Only their blood can bring it back.",
+      "en": "The renegade Homura and her co-conspirators have spat\non that honor. Only their blood can bring it back."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "それにお前たちは失った時間を取り戻す必要もある。",
+      "en_original": "Now, you've fallen far behind, and the time to play catch-\nup is short. What you need to do is the one thing we\nhaven't done already: find the renegades' hideout. ",
+      "en": "Now, you've fallen far behind, and the time to play catch-\nup is short. What you need to do is the one thing we\nhaven't done already: find the renegades' hideout. "
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "焔たちの居場所はこちらでも掴んでいない。\r\nお前たちには判明し次第、連絡する。",
+      "en_original": "Should you find their location, I'll need you to report back\nto me immediately. Are we understood?",
+      "en": "Should you find their location, I'll need you to report back\nto me immediately. Are we understood?"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "はい。わかりました。",
+      "en_original": "Right. Understood. ",
+      "en": "Right. Understood. "
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007y009n02善忍に敗北し、蛇女を貶めた。\r\nあいつらの所業は万死に値する。",
+      "en_original": "They lost to \u0007y009n12good shinobi and disgraced us all. They will\npay with their lives...each and every one of them.",
+      "en": "They lost to \u0007y009n12good shinobi and disgraced us all. They will\npay with their lives...each and every one of them."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "うん。\r\nあいつらにはケジメをつけてもらわないと。",
+      "en_original": "And we'll be the ones to MAKE them pay!",
+      "en": "And we'll be the ones to MAKE them pay!"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "そう簡単にいくかな？",
+      "en_original": "Slow down. Don't get cocky.",
+      "en": "Slow down. Don't get cocky."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……それはどういう意味ですか？",
+      "en_original": "...What do you mean?",
+      "en": "...What do you mean?"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "焔たちは私が修行をつけた生徒だ。\r\nお前たちでも戦えば無傷ではすまないだろう。",
+      "en_original": "I trained Homura myself. Her friends too. I forge my\nstudents into weapons, and they're sharper than most.",
+      "en": "I trained Homura myself. Her friends too. I forge my\nstudents into weapons, and they're sharper than most."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "待ってください。\r\n鈴音先生はどっちの味方なんですか？",
+      "en_original": "Hold on. Whose side are you on, Master Suzune?",
+      "en": "Hold on. Whose side are you on, Master Suzune?"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "教え子に味方も敵もない。\r\n私は事実を言ったまでだ。",
+      "en_original": "My students are neither allies nor enemies. I'm giving you\nthe facts, that's all.",
+      "en": "My students are neither allies nor enemies. I'm giving you\nthe facts, that's all."
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "忌夢、もういい。\r\nつまらない話をしている暇があるのなら修行だ。",
+      "en_original": "Imu, that's enough. If you have time to babble, you have\ntime to train.",
+      "en": "Imu, that's enough. If you have time to babble, you have\ntime to train."
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "鈴音先生、報告は以上ですね。\r\nでしたら、すぐに修行をしたいのですが。",
+      "en_original": "Master Suzune, if there is nothing further, we would like\nto begin training for the mission at once.",
+      "en": "Master Suzune, if there is nothing further, we would like\nto begin training for the mission at once."
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "……わかった。",
+      "en_original": "That's fine.",
+      "en": "That's fine."
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "さあ、忌夢。私と手合わせだ。",
+      "en_original": "Now, Imu. Come and spar with me.",
+      "en": "Now, Imu. Come and spar with me."
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私は力なき者と行動を共にする気はない。\r\nお前の力が未熟なら……容赦なく切り捨てる。",
+      "en_original": "I have no intention of working with weaklings, no matter\nwho they are. If you can't withstand me, I'll strike you\ndown without a second thought.",
+      "en": "I have no intention of working with weaklings, no matter\nwho they are. If you can't withstand me, I'll strike you\ndown without a second thought."
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ああ。わかってる。",
+      "en_original": "Oh, I know.",
+      "en": "Oh, I know."
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ただ、簡単にはやられないよ。\r\nボクは雅緋といつまでも一緒にいたいからね。",
+      "en_original": "And I won't lose so easily... I'm going to earn the right to\nbe by your side forever, Miyabi!",
+      "en": "And I won't lose so easily... I'm going to earn the right to\nbe by your side forever, Miyabi!"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "では、行くぞ！",
+      "en_original": "Then let us battle!",
+      "en": "Then let us battle!"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "こい！",
+      "en_original": "Come on!",
+      "en": "Come on!"
+    }
+  ]
+}

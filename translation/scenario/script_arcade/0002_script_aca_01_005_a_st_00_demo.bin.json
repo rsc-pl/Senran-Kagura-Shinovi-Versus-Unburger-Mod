@@ -1,0 +1,156 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0002_script_aca_01_005_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0002_script_aca_01_005_a_st_00_demo.bin/payload.json",
+    "en_sha256": "8e0beda029543dc687dd558ef4b4460f294f27440e9a4b09efb5dfa6ad8c2c4f",
+    "jp_sha256": "5d39f34781d3e9ae1904f696e50dddd823e35fb19bbb90eb0aaab2fd8d6abf1b",
+    "archive": "script_arcade.cat",
+    "entry": "0002_script_aca_01_005_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031735",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "\u0007v2031735斑鳩「そこのあなた！　スカートが短すぎます！」▽\n\nわたくしは街角に立ち、他校の\u0007y005n03忍学生さんたちの服装を\nチェックしていました。▽\n最近、どうも忍学生たちの素行がよろしくないのです。□",
+      "en_original": "\u0007v2031735\"Hey, you over there! Your skirt is too short!\"▽\n\nI stand on a street corner and watch \u0007y005n16shinobi students from\nother schools go by, keeping an eye on their clothing.▽\n\nShinobi students don't know how to behave these days.□",
+      "en": "\u0007v2031735\"Hey, you over there! Your skirt is too short!\"▽\n\nI stand on a street corner and watch \u0007y005n16shinobi students from\nother schools go by, keeping an eye on their clothing.▽\n\nShinobi students don't know how to behave these days.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "服装の乱れだけではなく、深夜の徘徊、不適切な遊戯場での\n目\r撃など……。\r\n\n\u0007y005n03忍学生の心がどこかフラフラと浮ついているようです。▽\n\n少々のお洒落ですむならば、わたくしも口うるさくは\n言いませ\rん。\nけれども、最近は物騒な事件も多いことです。\r□",
+      "en_original": "They dress inappropriately, wander around in the middle of the\nnight, get caught sneaking into places they shouldn't be, and\non and on...▽\n\nWhat happened to good old-fashioned shinobi discipline?▽\n\nIf they just want to get a little dressed up, I can understand\nthat. But the outside world is dangerous.□",
+      "en": "They dress inappropriately, wander around in the middle of the\nnight, get caught sneaking into places they shouldn't be, and\non and on...▽\n\nWhat happened to good old-fashioned shinobi discipline?▽\n\nIf they just want to get a little dressed up, I can understand\nthat. But the outside world is dangerous.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "もちろん、普通の学生さんたちと比べれば、危機管理能力には\n\r秀でているかもしれません。\r▽\n\nしかし、だからといって何をしても良いわけではありません。\r▽\n\u0007y005n03忍学生だからこそ規律を守り、\n節度ある行動を心がけるべきで\rはないでしょうか。\r□",
+      "en_original": "Of course, compared to ordinary students, they might be\nbetter at facing that danger.▽\n\nBut that doesn't mean they can do whatever they want.▽\n\n\u0007y005n16Shinobi students should follow the rules and try to be role\nmodels, shouldn't they?□\n",
+      "en": "Of course, compared to ordinary students, they might be\nbetter at facing that danger.▽\n\nBut that doesn't mean they can do whatever they want.▽\n\n\u0007y005n16Shinobi students should follow the rules and try to be role\nmodels, shouldn't they?□\n"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031736",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "\u0007v2031736斑鳩「こうなったら、わたくしが立ち上がるしかありませんね」▽\n\n乱れたのなら正せばいい。\r\nわたくしは、\u0007y005n03忍学生さんたちを取り締まることにしました。\r▽\n\n不満に思う人もいるかもしれませんが、\nみんな大人になればわ\rたくしに感謝するはず。\r\n\nここは心を鬼にして、みんなを厳しく指導しましょう。\r□",
+      "en_original": "\u0007v2031736\"All right. I have to do something about this.\"▽\n\nWe can right any wrong if we put our minds to it. I've decided\nto right this particular wrong by using my authority for good.▽\n\nSome of the students might complain, but when they become\nadults, I'm sure they'll thank me.▽\n\nI hate to do this, but somebody has to. It's time to teach them\nwhat rules and order are good for.□",
+      "en": "\u0007v2031736\"All right. I have to do something about this.\"▽\n\nWe can right any wrong if we put our minds to it. I've decided\nto right this particular wrong by using my authority for good.▽\n\nSome of the students might complain, but when they become\nadults, I'm sure they'll thank me.▽\n\nI hate to do this, but somebody has to. It's time to teach them\nwhat rules and order are good for.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031737",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "\u0007v2031737斑鳩「風紀の乱れは心の乱れ！\n　　　みなさんの貞操はわたくしが\r守ります！」□",
+      "en_original": "\u0007v2031737\"Corrupted morals lead to corrupted minds! I pledge to stand\nfor virtue!\"□",
+      "en": "\u0007v2031737\"Corrupted morals lead to corrupted minds! I pledge to stand\nfor virtue!\"□"
+    }
+  ]
+}

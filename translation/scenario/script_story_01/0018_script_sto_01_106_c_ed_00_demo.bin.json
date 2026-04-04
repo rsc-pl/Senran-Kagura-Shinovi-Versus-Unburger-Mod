@@ -1,0 +1,522 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0018_script_sto_01_106_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0018_script_sto_01_106_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "846dd334c1f24ab97ebcd46387cb5ca7f7a13c0c12e7c13296af225ced39ae87",
+    "jp_sha256": "b7bac1045575377ecc2787a1534bd374a7491b905059f13eaf0a26ce245738bb",
+    "archive": "script_story_01.cat",
+    "entry": "0018_script_sto_01_106_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "ふん……。\r\n口ほどにもない。",
+      "en_original": "Hmph... You can't even talk a good game.",
+      "en": "Hmph... You can't even talk a good game."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "くっ……。",
+      "en_original": "Ugh...",
+      "en": "Ugh..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "間違いないのに……。\r\n頭隠してお尻隠さずの叢さんのはずなのに！",
+      "en_original": "But there's no doubt about it... Only you could hide your\nface but not your rear.",
+      "en": "But there's no doubt about it... Only you could hide your\nface but not your rear."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "だから、それはもう忘れろ！",
+      "en_original": "That conversation is over. Forget about it.",
+      "en": "That conversation is over. Forget about it."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "ううう……。",
+      "en_original": "Ahh...",
+      "en": "Ahh..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……確かに我は大狼財閥の者だ。\r\nだが今は月閃の忍としてここに立っている。",
+      "en_original": "...As you say, I am the daughter of the Tairō family\ncorporation. But now, I am here as a shinobi from Gessen.",
+      "en": "...As you say, I am the daughter of the Tairō family\ncorporation. But now, I am here as a shinobi from Gessen."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "どうして？\r\nなぜあなたのような人が？",
+      "en_original": "Why? What made somebody like you become a shinobi?",
+      "en": "Why? What made somebody like you become a shinobi?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "それをお前が言うか？\r\n事情などそれぞれに存在するものだ。",
+      "en_original": "Who are you to ask? We all have our own reasons.",
+      "en": "Who are you to ask? We all have our own reasons."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……確かにそうですね。",
+      "en_original": "...That's a fair point.",
+      "en": "...That's a fair point."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "叢さん。\r\nあなたが大狼財閥の方なら\n１つ聞きたいことがあります。",
+      "en_original": "Murakumo. If you are from Tairō Corporation, I need to\nask you one thing.",
+      "en": "Murakumo. If you are from Tairō Corporation, I need to\nask you one thing."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "貧民街の都市再開発計画はご存知ですか？",
+      "en_original": "Do you know that they're planning to redevelop the\nslums?",
+      "en": "Do you know that they're planning to redevelop the\nslums?"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……もちろん知っている。",
+      "en_original": "Of course I know that.",
+      "en": "Of course I know that."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "でしたらお願いです！\r\nあの計画は中止してください！",
+      "en_original": "Then I must beg of you — please, stop the project!",
+      "en": "Then I must beg of you — please, stop the project!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "あそこに住む人たちは他に行く場所がないんです！",
+      "en_original": "The people there have nowhere else to go if they lose\nthat place!",
+      "en": "The people there have nowhere else to go if they lose\nthat place!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "お前がなぜ貧民街の者を心配する？",
+      "en_original": "...And how does that concern you?",
+      "en": "...And how does that concern you?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "そ、それは……。",
+      "en_original": "I-I...",
+      "en": "I-I..."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……わたくしの友人の故郷が貧民街なのです。",
+      "en_original": "...I have a friend who's from there.",
+      "en": "...I have a friend who's from there."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "その友人はまだ開発計画のことは知りませんが……。",
+      "en_original": "I don't think she even knows about the project yet,\nthough...",
+      "en": "I don't think she even knows about the project yet,\nthough..."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……。\r\n……なるほど。",
+      "en_original": "...I see.",
+      "en": "...I see."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "しかし、敗者が勝者に要求するのは道理に反する。",
+      "en_original": "But is it not against principle for the loser to make\nrequests of the winner?",
+      "en": "But is it not against principle for the loser to make\nrequests of the winner?"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "我に何かを要求したければ、まず我に勝つことだ。",
+      "en_original": "If you have something to ask of me, defeat me first.",
+      "en": "If you have something to ask of me, defeat me first."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……。\r\n……仰る通りです。返す言葉もありません。",
+      "en_original": "...You're right. In that case, I have nothing more to say to\nyou right now.",
+      "en": "...You're right. In that case, I have nothing more to say to\nyou right now."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "では、話は終いだ。\r\nさらば。",
+      "en_original": "Nor I to you. Farewell.",
+      "en": "Nor I to you. Farewell."
+    }
+  ]
+}

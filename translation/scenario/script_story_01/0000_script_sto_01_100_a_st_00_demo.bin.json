@@ -1,0 +1,984 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0000_script_sto_01_100_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0000_script_sto_01_100_a_st_00_demo.bin/payload.json",
+    "en_sha256": "382e305768be56d557164d8c9f227b598fefc3f7af2c0cd6aa32fa0c1cd89cc6",
+    "jp_sha256": "5bbdc0c15b37d8f3b5af9ff2fd21159483423cdb2b32f38d19b2b8813346ee7d",
+    "archive": "script_story_01.cat",
+    "entry": "0000_script_sto_01_100_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "そうと決まればぼんやりしてはいられません。\r\nさっそく修行を始めましょう。",
+      "en_original": "No time to waste. We need to step up our training\nimmediately.",
+      "en": "No time to waste. We need to step up our training\nimmediately."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "四季さん、美野里さん。\r\nまずはお二人で組み手をなさってください。",
+      "en_original": "Shiki, Minori. Start sparring.",
+      "en": "Shiki, Minori. Start sparring."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "私は\u0007y007n03学炎祭の準備を整えてきますので。",
+      "en_original": "I will go make the arrangements for the \u0007y007n14Shinobi Battle\n\u0007y007n06Royale.",
+      "en": "I will go make the arrangements for the \u0007y007n14Shinobi Battle\n\u0007y007n06Royale."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "おっけーおっけー。\r\nバッチシやっとくねー。",
+      "en_original": "Yeah. Sure. What-evs.",
+      "en": "Yeah. Sure. What-evs."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "行ってらっしゃーい！",
+      "en_original": "Buh-bye! See you soon!",
+      "en": "Buh-bye! See you soon!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "では……。",
+      "en_original": "I'll be back.",
+      "en": "I'll be back."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "……ひひひ。\r\n雪泉ちんは行ったみたいだね。",
+      "en_original": "Annnd sweet! She's outta here.",
+      "en": "Annnd sweet! She's outta here."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "じゃあ、あたしは携帯で……。",
+      "en_original": "I gotta call somebody real quick...",
+      "en": "I gotta call somebody real quick..."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "……あ、シズエ？\r\nうん、うん、大丈夫、今から行けるよー！",
+      "en_original": "...Hi, Shizue. Yep, totally free! I'm gonna head right out!\n'Kay, c-ya!",
+      "en": "...Hi, Shizue. Yep, totally free! I'm gonna head right out!\n'Kay, c-ya!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "あー！\r\nしきちゃん、いけないんだー！",
+      "en_original": "Bad, Shiki! Bad!",
+      "en": "Bad, Shiki! Bad!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ゆみちゃんの言いつけ守らないで\nどっか行く気でしょー？",
+      "en_original": "You're not s'posed to go! You're s'posed to stay here with\nme!",
+      "en": "You're not s'posed to go! You're s'posed to stay here with\nme!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "でへへ。\r\nちょっと見逃せないセールがやってるんだよねー。",
+      "en_original": "Well, yeah, but they're having a sale, and it's, like, 80\npercent off on these cute little bags...",
+      "en": "Well, yeah, but they're having a sale, and it's, like, 80\npercent off on these cute little bags..."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "だからさ、今日だけは大目にみてよ。\r\n明日からは真剣にやるからさ。",
+      "en_original": "So let me just run out, and we can totally do this\ntomorrow, 'kay?",
+      "en": "So let me just run out, and we can totally do this\ntomorrow, 'kay?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "美野里ちんだって修行より遊ぶ方がいいっしょ？",
+      "en_original": "You can go, like, have some fun or something.",
+      "en": "You can go, like, have some fun or something."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "え？\r\nそ、それはそうだけど……。",
+      "en_original": "Well... I mean, okay, I guess...",
+      "en": "Well... I mean, okay, I guess..."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "でもだめだよ。\r\n修行しないで遊んでたら、ゆみちゃんが怒るよ。",
+      "en_original": "Wait, no! We're not s'posed to skip practice! Yumi said!",
+      "en": "Wait, no! We're not s'posed to skip practice! Yumi said!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "まあ、バレなきゃ問題ないっしょー。",
+      "en_original": "Well, I'm not gonna tell her. You're not gonna tell her.\nHow's she gonna know?",
+      "en": "Well, I'm not gonna tell her. You're not gonna tell her.\nHow's she gonna know?"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "……そっか。",
+      "en_original": "...Ooh.",
+      "en": "...Ooh."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "うん！　そうだよね！\r\nしきちゃんは頭いいなー！",
+      "en_original": "Ooh, Shiki, you're smart!",
+      "en": "Ooh, Shiki, you're smart!"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "さあさあ、美野里ちんも好きなだけ遊んじゃいな。\r\nレッツエンジョイライフ！",
+      "en_original": "Fer shuh. Now, you go play, and I am gonna go PAR-TAY!",
+      "en": "Fer shuh. Now, you go play, and I am gonna go PAR-TAY!"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "えんじょいらいふ！",
+      "en_original": "PAR-TAY!",
+      "en": "PAR-TAY!"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "何がエンジョイですか！",
+      "en_original": "And just WHO is 'par-taying'?",
+      "en": "And just WHO is 'par-taying'?"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "げっ！\r\nゆ、雪泉ちん……。",
+      "en_original": "Whoa! Y-Yumi...",
+      "en": "Whoa! Y-Yumi..."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "なんとなく心配になって戻ってきてみれば……。\r\n修行はどうしたのですか？",
+      "en_original": "I had a feeling this might happen as soon as I walked out\nthat door. What do the two of you think you're doing?",
+      "en": "I had a feeling this might happen as soon as I walked out\nthat door. What do the two of you think you're doing?"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ち、ちがうの！\r\nみのりはちゃんとやろうと思ったの！",
+      "en_original": "I-I was gonna practice, Yumi!",
+      "en": "I-I was gonna practice, Yumi!"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "でも、しきちゃんが無理やり……。",
+      "en_original": "Shiki made me stop...",
+      "en": "Shiki made me stop..."
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あっ！　美野里ちんずっりー！\r\n一緒にエンジョイライフって叫んだくせに！",
+      "en_original": "Minnow, you narc! You yelled \"Par-tay\" same as I did!",
+      "en": "Minnow, you narc! You yelled \"Par-tay\" same as I did!"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "み、みのり叫んでないもん！",
+      "en_original": "Did not!",
+      "en": "Did not!"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "叫んだってば！",
+      "en_original": "Yes-huh!",
+      "en": "Yes-huh!"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "きこえない！\r\nみのり、なんにもきこえないもん！",
+      "en_original": "La-la-la-la, I can't hear you, la-la-la...",
+      "en": "La-la-la-la, I can't hear you, la-la-la..."
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "不毛な言い争いはやめなさい！",
+      "en_original": "That's enough bickering from you two!",
+      "en": "That's enough bickering from you two!"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ひぃぃ！\r\nご、ごめんってば！",
+      "en_original": "Eek! S-sorry!",
+      "en": "Eek! S-sorry!"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ごめんなさい！",
+      "en_original": "I'm sorry!",
+      "en": "I'm sorry!"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "まったく……。\r\n今度こそ真面目に組み手をしてもらいます。",
+      "en_original": "I want you both on task right now.",
+      "en": "I want you both on task right now."
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "はーい……。",
+      "en_original": "Okay...",
+      "en": "Okay..."
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "特に美野里さん。\r\n私はあなたの全力をまだ見たことがありません。",
+      "en_original": "Especially you, Minori. You've never fought like you meant\nit before.",
+      "en": "Especially you, Minori. You've never fought like you meant\nit before."
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "もし、いつも通りの戦いがあなたの実力なら、\n\u0007y007n03学炎祭には参加しないで結構です。",
+      "en_original": "If you cannot improve, we may have to exclude you from\nthe \u0007y007n21Shinobi Battle Royale.",
+      "en": "If you cannot improve, we may have to exclude you from\nthe \u0007y007n21Shinobi Battle Royale."
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "……えっ？\r\nそ、そんな。",
+      "en_original": "...What? N-no way...",
+      "en": "...What? N-no way..."
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "雪泉ちん、それ厳しくない？",
+      "en_original": "Yumi, that is way harsh.",
+      "en": "Yumi, that is way harsh."
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "厳しい？\r\nこれはむしろ親心です。",
+      "en_original": "No, quite the contrary. I'm showing her kindness.",
+      "en": "No, quite the contrary. I'm showing her kindness."
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "生半可な力で\u0007y007n03学炎祭に出れば\n命を落としかねません。",
+      "en_original": "If she is too weak for battle, she might be killed.",
+      "en": "If she is too weak for battle, she might be killed."
+    },
+    {
+      "index": 41,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "……わかったよ。全力でやるよ。\r\nみのりだけ\u0007y007n03学炎祭に出られないなんて嫌だもん。",
+      "en_original": "Okay, I'll get better! 'Cause I want in on this \u0007y007n13Battle Royale\ntoo! And I want it baaad!",
+      "en": "Okay, I'll get better! 'Cause I want in on this \u0007y007n13Battle Royale\ntoo! And I want it baaad!"
+    },
+    {
+      "index": 42,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "おっ、気合い入ってきたじゃん。",
+      "en_original": "Whoa, you sound, like, super-intense!",
+      "en": "Whoa, you sound, like, super-intense!"
+    },
+    {
+      "index": 43,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ゆみちゃん、ちゃんと見ててよ！",
+      "en_original": "Awright, Yumi, watch this!",
+      "en": "Awright, Yumi, watch this!"
+    }
+  ]
+}

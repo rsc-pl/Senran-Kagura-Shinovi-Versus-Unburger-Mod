@@ -1,0 +1,654 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0034_script_sto_03_314_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0034_script_sto_03_314_a_st_00_demo.bin/payload.json",
+    "en_sha256": "916a8d022b16ba58a21321773653ab6d3e8e41d1f769718339322bae99579c7d",
+    "jp_sha256": "d3828de5b0a0c433793a6b0da07f9c83d30be143f9559b991b709ef41033acc8",
+    "archive": "script_story_03.cat",
+    "entry": "0034_script_sto_03_314_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "よくも私の獲物を横取りしてくれたな。",
+      "en_original": "You have some nerve, snatching up my prey.",
+      "en": "You have some nerve, snatching up my prey."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "飛鳥を倒すのは私だ！\r\n私以外が飛鳥にちょっかいを出すのは許さない！",
+      "en_original": "I'm the one who's going to defeat Asuka, and I won't stand\nfor anyone else robbing me of that opportunity!",
+      "en": "I'm the one who's going to defeat Asuka, and I won't stand\nfor anyone else robbing me of that opportunity!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "まあ、そういきり立たずに。",
+      "en_original": "Now, now, there's no need for such grandstanding.",
+      "en": "Now, now, there's no need for such grandstanding."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "どうですか？\r\n抜忍の生活は？",
+      "en_original": "...So, how is it? The life of a renegade...",
+      "en": "...So, how is it? The life of a renegade..."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "半蔵の敵討ちみたいなことで、やってきたところを見る\r\nと、ずいぶん暇な様子ですが。",
+      "en_original": "You must have an awful lot of free time. When you're not\ngetting revenge on Hanzō's behalf, anyway.",
+      "en": "You must have an awful lot of free time. When you're not\ngetting revenge on Hanzō's behalf, anyway."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ひ、暇ってことはないぞ、失礼な。\r\n私は毎日バイトで忙しい。",
+      "en_original": "Free time? Please! I've been working part-time jobs every\nsingle day to make ends meet.",
+      "en": "Free time? Please! I've been working part-time jobs every\nsingle day to make ends meet."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……バイト。\r\n忍がバイトですか。",
+      "en_original": "Part-time jobs? A shinobi...working part-time?",
+      "en": "Part-time jobs? A shinobi...working part-time?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "そうまでしないと抜忍というのは……。",
+      "en_original": "...Yes, I suppose you'd have to, living on the run...",
+      "en": "...Yes, I suppose you'd have to, living on the run..."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "貴様、私たちをバカにするのか！？",
+      "en_original": "Are you mocking us?!",
+      "en": "Are you mocking us?!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "バカになどしていません。\r\nただ、興味があるのです。",
+      "en_original": "Not at all. I'm just genuinely curious.",
+      "en": "Not at all. I'm just genuinely curious."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……私のおじい様も抜忍だったので。",
+      "en_original": "My grandfather also became a renegade shinobi, you see.",
+      "en": "My grandfather also became a renegade shinobi, you see."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "何？",
+      "en_original": "...What?",
+      "en": "...What?"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "抜忍の生活とはそれほど苦しいのですか？",
+      "en_original": "So tell me, is it a hard life?",
+      "en": "So tell me, is it a hard life?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……生活は確かに厳しいさ。自分たちだけの力で生き抜\r\nいていかねばならないんだからな。",
+      "en_original": "...It...has its share of difficulties, yes. We have to survive\non our own strengths alone. We can't depend on anyone\nelse.",
+      "en": "...It...has its share of difficulties, yes. We have to survive\non our own strengths alone. We can't depend on anyone\nelse."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "だが、私たちが選んだ道だ。\r\n泣き言を言うつもりはない。",
+      "en_original": "But it's a path of our own choosing, so I really can't\ncomplain.",
+      "en": "But it's a path of our own choosing, so I really can't\ncomplain."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "お前のじいさんもそうなんじゃないのか？",
+      "en_original": "I imagine your grandfather must feel the same way, right?",
+      "en": "I imagine your grandfather must feel the same way, right?"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ええ。そうですね。\r\nおじい様の口から後悔の言葉を聞いたことはありま\r\nせん。",
+      "en_original": "Yes, I believe he does. He's never uttered a single word of\nregret.",
+      "en": "Yes, I believe he does. He's never uttered a single word of\nregret."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ただ、口にしないからと言って、そう思っていないとは\r\n限りません。",
+      "en_original": "Though even if he doesn't say it, he may very well be\nthinking it.",
+      "en": "Though even if he doesn't say it, he may very well be\nthinking it."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……確かにそうだな。",
+      "en_original": "...That's true.",
+      "en": "...That's true."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "後悔はしていないが、他の道もあったのではないか、と\r\n思うことはある。",
+      "en_original": "I don't think we did anything wrong, but I wonder what\nelse we could have done.",
+      "en": "I don't think we did anything wrong, but I wonder what\nelse we could have done."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "私だけのことなら問題はない。",
+      "en_original": "If it were just me, I wouldn't care.",
+      "en": "If it were just me, I wouldn't care."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "しかし、何も言わずについてきてくれる仲間のことを思\r\nうと……。",
+      "en_original": "But my friends jumped right into this after me...",
+      "en": "But my friends jumped right into this after me..."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "この道が正しかったのかどうか……正直、不安になる。",
+      "en_original": "So I have to wonder if I did what's best for them.",
+      "en": "So I have to wonder if I did what's best for them."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……だが、歩みを止めるわけにはいかない。\r\n不安を抱えたままでも、歩き続けるしかないんだ。",
+      "en_original": "...Not that I can possibly turn back. No matter what, I have\nto commit to this life I've chosen. To the bitter end.",
+      "en": "...Not that I can possibly turn back. No matter what, I have\nto commit to this life I've chosen. To the bitter end."
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "その先に私たちだけの道があると信じて。",
+      "en_original": "And I have to keep believing that it's the right path for all\nof us.",
+      "en": "And I have to keep believing that it's the right path for all\nof us."
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "焔さんの覚悟、よくわかりました。",
+      "en_original": "I understand your resolution, Homura.",
+      "en": "I understand your resolution, Homura."
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "話はもういいのか？",
+      "en_original": "Good. Does that mean we're done here?",
+      "en": "Good. Does that mean we're done here?"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ええ。\r\nあとは忍同士、戦うのみです。",
+      "en_original": "It does. All that remains is for two shinobi to do battle.",
+      "en": "It does. All that remains is for two shinobi to do battle."
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ああ。\r\nいくぞ！",
+      "en_original": "Let's go, then!",
+      "en": "Let's go, then!"
+    }
+  ]
+}

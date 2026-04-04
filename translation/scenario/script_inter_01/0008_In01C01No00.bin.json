@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0008_In01C01No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0008_In01C01No00.bin/payload.json",
+    "en_sha256": "bd16700d45304dbd5743cc0ed75c451c55015cc28dc25a8a4e03a4b50905ce8b",
+    "jp_sha256": "8955e7c624bf7821e04a1a66212a89d5044487849370f3c1ad7ea32777f5a8d3",
+    "archive": "script_inter_01.cat",
+    "entry": "0008_In01C01No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……………………。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "よくも我の純潔を……。",
+      "en_original": "My purity...",
+      "en": "My purity..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "半蔵……。\n許すまじ……。",
+      "en_original": "Hanzō will pay!!",
+      "en": "Hanzō will pay!!"
+    }
+  ]
+}

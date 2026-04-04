@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0010_In03C01No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0010_In03C01No02.bin/payload.json",
+    "en_sha256": "9987231221394e87c9b41abea81775ac2695e22f648f67fdbdce7a90a1e5bf85",
+    "jp_sha256": "fead0a4935bf00aa0fc73a28c86c667aa20ae05f77f468d7742c1767d0135344",
+    "archive": "script_inter_03.cat",
+    "entry": "0010_In03C01No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "もやしカレー♪\nもやしカレー♪",
+      "en_original": "Sprout curry. ♪ Sprout curry. ♪",
+      "en": "Sprout curry. ♪ Sprout curry. ♪"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "食べればシャキシャキ、\nお腹も満足もやしカレー♪",
+      "en_original": "Better eat it up, and hurry! ♪",
+      "en": "Better eat it up, and hurry! ♪"
+    }
+  ]
+}

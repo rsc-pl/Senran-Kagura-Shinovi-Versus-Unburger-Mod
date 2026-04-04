@@ -1,0 +1,148 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0011_script_sto_01_103_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0011_script_sto_01_103_d_no_00_demo.bin/payload.json",
+    "en_sha256": "478227ec051baab151d3b8f685e671ab2bee197f7e5f3c26a486d92d75665a36",
+    "jp_sha256": "d1f2caf019721b6ee50b1508c63f97e71e033a6aed54613d77be605464b0af32",
+    "archive": "script_story_01.cat",
+    "entry": "0011_script_sto_01_103_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "オレの名は\u0007y014n02黒影……抜忍として生きてきた男だ。\r□",
+      "en_original": "My name is \u0007y014n08Kurokage. For many years now, I've lived as a\nrenegade.□\n",
+      "en": "My name is \u0007y014n08Kurokage. For many years now, I've lived as a\nrenegade.□\n"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "実の孫である雪泉は、\u0007y009n02善忍のエリート校、月閃で選抜筆頭を\n任\rされている。▽\n\r\n雪泉は立派な善忍に近付きつつあるようだ。\r\nそれを誇らしく思いつつも、一方で小さな心配も尽きない。□",
+      "en_original": "My granddaughter Yumi is a leader at Gessen, an elite \u0007y009n04good\n\u0007y009n07shinobi school.▽\n\nHer shinobi skills are progressing beautifully. I'm proud of her,\nof course, but I'm a bit worried about her as well.□",
+      "en": "My granddaughter Yumi is a leader at Gessen, an elite \u0007y009n04good\n\u0007y009n07shinobi school.▽\n\nHer shinobi skills are progressing beautifully. I'm proud of her,\nof course, but I'm a bit worried about her as well.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉は早くに両親を亡くし、その後はオレが引き取った。\r\nそれ故に「悪は滅ぼすべき」というオレの価値観が\n受け継がれている。▽\n\r\nオレは自分の歩んできた道に後悔などしていない。\r\n悪を倒すことが人々の笑顔に通じると今でも信じている。\r□",
+      "en_original": "When Yumi lost her parents as a child, I took her in. She\ninherited my philosophy — that the purpose of good is to\ndestroy all evil.▽\n\nThat belief has guided my entire life, and I've never regretted\nit. Only when evil is gone will the world's suffering end.□",
+      "en": "When Yumi lost her parents as a child, I took her in. She\ninherited my philosophy — that the purpose of good is to\ndestroy all evil.▽\n\nThat belief has guided my entire life, and I've never regretted\nit. Only when evil is gone will the world's suffering end.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、それはあくまでオレの価値観であり、雪泉まで\n同じように生きる必要はない。\r▽\n\nもちろん、雪泉だけではない。\r\n叢、夜桜、四季、美野里たちも同じだ。\r▽\n\nオレの意思を健気に継ごうとしてくれるのは嬉しいが、\nそのために彼女たちは何か失っていないだろうか。\r□",
+      "en_original": "But that's my philosophy, not hers. She doesn't have to walk\ndown my path.▽\n\nOf course, I feel the same way for Murakumo, Yozakura, Shiki\nand Minori.▽\n\nI'm honored that they carry on my work, but I'm afraid it might\ncost them too much.□",
+      "en": "But that's my philosophy, not hers. She doesn't have to walk\ndown my path.▽\n\nOf course, I feel the same way for Murakumo, Yozakura, Shiki\nand Minori.▽\n\nI'm honored that they carry on my work, but I'm afraid it might\ncost them too much.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "事実、月閃に進学してからというもの、雪泉の笑顔を\nオレは一度も見ていない。▽\n\r\n人々の笑顔を守るためには、自分の笑顔は封印すると\n言わんばかりに……。□",
+      "en_original": "Since they first enrolled at Gessen, I've almost never seen any\nof them smile.▽\n\nIt's as if they've sacrificed their happiness to protect the\nhappiness of others.□",
+      "en": "Since they first enrolled at Gessen, I've almost never seen any\nof them smile.▽\n\nIt's as if they've sacrificed their happiness to protect the\nhappiness of others.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉たちは純粋で真っ直ぐだ。\r▽\n\nだからこそオレは心配でならない。\r\n……心配でならないのだ。□",
+      "en_original": "Yumi and the others are very innocent and pure.▽\n\nThat's what worries me about them the most...□",
+      "en": "Yumi and the others are very innocent and pure.▽\n\nThat's what worries me about them the most...□"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0021_script_aca_10_054_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0021_script_aca_10_054_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "945366f1ec243bde34c076f508d5b051ac80501d5ef88359764a75c4faddbb1b",
+    "jp_sha256": "1ecc9771d07422aaaa373137252395888a262aee7e4621a4d09a723fff03c0c4",
+    "archive": "script_arcade.cat",
+    "entry": "0021_script_aca_10_054_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031941",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v2031941雪泉「可愛い……可愛いは正義……」\r▽\n\n今までにない価値観に私は脳天を撃ち抜かれた。\r□",
+      "en_original": "\u0007v2031941\"So, 'cute is justice,' then...\"▽\n\nThis new concept has shaken me down to my bones.□",
+      "en": "\u0007v2031941\"So, 'cute is justice,' then...\"▽\n\nThis new concept has shaken me down to my bones.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そう！\r▽\n\n確かにその通り！\r\n可愛いこそが正義だ！\r□",
+      "en_original": "Yes!▽\n\nThat's right! Cuteness is the answer to everything!□",
+      "en": "Yes!▽\n\nThat's right! Cuteness is the answer to everything!□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "考えてみれば簡単な話だ。\r▽\n\n可愛ければ全てが許される。\u0007w010\n可愛ければ人々を癒すことができる。\u0007w010\r\n可愛ければ……世界を平和にできる！▽\n\nなんと素晴らしいことか。\r□",
+      "en_original": "It's really quite simple. I can't believe I've never realized it\nbefore.▽\n\nIf you are cute, anything you've done can be forgiven.\u0007w010 If you\nare cute, you can comfort everyone around you.\u0007w010 If you are\ncute...you can soften the heart of humanity and inspire world\npeace.▽\n\nWhat a wonderful concept!□",
+      "en": "It's really quite simple. I can't believe I've never realized it\nbefore.▽\n\nIf you are cute, anything you've done can be forgiven.\u0007w010 If you\nare cute, you can comfort everyone around you.\u0007w010 If you are\ncute...you can soften the heart of humanity and inspire world\npeace.▽\n\nWhat a wonderful concept!□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031942",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "まさに、可愛いこそが正義なのだ。\r\n私はついに真理に辿り着くことができた。\r▽\n\n\u0007v2031942雪泉「こうしてはいられない！　私も正義を貫かなくては！」\r□",
+      "en_original": "Cuteness can do anything. Literally, anything. Finally, I've\nfound the truth of it all!▽\n\n\u0007v2031942\"There's no time to lose! Righteousness awaits!\"□",
+      "en": "Cuteness can do anything. Literally, anything. Finally, I've\nfound the truth of it all!▽\n\n\u0007v2031942\"There's no time to lose! Righteousness awaits!\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031943",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "私はフリフリのドレスを身にまとい、鏡の前でくるくると\n回っ\rてみた。\r▽\n\n\u0007v2031943雪泉「……可愛い……」\r▽\n\n\n予想外に似合っていたので、私は上機嫌になってきた。\r\nこれも正義のなせる業か。\r□",
+      "en_original": "I put on a frilly dress and turn around in front of a mirror.▽\n\n\u0007v2031943\"...Cute indeed...\"▽\n\nThe dress fits me better than I expected, which makes me feel\nwonderful. Even my own cuteness makes me happy.□",
+      "en": "I put on a frilly dress and turn around in front of a mirror.▽\n\n\u0007v2031943\"...Cute indeed...\"▽\n\nThe dress fits me better than I expected, which makes me feel\nwonderful. Even my own cuteness makes me happy.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031944",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v2031944雪泉「格好だけでなく、話し方も可愛くした方が……\n　　　いいよ\rね、\u0007w060プリプリ！」\r▽\n\nうんうん！\r\n自分がどんどん可愛くなっていくのがわかるプリ！\r□",
+      "en_original": "\u0007v2031944\"Hmm, my appearance is certainly cute enough, but perhaps I\nshould CHANGE DA WAY I TAWK TOO, HUH?\"▽\n\nThis is brilliant! I can feel myself growing cuter and cuter!□",
+      "en": "\u0007v2031944\"Hmm, my appearance is certainly cute enough, but perhaps I\nshould CHANGE DA WAY I TAWK TOO, HUH?\"▽\n\nThis is brilliant! I can feel myself growing cuter and cuter!□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031634",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031945",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031635",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "2031946",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki",
+        "Yumi"
+      ],
+      "jp": "\u0007v2031634四季「ゆ、雪泉ちん？　どうしたのその格好……」\r▽\n\n気が付くと四季さんが側に立っていた。\r▽\n\n\u0007v2031945雪泉「あ！　四季ちゃん\n　　　正義って可愛いってことだった\rプリ！」\r▽\n\n\u0007v2031635四季「ぷ、プリ？」\r▽\n\n\u0007v2031946雪泉「そうプリよ！　私、可愛いプリ？」\r□",
+      "en_original": "\u0007v2031634\"Y-Yu-and-mi? What are you wearing...?\"▽\n\nI find Shiki standing next to me.▽\n\n\u0007v2031945\"Oh, hewwo, Shiki! I found out how to be wighteous! Ya just\nhave to be extwa cute, wike meee!\"▽\n\n\u0007v2031635\"Wh-what?\"▽\n\n\u0007v2031946\"Yep! I'm made wiff one hundwed pewcent cuteness!\"□",
+      "en": "\u0007v2031634\"Y-Yu-and-mi? What are you wearing...?\"▽\n\nI find Shiki standing next to me.▽\n\n\u0007v2031945\"Oh, hewwo, Shiki! I found out how to be wighteous! Ya just\nhave to be extwa cute, wike meee!\"▽\n\n\u0007v2031635\"Wh-what?\"▽\n\n\u0007v2031946\"Yep! I'm made wiff one hundwed pewcent cuteness!\"□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "どうやら私は四季さんが思わず固まってしまうほどの可愛さ\rを\n手に入れたようプリね。\r▽\n\nこれで私は正義を手に入れたプリ！\r\nもう何も怖くないプリプリー！□",
+      "en_original": "Clearly, I have grown cute enough to stun even Shiki.▽\n\nI have become the living avatar of righteousness! I shall fear\nnothing! I mean... I shaww feaw nuffin'!□",
+      "en": "Clearly, I have grown cute enough to stun even Shiki.▽\n\nI have become the living avatar of righteousness! I shall fear\nnothing! I mean... I shaww feaw nuffin'!□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031947",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007m\u0007v2031947雪泉「はい。四季さんも一緒に！　可愛いは正義プリー！」□",
+      "en_original": "\u0007m\u0007v2031947\"C'mon, Shiki! Say it wiff me! Cute! Is! Justice!\"□",
+      "en": "\u0007m\u0007v2031947\"C'mon, Shiki! Say it wiff me! Cute! Is! Justice!\"□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031636",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007m\u0007v2031636四季「……み、みんな！　きてよー！\n雪泉ちんがおかしくな\rっちゃったよー」\r□",
+      "en_original": "\u0007m\u0007v2031636\"...G-guyyys! Helllp! Yumi's gone, like psychosville!\"□",
+      "en": "\u0007m\u0007v2031636\"...G-guyyys! Helllp! Yumi's gone, like psychosville!\"□"
+    }
+  ]
+}

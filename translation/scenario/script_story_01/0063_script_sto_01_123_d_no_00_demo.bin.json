@@ -1,0 +1,180 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0063_script_sto_01_123_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0063_script_sto_01_123_d_no_00_demo.bin/payload.json",
+    "en_sha256": "0027f5576730ca7cbfb6dc0f74bcd351ea75a7d9dd8dbb2e5a98e48d81044cf3",
+    "jp_sha256": "145567ffb0c054dce38debc3fd8f10ccd562e9551f0be042af8d51776bbba6ab",
+    "archive": "script_story_01.cat",
+    "entry": "0063_script_sto_01_123_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……雪泉よ。\r\n許すも許さないもない。\r▽\n\nむしろ、頭を下げるのはオレの方なのだ。\r□",
+      "en_original": "...Yumi. You don't need to ask for my forgiveness at all.▽\n\nI'm the one who should apologize to all of you.□",
+      "en": "...Yumi. You don't need to ask for my forgiveness at all.▽\n\nI'm the one who should apologize to all of you.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "かつてオレは闇を憎んだ。▽\n\nその憎しみの残り火が、雪泉たちを黒く染めてしまった。\r\nオレは本当に愚かだった。\r□",
+      "en_original": "I used to hate the darkness.▽\n\nAnd the embers of my hatred darkened you all. I was a fool.□",
+      "en": "I used to hate the darkness.▽\n\nAnd the embers of my hatred darkened you all. I was a fool.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、雪泉たちはその闇を払い、自らの手で光を掴んだ。\r▽\n\nあの子たちはオレを超えたのだ。\r▽\n\nオレができなかったことを成しえたのだ。\r\nこんなに嬉しいことがあるだろうか。\r□",
+      "en_original": "But you swept away the darkness and gained light all by\nyourselves.▽\n\nYou overcame me. You achieved something I couldn't. Nothing\nmakes me happier than that.□",
+      "en": "But you swept away the darkness and gained light all by\nyourselves.▽\n\nYou overcame me. You achieved something I couldn't. Nothing\nmakes me happier than that.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あの子たちは立派に１人立ちした。\r▽\n\nこれでようやくオレも成仏できる。\r□",
+      "en_original": "You stand on your own feet now.▽\n\nI can finally rest in peace.□",
+      "en": "You stand on your own feet now.▽\n\nI can finally rest in peace.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あの子たちに看取られ、この世を去ってからも、\nオレの魂はずっと彷徨っていた。▽\n\r\nあの子たちのことが気がかりで、\n成仏することができなかったのだ。▽\n\r\nけれども、もう何も思い残すことはない。\r□",
+      "en_original": "Since I left this world, surrounded by my loved ones, my soul\nhas been wandering.▽\n\nI was too worried about them to rest.▽\n\nBut now I have nothing to worry about anymore.□",
+      "en": "Since I left this world, surrounded by my loved ones, my soul\nhas been wandering.▽\n\nI was too worried about them to rest.▽\n\nBut now I have nothing to worry about anymore.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そろそろ時間のようだ。\r\nオレは空から伸びる、光の道を進むとしよう。\r▽\n\n叢、夜桜、四季、美野里、そして雪泉。\r▽\n\nこれで本当のお別れだ。\r□",
+      "en_original": "Seems it's time to go. A path of light has come from the sky\nfor me, and I'll happily walk upon it.▽\n\nMurakumo, Yozakura, Shiki, Minori and Yumi...▽\n\nThis truly is goodbye...□",
+      "en": "Seems it's time to go. A path of light has come from the sky\nfor me, and I'll happily walk upon it.▽\n\nMurakumo, Yozakura, Shiki, Minori and Yumi...▽\n\nThis truly is goodbye...□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836557",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "\u0007v1836557黒影「心からおめでとう。そして、さようなら」□",
+      "en_original": "\u0007v1836557\"Congratulations, from the bottom of my heart.\nAnd...farewell.\"□",
+      "en": "\u0007v1836557\"Congratulations, from the bottom of my heart.\nAnd...farewell.\"□"
+    }
+  ]
+}

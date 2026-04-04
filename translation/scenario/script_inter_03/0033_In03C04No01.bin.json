@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0033_In03C04No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0033_In03C04No01.bin/payload.json",
+    "en_sha256": "d833550a08d1575636d0fa213b1d92e07ba69fc4ec937ee1ba037091ac86e9dd",
+    "jp_sha256": "f0eed7cc39fc1d6ff73bbcf2fc672bc7b5273bacd301377ed7d8d638a2f0c9ca",
+    "archive": "script_inter_03.cat",
+    "entry": "0033_In03C04No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "のんびりした生活もいいけど\nやっぱり戦えると思うと胸が高鳴るわねぇ……！",
+      "en_original": "I enjoy my leisure time, but when battle calls, my body\nsimply sings with the thrill of it!",
+      "en": "I enjoy my leisure time, but when battle calls, my body\nsimply sings with the thrill of it!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "相手の怯えた態度、悲鳴……。",
+      "en_original": "Ah, the music of the enemy's terrified screams...",
+      "en": "Ah, the music of the enemy's terrified screams..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "苦痛に歪む耽美な表情……。",
+      "en_original": "The exquisite beauty of their pained expressions...",
+      "en": "The exquisite beauty of their pained expressions..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "今からゾクゾクしちゃうわぁ！",
+      "en_original": "...My, it's so warm in here...",
+      "en": "...My, it's so warm in here..."
+    }
+  ]
+}

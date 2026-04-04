@@ -1,0 +1,134 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "text_unicode",
+  "source": {
+    "en_json": "archives/text/text_unicode.cat.d/entries/0007.json",
+    "jp_json": "archives/text/text_unicode_jp.cat.d/entries/0007.json",
+    "en_sha256": "9173dd4370cb1a176a6e19d321a7ac23c2fabfaf49394242edec2fc27fb02cda",
+    "jp_sha256": "00117ef2a9ab347d2ed9a003f82c0995a9758979a522fcd7423b5cef14d288ce",
+    "section": "0007.json"
+  },
+  "records": [
+    {
+      "index": 0,
+      "id": 0,
+      "jp": "③弱攻撃を_cnt1_回、④強攻撃を_cnt2_回当てる",
+      "en_original": "Perform _cnt1_ ③ Weak Attacks , Perform _cnt2_ ④ Strong Attacks",
+      "en": "Perform _cnt1_ ③ Weak Attacks , Perform _cnt2_ ④ Strong Attacks"
+    },
+    {
+      "index": 1,
+      "id": 1,
+      "jp": "③弱攻撃を_cnt1_回当てる",
+      "en_original": "Perform _cnt1_ ③ Weak Attacks",
+      "en": "Perform _cnt1_ ③ Weak Attacks"
+    },
+    {
+      "index": 2,
+      "id": 2,
+      "jp": "④強攻撃を_cnt2_回当てる",
+      "en_original": "Perform _cnt2_ ④ Strong Attacks",
+      "en": "Perform _cnt2_ ④ Strong Attacks"
+    },
+    {
+      "index": 3,
+      "id": 3,
+      "jp": "②＆③ジャンプ弱攻撃を_cnt1_回、②＆④ジャンプ強攻撃を_cnt2_回当てる",
+      "en_original": "Perform _cnt1_ ② ＆ ③ Weak Aerial Attacks, perform _cnt2_ ② ＆ ④ Strong Aerial Attacks",
+      "en": "Perform _cnt1_ ② ＆ ③ Weak Aerial Attacks, perform _cnt2_ ② ＆ ④ Strong Aerial Attacks"
+    },
+    {
+      "index": 4,
+      "id": 4,
+      "jp": "②＆③ジャンプ弱攻撃を_cnt1_回当てる",
+      "en_original": "Perform _cnt1_ ② ＆ ③ Weak Aerial Attacks",
+      "en": "Perform _cnt1_ ② ＆ ③ Weak Aerial Attacks"
+    },
+    {
+      "index": 5,
+      "id": 5,
+      "jp": "②＆④ジャンプ強攻撃を_cnt2_回当てる",
+      "en_original": "Perform _cnt2_ ② ＆ ④ Strong Aerial Attacks",
+      "en": "Perform _cnt2_ ② ＆ ④ Strong Aerial Attacks"
+    },
+    {
+      "index": 6,
+      "id": 6,
+      "jp": "①ショートダッシュを_cnt1_回行う",
+      "en_original": "Perform _cnt1_ ① Short Dashes",
+      "en": "Perform _cnt1_ ① Short Dashes"
+    },
+    {
+      "index": 7,
+      "id": 7,
+      "jp": "飛翔乱舞を_cnt1_回発動する",
+      "en_original": "Perform _cnt1_ Aerial Rave",
+      "en": "Perform _cnt1_ Aerial Rave"
+    },
+    {
+      "index": 8,
+      "id": 8,
+      "jp": "⑥リミットブレイクを_cnt1_回行う",
+      "en_original": "Perform _cnt1_ ⑥ Limit Breaks",
+      "en": "Perform _cnt1_ ⑥ Limit Breaks"
+    },
+    {
+      "index": 9,
+      "id": 9,
+      "jp": "攻撃を_cnt1_回⑬ガードし、_cnt2_回弾きを行う",
+      "en_original": "⑬ Guard _cnt1_ times and parry _cnt2_ times against attacks",
+      "en": "⑬ Guard _cnt1_ times and parry _cnt2_ times against attacks"
+    },
+    {
+      "index": 10,
+      "id": 10,
+      "jp": "攻撃を_cnt1_回⑬ガードする",
+      "en_original": "⑬ Guard _cnt1_ times against attacks",
+      "en": "⑬ Guard _cnt1_ times against attacks"
+    },
+    {
+      "index": 11,
+      "id": 11,
+      "jp": "攻撃を_cnt2_回⑬弾きを行う",
+      "en_original": "⑬ Parry _cnt2_ times against attacks",
+      "en": "⑬ Parry _cnt2_ times against attacks"
+    },
+    {
+      "index": 12,
+      "id": 12,
+      "jp": "②空中受身を_cnt1_回行う",
+      "en_original": "Perform _cnt1_ ② Aerial Recoveries",
+      "en": "Perform _cnt1_ ② Aerial Recoveries"
+    },
+    {
+      "index": 13,
+      "id": 13,
+      "jp": "⑤挑発を_cnt1_回行う",
+      "en_original": "Perform _cnt1_ ⑤ Taunts",
+      "en": "Perform _cnt1_ ⑤ Taunts"
+    },
+    {
+      "index": 14,
+      "id": 14,
+      "jp": "忍転身を行う",
+      "en_original": "Perform a Shinobi Transformation",
+      "en": "Perform a Shinobi Transformation"
+    },
+    {
+      "index": 15,
+      "id": 15,
+      "jp": "命駆を行う",
+      "en_original": "Go into Frantic Mode",
+      "en": "Go into Frantic Mode"
+    },
+    {
+      "index": 16,
+      "id": 16,
+      "jp": "⑫＆③/⑫＆④秘伝忍法を_cnt1_回発動する",
+      "en_original": "Perform _cnt1_ ⑫ ＆ ③/⑫ ＆ ④ Secret Ninja Arts",
+      "en": "Perform _cnt1_ ⑫ ＆ ③/⑫ ＆ ④ Secret Ninja Arts"
+    }
+  ]
+}

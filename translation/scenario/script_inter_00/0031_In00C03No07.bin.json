@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0031_In00C03No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0031_In00C03No07.bin/payload.json",
+    "en_sha256": "214da865efe3ee72cbfdf7caf9549a188dc895ffb6fd5902b716f9bb9fb2d810",
+    "jp_sha256": "411efba5e7c56ef59ca76a20ad37cbbc4b6e98704faf6f051eecaeca64477aee",
+    "archive": "script_inter_00.cat",
+    "entry": "0031_In00C03No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "最近、右目がうずく……。\n眼帯の古銭の力だろうか？",
+      "en_original": "My right eye has been aching these days... Could it be the\npower of the old coin in my eyepatch?",
+      "en": "My right eye has been aching these days... Could it be the\npower of the old coin in my eyepatch?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "話すべきか迷っていたが……。\nみんなに隠していたことがある。\nオレの体に秘められた事実……。",
+      "en_original": "I hesitate to mention this...but I've been hiding something\nfrom everyone. A secret, hidden in my body...",
+      "en": "I hesitate to mention this...but I've been hiding something\nfrom everyone. A secret, hidden in my body..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "実は……。\nオレは……。",
+      "en_original": "And that secret is...um...",
+      "en": "And that secret is...um..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "金属アレルギーなんだ……。",
+      "en_original": "I have a metal allergy...",
+      "en": "I have a metal allergy..."
+    }
+  ]
+}

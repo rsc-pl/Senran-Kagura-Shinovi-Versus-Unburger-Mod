@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0013_In00C01No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0013_In00C01No05.bin/payload.json",
+    "en_sha256": "51167772ec036f75fe5ac6b54b92e15e83f723eece4c113b6ccdb8952501950f",
+    "jp_sha256": "4f9dccec2f4ac9f8e65d948684e396f1043cefc0def3f98d757c01a2422278de",
+    "archive": "script_inter_00.cat",
+    "entry": "0013_In00C01No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "やはり長持ちするかどうかが\n選ぶときの決め手ですね。",
+      "en_original": "Length is a factor, of course, but what matters most is\ndurability.",
+      "en": "Length is a factor, of course, but what matters most is\ndurability."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "１回戦だけではとても……。\nせめて10回戦くらいはもたないと物足りませんね。",
+      "en_original": "One round is never enough. It takes ten times in a row to\nsatisfy me.",
+      "en": "One round is never enough. It takes ten times in a row to\nsatisfy me."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "練習用に使う刀の切れ味も\nしっかりと見極めなければ。",
+      "en_original": "Of course, they usually break long before then, and the\nworst ones give you splinters. Good training swords are\nreally hard to come by.",
+      "en": "Of course, they usually break long before then, and the\nworst ones give you splinters. Good training swords are\nreally hard to come by."
+    }
+  ]
+}

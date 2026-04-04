@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0014_In01C01No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0014_In01C01No06.bin/payload.json",
+    "en_sha256": "55f230c5179a3402e4adebd28503f239045e540c63848fb72660047b2f127731",
+    "jp_sha256": "44c14dddd07398aa2bcbd708af2e8fb22853131efde1eae013e7386f6889c75e",
+    "archive": "script_inter_01.cat",
+    "entry": "0014_In01C01No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……………………。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "我は自らの手を汚すことをひどく嫌う……。",
+      "en_original": "I really hate getting my hands dirty...",
+      "en": "I really hate getting my hands dirty..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "餅は……特に磯辺焼きは、\n手が汚れないのが便利だ……。",
+      "en_original": "That's why I prefer my rice cakes wrapped in dried\nseaweed. It helps to avoid sticky fingers.",
+      "en": "That's why I prefer my rice cakes wrapped in dried\nseaweed. It helps to avoid sticky fingers."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……漫画を描くとき、\n手を汚さず食せるのが良い……。\nとても便利だ……。",
+      "en_original": "My hands have to be clean when I draw. It gives me a\nbetter grip.",
+      "en": "My hands have to be clean when I draw. It gives me a\nbetter grip."
+    }
+  ]
+}

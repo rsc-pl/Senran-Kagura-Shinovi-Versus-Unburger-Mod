@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0004_In02C00No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0004_In02C00No04.bin/payload.json",
+    "en_sha256": "a3dc335d94c838d5d90c83acfcb68137ab9134fc42eb9e853f4f0f2b92396042",
+    "jp_sha256": "68206ac582a90991990edc24e20328b471eaf33cc18e3b5c778f5ef10489f06e",
+    "archive": "script_inter_02.cat",
+    "entry": "0004_In02C00No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "仲間か……。\n確かに今回の勝利は\nお前たちがいたからこそ得たものだ。",
+      "en_original": "I could never have come this far without all of you beside\nme. You've become more than comrades in arms. ...You're\nmy friends.",
+      "en": "I could never have come this far without all of you beside\nme. You've become more than comrades in arms. ...You're\nmy friends."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "ありがとう、な。",
+      "en_original": "So thank you. Thank you all.",
+      "en": "So thank you. Thank you all."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "蛇女の汚名返上に妖魔殲滅……\nまだまだ私たちの道のりは長い。",
+      "en_original": "But there's much left to do, many battles to win, before\nour pride can truly be restored.",
+      "en": "But there's much left to do, many battles to win, before\nour pride can truly be restored."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "これからも、ついて来てくれるか？",
+      "en_original": "Will you help me see this through to the end?",
+      "en": "Will you help me see this through to the end?"
+    }
+  ]
+}

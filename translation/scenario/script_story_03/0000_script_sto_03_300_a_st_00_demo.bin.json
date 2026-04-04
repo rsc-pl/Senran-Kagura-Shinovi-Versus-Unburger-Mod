@@ -1,0 +1,456 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0000_script_sto_03_300_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0000_script_sto_03_300_a_st_00_demo.bin/payload.json",
+    "en_sha256": "ed554acfec3faf73316992d3c715472a08f858496ef384ad71450d163bbad0cf",
+    "jp_sha256": "ad0d4234960607340f49e6aa4efd36a74a9451bdb48340c893bedb0f974850ea",
+    "archive": "script_story_03.cat",
+    "entry": "0000_script_sto_03_300_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ふむ……。",
+      "en_original": "Hmm...",
+      "en": "Hmm..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "あっー！\r\n焔が朝から何か考えごとしてる！",
+      "en_original": "Hey, check it out! Homura's deep in thought. And she's\nbeen that way all morning!",
+      "en": "Hey, check it out! Homura's deep in thought. And she's\nbeen that way all morning!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "そりゃいかん。危険や。\r\nまた何か無茶なことを言い出すで。",
+      "en_original": "That's no good. In fact, it's a little dangerous. You just\nknow she's gonna suggest somethin' really crazy.",
+      "en": "That's no good. In fact, it's a little dangerous. You just\nknow she's gonna suggest somethin' really crazy."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "４８時間耐久火渡りレースとか？",
+      "en_original": "Like a 48 hour fire-walk endurance race?",
+      "en": "Like a 48 hour fire-walk endurance race?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "あれは辛かったですねえ。\r\n服も全部燃えちゃいましたし……。",
+      "en_original": "That was awful. All my clothes were burned to a crisp...",
+      "en": "That was awful. All my clothes were burned to a crisp..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "焔ちゃん、考えちゃダメ！\r\nあなたは頭より体を使うタイプなんだから！",
+      "en_original": "Don't think, Homura! You're a woman of action!",
+      "en": "Don't think, Homura! You're a woman of action!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "な、なんだ、お前たち！\r\n私が考えごとをしたら悪いのか？",
+      "en_original": "Wha... What's wrong with you guys? Do you have a\nproblem with me thinking?!",
+      "en": "Wha... What's wrong with you guys? Do you have a\nproblem with me thinking?!"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "ない知恵はいくらしぼってもムダよ。\r\nしぼって出るのはお乳くらいなんだから。",
+      "en_original": "No sense trying to force knowledge from a brain that's\nalready been squeezed dry. You'd have more luck\nsqueezing milk from that bosom of yours.",
+      "en": "No sense trying to force knowledge from a brain that's\nalready been squeezed dry. You'd have more luck\nsqueezing milk from that bosom of yours."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "くう……。\r\nそこまで言うか。",
+      "en_original": "Now that's just inappropriate...",
+      "en": "Now that's just inappropriate..."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "わかった！　もういい！\r\n修行だ！　修行！",
+      "en_original": "All right, all right, I'll stop thinking! But it'll cost you.\nTime to train!",
+      "en": "All right, all right, I'll stop thinking! But it'll cost you.\nTime to train!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "実戦形式でやるぞ！\r\nまずは未来からだ！",
+      "en_original": "We're going to do some sparring. Mirai, you're up first!",
+      "en": "We're going to do some sparring. Mirai, you're up first!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "えっ！？",
+      "en_original": "Huh?!",
+      "en": "Huh?!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "抜忍の私たちに気を抜いているヒマはない。\r\n生き残りたければ命懸けで強くなるんだ！",
+      "en_original": "Renegades like us can't drop our guard for even a moment.\nIf you want to survive, you have to put your life on the\nline and keep alert at all times!",
+      "en": "Renegades like us can't drop our guard for even a moment.\nIf you want to survive, you have to put your life on the\nline and keep alert at all times!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "それはわかるけど……。\r\nせめて朝ごはんぐらい食べさせてよ。",
+      "en_original": "Sure, but...at least let me eat some breakfast first...",
+      "en": "Sure, but...at least let me eat some breakfast first..."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "甘い！\r\n一寸先は死！　それが忍だ！",
+      "en_original": "You're too soft! Death lurks around every corner, you\nknow! That's what it means to be a shinobi.",
+      "en": "You're too soft! Death lurks around every corner, you\nknow! That's what it means to be a shinobi."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "焔さんは熱いのう。\r\nわし、感動して涙が出てきたわ。",
+      "en_original": "Homura's really motivated. Almost brings a tear to my eye.",
+      "en": "Homura's really motivated. Almost brings a tear to my eye."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "日影ちゃん、それはあなたが大あくびをしたからよ。",
+      "en_original": "I think that's because you just yawned, Hikage.",
+      "en": "I think that's because you just yawned, Hikage."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "忍の修行は問答無用！",
+      "en_original": "Shinobi training waits for no woman!",
+      "en": "Shinobi training waits for no woman!"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "未来！\r\n悪の定めに舞い殉じようじゃないか！",
+      "en_original": "Mirai! Let's sacrifice ourselves to the will of evil!",
+      "en": "Mirai! Let's sacrifice ourselves to the will of evil!"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "もう！　わかったって！\r\nやるよ！　やればいいんでしょ！",
+      "en_original": "Okay, okay! Fine! Let's just get this over with.",
+      "en": "Okay, okay! Fine! Let's just get this over with."
+    }
+  ]
+}

@@ -1,0 +1,1257 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_sample.cat.d/entries/0021_script_sample_zad_ending.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_sample.cat.d/entries/0021_script_sample_zad_ending.bin/payload.json",
+    "en_sha256": "01d36a485588a4e53784268063ff944932c07630bb849e65d1aa6deedb064868",
+    "jp_sha256": "01d36a485588a4e53784268063ff944932c07630bb849e65d1aa6deedb064868",
+    "archive": "script_sample.cat",
+    "entry": "0021_script_sample_zad_ending.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770457",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉ちゃんの体が前のめりに傾いた。\r▽\n\n私は咄嗟に手を伸ばして、雪泉ちゃんの体を支えた。\r▽\n\n\u0007v1770457飛鳥「……ねえ雪泉ちゃん。どういうこと？\n　生きているうちに見せてあげたいって……」□",
+      "en_original": "雪泉ちゃんの体が前のめりに傾いた。\r▽\n\n私は咄嗟に手を伸ばして、雪泉ちゃんの体を支えた。\r▽\n\n\u0007v1770457飛鳥「……ねえ雪泉ちゃん。どういうこと？\n　生きているうちに見せてあげたいって……」□",
+      "en": "雪泉ちゃんの体が前のめりに傾いた。\r▽\n\n私は咄嗟に手を伸ばして、雪泉ちゃんの体を支えた。\r▽\n\n\u0007v1770457飛鳥「……ねえ雪泉ちゃん。どういうこと？\n　生きているうちに見せてあげたいって……」□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770614",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1770615",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v1770614雪泉「……離せ」\r▽\n\n雪泉ちゃんは私の体を突き放し、ふらふらとしながらも、\n自分の足で立った。\n\r\n冷たい目にはまだ闘志の残り火があった。▽\n\r\n\u0007v1770615雪泉「おじい様は重い病気を患っていて……\n春まで持つかどうか……」\r▽\n\n雪泉ちゃんは唇を震わせながら言った。\r□",
+      "en_original": "\u0007v1770614雪泉「……離せ」\r▽\n\n雪泉ちゃんは私の体を突き放し、ふらふらとしながらも、\n自分の足で立った。\n\r\n冷たい目にはまだ闘志の残り火があった。▽\n\r\n\u0007v1770615雪泉「おじい様は重い病気を患っていて……\n春まで持つかどうか……」\r▽\n\n雪泉ちゃんは唇を震わせながら言った。\r□",
+      "en": "\u0007v1770614雪泉「……離せ」\r▽\n\n雪泉ちゃんは私の体を突き放し、ふらふらとしながらも、\n自分の足で立った。\n\r\n冷たい目にはまだ闘志の残り火があった。▽\n\r\n\u0007v1770615雪泉「おじい様は重い病気を患っていて……\n春まで持つかどうか……」\r▽\n\n雪泉ちゃんは唇を震わせながら言った。\r□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770616",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v1770616雪泉「今年に入ってからは病は悪化するばかり……\nすでに寝たきりの状態なのです。\nだから、私は……私たちは見せてあげたかった。\nおじい様がずっと想い描いていた世界を」▽\n\r\n雪泉ちゃんは目に涙を浮かべながら、ぼんやりと夜空を\n眺めた。□",
+      "en_original": "\u0007v1770616雪泉「今年に入ってからは病は悪化するばかり……\nすでに寝たきりの状態なのです。\nだから、私は……私たちは見せてあげたかった。\nおじい様がずっと想い描いていた世界を」▽\n\r\n雪泉ちゃんは目に涙を浮かべながら、ぼんやりと夜空を\n眺めた。□",
+      "en": "\u0007v1770616雪泉「今年に入ってからは病は悪化するばかり……\nすでに寝たきりの状態なのです。\nだから、私は……私たちは見せてあげたかった。\nおじい様がずっと想い描いていた世界を」▽\n\r\n雪泉ちゃんは目に涙を浮かべながら、ぼんやりと夜空を\n眺めた。□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "親代わりのおじいちゃんがもうすぐ死ぬ……\n私はようやく雪泉ちゃんの勝利への執念が理解できた。▽\n\nもし、私が同じ立場だったとしたら、やっぱり負けを認めない\nような気がする。□",
+      "en_original": "親代わりのおじいちゃんがもうすぐ死ぬ……\n私はようやく雪泉ちゃんの勝利への執念が理解できた。▽\n\nもし、私が同じ立場だったとしたら、やっぱり負けを認めない\nような気がする。□",
+      "en": "親代わりのおじいちゃんがもうすぐ死ぬ……\n私はようやく雪泉ちゃんの勝利への執念が理解できた。▽\n\nもし、私が同じ立場だったとしたら、やっぱり負けを認めない\nような気がする。□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770458",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1770617",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Yumi"
+      ],
+      "jp": "\u0007v1770458飛鳥「……これで学炎祭は終わりだけど、私たちは月閃の\n校舎\rは燃やさないから」▽\n\r\n\u0007v1770617雪泉「えっ？」\r▽\n\nそれは最終決戦の前に、みんなで話し合って決めたこと\nだった。▽\r\n\n勝利校が権利を放棄する分には、ルール違反ではないことも、\r\n霧夜先生に確認済みだ。\r□",
+      "en_original": "\u0007v1770458飛鳥「……これで学炎祭は終わりだけど、私たちは月閃の\n校舎\rは燃やさないから」▽\n\r\n\u0007v1770617雪泉「えっ？」\r▽\n\nそれは最終決戦の前に、みんなで話し合って決めたこと\nだった。▽\r\n\n勝利校が権利を放棄する分には、ルール違反ではないことも、\r\n霧夜先生に確認済みだ。\r□",
+      "en": "\u0007v1770458飛鳥「……これで学炎祭は終わりだけど、私たちは月閃の\n校舎\rは燃やさないから」▽\n\r\n\u0007v1770617雪泉「えっ？」\r▽\n\nそれは最終決戦の前に、みんなで話し合って決めたこと\nだった。▽\r\n\n勝利校が権利を放棄する分には、ルール違反ではないことも、\r\n霧夜先生に確認済みだ。\r□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770459",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1770618",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1770460",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Yumi"
+      ],
+      "jp": "\u0007v1770459飛鳥「それじゃ、納得できないって言うのなら……\n校庭でキャ\rンプファイヤーでもやろうよ」\r▽\n\n\u0007v1770618雪泉「キャンプファイヤー？」\r▽\n\n雪泉ちゃんが目を丸くする。▽\r\n\r\n\u0007v1770460飛鳥「そう。みんなでキャンプファイヤー。\n楽しいよ、きっと」□\r\n",
+      "en_original": "\u0007v1770459飛鳥「それじゃ、納得できないって言うのなら……\n校庭でキャ\rンプファイヤーでもやろうよ」\r▽\n\n\u0007v1770618雪泉「キャンプファイヤー？」\r▽\n\n雪泉ちゃんが目を丸くする。▽\r\n\r\n\u0007v1770460飛鳥「そう。みんなでキャンプファイヤー。\n楽しいよ、きっと」□\r\n",
+      "en": "\u0007v1770459飛鳥「それじゃ、納得できないって言うのなら……\n校庭でキャ\rンプファイヤーでもやろうよ」\r▽\n\n\u0007v1770618雪泉「キャンプファイヤー？」\r▽\n\n雪泉ちゃんが目を丸くする。▽\r\n\r\n\u0007v1770460飛鳥「そう。みんなでキャンプファイヤー。\n楽しいよ、きっと」□\r\n"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770461",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉は呆れた顔で苦笑した。▽\n\n苦笑いではあるけどれど、私は初めて、雪泉ちゃんの笑顔を\n見た。▽\n\n\u0007v1770461飛鳥「……じゃ、私、みんなのとこに戻るね」▽\n\n私は軽く手を挙げると、雪泉ちゃんに背を向けた。□",
+      "en_original": "雪泉は呆れた顔で苦笑した。▽\n\n苦笑いではあるけどれど、私は初めて、雪泉ちゃんの笑顔を\n見た。▽\n\n\u0007v1770461飛鳥「……じゃ、私、みんなのとこに戻るね」▽\n\n私は軽く手を挙げると、雪泉ちゃんに背を向けた。□",
+      "en": "雪泉は呆れた顔で苦笑した。▽\n\n苦笑いではあるけどれど、私は初めて、雪泉ちゃんの笑顔を\n見た。▽\n\n\u0007v1770461飛鳥「……じゃ、私、みんなのとこに戻るね」▽\n\n私は軽く手を挙げると、雪泉ちゃんに背を向けた。□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770619",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v1770619雪泉「待って！」□",
+      "en_original": "\u0007v1770619雪泉「待って！」□",
+      "en": "\u0007v1770619雪泉「待って！」□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770620",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "私が振り返ると雪泉ちゃんが刀を手にしていた。▽\n\n立っているのもやっとのはずなのに、決死の形相で私を\n睨みつけている。▽\n\n\u0007v1770620雪泉「……飛鳥さん、あなたはいい人です……\nそれは痛いほどわかりました。でも！　それでも！　私は！　\n私は負けるわけにはいかない！」□",
+      "en_original": "私が振り返ると雪泉ちゃんが刀を手にしていた。▽\n\n立っているのもやっとのはずなのに、決死の形相で私を\n睨みつけている。▽\n\n\u0007v1770620雪泉「……飛鳥さん、あなたはいい人です……\nそれは痛いほどわかりました。でも！　それでも！　私は！　\n私は負けるわけにはいかない！」□",
+      "en": "私が振り返ると雪泉ちゃんが刀を手にしていた。▽\n\n立っているのもやっとのはずなのに、決死の形相で私を\n睨みつけている。▽\n\n\u0007v1770620雪泉「……飛鳥さん、あなたはいい人です……\nそれは痛いほどわかりました。でも！　それでも！　私は！　\n私は負けるわけにはいかない！」□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉ちゃんが得意とする武器は剣術ではない。\n刀で斬り合えば、おそらく私が勝つ。▽\n\nそれは雪泉ちゃんもわかっているはずだ。▽\n\nでも、わかっていてもくる。\r\nわかっていても戦う。\r▽\n\n雪泉ちゃんはそういう子なんだ。\r□",
+      "en_original": "雪泉ちゃんが得意とする武器は剣術ではない。\n刀で斬り合えば、おそらく私が勝つ。▽\n\nそれは雪泉ちゃんもわかっているはずだ。▽\n\nでも、わかっていてもくる。\r\nわかっていても戦う。\r▽\n\n雪泉ちゃんはそういう子なんだ。\r□",
+      "en": "雪泉ちゃんが得意とする武器は剣術ではない。\n刀で斬り合えば、おそらく私が勝つ。▽\n\nそれは雪泉ちゃんもわかっているはずだ。▽\n\nでも、わかっていてもくる。\r\nわかっていても戦う。\r▽\n\n雪泉ちゃんはそういう子なんだ。\r□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770462",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1770621",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Yumi"
+      ],
+      "jp": "\u0007v1770462飛鳥「……これ以上、続けたら……本当にどっちかが死ぬよ」\r▽\n\n\u0007v1770621雪泉「構わない！　私が死んでも、おじい様の宿願が\n果たせるなら！」□",
+      "en_original": "\u0007v1770462飛鳥「……これ以上、続けたら……本当にどっちかが死ぬよ」\r▽\n\n\u0007v1770621雪泉「構わない！　私が死んでも、おじい様の宿願が\n果たせるなら！」□",
+      "en": "\u0007v1770462飛鳥「……これ以上、続けたら……本当にどっちかが死ぬよ」\r▽\n\n\u0007v1770621雪泉「構わない！　私が死んでも、おじい様の宿願が\n果たせるなら！」□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n雪泉ちゃんが決死の覚悟で突っ込んでくる。▽\n\n私も脇差しを構えるしかなかった。□",
+      "en_original": "\n雪泉ちゃんが決死の覚悟で突っ込んでくる。▽\n\n私も脇差しを構えるしかなかった。□",
+      "en": "\n雪泉ちゃんが決死の覚悟で突っ込んでくる。▽\n\n私も脇差しを構えるしかなかった。□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770463",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\u0007v1770463飛鳥「雪泉ちゃん！」□",
+      "en_original": "\n\u0007v1770463飛鳥「雪泉ちゃん！」□",
+      "en": "\n\u0007v1770463飛鳥「雪泉ちゃん！」□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n雪泉ちゃんの刀と私の脇差しがぶつかる寸前のことだった。\r□",
+      "en_original": "\n雪泉ちゃんの刀と私の脇差しがぶつかる寸前のことだった。\r□",
+      "en": "\n雪泉ちゃんの刀と私の脇差しがぶつかる寸前のことだった。\r□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私の目の前に大きな背中が現れた。\r▽\n\n忍装束を着た男の人が、私と雪泉ちゃんの間に\n割り込んだのだ。□",
+      "en_original": "私の目の前に大きな背中が現れた。\r▽\n\n忍装束を着た男の人が、私と雪泉ちゃんの間に\n割り込んだのだ。□",
+      "en": "私の目の前に大きな背中が現れた。\r▽\n\n忍装束を着た男の人が、私と雪泉ちゃんの間に\n割り込んだのだ。□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770464",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1770622",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Yumi"
+      ],
+      "jp": "\u0007v1770464飛鳥「くっ！」\r▽\n\n\u0007v1770622雪泉「えっ？」\r▽\n\n私と雪泉ちゃんは同時に腕を止めた。\r\nもう少しで私たちは割り込んできた人を斬ってしまうところ\nだ\rった。□",
+      "en_original": "\u0007v1770464飛鳥「くっ！」\r▽\n\n\u0007v1770622雪泉「えっ？」\r▽\n\n私と雪泉ちゃんは同時に腕を止めた。\r\nもう少しで私たちは割り込んできた人を斬ってしまうところ\nだ\rった。□",
+      "en": "\u0007v1770464飛鳥「くっ！」\r▽\n\n\u0007v1770622雪泉「えっ？」\r▽\n\n私と雪泉ちゃんは同時に腕を止めた。\r\nもう少しで私たちは割り込んできた人を斬ってしまうところ\nだ\rった。□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771238",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "\u0007v1771238黒影「もう終わりだ。雪泉」\r▽\n\n大きな背中がポツリと呟いた。\r□",
+      "en_original": "\u0007v1771238黒影「もう終わりだ。雪泉」\r▽\n\n大きな背中がポツリと呟いた。\r□",
+      "en": "\u0007v1771238黒影「もう終わりだ。雪泉」\r▽\n\n大きな背中がポツリと呟いた。\r□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770623",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v1770623雪泉「……おじい……様……どうして？」\r▽\n\nおじい様？\nということは、この人が黒影さんなのか？□",
+      "en_original": "\u0007v1770623雪泉「……おじい……様……どうして？」\r▽\n\nおじい様？\nということは、この人が黒影さんなのか？□",
+      "en": "\u0007v1770623雪泉「……おじい……様……どうして？」\r▽\n\nおじい様？\nということは、この人が黒影さんなのか？□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771239",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "黒影さんは雪泉ちゃんの手から刀を奪いとった。\r▽\n\n\u0007v1771239黒影「……バカもの」\r□\n",
+      "en_original": "黒影さんは雪泉ちゃんの手から刀を奪いとった。\r▽\n\n\u0007v1771239黒影「……バカもの」\r□\n",
+      "en": "黒影さんは雪泉ちゃんの手から刀を奪いとった。\r▽\n\n\u0007v1771239黒影「……バカもの」\r□\n"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "黒影さんは小さな声で言うと、雪泉ちゃんを抱き締めた。\n体が折れそうになるほどに、きつくきつく抱き締めた。▽\n\nすると雪泉ちゃんの目から大粒の涙がポロポロとこぼれた。□",
+      "en_original": "黒影さんは小さな声で言うと、雪泉ちゃんを抱き締めた。\n体が折れそうになるほどに、きつくきつく抱き締めた。▽\n\nすると雪泉ちゃんの目から大粒の涙がポロポロとこぼれた。□",
+      "en": "黒影さんは小さな声で言うと、雪泉ちゃんを抱き締めた。\n体が折れそうになるほどに、きつくきつく抱き締めた。▽\n\nすると雪泉ちゃんの目から大粒の涙がポロポロとこぼれた。□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉ちゃんは黒影さんのことを寝たきり状態だと言っていた。▽\n\nきっと黒影さんは力を振り絞ってここまできたのだろう。\n雪泉ちゃんのために……。▽\n\n月閃女学館のみんなのために……。□",
+      "en_original": "雪泉ちゃんは黒影さんのことを寝たきり状態だと言っていた。▽\n\nきっと黒影さんは力を振り絞ってここまできたのだろう。\n雪泉ちゃんのために……。▽\n\n月閃女学館のみんなのために……。□",
+      "en": "雪泉ちゃんは黒影さんのことを寝たきり状態だと言っていた。▽\n\nきっと黒影さんは力を振り絞ってここまできたのだろう。\n雪泉ちゃんのために……。▽\n\n月閃女学館のみんなのために……。□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771110",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1770465",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1771111",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Asuka"
+      ],
+      "jp": "\u0007v1771110半蔵「飛鳥、見事だったぞ」▽\n\n私の肩をじっちゃんが軽く叩いた。▽\n\n\u0007v1770465飛鳥「……うん」▽\n\n\u0007v1771111半蔵「あとはワシにまかせておけ」▽\n\nじっちゃんは黒影さんと雪泉ちゃんを澄んだ目で見つめた。□",
+      "en_original": "\u0007v1771110半蔵「飛鳥、見事だったぞ」▽\n\n私の肩をじっちゃんが軽く叩いた。▽\n\n\u0007v1770465飛鳥「……うん」▽\n\n\u0007v1771111半蔵「あとはワシにまかせておけ」▽\n\nじっちゃんは黒影さんと雪泉ちゃんを澄んだ目で見つめた。□",
+      "en": "\u0007v1771110半蔵「飛鳥、見事だったぞ」▽\n\n私の肩をじっちゃんが軽く叩いた。▽\n\n\u0007v1770465飛鳥「……うん」▽\n\n\u0007v1771111半蔵「あとはワシにまかせておけ」▽\n\nじっちゃんは黒影さんと雪泉ちゃんを澄んだ目で見つめた。□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771112",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1771112半蔵「……黒影」▽\n\nじっちゃんが声をかけると、黒影さんが静かに振り返った。▽\n\n青白い顔には無数の刀傷が残っていた。\nそれは数え切れないほどの死線を潜り抜けた忍の顔だった。□",
+      "en_original": "\u0007v1771112半蔵「……黒影」▽\n\nじっちゃんが声をかけると、黒影さんが静かに振り返った。▽\n\n青白い顔には無数の刀傷が残っていた。\nそれは数え切れないほどの死線を潜り抜けた忍の顔だった。□",
+      "en": "\u0007v1771112半蔵「……黒影」▽\n\nじっちゃんが声をかけると、黒影さんが静かに振り返った。▽\n\n青白い顔には無数の刀傷が残っていた。\nそれは数え切れないほどの死線を潜り抜けた忍の顔だった。□"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771240",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771113",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage",
+        "Hanzou"
+      ],
+      "jp": "\u0007v1771240黒影「……半蔵、オレは……」\r▽\n\n\u0007v1771113半蔵「黒影、賭けはお前の勝ちじゃ」\r▽\n\nじっちゃんの言葉に、黒影さんは少し驚いた顔をした。\r□",
+      "en_original": "\u0007v1771240黒影「……半蔵、オレは……」\r▽\n\n\u0007v1771113半蔵「黒影、賭けはお前の勝ちじゃ」\r▽\n\nじっちゃんの言葉に、黒影さんは少し驚いた顔をした。\r□",
+      "en": "\u0007v1771240黒影「……半蔵、オレは……」\r▽\n\n\u0007v1771113半蔵「黒影、賭けはお前の勝ちじゃ」\r▽\n\nじっちゃんの言葉に、黒影さんは少し驚いた顔をした。\r□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771114",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1771114半蔵「……善だけの世界はあったな。ほら、お前の\n腕の中に」▽\n\r\nじっちゃんは黒影さんに抱かれた雪泉ちゃんを指差した。\r▽\n\nすると、黒影さんの傷だらけの頬に一筋の涙が伝わった。□",
+      "en_original": "\u0007v1771114半蔵「……善だけの世界はあったな。ほら、お前の\n腕の中に」▽\n\r\nじっちゃんは黒影さんに抱かれた雪泉ちゃんを指差した。\r▽\n\nすると、黒影さんの傷だらけの頬に一筋の涙が伝わった。□",
+      "en": "\u0007v1771114半蔵「……善だけの世界はあったな。ほら、お前の\n腕の中に」▽\n\r\nじっちゃんは黒影さんに抱かれた雪泉ちゃんを指差した。\r▽\n\nすると、黒影さんの傷だらけの頬に一筋の涙が伝わった。□"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "黒影さんにとって雪泉ちゃんたちは光なのだ。\r▽\n\n影なんて一切ない。\r\n本当に光だけの存在なのだ。▽\n\r\n雪泉ちゃん、黒影さん、じっちゃん……３人の姿を見ながら、\r\n私は全てが終わったんだと実感した。□",
+      "en_original": "黒影さんにとって雪泉ちゃんたちは光なのだ。\r▽\n\n影なんて一切ない。\r\n本当に光だけの存在なのだ。▽\n\r\n雪泉ちゃん、黒影さん、じっちゃん……３人の姿を見ながら、\r\n私は全てが終わったんだと実感した。□",
+      "en": "黒影さんにとって雪泉ちゃんたちは光なのだ。\r▽\n\n影なんて一切ない。\r\n本当に光だけの存在なのだ。▽\n\r\n雪泉ちゃん、黒影さん、じっちゃん……３人の姿を見ながら、\r\n私は全てが終わったんだと実感した。□"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770466",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771306",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Homura"
+      ],
+      "jp": "\u0007v1770466飛鳥「……あ、そういえば……焔ちゃんたちは大丈夫かな？」▽\n\n心配が口からこぼれると、誰かが私の背中を思い切り叩いた。▽\n\n\u0007v1771306焔「私たちが負けるわけないだろう！」□",
+      "en_original": "\u0007v1770466飛鳥「……あ、そういえば……焔ちゃんたちは大丈夫かな？」▽\n\n心配が口からこぼれると、誰かが私の背中を思い切り叩いた。▽\n\n\u0007v1771306焔「私たちが負けるわけないだろう！」□",
+      "en": "\u0007v1770466飛鳥「……あ、そういえば……焔ちゃんたちは大丈夫かな？」▽\n\n心配が口からこぼれると、誰かが私の背中を思い切り叩いた。▽\n\n\u0007v1771306焔「私たちが負けるわけないだろう！」□"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770467",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771307",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1770468",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "1771308",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Homura"
+      ],
+      "jp": "\u0007v1770467飛鳥「焔ちゃん！」▽\n\n私が慌てて振り返ると、傷だらけの焔ちゃんが立っていた。▽\n\n\u0007v1771307焔「私たちは完全勝利だ。もちろん、全員無事だ」▽\r\n\n\u0007v1770468飛鳥「そっか、よかった」\r▽\n\n\u0007v1771308焔「……というわけで、飛鳥、次はお前との決着をつけるぞ」\r▽\n\nそう言うと焔ちゃんは刀を構えた。\r\nまだまだやる気満々という表情だ。□",
+      "en_original": "\u0007v1770467飛鳥「焔ちゃん！」▽\n\n私が慌てて振り返ると、傷だらけの焔ちゃんが立っていた。▽\n\n\u0007v1771307焔「私たちは完全勝利だ。もちろん、全員無事だ」▽\r\n\n\u0007v1770468飛鳥「そっか、よかった」\r▽\n\n\u0007v1771308焔「……というわけで、飛鳥、次はお前との決着をつけるぞ」\r▽\n\nそう言うと焔ちゃんは刀を構えた。\r\nまだまだやる気満々という表情だ。□",
+      "en": "\u0007v1770467飛鳥「焔ちゃん！」▽\n\n私が慌てて振り返ると、傷だらけの焔ちゃんが立っていた。▽\n\n\u0007v1771307焔「私たちは完全勝利だ。もちろん、全員無事だ」▽\r\n\n\u0007v1770468飛鳥「そっか、よかった」\r▽\n\n\u0007v1771308焔「……というわけで、飛鳥、次はお前との決着をつけるぞ」\r▽\n\nそう言うと焔ちゃんは刀を構えた。\r\nまだまだやる気満々という表情だ。□"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770469",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771309",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1770470",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "1771310",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Homura"
+      ],
+      "jp": "\u0007v1770469飛鳥「ええっ？　ちょっと待ってよ！」▽\n\n\u0007v1771309焔「いいや、待たない」▽\n\n\u0007v1770470飛鳥「今、戦いが終わったばっかりなんだよ。\nちょっとお風呂でも入ってゆっくりしようよ」▽\n\n\u0007v1771310焔「……お風呂か」▽\n\nお風呂と聞くなり、焔ちゃんは少し考え、刀を全て収めた。□",
+      "en_original": "\u0007v1770469飛鳥「ええっ？　ちょっと待ってよ！」▽\n\n\u0007v1771309焔「いいや、待たない」▽\n\n\u0007v1770470飛鳥「今、戦いが終わったばっかりなんだよ。\nちょっとお風呂でも入ってゆっくりしようよ」▽\n\n\u0007v1771310焔「……お風呂か」▽\n\nお風呂と聞くなり、焔ちゃんは少し考え、刀を全て収めた。□",
+      "en": "\u0007v1770469飛鳥「ええっ？　ちょっと待ってよ！」▽\n\n\u0007v1771309焔「いいや、待たない」▽\n\n\u0007v1770470飛鳥「今、戦いが終わったばっかりなんだよ。\nちょっとお風呂でも入ってゆっくりしようよ」▽\n\n\u0007v1771310焔「……お風呂か」▽\n\nお風呂と聞くなり、焔ちゃんは少し考え、刀を全て収めた。□"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771311",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771312",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1770471",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura",
+        "Asuka"
+      ],
+      "jp": "\u0007v1771311焔「いいだろう。私もお風呂で汗を流したいところだ……\nただし！」▽\n\n焔ちゃんは私に人差し指を突きつけた。▽\n\n\u0007v1771312焔「私だけじゃなく、他の仲間も一緒に風呂に入れてくれ」▽\n\n\u0007v1770471飛鳥「もちろんだよ。みんなで入ろ！」▽\n\n私の返事を聞いて焔ちゃんが手を挙げた。▽\n\nすると遠くの方から焔ちゃんの仲間たちが走ってくる。\nよく見ると半蔵学院のみんなも一緒だ。□",
+      "en_original": "\u0007v1771311焔「いいだろう。私もお風呂で汗を流したいところだ……\nただし！」▽\n\n焔ちゃんは私に人差し指を突きつけた。▽\n\n\u0007v1771312焔「私だけじゃなく、他の仲間も一緒に風呂に入れてくれ」▽\n\n\u0007v1770471飛鳥「もちろんだよ。みんなで入ろ！」▽\n\n私の返事を聞いて焔ちゃんが手を挙げた。▽\n\nすると遠くの方から焔ちゃんの仲間たちが走ってくる。\nよく見ると半蔵学院のみんなも一緒だ。□",
+      "en": "\u0007v1771311焔「いいだろう。私もお風呂で汗を流したいところだ……\nただし！」▽\n\n焔ちゃんは私に人差し指を突きつけた。▽\n\n\u0007v1771312焔「私だけじゃなく、他の仲間も一緒に風呂に入れてくれ」▽\n\n\u0007v1770471飛鳥「もちろんだよ。みんなで入ろ！」▽\n\n私の返事を聞いて焔ちゃんが手を挙げた。▽\n\nすると遠くの方から焔ちゃんの仲間たちが走ってくる。\nよく見ると半蔵学院のみんなも一緒だ。□"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770472",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v1770472飛鳥「お風呂ってみんなで入るともっと楽しくなるよね」▽\n\nそう言ったとき、私はあることを思いついた。□",
+      "en_original": "\u0007v1770472飛鳥「お風呂ってみんなで入るともっと楽しくなるよね」▽\n\nそう言ったとき、私はあることを思いついた。□",
+      "en": "\u0007v1770472飛鳥「お風呂ってみんなで入るともっと楽しくなるよね」▽\n\nそう言ったとき、私はあることを思いついた。□"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770473",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771313",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1770474",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Homura"
+      ],
+      "jp": "\u0007v1770473飛鳥「ねえ、焔ちゃん？」\r▽\n\n\u0007v1771313焔「なんだ？」\r▽\n\n\u0007v1770474飛鳥「お風呂なんだけどさ……月閃の子たちも誘っちゃ\nダメかな？」\r▽\n\n私の言葉に焔ちゃんは心底呆れた顔をする。\r\nでも、すぐにくすくすと噴き出し、とうとう大きな声で\n笑い出\rした。□",
+      "en_original": "\u0007v1770473飛鳥「ねえ、焔ちゃん？」\r▽\n\n\u0007v1771313焔「なんだ？」\r▽\n\n\u0007v1770474飛鳥「お風呂なんだけどさ……月閃の子たちも誘っちゃ\nダメかな？」\r▽\n\n私の言葉に焔ちゃんは心底呆れた顔をする。\r\nでも、すぐにくすくすと噴き出し、とうとう大きな声で\n笑い出\rした。□",
+      "en": "\u0007v1770473飛鳥「ねえ、焔ちゃん？」\r▽\n\n\u0007v1771313焔「なんだ？」\r▽\n\n\u0007v1770474飛鳥「お風呂なんだけどさ……月閃の子たちも誘っちゃ\nダメかな？」\r▽\n\n私の言葉に焔ちゃんは心底呆れた顔をする。\r\nでも、すぐにくすくすと噴き出し、とうとう大きな声で\n笑い出\rした。□"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771314",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\u0007v1771314焔「……好きにしろ」\r▽\n\n焔ちゃんの返事を聞くなり、私は雪泉ちゃんの元に\n駆け出した。□",
+      "en_original": "\u0007v1771314焔「……好きにしろ」\r▽\n\n焔ちゃんの返事を聞くなり、私は雪泉ちゃんの元に\n駆け出した。□",
+      "en": "\u0007v1771314焔「……好きにしろ」\r▽\n\n焔ちゃんの返事を聞くなり、私は雪泉ちゃんの元に\n駆け出した。□"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770475",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771315",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Homura"
+      ],
+      "jp": "\u0007v1770475飛鳥「あ、焔ちゃんは雅緋ちゃんたちも呼んでね！」\r▽\n\n\u0007v1771315焔「……しかし、本当に敵も味方もない女だな。お前は」\r▽\n\n焔ちゃんの溜め息混じりの声が聞こえたので、私は振り返ると\r\n大きな笑顔で答えた。\r□",
+      "en_original": "\u0007v1770475飛鳥「あ、焔ちゃんは雅緋ちゃんたちも呼んでね！」\r▽\n\n\u0007v1771315焔「……しかし、本当に敵も味方もない女だな。お前は」\r▽\n\n焔ちゃんの溜め息混じりの声が聞こえたので、私は振り返ると\r\n大きな笑顔で答えた。\r□",
+      "en": "\u0007v1770475飛鳥「あ、焔ちゃんは雅緋ちゃんたちも呼んでね！」\r▽\n\n\u0007v1771315焔「……しかし、本当に敵も味方もない女だな。お前は」\r▽\n\n焔ちゃんの溜め息混じりの声が聞こえたので、私は振り返ると\r\n大きな笑顔で答えた。\r□"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770476",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\n\n　\u0007v1770476飛鳥「うん！　だって、私たち、みんな同じ忍なんだから！」\n\n\n",
+      "en_original": "\n\n\n\n\n\n\n\n\n　\u0007v1770476飛鳥「うん！　だって、私たち、みんな同じ忍なんだから！」\n\n\n",
+      "en": "\n\n\n\n\n\n\n\n\n　\u0007v1770476飛鳥「うん！　だって、私たち、みんな同じ忍なんだから！」\n\n\n"
+    }
+  ]
+}

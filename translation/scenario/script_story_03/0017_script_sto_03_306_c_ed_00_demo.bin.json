@@ -1,0 +1,302 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0017_script_sto_03_306_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0017_script_sto_03_306_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "d923a61cd267d6f2aa6c10d5bd493da94f434a3bf22e98b395145026a926aae5",
+    "jp_sha256": "8c690afd39674e0efab2fa6d4d4f75cd3935796e172be29361f0f5e3b4397d89",
+    "archive": "script_story_03.cat",
+    "entry": "0017_script_sto_03_306_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "さすがは蛇女の忍。\r\nとても強かったです。",
+      "en_original": "Just what I'd expect from a Hebijo shinobi. You didn't\nmake that easy.",
+      "en": "Just what I'd expect from a Hebijo shinobi. You didn't\nmake that easy."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "くっ。\r\n見た目で判断したのは甘かったようですね。",
+      "en_original": "Urgh. I clearly underestimated you, though.",
+      "en": "Urgh. I clearly underestimated you, though."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "あっ、両備さん。\r\n膝から血が出てますよ。",
+      "en_original": "Oh, Ms. Ryōbi! Your knee is bleeding!",
+      "en": "Oh, Ms. Ryōbi! Your knee is bleeding!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "ちょっと待ってください。\r\nわたくし、傷に良く効く薬草を持っていますので……。",
+      "en_original": "Hold still a moment. I have some herbal medicine with me\nthat should help.",
+      "en": "Hold still a moment. I have some herbal medicine with me\nthat should help."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "な、何をするのですか？",
+      "en_original": "Wh...what are you doing?",
+      "en": "Wh...what are you doing?"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "もちろん手当てです。\r\n今日のところは決着もつきそうにありませんし。",
+      "en_original": "I'm treating your wound, of course. If you're looking to\nsettle the score, it seems you'll have to wait for another\nday.",
+      "en": "I'm treating your wound, of course. If you're looking to\nsettle the score, it seems you'll have to wait for another\nday."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "敵に施しとは……そんなので忍が務まるの？",
+      "en_original": "So you're...helping an obvious enemy? Yet you still call\nyourself a shinobi?",
+      "en": "So you're...helping an obvious enemy? Yet you still call\nyourself a shinobi?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "わたくしは抜忍ですから。\r\n忍の世界のしきたりに縛られるつもりはありません。",
+      "en_original": "I'm a renegade, you understand. I have no reason nor\nintention to follow the same protocols as you.",
+      "en": "I'm a renegade, you understand. I have no reason nor\nintention to follow the same protocols as you."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "……それじゃ、これでわたくしは失礼します。みんなに\r\n夕飯のもやしカレーを作ってあげないといけないので。",
+      "en_original": "...Now, if you'll excuse me, I have a meal to prepare for my\ncompanions. This bean sprout curry won't make itself!",
+      "en": "...Now, if you'll excuse me, I have a meal to prepare for my\ncompanions. This bean sprout curry won't make itself!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "……。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "……なんだろう。\r\n……こんなことってあるのかな。",
+      "en_original": "What just happened? Is she for real?",
+      "en": "What just happened? Is she for real?"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "……あの詠って人……なんだかお姉ちゃんに雰囲気が似\r\nてる気がする。",
+      "en_original": "...That Yomi...kind of reminds me of Sis, in a strange sort\nof way.",
+      "en": "...That Yomi...kind of reminds me of Sis, in a strange sort\nof way."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "……ふん、だから、どうってわけじゃないんだけど……。",
+      "en_original": "Hmph. But that won't mean anything the next time I see\nher...",
+      "en": "Hmph. But that won't mean anything the next time I see\nher..."
+    }
+  ]
+}

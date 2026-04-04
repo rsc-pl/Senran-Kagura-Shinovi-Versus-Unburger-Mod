@@ -1,0 +1,434 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0053_script_sto_02_219_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0053_script_sto_02_219_d_no_00_demo.bin/payload.json",
+    "en_sha256": "ecbdc60e6e7e62fbb5a573ded75aab2a8aff43fe7a9f8830997b6f9e8c1b61c1",
+    "jp_sha256": "e9c0edec918ef8b65974e88148255fd4afa196f4df8bb97923ee3c1e0b22a2bd",
+    "archive": "script_story_02.cat",
+    "entry": "0053_script_sto_02_219_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "鈴音というのは私の２つ目の忍名だ。\r\n最初の忍名は凛。▽\r\n\r\n凛と名乗っていた頃、\n私は\u0007y000n04半蔵学院の生徒だった。□",
+      "en_original": "Suzune is my second shinobi name. My original shinobi name\nwas Rin.▽\n\nBut I haven't gone by 'Rin' for quite some time. Not since I was\na student at \u0007y000n22Hanzō National Academy.□",
+      "en": "Suzune is my second shinobi name. My original shinobi name\nwas Rin.▽\n\nBut I haven't gone by 'Rin' for quite some time. Not since I was\na student at \u0007y000n22Hanzō National Academy.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y006n03忍学校を卒業すると同時に、\n生徒はすぐに重大な事実を知らされる。▽\n\r\nそれは現代に忍が存在する本当の理由だった。\r▽\n\n\n忍が成すべき真の任務とは……。□",
+      "en_original": "When we graduate from \u0007y006n14shinobi school, we all learn something\nimportant.▽\n\nThe real reason why shinobi exist today.▽\n\nThe mission we've been trained for all along...□",
+      "en": "When we graduate from \u0007y006n14shinobi school, we all learn something\nimportant.▽\n\nThe real reason why shinobi exist today.▽\n\nThe mission we've been trained for all along...□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\n\n　　　　　　　　　　　\u0007y011n02妖魔の討伐だった。\r□",
+      "en_original": "\n\n\n\n\n\n\n                                 The elimination of \u0007y011n04yōma.□",
+      "en": "\n\n\n\n\n\n\n                                 The elimination of \u0007y011n04yōma.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y011n02妖魔が実在するなんて、\n初めは信じられなかった。\r▽\n\nしかし、\u0007y009n02善忍の本部にあった妖魔の標本を見て、\n事実を受け入れるしかなくなった。□",
+      "en_original": "At first, I had a hard time believing \u0007y011n04yōma existed. How could\nthey?▽\n\nBut after seeing a yōma sample at the \u0007y009n12good shinobi HQ, I had to\naccept the truth.□",
+      "en": "At first, I had a hard time believing \u0007y011n04yōma existed. How could\nthey?▽\n\nBut after seeing a yōma sample at the \u0007y009n12good shinobi HQ, I had to\naccept the truth.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "すぐに私は\u0007y011n02妖魔の巣窟殲滅という任務を志願した。\r▽\n\nかなり危険な任務だったが、\n当時の私は恐れを知らなかった。\r▽\n\nそれに忍の最高位である「カグラ」が\n参加することになってい\rた。□",
+      "en_original": "They had me join a mission to exterminate a \u0007y011n04yōma nest.▽\n\nI didn't know the meaning of fear back then. Or danger.▽\n\nPlus a Kagura, from the highest shinobi rank, was coming\nalong.□",
+      "en": "They had me join a mission to exterminate a \u0007y011n04yōma nest.▽\n\nI didn't know the meaning of fear back then. Or danger.▽\n\nPlus a Kagura, from the highest shinobi rank, was coming\nalong.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "カグラがいれば妖魔相手でも怖くない。▽\n\nそんな甘えが全くなかったと言えば嘘になる。▽\n\n……その結果、任務が始まってすぐに、\n私は地獄を見ることになった。□",
+      "en_original": "My only concern was that a Kagura would make the fight too\neasy.▽\n\nThat's how I was back then. Young and arrogant.▽\n\nRight up until all hell broke loose.□",
+      "en": "My only concern was that a Kagura would make the fight too\neasy.▽\n\nThat's how I was back then. Young and arrogant.▽\n\nRight up until all hell broke loose.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "任務の目的地は、海沿いの崖にぽっかりと空いた\n洞窟の最深部だった。□",
+      "en_original": "Our destination was the lowest level of a cave in the sea\ncliffs.□",
+      "en": "Our destination was the lowest level of a cave in the sea\ncliffs.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そこで待ち受けていたのは、\n人間の顔を持った巨大なウミウシやフナムシだった。▽\n\n全部で１０体の\u0007y011n02妖魔に対して、\nこちらはカグラを含む総勢５０人の部隊である。□",
+      "en_original": "Lurking inside were giant sea slugs with contorted, human\nfaces.▽\n\nTen of them. We had a team of fifty, including the Kagura. □",
+      "en": "Lurking inside were giant sea slugs with contorted, human\nfaces.▽\n\nTen of them. We had a team of fifty, including the Kagura. □"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "それが１分も持たずに壊滅した。\r▽\n\n\u0007y011n02妖魔を１体も倒すことができずに……。\r□",
+      "en_original": "And that team was gone in under a minute.▽\n\nWe couldn't even bring down a single \u0007y011n04yōma...□",
+      "en": "And that team was gone in under a minute.▽\n\nWe couldn't even bring down a single \u0007y011n04yōma...□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私は\u0007y011n02妖魔の放った小さな破片を見切れず、\n洞窟の壁に吹き飛ば\rされ、全身を強く打ち付けた。▽\n\r\n少なくとも１０本以上の骨が折れたのがわかった。\r□",
+      "en_original": "One of the \u0007y011n04yōma merely flicked at me and I found myself\nslammed full force against the cave wall.▽\n\nI knew I'd broken at least ten bones.□",
+      "en": "One of the \u0007y011n04yōma merely flicked at me and I found myself\nslammed full force against the cave wall.▽\n\nI knew I'd broken at least ten bones.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "薄れゆく意識の中、私は絶望的な戦況を眺めていた。▽\n\n妖魔の口から滴り落ちる血液。▽\n\n洞窟内に無残に飛び散る頭や四肢。□",
+      "en_original": "Barely conscious, I looked out over a whirlwind of carnage and\ndespair.▽\n\nThe \u0007y011n04yōma's mouths dripped red, viscous fluid as they ate.▽\n\nCountless heads and limbs flew everywhere.□",
+      "en": "Barely conscious, I looked out over a whirlwind of carnage and\ndespair.▽\n\nThe \u0007y011n04yōma's mouths dripped red, viscous fluid as they ate.▽\n\nCountless heads and limbs flew everywhere.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "悪夢のような光景を見ながら、私は気を失った。□",
+      "en_original": "Somewhere in that nightmare, I blacked out.□",
+      "en": "Somewhere in that nightmare, I blacked out.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そんな状況下だったというのに、\n私はたった１人だけ生き延びることができた。▽\n\r\n\u0007y009n02善忍のチームが全滅したという知らせを受け、\nクライアントが\u0007y010n02悪忍チームに妖魔殲滅を要請したからだ。▽\n\r\n私たちの報告を元に、悪忍チームは大人数の忍をつぎ込み、\nなんとか\u0007y011n02妖魔を殲滅することに成功した。\r□",
+      "en_original": "I was the only survivor of that massacre.▽\n\nApparently, when they heard the \u0007y009n12good shinobi team was wiped\nout, the client offered the job to an \u0007y010n12evil shinobi team instead.▽\n\nThat team was much larger, and they somehow managed to\neliminate all the \u0007y011n04yōma.□",
+      "en": "I was the only survivor of that massacre.▽\n\nApparently, when they heard the \u0007y009n12good shinobi team was wiped\nout, the client offered the job to an \u0007y010n12evil shinobi team instead.▽\n\nThat team was much larger, and they somehow managed to\neliminate all the \u0007y011n04yōma.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "重傷だった私を回収してくれたのが、蛇女の学園長……\nつまり、雅緋の父親だった。▽\n\n学園長は私を蛇女の病院に担ぎ込んでくれた。▽\n\n私は体のあちこちを複雑骨折し、\n腱や靱帯もボロボロになっていた。□",
+      "en_original": "The person who saved me from the brink of death was none\nother than the principal of Hebijo...Miyabi's father.▽\n\nHe took me to the Hebijo hospital.▽\n\nI had multiple fractures all over my body. My ligaments were in\nshambles.□",
+      "en": "The person who saved me from the brink of death was none\nother than the principal of Hebijo...Miyabi's father.▽\n\nHe took me to the Hebijo hospital.▽\n\nI had multiple fractures all over my body. My ligaments were in\nshambles.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "リハビリを含めて完治までは\n１年以上はかかると診断された。▽\n\n仮に完治したとしても、後遺症は少なからず残り、\n忍として最前線に立つのは不可能とも言われた。▽\n\n私はただただ泣いた。\n弱すぎた自分が悔しくて泣いた。▽\n\n忍の道が閉ざされたことが悔しくて泣いた。▽\n\n動かない体を震わせて、私は三日三晩泣き続けた。□",
+      "en_original": "I had to stay in that hospital for over a year.▽\n\nThey told me even if I fully recovered, the lingering trauma\nwould keep me from ever standing on the front lines as a\nshinobi again.▽\n\nAll I could do was cry. I cried because I was disgusted at myself\nfor being so weak.▽\n\nI cried because the Path of the Shinobi was closed to me\nforever.▽\n\nAnd for three days and nights, that was all I did. Cry, without\nbeing able to move.□",
+      "en": "I had to stay in that hospital for over a year.▽\n\nThey told me even if I fully recovered, the lingering trauma\nwould keep me from ever standing on the front lines as a\nshinobi again.▽\n\nAll I could do was cry. I cried because I was disgusted at myself\nfor being so weak.▽\n\nI cried because the Path of the Shinobi was closed to me\nforever.▽\n\nAnd for three days and nights, that was all I did. Cry, without\nbeing able to move.□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "日常生活が１人で送れるようになるまで、\nやはり１年はかかってしまった。▽\n\r\n\u0007y009n02善忍の間で私は死んだことになっていると聞き、\n少しだけ気持ちが楽になった。□",
+      "en_original": "Right around the end of that long year, I started settling into a\nnew routine.▽\n\nAs far as the \u0007y009n12good shinobi knew, I was dead. That, at least,\ntook a bit of the pressure off.□",
+      "en": "Right around the end of that long year, I started settling into a\nnew routine.▽\n\nAs far as the \u0007y009n12good shinobi knew, I was dead. That, at least,\ntook a bit of the pressure off.□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "霧夜先生や大道寺に会いたいと思わなかったと言えば\n嘘になる。▽\n\nしかし、今更、１人だけ半蔵に戻ることなど、\n生き恥を晒すようでできなかった。□",
+      "en_original": "I'd be lying if I said I didn't want to see Master Kiriya and my\nfriend, Daidōji.▽\n\nBut just walking back into Hanzō would have been too\nhumiliating.□",
+      "en": "I'd be lying if I said I didn't want to see Master Kiriya and my\nfriend, Daidōji.▽\n\nBut just walking back into Hanzō would have been too\nhumiliating.□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "忍ができなくなった私に、学園長は蛇女での教職を\n進めてくれ\rた。▽\n\r\n元々が\u0007y009n02善忍であることも、学園長は全く気にしなかった。\nなんでも悪は寛容だというのだ。▽\n\r\n私も命を救ってくれた蛇女に、恩返しをしなければならないと\r\n思った。\r□",
+      "en_original": "Since I couldn't be a proper shinobi any longer, the principal\nrecommended me for a teaching position there at Hebijo.▽\n\nI reminded him that I'd been a \u0007y009n12good shinobi, but he didn't mind.\nAccording to him, \"evil accepts all.\"▽\n\nHebijo had saved my life, and this was my chance to repay\nthem.□",
+      "en": "Since I couldn't be a proper shinobi any longer, the principal\nrecommended me for a teaching position there at Hebijo.▽\n\nI reminded him that I'd been a \u0007y009n12good shinobi, but he didn't mind.\nAccording to him, \"evil accepts all.\"▽\n\nHebijo had saved my life, and this was my chance to repay\nthem.□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そして、私は蛇女の教師となる決意をした。\r▽\n\n\u0007y011n02妖魔と戦っても生き残れる忍を育てるために……。□",
+      "en_original": "So I decided to become a Hebijo teacher.▽\n\nI wanted to raise shinobi who could fight against \u0007y011n04yōma and\nlive...□",
+      "en": "So I decided to become a Hebijo teacher.▽\n\nI wanted to raise shinobi who could fight against \u0007y011n04yōma and\nlive...□"
+    }
+  ]
+}

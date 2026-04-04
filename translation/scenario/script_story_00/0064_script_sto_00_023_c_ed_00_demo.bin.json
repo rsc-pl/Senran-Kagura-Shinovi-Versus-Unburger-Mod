@@ -1,0 +1,236 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0064_script_sto_00_023_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0064_script_sto_00_023_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "0689686419a7ed0f4a81ec86258515b9c09934355816494e40529bb6257671fd",
+    "jp_sha256": "628a87caa3711b22eee0c49ea81e8225b2618286dcc1424ccb500b11c74148f7",
+    "archive": "script_story_00.cat",
+    "entry": "0064_script_sto_00_023_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "はぁ……はぁ……。",
+      "en_original": "*pant* *pant*",
+      "en": "*pant* *pant*"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……私が……負けた？",
+      "en_original": "I... I lost?",
+      "en": "I... I lost?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "い、いや……まだまだです。\r\n私は……負けるわけには……。",
+      "en_original": "N-no... Not yet. I...can't give in...",
+      "en": "N-no... Not yet. I...can't give in..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉ちゃん、もうムリだよ。その体じゃ……。",
+      "en_original": "Yumi, stop. It's over. You can't fight anymore.",
+      "en": "Yumi, stop. It's over. You can't fight anymore."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "私の体などどうなってもいい。\r\nおじい様が……おじい様が……。",
+      "en_original": "I don't care what you think. My grandfather... My\ngrandfather...",
+      "en": "I don't care what you think. My grandfather... My\ngrandfather..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "うううっ。",
+      "en_original": "Ughhh.",
+      "en": "Ughhh."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "おじい様が生きている内に……見せてあげたい……。",
+      "en_original": "I want to show him...while he's still alive...",
+      "en": "I want to show him...while he's still alive..."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "えっ？",
+      "en_original": "What?",
+      "en": "What?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "おじい様が想い描いた理想の世界を……。\r\n見せてあげる……見せてあげるから……。",
+      "en_original": "Grandfather, I will build your world for you... I promise...\nSo...",
+      "en": "Grandfather, I will build your world for you... I promise...\nSo..."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "だから、おじい様、死なないで……。",
+      "en_original": "So please don't die, Grandfather...",
+      "en": "So please don't die, Grandfather..."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0041_In02C05No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0041_In02C05No01.bin/payload.json",
+    "en_sha256": "fa745cc0d222bc8936d59d24f0fd682f9908326d7bcc5ce98806143f2a966ed5",
+    "jp_sha256": "3505f7d10dd3367a36c9d27bbde15e34b40bfea6de3030e7ec4f07cf1effe745",
+    "archive": "script_inter_02.cat",
+    "entry": "0041_In02C05No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "生徒数の多い忍学校では、\n多数の生徒を忍ランクごとに分けて教育している。",
+      "en_original": "The bigger shinobi schools separate their shinobi students\nby rank.",
+      "en": "The bigger shinobi schools separate their shinobi students\nby rank."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "選抜落ちした生徒たちは主に\n『下忍』、『中忍』、『上忍』の３つに部類される。",
+      "en_original": "In Hebijo, any student not chosen for the Elite team gets\nranked as a lesser shinobi, middle shinobi, or greater\nshinobi.",
+      "en": "In Hebijo, any student not chosen for the Elite team gets\nranked as a lesser shinobi, middle shinobi, or greater\nshinobi."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "下忍クラスはクナイ、\n中忍クラスは弓、上忍クラスは刀などを使用する。",
+      "en_original": "Lesser shinobi use kunai, middle shinobi use bows, and\ngreater shinobi use swords.",
+      "en": "Lesser shinobi use kunai, middle shinobi use bows, and\ngreater shinobi use swords."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "他校でも同様のカリキュラムが\n組まれているようだ。\n戦う際は注意しろ。",
+      "en_original": "Seems other shinobi schools have a similar system to ours.\nWhen you fight them, always check what class of shinobi\nthey are.",
+      "en": "Seems other shinobi schools have a similar system to ours.\nWhen you fight them, always check what class of shinobi\nthey are."
+    }
+  ]
+}

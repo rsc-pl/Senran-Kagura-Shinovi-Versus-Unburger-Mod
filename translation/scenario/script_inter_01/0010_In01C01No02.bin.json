@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0010_In01C01No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0010_In01C01No02.bin/payload.json",
+    "en_sha256": "83895c2941b5a3ee1e6911f7331cb8a576300a8bf158b62a45c7aea11a463b57",
+    "jp_sha256": "3b20ec879af77073a949c4e6ad318c834416c2a7060c6f2b087763ecbebf5e9a",
+    "archive": "script_inter_01.cat",
+    "entry": "0010_In01C01No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……………………。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "まさか鳳凰財閥の令嬢が相手とは……。",
+      "en_original": "I did not expect my opponent to be the daughter of the\nHouou Organization...",
+      "en": "I did not expect my opponent to be the daughter of the\nHouou Organization..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "思い出したくも無いトラウマが蘇ってきた……。\nあぁ、消えてしまいたい……。",
+      "en_original": "It brings back many terrible memories. I wish I could just\ndisappear...",
+      "en": "It brings back many terrible memories. I wish I could just\ndisappear..."
+    }
+  ]
+}

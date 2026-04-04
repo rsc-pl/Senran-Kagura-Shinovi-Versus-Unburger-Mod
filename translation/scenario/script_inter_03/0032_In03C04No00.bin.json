@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0032_In03C04No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0032_In03C04No00.bin/payload.json",
+    "en_sha256": "f859fc3de16f69afba02c3c854cd064a6940c5cd2521b6a1a629efb223c9fff5",
+    "jp_sha256": "7d4e2ef3c475e4da95b80c9c51e0f3d6d42262e93553535577ae80080bb5f8ee",
+    "archive": "script_inter_03.cat",
+    "entry": "0032_In03C04No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "物がなくても、\nみんなで身を寄せ合っているだけで\nなんだか楽しいものよね♪",
+      "en_original": "Our life here may be lacking in the finer pleasures, but\none does enjoy such close company.",
+      "en": "Our life here may be lacking in the finer pleasures, but\none does enjoy such close company."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "ほら、こうやって……ね？",
+      "en_original": "Mmm, SUCH close company...",
+      "en": "Mmm, SUCH close company..."
+    }
+  ]
+}

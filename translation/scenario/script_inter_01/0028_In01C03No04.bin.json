@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0028_In01C03No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0028_In01C03No04.bin/payload.json",
+    "en_sha256": "f152bf5218a4f134defbe3c5e16079eca4ce4eaf7b1a014f32ec024c76739e4a",
+    "jp_sha256": "e995af97d50607cdf1c2001b012bff8ca1f21f92becd76ebf73fa600f8c87960",
+    "archive": "script_inter_01.cat",
+    "entry": "0028_In01C03No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "今まで気にしなかったけど、\n悪忍も人間なんだよね……。",
+      "en_original": "Hey, so, um, I guess evil shinobi are people too, or\nsomething, right...?",
+      "en": "Hey, so, um, I guess evil shinobi are people too, or\nsomething, right...?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "友達もいれば、恋もする。\nあたし達と同じように生きてる。",
+      "en_original": "So they, like, hang out with friends, and fall in love\nsometimes, I guess? That's...not really all that different\nfrom us.",
+      "en": "So they, like, hang out with friends, and fall in love\nsometimes, I guess? That's...not really all that different\nfrom us."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あたし、\n何を信じればいいんだろ……？\nわかんなくなっちゃった……。",
+      "en_original": "So...what am I supposed to believe now? Ugh, this is\nharrrd...",
+      "en": "So...what am I supposed to believe now? Ugh, this is\nharrrd..."
+    }
+  ]
+}

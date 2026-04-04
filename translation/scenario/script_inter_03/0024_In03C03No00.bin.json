@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0024_In03C03No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0024_In03C03No00.bin/payload.json",
+    "en_sha256": "e7cf9266e486b138833b59bbdc919ee704874770732e3409c4c40efe6a8e027a",
+    "jp_sha256": "f39e1d1c1193f6027ca07d1b0fd1a8d3774d67fedb8029e5fef122610f2fab9e",
+    "archive": "script_inter_03.cat",
+    "entry": "0024_In03C03No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "むぎいいいいぃぃぃ～！\n許せない許せない！\n死ね死ね死ね死ね死ね！",
+      "en_original": "Uggghhh! I'm gonna kill that stupid... Argh, die, die, die!!",
+      "en": "Uggghhh! I'm gonna kill that stupid... Argh, die, die, die!!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "アルバイトの面接に行ったら、\n『大きくなったらまた来てね』だって！",
+      "en_original": "So I interviewed for that part-time job, right? Do you\nknow what they said? \"Please come back when you grow\nup.\"",
+      "en": "So I interviewed for that part-time job, right? Do you\nknow what they said? \"Please come back when you grow\nup.\""
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "ふっざけんなっ！",
+      "en_original": "G'ahh, you've gotta be kidding me!",
+      "en": "G'ahh, you've gotta be kidding me!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "……はぁ。\nどうやったら春花様たちみたいに\n大人っぽくなれるんだろう……。",
+      "en_original": "*sigh* What do I have to do to look more like... I don't\nknow, like Haruka?",
+      "en": "*sigh* What do I have to do to look more like... I don't\nknow, like Haruka?"
+    }
+  ]
+}

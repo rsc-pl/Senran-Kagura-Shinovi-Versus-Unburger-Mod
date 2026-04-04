@@ -1,0 +1,456 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0016_script_sto_02_206_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0016_script_sto_02_206_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "6abf295cf8273157026119ed81c5c862bdfa4c37210164417da05e274b9961f1",
+    "jp_sha256": "d189f3594e72f265b23ddc3551d5fb15922adc522c6e109fa49e8ab2438c6a40",
+    "archive": "script_story_02.cat",
+    "entry": "0016_script_sto_02_206_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "がはっ！",
+      "en_original": "Agh!",
+      "en": "Agh!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "あなたも雲雀の復讐をしたかったんだろうけど……。",
+      "en_original": "I know you were after revenge, but...",
+      "en": "I know you were after revenge, but..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "悪いわね。\r\n復讐の年季じゃ両備の方が上だから。",
+      "en_original": "...sorry to say, I'm better at revenge than you.",
+      "en": "...sorry to say, I'm better at revenge than you."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "……ひ、ひばり。",
+      "en_original": "...H-Hibari...",
+      "en": "...H-Hibari..."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "あ～。\r\nもう終わっちゃったの？",
+      "en_original": "No way! You used her up already?",
+      "en": "No way! You used her up already?"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "柳生ちゃんにイジメてもらおうと思ったのに。",
+      "en_original": "I was hoping you'd save her for me!",
+      "en": "I was hoping you'd save her for me!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "残念だったわね。\r\nもう任務は完了よ。",
+      "en_original": "Well, too bad. Mission accomplished.",
+      "en": "Well, too bad. Mission accomplished."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "う～。つまんない～。ものたりない～。\r\nうずうず。うずうず。",
+      "en_original": "Aww, this sucks! I need more! I'm just so giddy right now!\nLook at me gooo!",
+      "en": "Aww, this sucks! I need more! I'm just so giddy right now!\nLook at me gooo!"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "うずうずしない！\r\nやめなさい、みっともない！",
+      "en_original": "Stop swinging around! Do you know how stupid you look?",
+      "en": "Stop swinging around! Do you know how stupid you look?"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "じゃ、両備ちゃんが両奈ちゃんをイジメてよ。",
+      "en_original": "You're right. I'm stupid. Punish me. Punish me!",
+      "en": "You're right. I'm stupid. Punish me. Punish me!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "あー。もうめんどくさいな。",
+      "en_original": "Ugh, what a pain in the ass.",
+      "en": "Ugh, what a pain in the ass."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "わかった。わかりました。\r\n学校に帰ったらたっぷりイジメてあげます。",
+      "en_original": "All right. Fine. When we get back, I'll bully the hell out of\nyou.",
+      "en": "All right. Fine. When we get back, I'll bully the hell out of\nyou."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "本当に～？\r\nやった～。",
+      "en_original": "Promise? Yaaay!",
+      "en": "Promise? Yaaay!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "……その代わり。",
+      "en_original": "In exchange...",
+      "en": "In exchange..."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "その代わり？",
+      "en_original": "In exchange?",
+      "en": "In exchange?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "……あの計画のこと忘れるんじゃないわよ。",
+      "en_original": "...don't forget about the plan.",
+      "en": "...don't forget about the plan."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "……。\r\n…………うん。忘れないよ。",
+      "en_original": "...No, I won't forget.",
+      "en": "...No, I won't forget."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "忘れるわけないじゃない。",
+      "en_original": "How could I forget?",
+      "en": "How could I forget?"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "そう。\rそれならいいの。\nじゃ、学園に戻りましょ。",
+      "en_original": "Good. That's all I needed to hear. Now let's head back.",
+      "en": "Good. That's all I needed to hear. Now let's head back."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "は～い。",
+      "en_original": "O-kay!",
+      "en": "O-kay!"
+    }
+  ]
+}

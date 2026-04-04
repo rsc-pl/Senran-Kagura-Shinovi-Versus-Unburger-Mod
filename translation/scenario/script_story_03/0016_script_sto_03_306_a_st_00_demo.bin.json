@@ -1,0 +1,544 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0016_script_sto_03_306_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0016_script_sto_03_306_a_st_00_demo.bin/payload.json",
+    "en_sha256": "538164f0bcf41ff7c0a920a871bc2b30df33361a61d8ccebca7391100bf30222",
+    "jp_sha256": "8ff9626d7466c33feb8f52a20b9a98da0bbb187b84a7a53ac367e79d7e455123",
+    "archive": "script_story_03.cat",
+    "entry": "0016_script_sto_03_306_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "さて、買出しはこれで終わりですね。\r\nみんなのところに帰るとしましょう。",
+      "en_original": "All right, that should do it for the shopping today. Time to\nhead back.",
+      "en": "All right, that should do it for the shopping today. Time to\nhead back."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "待て。",
+      "en_original": "Hold it right there.",
+      "en": "Hold it right there."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "あなたは……蛇女の忍ですね。",
+      "en_original": "You're...one of the shinobi from Hebijo, no?",
+      "en": "You're...one of the shinobi from Hebijo, no?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "両備と言います。\r\n憶えておきなさい。",
+      "en_original": "The name's Ryōbi. Be sure you don't forget it.",
+      "en": "The name's Ryōbi. Be sure you don't forget it."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "はい。両備さん。\r\nしっかり憶えました。",
+      "en_original": "Certainly, Ms. Ryōbi. I'll commit the name to memory.",
+      "en": "Certainly, Ms. Ryōbi. I'll commit the name to memory."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "両備さんもお買い物でしょうか？",
+      "en_original": "Are you getting some shopping done as well, then?",
+      "en": "Are you getting some shopping done as well, then?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "でしたら今日は駅前のスーパーが特売日ですよ。\r\nティッシュがとても安くて助かりました。",
+      "en_original": "If so, you might be interested to know that the market\nnear the station is having a rather nice sale. I saved a\nfortune on tissues.",
+      "en": "If so, you might be interested to know that the market\nnear the station is having a rather nice sale. I saved a\nfortune on tissues."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "ティッシュなどいりません！",
+      "en_original": "I don't need any tissues!",
+      "en": "I don't need any tissues!"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "じゃあトイレットペーパーでしょうか？\r\nでしたらすぐそこの薬局がお安いですよ。",
+      "en_original": "Well, how about toilet paper, then? The pharmacy nearby\nhas a great deal on it.",
+      "en": "Well, how about toilet paper, then? The pharmacy nearby\nhas a great deal on it."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "トイレットペーパーもいりません！",
+      "en_original": "I don't need any toilet paper either!",
+      "en": "I don't need any toilet paper either!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "あら、それじゃ両備さんももやしの特売が目当てだっ\r\nたんですか？",
+      "en_original": "Oh. Don't tell me you had your eye on the bean sprout\nsale...",
+      "en": "Oh. Don't tell me you had your eye on the bean sprout\nsale..."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "それは残念でした。\r\nもやしだったらわたくしが全て買い占めてしまったの\r\nで。",
+      "en_original": "If so, I'm afraid I have some bad news for you. I bought out\nthe entire stock.",
+      "en": "If so, I'm afraid I have some bad news for you. I bought out\nthe entire stock."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "だから、買い物じゃありません！\r\n敵がどんな人か知ろうと思って尾行したんです！",
+      "en_original": "I'm not here for shopping! I'm here to track the\nmovements of my enemy!",
+      "en": "I'm not here for shopping! I'm here to track the\nmovements of my enemy!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "敵ってもしかして……わたくしのことでしょうか？",
+      "en_original": "Enemy? Are you...talking about me?",
+      "en": "Enemy? Are you...talking about me?"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "他に誰がいるって言うのよ！",
+      "en_original": "Who else would I be talking about?!",
+      "en": "Who else would I be talking about?!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "はあ。はあ。はあ。\r\n……な、なんだか調子が狂うわね。",
+      "en_original": "*huff* *huff* *huff*...You're nuts, you know that?!",
+      "en": "*huff* *huff* *huff*...You're nuts, you know that?!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "でもまあいいでしょう。\r\nとりあえずここであなたを倒します。",
+      "en_original": "But it doesn't matter. I'll take you down right here and\nnow.",
+      "en": "But it doesn't matter. I'll take you down right here and\nnow."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "尾行した限りではそれほど強そうに見えなかったので。",
+      "en_original": "Shouldn't be too hard. From what I've been able to\ndetermine, you don't seem particularly tough.",
+      "en": "Shouldn't be too hard. From what I've been able to\ndetermine, you don't seem particularly tough."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "あら、ではどう見えたのですか？",
+      "en_original": "Oh? How DO I seem, then?",
+      "en": "Oh? How DO I seem, then?"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "……買い物上手の若奥さんってところ？",
+      "en_original": "...Like a young housewife with a penchant for shopping, I\nguess?",
+      "en": "...Like a young housewife with a penchant for shopping, I\nguess?"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "あら、いやだ。\r\nそんなこと言われたら照れてしまいます。",
+      "en_original": "Oh, stop! You're making me blush!",
+      "en": "Oh, stop! You're making me blush!"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "……。\r\n……でも。",
+      "en_original": "...Still...",
+      "en": "...Still..."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "人を見かけで判断すると、痛い目に遭いますわよ！",
+      "en_original": "You mustn't judge books by their covers! It can\nprove...most painful.",
+      "en": "You mustn't judge books by their covers! It can\nprove...most painful."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "ふん。そうでなくては面白くない。\r\n行くぞ！",
+      "en_original": "Hmph. I'm counting on it. Let's see what you're made of,\nhousewife!",
+      "en": "Hmph. I'm counting on it. Let's see what you're made of,\nhousewife!"
+    }
+  ]
+}

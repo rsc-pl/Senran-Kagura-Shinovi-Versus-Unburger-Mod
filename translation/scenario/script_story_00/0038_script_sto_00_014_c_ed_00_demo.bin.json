@@ -1,0 +1,456 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0038_script_sto_00_014_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0038_script_sto_00_014_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "c72de2f00d215038fa48c66b0ac504fee3f95b8d5f3bc4dfb1272ed9d0ba47e3",
+    "jp_sha256": "ff20bbef96e4321957ef1b1fa6d967bdf49bfad583a51d90af063c5cd712d03e",
+    "archive": "script_story_00.cat",
+    "entry": "0038_script_sto_00_014_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "これは……新しい力がわたくしの中に……。",
+      "en_original": "I feel...a new power inside me...",
+      "en": "I feel...a new power inside me..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "どうやら\u0007y016n06絶・秘伝忍法の習得は成功のようですわね。",
+      "en_original": "I believe that would be your \u0007y016n25Ultimate Secret Ninja Art.",
+      "en": "I believe that would be your \u0007y016n25Ultimate Secret Ninja Art."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……ええ。\r\n詠さん、ありがとうございました。",
+      "en_original": "...Yes. Yomi, thank you very much.",
+      "en": "...Yes. Yomi, thank you very much."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "どうしたのですか？\r\n\u0007y016n06絶・秘伝忍法を手に入れたというのに\n浮かない顔をして……。",
+      "en_original": "What's wrong? You mastered an \u0007y016n25Ultimate Secret Ninja Art.\nThat should make you at least a little happy...",
+      "en": "What's wrong? You mastered an \u0007y016n25Ultimate Secret Ninja Art.\nThat should make you at least a little happy..."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "月閃の叢さんはわたくしに個人的な恨みを\n持っているよ\rうなのです。",
+      "en_original": "It's Murakumo, of Gessen. It seems she has a personal\ngrudge against me.",
+      "en": "It's Murakumo, of Gessen. It seems she has a personal\ngrudge against me."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "……なるほど。\r\nそれで戦いにくいというのですね。",
+      "en_original": "...I see. So you have mixed feelings about fighting her?",
+      "en": "...I see. So you have mixed feelings about fighting her?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……はい。",
+      "en_original": "...Yes.",
+      "en": "...Yes."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "……でしたら思い出してください。",
+      "en_original": "...Well, remember this.",
+      "en": "...Well, remember this."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "わたくしもかつて同じような感情を\n斑鳩さんにぶつけていました。",
+      "en_original": "I used to hate you just the way she does.",
+      "en": "I used to hate you just the way she does."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "でも、わたくしたちはぶつかり合った末に\nわかり合えたではありませんか。",
+      "en_original": "But when we fought, we came to understand each other,\ndidn't we?",
+      "en": "But when we fought, we came to understand each other,\ndidn't we?"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……叢さんともわかり合えるのでしょうか。",
+      "en_original": "You think it'll be the same way with me and her?",
+      "en": "You think it'll be the same way with me and her?"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "まずぶつかること。\r\nそれから考えることです。",
+      "en_original": "Fighing comes first. Worrying comes after that.",
+      "en": "Fighing comes first. Worrying comes after that."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "そうですね。\r\n詠さんの言う通りです。",
+      "en_original": "Hmm. You're absolutely right.",
+      "en": "Hmm. You're absolutely right."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "わたくし、まずぶつかってみます！",
+      "en_original": "I'll act first and think later!",
+      "en": "I'll act first and think later!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "それで、もし叢さんとの勝負に負けて、\n路頭に迷うことになっても心配はなさらずに。",
+      "en_original": "And even if you lose and end up homeless, it'll still work\nout.",
+      "en": "And even if you lose and end up homeless, it'll still work\nout."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……それはまたどういうことでしょうか？",
+      "en_original": "...What do you mean by that?",
+      "en": "...What do you mean by that?"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "わたくしが、どんな場所でも生きていけるサバイバル術\rを\nレクチャーいたしますわ。",
+      "en_original": "I'll teach you to survive in any circumstances.",
+      "en": "I'll teach you to survive in any circumstances."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "古今東西の食べれる野草をはじめ、\nゴミ集積所での効率的な立ち回り方、\n１年を彩るもやし３６５日の調理方法……。",
+      "en_original": "I can show you all kinds of edible wild grass, and the most\nefficient way to search the dump — oh, and I know 365\ndifferent recipes for sprouts...",
+      "en": "I can show you all kinds of edible wild grass, and the most\nefficient way to search the dump — oh, and I know 365\ndifferent recipes for sprouts..."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "わ、わかりました。\r\nそ、それなら安心して戦えそうです。",
+      "en_original": "U-understood. Then it seems I can fight without a single\nworry.",
+      "en": "U-understood. Then it seems I can fight without a single\nworry."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "頑張ってくださいね。\r\n斑鳩さん。",
+      "en_original": "All the best, Ikaruga.",
+      "en": "All the best, Ikaruga."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0027_In00C03No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0027_In00C03No03.bin/payload.json",
+    "en_sha256": "0098ada5bad962befe160edc6ed9c01255c82a4cf7333cbcbbcb2fccf16e6517",
+    "jp_sha256": "c2410e10bb3fce39d1194b915726dce5cd69e8fb6e26aefb184af3edf66a9276",
+    "archive": "script_inter_00.cat",
+    "entry": "0027_In00C03No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "かつての敵に窮地を救われるとは\n不思議な気分だな……。",
+      "en_original": "It feels...odd that our former enemies saved us.",
+      "en": "It feels...odd that our former enemies saved us."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "しかしこれで、\n月閃との戦いに集中できる……。",
+      "en_original": "But now we can focus on the battle against Gessen\nAcademy.",
+      "en": "But now we can focus on the battle against Gessen\nAcademy."
+    }
+  ]
+}

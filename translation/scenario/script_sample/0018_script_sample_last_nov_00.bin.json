@@ -1,0 +1,1189 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_sample.cat.d/entries/0018_script_sample_last_nov_00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_sample.cat.d/entries/0018_script_sample_last_nov_00.bin/payload.json",
+    "en_sha256": "5982d0176abc560a8d04173e18f067b92c5f9c338c216330e904444ea1fb4547",
+    "jp_sha256": "5982d0176abc560a8d04173e18f067b92c5f9c338c216330e904444ea1fb4547",
+    "archive": "script_sample.cat",
+    "entry": "0018_script_sample_last_nov_00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007m\n\u0007v4456523木漏れ日の中を歩いていると、\n小鳥のさえずりが聞こえてきた。\n\r\n２羽の小鳥は楽しそうにおしゃべりしているように見える。\u0007w240\n▽\n\n\u0007v4456524少しずつ暖かくなってきたね。\r\n春はすぐそこまできているね。\r\n\nそんなことでも話しているのだろうか。\u0007p250\r□",
+      "en_original": "\u0007m\n\u0007v4456523木漏れ日の中を歩いていると、\n小鳥のさえずりが聞こえてきた。\n\r\n２羽の小鳥は楽しそうにおしゃべりしているように見える。\u0007w240\n▽\n\n\u0007v4456524少しずつ暖かくなってきたね。\r\n春はすぐそこまできているね。\r\n\nそんなことでも話しているのだろうか。\u0007p250\r□",
+      "en": "\u0007m\n\u0007v4456523木漏れ日の中を歩いていると、\n小鳥のさえずりが聞こえてきた。\n\r\n２羽の小鳥は楽しそうにおしゃべりしているように見える。\u0007w240\n▽\n\n\u0007v4456524少しずつ暖かくなってきたね。\r\n春はすぐそこまできているね。\r\n\nそんなことでも話しているのだろうか。\u0007p250\r□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\u0007m\n\u0007v4456525想像しているうちに頬が緩んできた。\n緊張感がないな、と思わず苦笑した。\u0007w250\n\n\u0007v4456526今、私は焔ちゃんとの待ち合わせ場所に向かっている。\u0007p120□",
+      "en_original": "\n\u0007m\n\u0007v4456525想像しているうちに頬が緩んできた。\n緊張感がないな、と思わず苦笑した。\u0007w250\n\n\u0007v4456526今、私は焔ちゃんとの待ち合わせ場所に向かっている。\u0007p120□",
+      "en": "\n\u0007m\n\u0007v4456525想像しているうちに頬が緩んできた。\n緊張感がないな、と思わず苦笑した。\u0007w250\n\n\u0007v4456526今、私は焔ちゃんとの待ち合わせ場所に向かっている。\u0007p120□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456454",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "4456527",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "4456455",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura",
+        "Asuka"
+      ],
+      "jp": "\u0007v4456454焔「……でか乳女、ほら財布だ。取り返してやったぞ」\r▽\n\n\u0007v4456527飛鳥「あ、ありがとうございます。\n　　　って、でか乳女じゃありません。私の名前は飛鳥です！\n　　　それで、あなたは？」▽\n\r\n\u0007v4456455焔「私は焔だ」\r□",
+      "en_original": "\u0007v4456454焔「……でか乳女、ほら財布だ。取り返してやったぞ」\r▽\n\n\u0007v4456527飛鳥「あ、ありがとうございます。\n　　　って、でか乳女じゃありません。私の名前は飛鳥です！\n　　　それで、あなたは？」▽\n\r\n\u0007v4456455焔「私は焔だ」\r□",
+      "en": "\u0007v4456454焔「……でか乳女、ほら財布だ。取り返してやったぞ」\r▽\n\n\u0007v4456527飛鳥「あ、ありがとうございます。\n　　　って、でか乳女じゃありません。私の名前は飛鳥です！\n　　　それで、あなたは？」▽\n\r\n\u0007v4456455焔「私は焔だ」\r□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456528私と焔ちゃんの関係は、そんな会話から始まった。□",
+      "en_original": "\u0007v4456528私と焔ちゃんの関係は、そんな会話から始まった。□",
+      "en": "\u0007v4456528私と焔ちゃんの関係は、そんな会話から始まった。□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456529忍の道とは何か。\r\n\nじっちゃんの言う、刀と盾の対の力とは何か。\r\n\nあのころの私は、そんなことを悶々と考えていた。\r▽\n\n\u0007v4456530校内で修行をしているだけでは、\n答えなんて出るはずもないのに……。□",
+      "en_original": "\u0007v4456529忍の道とは何か。\r\n\nじっちゃんの言う、刀と盾の対の力とは何か。\r\n\nあのころの私は、そんなことを悶々と考えていた。\r▽\n\n\u0007v4456530校内で修行をしているだけでは、\n答えなんて出るはずもないのに……。□",
+      "en": "\u0007v4456529忍の道とは何か。\r\n\nじっちゃんの言う、刀と盾の対の力とは何か。\r\n\nあのころの私は、そんなことを悶々と考えていた。\r▽\n\n\u0007v4456530校内で修行をしているだけでは、\n答えなんて出るはずもないのに……。□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456531そんな私の前に現れたのが焔ちゃんだった。\r\n\n秘伝忍法書を奪うため、半蔵学院を襲ってきたのだ。\r\n\n焔ちゃんは力こそすべての非道な女の子だった。\r□",
+      "en_original": "\u0007v4456531そんな私の前に現れたのが焔ちゃんだった。\r\n\n秘伝忍法書を奪うため、半蔵学院を襲ってきたのだ。\r\n\n焔ちゃんは力こそすべての非道な女の子だった。\r□",
+      "en": "\u0007v4456531そんな私の前に現れたのが焔ちゃんだった。\r\n\n秘伝忍法書を奪うため、半蔵学院を襲ってきたのだ。\r\n\n焔ちゃんは力こそすべての非道な女の子だった。\r□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456532でも私は焔ちゃんのことが嫌いになれなかった。\n\nなんとなく……本当になんとなくなんだけれど、\n話したりしたら仲良くなれるような気がしたのだ。□",
+      "en_original": "\u0007v4456532でも私は焔ちゃんのことが嫌いになれなかった。\n\nなんとなく……本当になんとなくなんだけれど、\n話したりしたら仲良くなれるような気がしたのだ。□",
+      "en": "\u0007v4456532でも私は焔ちゃんのことが嫌いになれなかった。\n\nなんとなく……本当になんとなくなんだけれど、\n話したりしたら仲良くなれるような気がしたのだ。□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456533そんな私のカンが正しいと思えたのは、\n焔ちゃんと一緒にじっ\rちゃんのお寿司屋に行ったときだった。▽\n\r\n\u0007v4456534心底から非道な子だったら、\n伝説の善忍を前に暴力的になってもおかしくない。▽\n\r\n\u0007v4456535でも焔ちゃんは、じっちゃんが語る善と悪の話に\n真摯に耳を傾けていた。\r□",
+      "en_original": "\u0007v4456533そんな私のカンが正しいと思えたのは、\n焔ちゃんと一緒にじっ\rちゃんのお寿司屋に行ったときだった。▽\n\r\n\u0007v4456534心底から非道な子だったら、\n伝説の善忍を前に暴力的になってもおかしくない。▽\n\r\n\u0007v4456535でも焔ちゃんは、じっちゃんが語る善と悪の話に\n真摯に耳を傾けていた。\r□",
+      "en": "\u0007v4456533そんな私のカンが正しいと思えたのは、\n焔ちゃんと一緒にじっ\rちゃんのお寿司屋に行ったときだった。▽\n\r\n\u0007v4456534心底から非道な子だったら、\n伝説の善忍を前に暴力的になってもおかしくない。▽\n\r\n\u0007v4456535でも焔ちゃんは、じっちゃんが語る善と悪の話に\n真摯に耳を傾けていた。\r□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456536あのとき、確信したのだ。\r\n\n焔ちゃんと私はどこか似ているって。\r□",
+      "en_original": "\u0007v4456536あのとき、確信したのだ。\r\n\n焔ちゃんと私はどこか似ているって。\r□",
+      "en": "\u0007v4456536あのとき、確信したのだ。\r\n\n焔ちゃんと私はどこか似ているって。\r□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456537命懸けの戦いをするようになって、\n少しずつ私は変わっていった。▽\n\r\n\u0007v4456538特に焔ちゃんと死の美をかわしたことで、\nいろんなことが見えるようになってきた。▽\n\r\n\n\u0007v4456539忍の道とは何なのか。\r\n刀と盾の対の力とは何なのか。\r□",
+      "en_original": "\u0007v4456537命懸けの戦いをするようになって、\n少しずつ私は変わっていった。▽\n\r\n\u0007v4456538特に焔ちゃんと死の美をかわしたことで、\nいろんなことが見えるようになってきた。▽\n\r\n\n\u0007v4456539忍の道とは何なのか。\r\n刀と盾の対の力とは何なのか。\r□",
+      "en": "\u0007v4456537命懸けの戦いをするようになって、\n少しずつ私は変わっていった。▽\n\r\n\u0007v4456538特に焔ちゃんと死の美をかわしたことで、\nいろんなことが見えるようになってきた。▽\n\r\n\n\u0007v4456539忍の道とは何なのか。\r\n刀と盾の対の力とは何なのか。\r□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456540もちろん、まだ完全に答えは見つかってないけど、\n少しはわかってきた気がする。□",
+      "en_original": "\u0007v4456540もちろん、まだ完全に答えは見つかってないけど、\n少しはわかってきた気がする。□",
+      "en": "\u0007v4456540もちろん、まだ完全に答えは見つかってないけど、\n少しはわかってきた気がする。□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456541もし、死の美をかわした相手が焔ちゃんじゃなかったら……。\r\n\nたまにそんなことも考える。\r\nでも、いつも結論は同じだ。\r□",
+      "en_original": "\u0007v4456541もし、死の美をかわした相手が焔ちゃんじゃなかったら……。\r\n\nたまにそんなことも考える。\r\nでも、いつも結論は同じだ。\r□",
+      "en": "\u0007v4456541もし、死の美をかわした相手が焔ちゃんじゃなかったら……。\r\n\nたまにそんなことも考える。\r\nでも、いつも結論は同じだ。\r□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456542焔ちゃんと戦うのは運命だったんだ。\r\n\n私が忍の道を真っ直ぐ歩む限り、\n必ず焔ちゃんとは出会っていたのだろう。\r□",
+      "en_original": "\u0007v4456542焔ちゃんと戦うのは運命だったんだ。\r\n\n私が忍の道を真っ直ぐ歩む限り、\n必ず焔ちゃんとは出会っていたのだろう。\r□",
+      "en": "\u0007v4456542焔ちゃんと戦うのは運命だったんだ。\r\n\n私が忍の道を真っ直ぐ歩む限り、\n必ず焔ちゃんとは出会っていたのだろう。\r□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456543最強の友だち。\n\n宿命の友だち。□",
+      "en_original": "\u0007v4456543最強の友だち。\n\n宿命の友だち。□",
+      "en": "\u0007v4456543最強の友だち。\n\n宿命の友だち。□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456544",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456544飛鳥「それが私にとっての焔ちゃんなんだ」□",
+      "en_original": "\u0007v4456544飛鳥「それが私にとっての焔ちゃんなんだ」□",
+      "en": "\u0007v4456544飛鳥「それが私にとっての焔ちゃんなんだ」□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456456相変わらず寒い日が続く。\r\n\n今のような原始的な生活をしていると、氷点下の日が\n続くだけで気分が落ちる。▽\n\r\n\u0007v4456457春がくるのが待ち遠しく、しつこい冬に苛立つ。▽\r\n\r\n\u0007v4456458だが、今日の私の心には、\n氷柱をとかすほどの熱さがあった。\r\n\nというのも、ずっと待ち焦がれていた戦いが\n待っているからだ。□",
+      "en_original": "\u0007v4456456相変わらず寒い日が続く。\r\n\n今のような原始的な生活をしていると、氷点下の日が\n続くだけで気分が落ちる。▽\n\r\n\u0007v4456457春がくるのが待ち遠しく、しつこい冬に苛立つ。▽\r\n\r\n\u0007v4456458だが、今日の私の心には、\n氷柱をとかすほどの熱さがあった。\r\n\nというのも、ずっと待ち焦がれていた戦いが\n待っているからだ。□",
+      "en": "\u0007v4456456相変わらず寒い日が続く。\r\n\n今のような原始的な生活をしていると、氷点下の日が\n続くだけで気分が落ちる。▽\n\r\n\u0007v4456457春がくるのが待ち遠しく、しつこい冬に苛立つ。▽\r\n\r\n\u0007v4456458だが、今日の私の心には、\n氷柱をとかすほどの熱さがあった。\r\n\nというのも、ずっと待ち焦がれていた戦いが\n待っているからだ。□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456459待ち合わせ場所へと早足に向かいながら、\n私はあの夏のことを思い出していた。▽\n\n\u0007v4456460秘伝忍法書を奪うため、蛇女の筆頭として半蔵学院を\n襲った半年前のことを……。□",
+      "en_original": "\u0007v4456459待ち合わせ場所へと早足に向かいながら、\n私はあの夏のことを思い出していた。▽\n\n\u0007v4456460秘伝忍法書を奪うため、蛇女の筆頭として半蔵学院を\n襲った半年前のことを……。□",
+      "en": "\u0007v4456459待ち合わせ場所へと早足に向かいながら、\n私はあの夏のことを思い出していた。▽\n\n\u0007v4456460秘伝忍法書を奪うため、蛇女の筆頭として半蔵学院を\n襲った半年前のことを……。□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456461あのころの飛鳥の印象は、一言で言えば甘ったれだ。\r\n\n何も知らない未熟な忍学生の分際で、\n忍の道だのなんだのとよく口にしていた。▽\n\r\n\u0007v4456462そのくせ私が説明を求めると口ごもり、\nいつかちゃんと説明するなどと言ってお茶を濁していた。□",
+      "en_original": "\u0007v4456461あのころの飛鳥の印象は、一言で言えば甘ったれだ。\r\n\n何も知らない未熟な忍学生の分際で、\n忍の道だのなんだのとよく口にしていた。▽\n\r\n\u0007v4456462そのくせ私が説明を求めると口ごもり、\nいつかちゃんと説明するなどと言ってお茶を濁していた。□",
+      "en": "\u0007v4456461あのころの飛鳥の印象は、一言で言えば甘ったれだ。\r\n\n何も知らない未熟な忍学生の分際で、\n忍の道だのなんだのとよく口にしていた。▽\n\r\n\u0007v4456462そのくせ私が説明を求めると口ごもり、\nいつかちゃんと説明するなどと言ってお茶を濁していた。□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456463そんなこともあり、最初は飛鳥のことを\nただのアホな女だと思っていた。▽\n\n\u0007v4456464だが、実際はそうではなかった。\n飛鳥の中には目を見張る特別なものがあった。\n\nそれは、仲間に対する想いだ。□",
+      "en_original": "\u0007v4456463そんなこともあり、最初は飛鳥のことを\nただのアホな女だと思っていた。▽\n\n\u0007v4456464だが、実際はそうではなかった。\n飛鳥の中には目を見張る特別なものがあった。\n\nそれは、仲間に対する想いだ。□",
+      "en": "\u0007v4456463そんなこともあり、最初は飛鳥のことを\nただのアホな女だと思っていた。▽\n\n\u0007v4456464だが、実際はそうではなかった。\n飛鳥の中には目を見張る特別なものがあった。\n\nそれは、仲間に対する想いだ。□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456467いつしか私は飛鳥に影響を受けるようになっていった。▽\n\n\u0007v4456465当時の私にとって、飛鳥が語る仲間という言葉は、\n善忍ならではのきれいごとのようなものに思えた。▽\n\r\n\n\u0007v4456466それなのに、仲間について語るときのあいつの強い眼差しに、\r\n私はいつも圧倒された。□",
+      "en_original": "\u0007v4456467いつしか私は飛鳥に影響を受けるようになっていった。▽\n\n\u0007v4456465当時の私にとって、飛鳥が語る仲間という言葉は、\n善忍ならではのきれいごとのようなものに思えた。▽\n\r\n\n\u0007v4456466それなのに、仲間について語るときのあいつの強い眼差しに、\r\n私はいつも圧倒された。□",
+      "en": "\u0007v4456467いつしか私は飛鳥に影響を受けるようになっていった。▽\n\n\u0007v4456465当時の私にとって、飛鳥が語る仲間という言葉は、\n善忍ならではのきれいごとのようなものに思えた。▽\n\r\n\n\u0007v4456466それなのに、仲間について語るときのあいつの強い眼差しに、\r\n私はいつも圧倒された。□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456468仲間のことを大事に思う。\n\nそれに気付くことができたのは、\n飛鳥ととことんまで戦ったからだ。□",
+      "en_original": "\u0007v4456468仲間のことを大事に思う。\n\nそれに気付くことができたのは、\n飛鳥ととことんまで戦ったからだ。□",
+      "en": "\u0007v4456468仲間のことを大事に思う。\n\nそれに気付くことができたのは、\n飛鳥ととことんまで戦ったからだ。□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456469もし飛鳥がいなければ……。\r\nたまにそんなことを考える。\r▽\n\n\u0007v4456470もし飛鳥がいなければ、\n半年前、私は１人で抜忍になっていたかもしれない。□",
+      "en_original": "\u0007v4456469もし飛鳥がいなければ……。\r\nたまにそんなことを考える。\r▽\n\n\u0007v4456470もし飛鳥がいなければ、\n半年前、私は１人で抜忍になっていたかもしれない。□",
+      "en": "\u0007v4456469もし飛鳥がいなければ……。\r\nたまにそんなことを考える。\r▽\n\n\u0007v4456470もし飛鳥がいなければ、\n半年前、私は１人で抜忍になっていたかもしれない。□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456472",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\u0007v4456471飛鳥は知っているだろうか。\r\n\n私がこれほど飛鳥に影響を受けているということを。\r▽\n\n\n\u0007v4456472焔「……いや、知らなくていいのだろう」]□",
+      "en_original": "\u0007v4456471飛鳥は知っているだろうか。\r\n\n私がこれほど飛鳥に影響を受けているということを。\r▽\n\n\n\u0007v4456472焔「……いや、知らなくていいのだろう」]□",
+      "en": "\u0007v4456471飛鳥は知っているだろうか。\r\n\n私がこれほど飛鳥に影響を受けているということを。\r▽\n\n\n\u0007v4456472焔「……いや、知らなくていいのだろう」]□"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n　　　　　　　　　　\u0007v4456473私たちは光と影。\r\n\n\n\n　　永遠に交わることのない、背中合わせの関係なのだから。\r□",
+      "en_original": "\n\n\n　　　　　　　　　　\u0007v4456473私たちは光と影。\r\n\n\n\n　　永遠に交わることのない、背中合わせの関係なのだから。\r□",
+      "en": "\n\n\n　　　　　　　　　　\u0007v4456473私たちは光と影。\r\n\n\n\n　　永遠に交わることのない、背中合わせの関係なのだから。\r□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456545これまでたくさんの忍学生と戦ってきた。\r\n\nでも、焔ちゃんだけが、私の中で飛び抜けて特別な存在に\nなっている。▽\r\n\r\n\u0007v4456546もしかしたら、何度も命を懸けた死の美をかわすことで、\n私たちは言葉以上のコミュニケーションをしていたのかも\nしれない。□",
+      "en_original": "\u0007v4456545これまでたくさんの忍学生と戦ってきた。\r\n\nでも、焔ちゃんだけが、私の中で飛び抜けて特別な存在に\nなっている。▽\r\n\r\n\u0007v4456546もしかしたら、何度も命を懸けた死の美をかわすことで、\n私たちは言葉以上のコミュニケーションをしていたのかも\nしれない。□",
+      "en": "\u0007v4456545これまでたくさんの忍学生と戦ってきた。\r\n\nでも、焔ちゃんだけが、私の中で飛び抜けて特別な存在に\nなっている。▽\r\n\r\n\u0007v4456546もしかしたら、何度も命を懸けた死の美をかわすことで、\n私たちは言葉以上のコミュニケーションをしていたのかも\nしれない。□"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456547だとすれば、これから私たちがすることは、\n再会を果たした友だちどうしがおしゃべりしながらランチしたり、\nカラオケに行ったりするのと同じようなものなのかも。▽\n\n\u0007v4456548実際は刀と刀をぶつけ合うという、\n普通の女の子とはちょっと違うものになるのだけれど。□",
+      "en_original": "\u0007v4456547だとすれば、これから私たちがすることは、\n再会を果たした友だちどうしがおしゃべりしながらランチしたり、\nカラオケに行ったりするのと同じようなものなのかも。▽\n\n\u0007v4456548実際は刀と刀をぶつけ合うという、\n普通の女の子とはちょっと違うものになるのだけれど。□",
+      "en": "\u0007v4456547だとすれば、これから私たちがすることは、\n再会を果たした友だちどうしがおしゃべりしながらランチしたり、\nカラオケに行ったりするのと同じようなものなのかも。▽\n\n\u0007v4456548実際は刀と刀をぶつけ合うという、\n普通の女の子とはちょっと違うものになるのだけれど。□"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456549焔ちゃんは、知ってるかな。\r\n\n私がこんなに焔ちゃんのことを想っているってこと。\r□",
+      "en_original": "\u0007v4456549焔ちゃんは、知ってるかな。\r\n\n私がこんなに焔ちゃんのことを想っているってこと。\r□",
+      "en": "\u0007v4456549焔ちゃんは、知ってるかな。\r\n\n私がこんなに焔ちゃんのことを想っているってこと。\r□"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456474私たちは永遠に交わることがない。\r\n\nどこまで行っても背中合わせの関係だ。\r□",
+      "en_original": "\u0007v4456474私たちは永遠に交わることがない。\r\n\nどこまで行っても背中合わせの関係だ。\r□",
+      "en": "\u0007v4456474私たちは永遠に交わることがない。\r\n\nどこまで行っても背中合わせの関係だ。\r□"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456475しかし、飛鳥。\r\nお前もきっとわかっているのだろ？\r▽\n\n\n\u0007v4456476背中合わせだからこそ、私たちは誰よりも近い。\n\r他の誰よりもいつも側にいるのだ。\r□",
+      "en_original": "\u0007v4456475しかし、飛鳥。\r\nお前もきっとわかっているのだろ？\r▽\n\n\n\u0007v4456476背中合わせだからこそ、私たちは誰よりも近い。\n\r他の誰よりもいつも側にいるのだ。\r□",
+      "en": "\u0007v4456475しかし、飛鳥。\r\nお前もきっとわかっているのだろ？\r▽\n\n\n\u0007v4456476背中合わせだからこそ、私たちは誰よりも近い。\n\r他の誰よりもいつも側にいるのだ。\r□"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456551",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "4456477",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "4456552",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Homura"
+      ],
+      "jp": "\u0007v4456550約束した場所にくると、\n額にうっすらと汗をかいている焔ちゃんがいた。\n \r\nすでに準備は万全のようだ。\r▽\n\n\u0007v4456551飛鳥「ごめんね、待った？」\r▽\n\n\u0007v4456477焔「いや。いいから準備しろ」\r▽\n\n\u0007v4456552飛鳥「うん！」\r□",
+      "en_original": "\u0007v4456550約束した場所にくると、\n額にうっすらと汗をかいている焔ちゃんがいた。\n \r\nすでに準備は万全のようだ。\r▽\n\n\u0007v4456551飛鳥「ごめんね、待った？」\r▽\n\n\u0007v4456477焔「いや。いいから準備しろ」\r▽\n\n\u0007v4456552飛鳥「うん！」\r□",
+      "en": "\u0007v4456550約束した場所にくると、\n額にうっすらと汗をかいている焔ちゃんがいた。\n \r\nすでに準備は万全のようだ。\r▽\n\n\u0007v4456551飛鳥「ごめんね、待った？」\r▽\n\n\u0007v4456477焔「いや。いいから準備しろ」\r▽\n\n\u0007v4456552飛鳥「うん！」\r□"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456553私は焔ちゃんの隣に並んでストレッチを始めた。\r\n\n節々を伸ばしながら、焔ちゃんの一段と鍛え上げられた体に\n見入った。▽\n\r\n\u0007v4456554この短期間に相当、修行を積んだのだろう。\r\n\nでも、修行の量なら私も負けていない。\r□",
+      "en_original": "\u0007v4456553私は焔ちゃんの隣に並んでストレッチを始めた。\r\n\n節々を伸ばしながら、焔ちゃんの一段と鍛え上げられた体に\n見入った。▽\n\r\n\u0007v4456554この短期間に相当、修行を積んだのだろう。\r\n\nでも、修行の量なら私も負けていない。\r□",
+      "en": "\u0007v4456553私は焔ちゃんの隣に並んでストレッチを始めた。\r\n\n節々を伸ばしながら、焔ちゃんの一段と鍛え上げられた体に\n見入った。▽\n\r\n\u0007v4456554この短期間に相当、修行を積んだのだろう。\r\n\nでも、修行の量なら私も負けていない。\r□"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456555",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "4456478",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Homura"
+      ],
+      "jp": "\u0007v4456555飛鳥「準備いいよ！」\r▽\n\n\u0007v4456478焔「よし」\r▽\n\n\u0007v4456556焔ちゃんが活き活きとした顔をする。□",
+      "en_original": "\u0007v4456555飛鳥「準備いいよ！」\r▽\n\n\u0007v4456478焔「よし」\r▽\n\n\u0007v4456556焔ちゃんが活き活きとした顔をする。□",
+      "en": "\u0007v4456555飛鳥「準備いいよ！」\r▽\n\n\u0007v4456478焔「よし」\r▽\n\n\u0007v4456556焔ちゃんが活き活きとした顔をする。□"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456557私たちは向き合って間合いを取った。\n\nあいさつもなく、近況報告もなし。▽\n\n\u0007v4456558それなのに心が通い合っているような、\n不思議な気持ちよさを覚えていた。□",
+      "en_original": "\u0007v4456557私たちは向き合って間合いを取った。\n\nあいさつもなく、近況報告もなし。▽\n\n\u0007v4456558それなのに心が通い合っているような、\n不思議な気持ちよさを覚えていた。□",
+      "en": "\u0007v4456557私たちは向き合って間合いを取った。\n\nあいさつもなく、近況報告もなし。▽\n\n\u0007v4456558それなのに心が通い合っているような、\n不思議な気持ちよさを覚えていた。□"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456479",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\u0007v4456559焔ちゃんは背中の刀に手をかけた。\r▽\n\n\u0007v4456479焔「……これは炎月花と言って、\n　　半端者には刀\r身すら拝むことができない。\n　　言わば主を選ぶ刀だ」□",
+      "en_original": "\u0007v4456559焔ちゃんは背中の刀に手をかけた。\r▽\n\n\u0007v4456479焔「……これは炎月花と言って、\n　　半端者には刀\r身すら拝むことができない。\n　　言わば主を選ぶ刀だ」□",
+      "en": "\u0007v4456559焔ちゃんは背中の刀に手をかけた。\r▽\n\n\u0007v4456479焔「……これは炎月花と言って、\n　　半端者には刀\r身すら拝むことができない。\n　　言わば主を選ぶ刀だ」□"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456560",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "4456480",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "4456561",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Homura"
+      ],
+      "jp": "\u0007v4456560飛鳥「それではじめは使っていなかったんだね」\r▽\n\n\u0007v4456480焔「これは実家からせめてもの情けとして餞別でもらったのだ」\r▽\n\n\u0007v4456561飛鳥「えっ？」\r□",
+      "en_original": "\u0007v4456560飛鳥「それではじめは使っていなかったんだね」\r▽\n\n\u0007v4456480焔「これは実家からせめてもの情けとして餞別でもらったのだ」\r▽\n\n\u0007v4456561飛鳥「えっ？」\r□",
+      "en": "\u0007v4456560飛鳥「それではじめは使っていなかったんだね」\r▽\n\n\u0007v4456480焔「これは実家からせめてもの情けとして餞別でもらったのだ」\r▽\n\n\u0007v4456561飛鳥「えっ？」\r□"
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456562そう言えば前に少し聞いたことがあった。\r\n\n焔ちゃんは中学のときに、悪忍とのいざこざが原因で\n家を追い出されてしまったらしい。□",
+      "en_original": "\u0007v4456562そう言えば前に少し聞いたことがあった。\r\n\n焔ちゃんは中学のときに、悪忍とのいざこざが原因で\n家を追い出されてしまったらしい。□",
+      "en": "\u0007v4456562そう言えば前に少し聞いたことがあった。\r\n\n焔ちゃんは中学のときに、悪忍とのいざこざが原因で\n家を追い出されてしまったらしい。□"
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456481",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\u0007v4456481焔「炎月花が抜けなかったのは、\n　　私の力や技の不足が一番の理由だろう。\n　　ただ、もしかしたら家への未練も、心のどこかに\n　　あ\rったのかもしれない」□",
+      "en_original": "\u0007v4456481焔「炎月花が抜けなかったのは、\n　　私の力や技の不足が一番の理由だろう。\n　　ただ、もしかしたら家への未練も、心のどこかに\n　　あ\rったのかもしれない」□",
+      "en": "\u0007v4456481焔「炎月花が抜けなかったのは、\n　　私の力や技の不足が一番の理由だろう。\n　　ただ、もしかしたら家への未練も、心のどこかに\n　　あ\rったのかもしれない」□"
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456482",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\u0007v4456563そこまで話すと焔ちゃんは炎月花をおもむろに抜いた。\r▽\n\n\u0007v4456482焔「この刀が抜けるようになったのは、\n　　飛鳥、お前のお陰だ。\r\n　　私の力も技も心も、お前が成長させてくれたからだ」□",
+      "en_original": "\u0007v4456563そこまで話すと焔ちゃんは炎月花をおもむろに抜いた。\r▽\n\n\u0007v4456482焔「この刀が抜けるようになったのは、\n　　飛鳥、お前のお陰だ。\r\n　　私の力も技も心も、お前が成長させてくれたからだ」□",
+      "en": "\u0007v4456563そこまで話すと焔ちゃんは炎月花をおもむろに抜いた。\r▽\n\n\u0007v4456482焔「この刀が抜けるようになったのは、\n　　飛鳥、お前のお陰だ。\r\n　　私の力も技も心も、お前が成長させてくれたからだ」□"
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456564",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456564飛鳥「……焔ちゃん、私も同じ気持ちだよ」\r▽\n\n\u0007v4456565私の力も技も心も、焔ちゃんが成長させてくれた。\r\n今の私があるのは、焔ちゃんのお陰なのだ。\r□",
+      "en_original": "\u0007v4456564飛鳥「……焔ちゃん、私も同じ気持ちだよ」\r▽\n\n\u0007v4456565私の力も技も心も、焔ちゃんが成長させてくれた。\r\n今の私があるのは、焔ちゃんのお陰なのだ。\r□",
+      "en": "\u0007v4456564飛鳥「……焔ちゃん、私も同じ気持ちだよ」\r▽\n\n\u0007v4456565私の力も技も心も、焔ちゃんが成長させてくれた。\r\n今の私があるのは、焔ちゃんのお陰なのだ。\r□"
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456483",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "4456566",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura",
+        "Asuka"
+      ],
+      "jp": "\u0007v4456483焔「……お喋りが長かったな」\r▽\n\n\u0007v4456605焔ちゃんが炎月花を構えた。\r▽\n\n\u0007v4456566飛鳥「うん！」\r□",
+      "en_original": "\u0007v4456483焔「……お喋りが長かったな」\r▽\n\n\u0007v4456605焔ちゃんが炎月花を構えた。\r▽\n\n\u0007v4456566飛鳥「うん！」\r□",
+      "en": "\u0007v4456483焔「……お喋りが長かったな」\r▽\n\n\u0007v4456605焔ちゃんが炎月花を構えた。\r▽\n\n\u0007v4456566飛鳥「うん！」\r□"
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456568",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456567私は腰を深く落とし、二刀の脇差を抜く。▽\n\n\u0007v4456568飛鳥「飛鳥、正義のために舞い忍び……」▽\n\n\u0007v4456569私は言いかけてやめた。□",
+      "en_original": "\u0007v4456567私は腰を深く落とし、二刀の脇差を抜く。▽\n\n\u0007v4456568飛鳥「飛鳥、正義のために舞い忍び……」▽\n\n\u0007v4456569私は言いかけてやめた。□",
+      "en": "\u0007v4456567私は腰を深く落とし、二刀の脇差を抜く。▽\n\n\u0007v4456568飛鳥「飛鳥、正義のために舞い忍び……」▽\n\n\u0007v4456569私は言いかけてやめた。□"
+    },
+    {
+      "index": 41,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456570",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v4456570飛鳥「もうこんな口上、必要ないね」▽\n\n\u0007v4456571焔ちゃんが嬉しそうに唇の端を上げた。□",
+      "en_original": "\u0007v4456570飛鳥「もうこんな口上、必要ないね」▽\n\n\u0007v4456571焔ちゃんが嬉しそうに唇の端を上げた。□",
+      "en": "\u0007v4456570飛鳥「もうこんな口上、必要ないね」▽\n\n\u0007v4456571焔ちゃんが嬉しそうに唇の端を上げた。□"
+    },
+    {
+      "index": 42,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "4456572",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "4456484",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Homura"
+      ],
+      "jp": "\u0007v4456572飛鳥「行くよ！　焔ちゃん！」▽\n\n\u0007v4456484焔「こい！　飛鳥！」",
+      "en_original": "\u0007v4456572飛鳥「行くよ！　焔ちゃん！」▽\n\n\u0007v4456484焔「こい！　飛鳥！」",
+      "en": "\u0007v4456572飛鳥「行くよ！　焔ちゃん！」▽\n\n\u0007v4456484焔「こい！　飛鳥！」"
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0018_script_sto_00_006_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0018_script_sto_00_006_a_st_00_demo.bin/payload.json",
+    "en_sha256": "3aed087650f0eb651b211dbc83794aafc89a296f3e003b5f74d4ac213fc0fed9",
+    "jp_sha256": "c136a5ecc4c4c37e4e7ad0ba0a7707ba21b33dfbeb045dc7a845f37519b288f3",
+    "archive": "script_story_00.cat",
+    "entry": "0018_script_sto_00_006_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ここで待ってればいいんだよね？",
+      "en_original": "Okay, so this's my spot, and...here I am. Just waiting.",
+      "en": "Okay, so this's my spot, and...here I am. Just waiting."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "うー……。\r\nひばりの相手って、どんな人なんだろう？",
+      "en_original": "Hmm, I wonder who I'm supposed to fight...",
+      "en": "Hmm, I wonder who I'm supposed to fight..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "こそこそ……こそこそこそ……。",
+      "en_original": "Sneak-sneak-sneak...",
+      "en": "Sneak-sneak-sneak..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "たぁ～っち！",
+      "en_original": "Tag!",
+      "en": "Tag!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "きゃあ！",
+      "en_original": "Eek!",
+      "en": "Eek!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "はい！\r\nつぎはひばりちゃんがオニね！",
+      "en_original": "You're it, Hibari!",
+      "en": "You're it, Hibari!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "だ、誰ですか！？",
+      "en_original": "Wh-who are you?!",
+      "en": "Wh-who are you?!"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "だれって……みのりだよ？\r\nひばりちゃん、みのりのこと知らないの？",
+      "en_original": "Who am I...? WHO AM I?! ...I'm Minori, remember?",
+      "en": "Who am I...? WHO AM I?! ...I'm Minori, remember?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "え？\r\nどこかで会ったっけ？",
+      "en_original": "Huh? Um...have we met?",
+      "en": "Huh? Um...have we met?"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "みのり、おこっちゃおうかなー！\r\nどうしよっかなー。このままじゃぷんぷんだなー。",
+      "en_original": "Do I have to get mad?! What should I do? At this rate, I'm\ngoing to be steaming.",
+      "en": "Do I have to get mad?! What should I do? At this rate, I'm\ngoing to be steaming."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ご、ごめんなさい！",
+      "en_original": "I-I'm sorry!",
+      "en": "I-I'm sorry!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "しょうがない子だなー、ひばりちゃんは！\r\nそんなんじゃ、みのりと勝負できないよ！　",
+      "en_original": "You're so hopeless, Hibari! Act like that and we won't be\nable to play!",
+      "en": "You're so hopeless, Hibari! Act like that and we won't be\nable to play!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……勝負？\r\nみのりちゃんって、もしかして月閃の忍なの？",
+      "en_original": "...'Against'? Are you a Gessen student?",
+      "en": "...'Against'? Are you a Gessen student?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "そうだよー！",
+      "en_original": "Yep, sure am!",
+      "en": "Yep, sure am!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……だったら、初対面だよね……。",
+      "en_original": "Then I really don't think I've seen you before.",
+      "en": "Then I really don't think I've seen you before."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "にゃははははー。そうだった！\r\nひばりちゃん、みのりのこと知ってるわけないね！",
+      "en_original": "Hee hee! Yeah, you're right! You don't know me at all!",
+      "en": "Hee hee! Yeah, you're right! You don't know me at all!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "みのり、大しっぱい。うっかりうっかり。",
+      "en_original": "Whoopsie! I oopsied.",
+      "en": "Whoopsie! I oopsied."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ごめんね、ひばりちゃん！\r\nということで。初めまして、みのりです。",
+      "en_original": "Sorry, Hibari! My name's Minori. Nice to meet you!",
+      "en": "Sorry, Hibari! My name's Minori. Nice to meet you!"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "は、初めまして。",
+      "en_original": "N-nice to meet you, too.",
+      "en": "N-nice to meet you, too."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "じゃあ、ひばりちゃん、一緒にあそぼっか！\r\nみのりはかくれんぼがいいな！",
+      "en_original": "Now let's play! How 'bout some hide-and-seek?",
+      "en": "Now let's play! How 'bout some hide-and-seek?"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "え、ええ？",
+      "en_original": "Huh?",
+      "en": "Huh?"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……ひばりとみのりちゃんはこれから戦うんだよね？",
+      "en_original": "Aren't we supposed to fight here?",
+      "en": "Aren't we supposed to fight here?"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "戦う？\r\nああ、忍ごっこがいいの？",
+      "en_original": "Fight? Ohhh, you wanna play shinobi?!",
+      "en": "Fight? Ohhh, you wanna play shinobi?!"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "し、忍ごっこ？",
+      "en_original": "P-PLAY shinobi?",
+      "en": "P-PLAY shinobi?"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "よーし！\r\n忍ごっこでいーっぱいあそんじゃうぞ！",
+      "en_original": "Yeah, it's my favoritest game!",
+      "en": "Yeah, it's my favoritest game!"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "あっ。でも、ひばりちゃん。",
+      "en_original": "You wanna know why?",
+      "en": "You wanna know why?"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "な、何？",
+      "en_original": "Um...sure?",
+      "en": "Um...sure?"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "みのり、忍ごっこじゃ負けたことないんだからね！",
+      "en_original": "...'Cause I ALWAYS WIN!",
+      "en": "...'Cause I ALWAYS WIN!"
+    }
+  ]
+}

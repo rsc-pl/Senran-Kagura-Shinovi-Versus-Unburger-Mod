@@ -1,0 +1,764 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0036_script_sto_03_315_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0036_script_sto_03_315_a_st_00_demo.bin/payload.json",
+    "en_sha256": "70725f9a0a1062d6c240b0fc12772e388992d925543050cd305eec649e13a2a0",
+    "jp_sha256": "a6189ebffe8c24bcd9eefe9c39f5a5930671894f274268abe49721a2083b70ad",
+    "archive": "script_story_03.cat",
+    "entry": "0036_script_sto_03_315_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "飛鳥！",
+      "en_original": "Asuka!",
+      "en": "Asuka!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "え？\r\nほ、焔ちゃん！？",
+      "en_original": "Huh? H-Homura?!",
+      "en": "Huh? H-Homura?!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "月閃に負けるとは情けない！\r\nあいつらは私たちが倒したぞ！",
+      "en_original": "I hear you lost to Gessen. Kind of sad, considering how\neasily we crushed them.",
+      "en": "I hear you lost to Gessen. Kind of sad, considering how\neasily we crushed them."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "な、なんで焔ちゃんたちが月閃のみんなを？\r\n……もしかして、私たちの敵討ちとか？",
+      "en_original": "Wh-why would you go against Gessen? ...Was it for us?",
+      "en": "Wh-why would you go against Gessen? ...Was it for us?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ち、違う！\r\n私の獲物を横取りした奴らが気に食わなかっただけだ！",
+      "en_original": "N-no! I just didn't like them taking my prey!",
+      "en": "N-no! I just didn't like them taking my prey!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ふーん。\nでも、私たちだって月閃には勝ったけど。",
+      "en_original": "Huh, I see. But we actually won against Gessen. ",
+      "en": "Huh, I see. But we actually won against Gessen. "
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "何！？",
+      "en_original": "Wh-what?!",
+      "en": "Wh-what?!"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "負けたのは前哨戦の話だよ。\r\n\u0007y007n03学炎祭の本番ではちゃんと勝ったもん。",
+      "en_original": "We lost during a skirmish, but won the \u0007y007n14Shinobi Battle\n\u0007y007n06Royale itself.",
+      "en": "We lost during a skirmish, but won the \u0007y007n14Shinobi Battle\n\u0007y007n06Royale itself."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ええい！　言い訳がましい！\r\n素直にありがとうとはいえんのか！",
+      "en_original": "Damn it, I don't care about the technicalities! Can't you\njust be grateful?!",
+      "en": "Damn it, I don't care about the technicalities! Can't you\njust be grateful?!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "なんで焔ちゃんにお礼を言わないといけないの？\r\nだって月閃と戦ったのは私たちのためじゃないんで\r\nしょ？",
+      "en_original": "For what, though? You said yourself that you didn't fight\nthem for us.",
+      "en": "For what, though? You said yourself that you didn't fight\nthem for us."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ぐぬぬぬぬ……。",
+      "en_original": "Grrrrrr...",
+      "en": "Grrrrrr..."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "まあまあ、二人とも落ち着いてください。",
+      "en_original": "Now, now, calm down, you two.",
+      "en": "Now, now, calm down, you two."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "そうですよ。\r\n久しぶりの再会なのですから。",
+      "en_original": "No sense spoiling the fun. It's been a while since our last\nreunion, after all.",
+      "en": "No sense spoiling the fun. It's been a while since our last\nreunion, after all."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "詠さんもお元気でしたか？",
+      "en_original": "How have you been, Yomi?",
+      "en": "How have you been, Yomi?"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "ええ。\r\n元気でやっています。",
+      "en_original": "Quite well, thank you.",
+      "en": "Quite well, thank you."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "最近は忍法だけではなく、料理の腕前もあがりましたわ。",
+      "en_original": "In addition to honing my shinobi skills, I've also been\nworking on my latent cooking talents recently.",
+      "en": "In addition to honing my shinobi skills, I've also been\nworking on my latent cooking talents recently."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "それは凄いですね。\r\nでも、わたくしも料理に関しては負けませんよ。",
+      "en_original": "That sounds lovely. But I'm not going to lose when it\ncomes to cooking.",
+      "en": "That sounds lovely. But I'm not going to lose when it\ncomes to cooking."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "……斑鳩さんの料理、ですか？",
+      "en_original": "...Oh...is that...so...?",
+      "en": "...Oh...is that...so...?"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "はい。\r\n……何か？",
+      "en_original": "It is. ...Is there a problem?",
+      "en": "It is. ...Is there a problem?"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "いえ、風の噂で斑鳩さんの料理は……すさまじいと聞い\r\nていましたから。",
+      "en_original": " No, it's just...your cooking is renowned for being a\nbit...well...unique.",
+      "en": " No, it's just...your cooking is renowned for being a\nbit...well...unique."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "なんでも、ラーメンとお寿司とスルメを一緒に煮込んだ\r\nとか……。",
+      "en_original": "I hear you once prepared a dish containing ramen, sushi\nand dried squid, all mixed together.",
+      "en": "I hear you once prepared a dish containing ramen, sushi\nand dried squid, all mixed together."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "ああ、スルメラーメン太巻きエディションのことです\r\nね。なつかしいですわね。",
+      "en_original": "Oh, my Sweet Squid Ramen Roll! I had no idea its influence\nhad spread so far and wide. How nostalgic.",
+      "en": "Oh, my Sweet Squid Ramen Roll! I had no idea its influence\nhad spread so far and wide. How nostalgic."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "……美味しくなさそう。",
+      "en_original": "...It sounds rather awful.",
+      "en": "...It sounds rather awful."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "はい！？\r\n詠さん今なんとおっしゃいましたか？",
+      "en_original": "Excuse me? What did you just say?!",
+      "en": "Excuse me? What did you just say?!"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "い、いえ別に。",
+      "en_original": "N-nothing. Never mind.",
+      "en": "N-nothing. Never mind."
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "まさか、わたくしの作る料理がおいしくないとでも？\r\n食べもしないで判断するのはおやめください！",
+      "en_original": "Are you saying that my cuisine is unappetizing? You\nmustn't judge that which you've never tried!",
+      "en": "Are you saying that my cuisine is unappetizing? You\nmustn't judge that which you've never tried!"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "でも……どう考えても人の食べ物とは思えません。\r\n食材に対して不誠実です。",
+      "en_original": "I don't think I need to try it to judge it. It doesn't even\nsound edible. It's an insult to its ingredients.",
+      "en": "I don't think I need to try it to judge it. It doesn't even\nsound edible. It's an insult to its ingredients."
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "な、なんですって！？\r\nでは今この場で作って差し上げます！",
+      "en_original": "Wh-what?! All right, that does it! I'm preparing some right\nhere and now!",
+      "en": "Wh-what?! All right, that does it! I'm preparing some right\nhere and now!"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "ちゃんと食べてから判断なさってください！",
+      "en_original": "Taste first, then critique!",
+      "en": "Taste first, then critique!"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "いやです！\r\nそんな食材を冒涜した料理は頂きません！",
+      "en_original": "Don't bother! For the sake of the ingredients' integrity, I\nwill not allow even one bite to touch these lips!",
+      "en": "Don't bother! For the sake of the ingredients' integrity, I\nwill not allow even one bite to touch these lips!"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ちょ、ちょっと、斑鳩さん落ち着いて……。",
+      "en_original": "C-come on, Ikaruga. Just let it go.",
+      "en": "C-come on, Ikaruga. Just let it go."
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "詠、お前も少し冷静に……。",
+      "en_original": "Yomi, really, you need to cool down too...",
+      "en": "Yomi, really, you need to cool down too..."
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "ならば無理やりにでも食べていただきます！\r\nわたくしの名誉のために！　いざ！",
+      "en_original": "If that's how it's to be, then I shall force you to eat it! I\nswear on my honor!",
+      "en": "If that's how it's to be, then I shall force you to eat it! I\nswear on my honor!"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "全力で抵抗させていただきます！",
+      "en_original": "And I will resist with every fiber of my being!",
+      "en": "And I will resist with every fiber of my being!"
+    }
+  ]
+}

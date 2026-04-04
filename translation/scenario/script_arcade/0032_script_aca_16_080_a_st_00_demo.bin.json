@@ -1,0 +1,318 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0032_script_aca_16_080_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0032_script_aca_16_080_a_st_00_demo.bin/payload.json",
+    "en_sha256": "222e45bd80918550b4b6e778a3d312a4b798c0b36964a80b5d04836d32ee667e",
+    "jp_sha256": "2fb670f1de2bd6437d2918904fdf81197260129238efcd7af908cd6207efe6f9",
+    "archive": "script_arcade.cat",
+    "entry": "0032_script_aca_16_080_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031684",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "\u0007v2031684紫「帰りたい……」\r▽\n\n\nわたしは自分の口からこぼれ出た言葉に戦慄した。\r▽\n今までは外に出たときに「帰りたい」って思っていたけど、\nつ\rいに自分の部屋にいても、そう思うようになってしまった\nのだ。\r□",
+      "en_original": "\u0007v2031684\"I want to go home...\"▽\n\n\"Home\" doesn't mean what it used to for me. I don't know if it\nmeans anything anymore.▽\n\nNot long ago, I only would have said \"I want to go home\" while I\nwas outside. Now, I say it all the time, even in my own room.□",
+      "en": "\u0007v2031684\"I want to go home...\"▽\n\n\"Home\" doesn't mean what it used to for me. I don't know if it\nmeans anything anymore.▽\n\nNot long ago, I only would have said \"I want to go home\" while I\nwas outside. Now, I say it all the time, even in my own room.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "けっこう重症だとは思うけれど、こんな風になってしまった\nの\rには正当な理由があるのだ。\r▽\n\nこの部屋はわたしのプライベート空間だというのに、\n完全にプ\rライバシーが保証されているわけではない。\r▽\n雅緋さんやお姉ちゃんはいつでも出入り自由の状態なのだ。▽\r\n\r\nもちろん２人ともわたしにとって大切な存在だ。\r▽\nでも、わたしにとって１人きりで過ごす時間は、２人と同じ\nぐ\rらい大切なものなのだ。\r□",
+      "en_original": "...I must sound crazy right now. But there is an explanation.▽\n\nThis room used to be my private sanctuary. It's just...not\nanymore.▽\n\nMiyabi and my sister come in here anytime they want.▽\n\nDon't get me wrong. They're both precious to me.▽\n\nBut having time to spend alone in my room...that's just as\nprecious to me as they are.□",
+      "en": "...I must sound crazy right now. But there is an explanation.▽\n\nThis room used to be my private sanctuary. It's just...not\nanymore.▽\n\nMiyabi and my sister come in here anytime they want.▽\n\nDon't get me wrong. They're both precious to me.▽\n\nBut having time to spend alone in my room...that's just as\nprecious to me as they are.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "活動的な２人にはわからないとは思う。\r▽\n\n１人ぼんやりしながらダラダラと時間をムダに消費することが、\r\nわたしにとってはなくてはならない日常だということを……。\r▽\n\nそれができないとわたしはストレスが溜まって\n爆発しそうにな\rる。□",
+      "en_original": "They don't understand that. How could they? They're both\nsuch active people.▽\n\nBut just relaxing in my room, being lazy, wasting time... For me,\nthat's absolutely necessary.▽\n\nIf I can't do it, I get so stressed out that I feel like I'm going to\nexplode.□",
+      "en": "They don't understand that. How could they? They're both\nsuch active people.▽\n\nBut just relaxing in my room, being lazy, wasting time... For me,\nthat's absolutely necessary.▽\n\nIf I can't do it, I get so stressed out that I feel like I'm going to\nexplode.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007mだから、お願い。\r\u0007w010\nわたしを１人にしてほしいの。\r□",
+      "en_original": "\u0007mSo please. Please, leave me alone.□",
+      "en": "\u0007mSo please. Please, leave me alone.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031811",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031916",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Imu"
+      ],
+      "jp": "\u0007v2031811雅緋「紫、いるか」\r▽\n\n\u0007v2031916忌夢「おい、紫。訓練の時間だぞ」\r▽\n\n\nほらきた！\r▽\n言ってるそばから２人がきました。□",
+      "en_original": "\u0007v2031811\"Murasaki, are you in there?\"▽\n\n\u0007v2031916\"Hey, Murasaki. It's time for training.\"▽\n\nHere they are again! Every time I even think about trying to\nrelax, they just barge right in.□",
+      "en": "\u0007v2031811\"Murasaki, are you in there?\"▽\n\n\u0007v2031916\"Hey, Murasaki. It's time for training.\"▽\n\nHere they are again! Every time I even think about trying to\nrelax, they just barge right in.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031812",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007v2031812雅緋「なんだ。カーテンぐらい開けろ」\r□",
+      "en_original": "\u0007v2031812\"You should open up the curtains, at least.\"□",
+      "en": "\u0007v2031812\"You should open up the curtains, at least.\"□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雅緋さんは部屋のカーテンをいきなり開けた。\r\n眩しい陽の光にわたしは焼かれそうになる。\r□",
+      "en_original": "Miyabi flings the curtains open. Scorching sunlight fills the\nroom and engulfs my skin.□",
+      "en": "Miyabi flings the curtains open. Scorching sunlight fills the\nroom and engulfs my skin.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031917",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v2031917忌夢「紫、さっさと着替えろ。訓練の時間だぞ」\r▽\n\n\u0007s0000000お姉ちゃんが勝手にわたしのクローゼットを開けて、\nジャージ\rとシャツを引っぱり出す。□",
+      "en_original": "\u0007v2031917\"Murasaki, change your clothes already. It's time to train.\"▽\n\n\u0007s0000000My sister opens my closet, without asking me, and pulls out my\njersey and T-shirt.□",
+      "en": "\u0007v2031917\"Murasaki, change your clothes already. It's time to train.\"▽\n\n\u0007s0000000My sister opens my closet, without asking me, and pulls out my\njersey and T-shirt.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "いや。▽\nもういや。\r▽\n\nわたしの世界にズカズカ踏み込まないで。\r□",
+      "en_original": "No...▽\n\nI can't take it anymore.▽\n\nThis place is mine. It's not yours. I don't want you here. Get\nout. Just stop...□",
+      "en": "No...▽\n\nI can't take it anymore.▽\n\nThis place is mine. It's not yours. I don't want you here. Get\nout. Just stop...□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031685",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "\u0007v2031685紫「お姉ちゃんと雅緋さんのばかぁぁぁぁぁ！」\r▽\n\nわたしは雅緋さんたちを突き飛ばして部屋から飛び出した。\r□",
+      "en_original": "\u0007v2031685\"Miyabi and Sis, I hate you!\"▽\n\nI shove Miyabi and Sis away and rush out of the room.□",
+      "en": "\u0007v2031685\"Miyabi and Sis, I hate you!\"▽\n\nI shove Miyabi and Sis away and rush out of the room.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "わたしは走った。\r▽\nただただ走った。\r▽\n\n\n１人になりたくてただ走った。□",
+      "en_original": "I run.▽\n\nI just run.▽\n\nFar, far away from everybody...□",
+      "en": "I run.▽\n\nI just run.▽\n\nFar, far away from everybody...□"
+    }
+  ]
+}

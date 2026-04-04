@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0025_In01C03No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0025_In01C03No01.bin/payload.json",
+    "en_sha256": "b44d5418eb92897d9afdb6d873933f07fe8709eabfdb7c7e8e355eadb5238d21",
+    "jp_sha256": "d903509f3feee0634b51516ee81cbd10db399a113016091b3c6b6aa6adac9fed",
+    "archive": "script_inter_01.cat",
+    "entry": "0025_In01C03No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "観自在菩薩行深般若波羅蜜多時、\n照見五蘊皆空……。",
+      "en_original": "\"Avalokita bodhisattva practices deep prajnaparamita,\nthen clearly sees five skandhas all empty of all suffering\nand hardship...\"",
+      "en": "\"Avalokita bodhisattva practices deep prajnaparamita,\nthen clearly sees five skandhas all empty of all suffering\nand hardship...\""
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あ、ごめんごめん！\nま～た自分だけの世界に入っちゃってたわ～！",
+      "en_original": "Oops, sorry! I just, like, totally spaced out!",
+      "en": "Oops, sorry! I just, like, totally spaced out!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "読経ってマジで落ち着くよね～。\nなんか～、ココロ洗われる～！\nってカンジ？",
+      "en_original": "I love reading sutras. They're like a nice shower, with real\nexpensive body wash, but for your heart. Know what I\nmean?",
+      "en": "I love reading sutras. They're like a nice shower, with real\nexpensive body wash, but for your heart. Know what I\nmean?"
+    }
+  ]
+}

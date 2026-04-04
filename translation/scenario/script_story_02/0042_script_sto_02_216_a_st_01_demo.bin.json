@@ -1,0 +1,522 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0042_script_sto_02_216_a_st_01_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0042_script_sto_02_216_a_st_01_demo.bin/payload.json",
+    "en_sha256": "1fa81f4ddef15ad8f2a01647008f6bfd326483c3a93f2dfa7e012428e69a2bf0",
+    "jp_sha256": "6ee90d53ef34e13ba85a4b7f2aa1ef6429e26421761487af76e05f02dc30a3b4",
+    "archive": "script_story_02.cat",
+    "entry": "0042_script_sto_02_216_a_st_01_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "また…変なのの登場かいな。",
+      "en_original": "Oh, hey. Another weirdo.",
+      "en": "Oh, hey. Another weirdo."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "あなたが両奈ちゃんの相手ですね？\r\nきゃ～、よろしくお願いします～。",
+      "en_original": "So you're the one I'm after? Yaaay! It's a pleasure to meet\nyou.",
+      "en": "So you're the one I'm after? Yaaay! It's a pleasure to meet\nyou."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "あんた、蛇女の追っ手やろ？\r\nなんで、そないにヘラヘラしてるんや？",
+      "en_original": "You seem pretty laid back for a Hebijo assassin. What's\nyour deal?",
+      "en": "You seem pretty laid back for a Hebijo assassin. What's\nyour deal?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "ダメですか？\r\nダメだったらやめますけど。",
+      "en_original": "Does that make you uncomfortable? I can change it up, if\nyou want.",
+      "en": "Does that make you uncomfortable? I can change it up, if\nyou want."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "せやな。\r\n好きにしたらええんちゃうの。",
+      "en_original": "Nah, I don't care. You can act however you feel like.",
+      "en": "Nah, I don't care. You can act however you feel like."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "そんなこと言われたら困ります。\r\nとりあえずそこはダメだアホ！　と罵ってくれないと！",
+      "en_original": "No, no, you're doing it all wrong. You're supposed to say,\n\"Knock it off right now, you freak!\"",
+      "en": "No, no, you're doing it all wrong. You're supposed to say,\n\"Knock it off right now, you freak!\""
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "あ、でもでも～どういう風に接するのがいいか、\n一応言ってください。",
+      "en_original": "Oh, though you're free to say something different, too, as\nlong as it's mean! Give it a try!",
+      "en": "Oh, though you're free to say something different, too, as\nlong as it's mean! Give it a try!"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "わしの反応が気になるんか？",
+      "en_original": "You really care what I think?",
+      "en": "You really care what I think?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "はい。\r\nそれはもちろん。",
+      "en_original": "Oh, of course I do!",
+      "en": "Oh, of course I do!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "両奈ちゃんのことをどう思っているかは、\nいくら敵さんとは言っても絶対に\n気になりますね～。",
+      "en_original": "You may be the enemy, but I still want to know exactly\nhow you feel. I need to know!",
+      "en": "You may be the enemy, but I still want to know exactly\nhow you feel. I need to know!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "あと、感情表現がヘタクソそうだから\n一緒に気持ち剥き出しにしよう！　\n楽しいよ～。",
+      "en_original": "And you seem kind of bottled up, so maybe we can both\nget something out of this. It'll be fun!",
+      "en": "And you seem kind of bottled up, so maybe we can both\nget something out of this. It'll be fun!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "だから、どんな感じがいいか言ってください、\n言って～。",
+      "en_original": "Come on. Tell me what you think of me, really. Let it all\nout!",
+      "en": "Come on. Tell me what you think of me, really. Let it all\nout!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "そのままでええんちゃうの。\r\n別にわしは楽しいとかそんなん気にせーへんから。",
+      "en_original": "Eh. I'm good with whatever. I don't really care about\nhaving fun or any of that.",
+      "en": "Eh. I'm good with whatever. I don't really care about\nhaving fun or any of that."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "う～ん、う～ん。\r\nじゃぁじゃぁ～。",
+      "en_original": "Hmm... Hmmmmm... Weeeeell...",
+      "en": "Hmm... Hmmmmm... Weeeeell..."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "なんや？",
+      "en_original": "Well, what?",
+      "en": "Well, what?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "ならこのままのノリで戦ってもいいですか？",
+      "en_original": "Let's just fight! That'll get a rise out of both of us!",
+      "en": "Let's just fight! That'll get a rise out of both of us!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "ええって言ってるやん。",
+      "en_original": "That's what I've been trying to get to.",
+      "en": "That's what I've been trying to get to."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "う～ん。\r\nだったら、あなたも両奈ちゃんのノリに\n合わせてください。",
+      "en_original": "Okay, then. But you've gotta show some enthusiasm!",
+      "en": "Okay, then. But you've gotta show some enthusiasm!"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "なんか両奈ちゃんだけバカみたいです。",
+      "en_original": "If I'm the only one into it, I just look silly!",
+      "en": "If I'm the only one into it, I just look silly!"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "わかった。わかった。\r\nなんやよーわからんけど、ちゃんと合わせてやるわ。",
+      "en_original": "Okay, fine. Dunno what your deal is, but I'll match your\npace.",
+      "en": "Okay, fine. Dunno what your deal is, but I'll match your\npace."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "それじゃ、はい！\r\n両奈ちゃんと戦ってもいいかな～！",
+      "en_original": "All right! You ready for this? You good?",
+      "en": "All right! You ready for this? You good?"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "いいとも～。",
+      "en_original": "Suuure.",
+      "en": "Suuure."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "じゃあ、いきま～す！",
+      "en_original": "Then let's have some fun!",
+      "en": "Then let's have some fun!"
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0003_script_sto_03_301_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0003_script_sto_03_301_a_st_00_demo.bin/payload.json",
+    "en_sha256": "9002bc84268c59000af664926594544038890eaff7f8b2b9513bc0ce1ce8f72f",
+    "jp_sha256": "6ba78c4e930656eabe41337cd4b15b39223d4ea9b2988bfd64991bf7afba76a0",
+    "archive": "script_story_03.cat",
+    "entry": "0003_script_sto_03_301_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "ふんふんふん～♪",
+      "en_original": "Hmm hmm hmmmm! ♪",
+      "en": "Hmm hmm hmmmm! ♪"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "詠、すまないな。\r\n毎日みんなの料理を作ってくれて。",
+      "en_original": "Sorry for making you cook for us like this every day,\nYomi.",
+      "en": "Sorry for making you cook for us like this every day,\nYomi."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "全然かまいませんよ。\r\nわたくし、料理は大好きですから。",
+      "en_original": "I don't mind at all. Actually, I love cooking!",
+      "en": "I don't mind at all. Actually, I love cooking!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "う、うむ。\r\nそれで今日の献立は……。",
+      "en_original": "Well...glad to hear it. So, what's on today's menu?",
+      "en": "Well...glad to hear it. So, what's on today's menu?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "はい。\r\n野草でダシをとったスペシャルスープですわ。",
+      "en_original": "A special soup, flavored subtly with wild grass.",
+      "en": "A special soup, flavored subtly with wild grass."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……昨日と同じだな。\nというか、毎日同じだ。",
+      "en_original": "...Same as yesterday, then. Come to think of it, that's what\nyou've made for us every day so far.",
+      "en": "...Same as yesterday, then. Come to think of it, that's what\nyou've made for us every day so far."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "あら、お気に召しませんでしたか？\r\nでしたら今日は野草のサラダもお出ししますね。",
+      "en_original": "Oh, are you not satisfied? Then today, I shall prepare a\nwild grass salad!",
+      "en": "Oh, are you not satisfied? Then today, I shall prepare a\nwild grass salad!"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "いや、その……なんだ。\r\nたまには肉とか米を食べたいのだが……。",
+      "en_original": "No, it's not that. I was...just thinking...maybe we should\neat some meat or rice from time to time, too.",
+      "en": "No, it's not that. I was...just thinking...maybe we should\neat some meat or rice from time to time, too."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "野草は健康にいいんですよ？\r\nそれに山で採取できますからお金もかかりませんし。",
+      "en_original": "But wild grass is healthier. And you can gather it on the\nmountain, so it doesn't cost a thing!",
+      "en": "But wild grass is healthier. And you can gather it on the\nmountain, so it doesn't cost a thing!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "わかる。言ってること非常にわかる。\r\nしかし、頭ではわかっても胃袋が求めているんだ！",
+      "en_original": "I know. I completely understand. But sometimes, the\nstomach just wants what it wants!",
+      "en": "I know. I completely understand. But sometimes, the\nstomach just wants what it wants!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ハンバーグ！　ステーキ！　カレーライス！\r\n寿司！　すき焼き！　焼き魚定食！",
+      "en_original": "Hamburg steak! Filet mignon! Curry rice! Sushi! Sukiyaki!\nBroiled fish, with all the trimmings!",
+      "en": "Hamburg steak! Filet mignon! Curry rice! Sushi! Sukiyaki!\nBroiled fish, with all the trimmings!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "食べたい！\r\n食べたいんだあぁぁぁ！",
+      "en_original": "I want them... I REALLY, REALLY want to eat them!",
+      "en": "I want them... I REALLY, REALLY want to eat them!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "お、おやめください！\r\n……じゅるり。",
+      "en_original": "P-please, pull yourself together!\n...*drool*",
+      "en": "P-please, pull yourself together!\n...*drool*"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ほら！\r\n詠だって食べたいのだろう？",
+      "en_original": "Aha! You want them too, don't you?!",
+      "en": "Aha! You want them too, don't you?!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "いいえ……じゅるり。\r\nそんなことは……じゅるり……ございません。",
+      "en_original": "N-no... *drool*\nI-I want...*slurp*...no such thing...",
+      "en": "N-no... *drool*\nI-I want...*slurp*...no such thing..."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "うそだ！\r\nじゅるじゅるいってるじゃないか！",
+      "en_original": "Oh, come on! Just admit it! The floor is soaked with your\nslobber!",
+      "en": "Oh, come on! Just admit it! The floor is soaked with your\nslobber!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "焔ちゃん、落ち着いてください。\r\nいくら空腹だからといって取り乱しすぎですよ。",
+      "en_original": "Please calm down, Homura. Just because you're hungry\ndoesn't mean you have to be so confrontational!",
+      "en": "Please calm down, Homura. Just because you're hungry\ndoesn't mean you have to be so confrontational!"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "す、すまない……。",
+      "en_original": "S-sorry...",
+      "en": "S-sorry..."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "わたくしたちは抜忍です。\r\n贅沢する余裕などありません。",
+      "en_original": "We're renegades. We can't afford to live in luxury.",
+      "en": "We're renegades. We can't afford to live in luxury."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "それはそうなんだが……腹が減っては戦ができん。\r\nなんとかならないものだろうか？",
+      "en_original": "I hear what you're saying, but this food just isn't filling.\nAnd you can't fight on an empty stomach! Isn't there\nanything we can do?",
+      "en": "I hear what you're saying, but this food just isn't filling.\nAnd you can't fight on an empty stomach! Isn't there\nanything we can do?"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "……仕方ありませんね。",
+      "en_original": "...I suppose there's no other choice.",
+      "en": "...I suppose there's no other choice."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "でしたら、わたくしと勝負して焔ちゃんが勝ったらご馳\r\n走を作って差し上げます。",
+      "en_original": "Then how about this? We'll battle and if you win, I will\nprepare a feast.",
+      "en": "Then how about this? We'll battle and if you win, I will\nprepare a feast."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "本当か！？\r\nさすが詠だ！　話がわかる！",
+      "en_original": "Really?! Yomi, I knew you'd understand!",
+      "en": "Really?! Yomi, I knew you'd understand!"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "安心するのは早いですわ。",
+      "en_original": "Don't celebrate too soon.",
+      "en": "Don't celebrate too soon."
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "みなさんのお財布を預かっている身としては、簡単には\r\n負けられません。",
+      "en_original": "As I have full control over everyone's wallet, I will not\nlose so easily!",
+      "en": "As I have full control over everyone's wallet, I will not\nlose so easily!"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ふっ。\r\n望むところだ。",
+      "en_original": "Hmph. I wouldn't have it any other way.",
+      "en": "Hmph. I wouldn't have it any other way."
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "では、勝負！",
+      "en_original": "All right, then. Here we go!",
+      "en": "All right, then. Here we go!"
+    }
+  ]
+}

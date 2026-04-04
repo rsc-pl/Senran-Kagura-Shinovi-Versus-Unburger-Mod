@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0046_In00C05No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0046_In00C05No06.bin/payload.json",
+    "en_sha256": "7d9d421765ea18f74b80c61c5ec3562670b493dcb2ad7070128b5fe42f14c316",
+    "jp_sha256": "a7b4572e9fdc9d724d0b2eeb5a7c16ab29a72fbe582985e1560d214b177a1f74",
+    "archive": "script_inter_00.cat",
+    "entry": "0046_In00C05No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "我の着ている制服が気になるか？",
+      "en_original": "You appear most curious about this uniform of mine. ",
+      "en": "You appear most curious about this uniform of mine. "
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "これは昔の半蔵学院の女生徒用の制服だ。",
+      "en_original": "This would be the old Hanzō girls' uniform.",
+      "en": "This would be the old Hanzō girls' uniform."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "今の制服になったのは確か……。\n３年前……いや、５年前か……？",
+      "en_original": "They changed it...hmm...three years ago...? No, wait, it was\nfive years ago...",
+      "en": "They changed it...hmm...three years ago...? No, wait, it was\nfive years ago..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "ま、まぁ、どうでも良いわ！",
+      "en_original": "Bah! It matters not.",
+      "en": "Bah! It matters not."
+    }
+  ]
+}

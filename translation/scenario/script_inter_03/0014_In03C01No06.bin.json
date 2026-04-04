@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0014_In03C01No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0014_In03C01No06.bin/payload.json",
+    "en_sha256": "d5e031399bf896585cceb4d9b83ee7d265796f0dff5f96d48b48087536d73ef2",
+    "jp_sha256": "3e1af2aa4ff7b45fef56a9ebf3acd2524b4ed5ba7c3e1db6fc9fd6a6e921d5bf",
+    "archive": "script_inter_03.cat",
+    "entry": "0014_In03C01No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "わたくし、季節なら秋が一番好きですわ。",
+      "en_original": "My favorite season is definitely fall.",
+      "en": "My favorite season is definitely fall."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "だって秋の空には、\nもやし雲がたくさん浮かんでるのですもの！",
+      "en_original": "Because sometimes all the clouds look like bean sprouts!",
+      "en": "Because sometimes all the clouds look like bean sprouts!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "……え、いわし雲？",
+      "en_original": "I've heard some people call days like that \"mackerel sky\"...",
+      "en": "I've heard some people call days like that \"mackerel sky\"..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "いえいえ、もやし雲ですわ！",
+      "en_original": "...but not me! I call it \"sprout sky\"!",
+      "en": "...but not me! I call it \"sprout sky\"!"
+    }
+  ]
+}

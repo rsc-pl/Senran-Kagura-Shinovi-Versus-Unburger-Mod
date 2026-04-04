@@ -1,0 +1,57 @@
+# Extracted game data and generated local outputs
+/workspace/
+/build/
+/dist/
+/backups/
+/local/
+/audio_research/
+/.local/
+/logs/
+
+/docs/
+**/*.md
+/.gitignore.private
+
+# Local ASR runtimes and generated audio (runtime may also live elsewhere)
+/asr_runtime/
+/qwen-asr-runtime/
+**/venv/
+**/models/
+**/hf_home/
+**/torch/
+**/cache/
+**/tmp/
+**/work/audio/
+*.wav
+*.flac
+*.hca
+
+# Game archives and audio banks
+*.cat
+*.bin
+*.acb
+*.awb
+*.acf
+
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.*
+*_REPORT.json
+SV_Jimaku_audio_metadata_*.zip
+
+# Python/cache/editor noise
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+*~
+*.swp
+
+# Local configuration/secrets
+.env
+.env.*
+*.local

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0010_In02C01No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0010_In02C01No02.bin/payload.json",
+    "en_sha256": "53b8afa5fd656648e84a165a7e6c0801d6277858cba189bff9fb8f5327b95d2f",
+    "jp_sha256": "f54a15564a14c6aa6fa7dd13456e7d6333b080a4bff312dab24c6455ea6f2daa",
+    "archive": "script_inter_02.cat",
+    "entry": "0010_In02C01No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "が……学炎祭って……。\nこんなの最初の話にはなかったのに……。\nうぅ、帰ってネットしたい……。",
+      "en_original": "This Shinobi Battle Royale... Nobody told me it would\nhappen...and I just want to go home and web surf...",
+      "en": "This Shinobi Battle Royale... Nobody told me it would\nhappen...and I just want to go home and web surf..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "うす暗い部屋で、温かいココアを飲みながら、\nネット小説を読むの……。\nうん、それがいい……。",
+      "en_original": "Just me in the dark, with a little hot cocoa, reading an\nonline novel.... That's as happy as I can be...",
+      "en": "Just me in the dark, with a little hot cocoa, reading an\nonline novel.... That's as happy as I can be..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……でもお姉ちゃん、きっと出ろって言うよね……。",
+      "en_original": "...But Sis wants my help here, doesn't she?",
+      "en": "...But Sis wants my help here, doesn't she?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "うん……。\nじゃあ……頑張ろう……かな……。",
+      "en_original": "So I guess...I'll try...",
+      "en": "So I guess...I'll try..."
+    }
+  ]
+}

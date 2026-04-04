@@ -1,0 +1,258 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0031_script_sto_01_111_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0031_script_sto_01_111_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "5806c0d02c79e3a8ba567f729efa929ddf663feac3c14a9b26af241089fed42f",
+    "jp_sha256": "9d251f7ec3315437012bbaedea98d17fbbf35b07cd0b96a863025fbc3c280c8f",
+    "archive": "script_story_01.cat",
+    "entry": "0031_script_sto_01_111_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "これでもうこりたでしょう。\r\nさあ、早く月閃に戻ってきなさい。",
+      "en_original": "You learn your lesson yet? Now, come back to Gessen.",
+      "en": "You learn your lesson yet? Now, come back to Gessen."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "……それはできないな～。\r\nだって蛇女って、居心地いいんだもん。",
+      "en_original": "...I can't do that. I'm...comfortable in Hebijo.",
+      "en": "...I can't do that. I'm...comfortable in Hebijo."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "\u0007y010n02悪忍でいることが居心地がいい？\r\nそんなバカな。",
+      "en_original": "\"Comfortable\"? In a house of evil?! You've got to be\nkiddin' me.",
+      "en": "\"Comfortable\"? In a house of evil?! You've got to be\nkiddin' me."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "ううん。本当だよ。",
+      "en_original": "No, I'm serious.",
+      "en": "No, I'm serious."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……両奈さんには嘘をつく理由がない。",
+      "en_original": "She...doesn't look like she's lying.",
+      "en": "She...doesn't look like she's lying."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "いや、そもそも両奈さんは\n嘘をつくような人ではな\rかった……。",
+      "en_original": "She may be a lot of things, but she's not a liar.",
+      "en": "She may be a lot of things, but she's not a liar."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……両奈さん。\r\n……もう行ってください。",
+      "en_original": "Ryōna...get going.",
+      "en": "Ryōna...get going."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "えっ？\r\nとどめは刺さないの？",
+      "en_original": "Huh? You're not going to finish me off?",
+      "en": "Huh? You're not going to finish me off?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "いいから行ってください！\r\nわしの気持ちが変わらないうちに！",
+      "en_original": "Hurry up, before I change my mind!",
+      "en": "Hurry up, before I change my mind!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "う、うん。わかったよ。",
+      "en_original": "O-okay... Thanks.",
+      "en": "O-okay... Thanks."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……悪が居心地がいいなど……わしには信じられぬ。",
+      "en_original": "...Comfortable. Here, of all places... I find that very hard\nto believe.",
+      "en": "...Comfortable. Here, of all places... I find that very hard\nto believe."
+    }
+  ]
+}

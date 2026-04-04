@@ -1,0 +1,368 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0044_script_sto_03_318_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0044_script_sto_03_318_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "d23905db48545c16b08e818d233a9749c240954aaef8b2966fa62594e4031c53",
+    "jp_sha256": "9a9dca5374a235c9eab72b2fabe6d78f32c88e65b123e6b0b11f06ad899769d1",
+    "archive": "script_story_03.cat",
+    "entry": "0044_script_sto_03_318_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "はあ……はあ……。",
+      "en_original": "*pant* *pant*",
+      "en": "*pant* *pant*"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "どうだった春花さん？\r\nひばりも少しは強くなったでしょ？",
+      "en_original": "How was that, Haruka? You think I've gotten a little\nstronger?",
+      "en": "How was that, Haruka? You think I've gotten a little\nstronger?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "そうね。\r\nずいぶんと成長したと思うわ。",
+      "en_original": "You have. You've grown quite significantly.",
+      "en": "You have. You've grown quite significantly."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "そう。\r\nひばりだっていつまでも子どもじゃないんだよ。",
+      "en_original": "That's right! I'm not the same kid you used to know.",
+      "en": "That's right! I'm not the same kid you used to know."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "でもね、それは近くで尊敬できるお姉さんを見てるか\r\nら……。",
+      "en_original": "But that's because I had a big sister figure to look up to...",
+      "en": "But that's because I had a big sister figure to look up to..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "あんな風にひばりもなりたい、そう思える人がいるか\r\nら、ひばりも成長できるの。",
+      "en_original": "I've gotten stronger because I had somebody to inspire me.\nSomebody I wanted to be like.",
+      "en": "I've gotten stronger because I had somebody to inspire me.\nSomebody I wanted to be like."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "……ひばり。",
+      "en_original": "...Hibari...",
+      "en": "...Hibari..."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "だからひばりは春花さんにお姉さんをやめて欲しくな\rい！\r\nいつまでもひばりの憧れの人であって欲しいの！",
+      "en_original": "So I don't want you to stop being everybody's big sis! I\nwant you to stay as somebody I can look up to forever!",
+      "en": "So I don't want you to stop being everybody's big sis! I\nwant you to stay as somebody I can look up to forever!"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "……ふふふ。\r\nありがとう、ひばり。",
+      "en_original": "...Hee hee. Thank you, Hibari.",
+      "en": "...Hee hee. Thank you, Hibari."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "なんだかすっきりしたわ。",
+      "en_original": "You really know how to make a girl feel special.",
+      "en": "You really know how to make a girl feel special."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "でもね、お姉さんでいるのが辛くなったらいつでも子ど\rも\nに戻っていいよ！",
+      "en_original": "Well, if you ever get tired of being mature, just\nremember, you can always be a kid again!",
+      "en": "Well, if you ever get tired of being mature, just\nremember, you can always be a kid again!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "その時はひばりが、いっぱいいっぱい一緒に遊んであげ\r\nるから！",
+      "en_original": "And then we can play together until we wear each other\nout!",
+      "en": "And then we can play together until we wear each other\nout!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "ええ。\r\nわかったわ。",
+      "en_original": "Thanks. I'll keep that in mind.",
+      "en": "Thanks. I'll keep that in mind."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "じゃあ、さっそくお菓子を買いに行こう！\r\n今日は春花さんのためにお菓子パーティーをするんだ！",
+      "en_original": "In fact, come on, let's go get some sweets! We're going to\nhave a candy party in your honor!",
+      "en": "In fact, come on, let's go get some sweets! We're going to\nhave a candy party in your honor!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "あらあら。\r\nひばりがお菓子を食べたいだけじゃないの？",
+      "en_original": "Oh, my, I'm touched! But it sounds to me like you just want\nan excuse to eat some candy...",
+      "en": "Oh, my, I'm touched! But it sounds to me like you just want\nan excuse to eat some candy..."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "そ、そ、そ、そんなことないもん！",
+      "en_original": "Th-th-that's not true! Come on!",
+      "en": "Th-th-that's not true! Come on!"
+    }
+  ]
+}

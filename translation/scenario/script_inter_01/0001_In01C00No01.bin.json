@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0001_In01C00No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0001_In01C00No01.bin/payload.json",
+    "en_sha256": "595fcced3f4e7389ca4bbad45fd11f5796c149cb09bc289583e23aaa3fd0841c",
+    "jp_sha256": "e6077d035cc78a4234655d7548461fa076d99694f6aeb0358e65f84ab3a9c7d1",
+    "archive": "script_inter_01.cat",
+    "entry": "0001_In01C00No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "半蔵学院……。",
+      "en_original": "Hanzō Academy...",
+      "en": "Hanzō Academy..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "善忍の養成校でありながら\n悪忍との繋がりを持つとは……。",
+      "en_original": "They mingle with evil, yet call themselves good...",
+      "en": "They mingle with evil, yet call themselves good..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "いちご大福の因縁が発端でしたが\n悪と交わり、悪に染まった\n忍であれば容赦はしません！",
+      "en_original": "Stealing from Grandfather was bad enough, but their\n\"tolerance\" of evil is completely unacceptable!",
+      "en": "Stealing from Grandfather was bad enough, but their\n\"tolerance\" of evil is completely unacceptable!"
+    }
+  ]
+}

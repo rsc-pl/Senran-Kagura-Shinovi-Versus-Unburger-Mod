@@ -1,0 +1,896 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0008_script_sto_00_003_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0008_script_sto_00_003_a_st_00_demo.bin/payload.json",
+    "en_sha256": "99cb50ac3d809279368f8175696aadebbe06a8d58bbadc0e9cfd3cd9bb6866f7",
+    "jp_sha256": "0c5e700fe379a03dea63b257eb7ab4ae8c00633e65196c533a1bba73773c0087",
+    "archive": "script_story_00.cat",
+    "entry": "0008_script_sto_00_003_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……ふー、さすがに少し疲れました。\r\nでも、充実した修行ができた気がします。",
+      "en_original": "...phew, I'm exhausted, but I think my training went well. I\nfeel...accomplished.",
+      "en": "...phew, I'm exhausted, but I think my training went well. I\nfeel...accomplished."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "おっ、夜のお勤め、ごくろうさん。",
+      "en_original": "Hey. Good job tonight.",
+      "en": "Hey. Good job tonight."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "アタイもちょうどロードワークから戻ったところさ。",
+      "en_original": "I just finished running, myself.",
+      "en": "I just finished running, myself."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ささささ、お夜食、作ったよ。\r\nふたりともたくさん食べて、最終試験を頑張ってね。",
+      "en_original": "I made a midnight snack for you guys. Eat up, and do your\nbest on the final!",
+      "en": "I made a midnight snack for you guys. Eat up, and do your\nbest on the final!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "こりゃまたうまそうな太巻きだ！",
+      "en_original": "Ooh, these sushi rolls look yummy!",
+      "en": "Ooh, these sushi rolls look yummy!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "いただきー！\r\nあむ、むしゃむしゃ……。",
+      "en_original": "Don't mind if I do! *munch munch*",
+      "en": "Don't mind if I do! *munch munch*"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "ひゃー、うめー！",
+      "en_original": "Damn, they're delicious!",
+      "en": "Damn, they're delicious!"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "はむ……。",
+      "en_original": "*bite*",
+      "en": "*bite*"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "本当に。\r\n疲れた体にお酢が染み渡りますね。",
+      "en_original": "They really are! Vinegar always tastes so good when\nyou're worn out.",
+      "en": "They really are! Vinegar always tastes so good when\nyou're worn out."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……なんか、おいしそうに食べるところを見ていたら、\n私も食べたくなってきちゃった。",
+      "en_original": "...Hmm, watching you guys eat is making me hungry.",
+      "en": "...Hmm, watching you guys eat is making me hungry."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "わかる、わかる。",
+      "en_original": "I'm with you!",
+      "en": "I'm with you!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……そりゃ、私たちには最終試験の特訓はないけどさ。\r\n今日くらい……いいよね。",
+      "en_original": "...I know WE aren't training for the finals, but today is\nkinda special...",
+      "en": "...I know WE aren't training for the finals, but today is\nkinda special..."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "夜食……食べても。",
+      "en_original": "We can get away with a midnight snack, right?",
+      "en": "We can get away with a midnight snack, right?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "毎晩そう言って食べてるじゃないか。\r\nいいのか、太るぞ。",
+      "en_original": "You say that, but you've 'gotten away' with quite a bit\nthese days. I wouldn't push your luck, or you'll get fat.",
+      "en": "You say that, but you've 'gotten away' with quite a bit\nthese days. I wouldn't push your luck, or you'll get fat."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "まあまあ。",
+      "en_original": "Now, now...",
+      "en": "Now, now..."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "みなさんでいただきましょうよ。\r\n我慢は乙女の大敵です。",
+      "en_original": "Let's all eat. Self-denial is our greatest enemy.",
+      "en": "Let's all eat. Self-denial is our greatest enemy."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "だ、だよね！",
+      "en_original": "Y-yeah! Exactly!",
+      "en": "Y-yeah! Exactly!"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "肥満もな。",
+      "en_original": "I thought our 'greatest enemy' was obesity.",
+      "en": "I thought our 'greatest enemy' was obesity."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "だ、だよね。",
+      "en_original": "W-well, there's that too...",
+      "en": "W-well, there's that too..."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ひばりは我慢も肥満も関係なーし。\r\nいっただっきまーす！",
+      "en_original": "Well, I don't care who our greatest enemy is, give it here!\nI'm hungry!",
+      "en": "Well, I don't care who our greatest enemy is, give it here!\nI'm hungry!"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あっ、ひばりちゃん、ずるい。\r\n私も食べる！",
+      "en_original": "Hang on! Save some for me!",
+      "en": "Hang on! Save some for me!"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……ふう。",
+      "en_original": "...Phew.",
+      "en": "...Phew."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "なんかひばり、今度は甘いものが食べたくなって\nきちゃった……。",
+      "en_original": "Now I've got a craving for something sweet...",
+      "en": "Now I've got a craving for something sweet..."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……あ、甘いものと言えば、\nそろそろバレンタインデーだね！",
+      "en_original": "...Speaking of sweets, Valentine's Day is just around the\ncorner!",
+      "en": "...Speaking of sweets, Valentine's Day is just around the\ncorner!"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "今年はどうしようかなあ。",
+      "en_original": "What should I do this year?",
+      "en": "What should I do this year?"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "どうしようかなって、あげる相手でもできたのか？",
+      "en_original": "Well, have you got anyone you're thinking of giving\nchocolates to?",
+      "en": "Well, have you got anyone you're thinking of giving\nchocolates to?"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……いないけど。\r\nいませんけど！",
+      "en_original": "...No, I don't really have anyone right now.",
+      "en": "...No, I don't really have anyone right now."
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ねえねえ、ひばり考えたの。",
+      "en_original": "Heyyy, I know!",
+      "en": "Heyyy, I know!"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "みんなでチョコ作って、みんなにプレゼントしない？\r\nプレゼント交換みたいな感じで！",
+      "en_original": "How about if we all make chocolates and do a gift\nexchange?",
+      "en": "How about if we all make chocolates and do a gift\nexchange?"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あ、それいいかも！\r\n……って言うか、去年もそうだったっけ。",
+      "en_original": "That sounds good! ...Wait, didn't we do that last year?",
+      "en": "That sounds good! ...Wait, didn't we do that last year?"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "……ったく、呑気でいいなぁ。\r\nこっちはバレンタインどころじゃないってのに。",
+      "en_original": "...Geez, I wish I had time to think about stuff like that.\nKids these days, am I right?",
+      "en": "...Geez, I wish I had time to think about stuff like that.\nKids these days, am I right?"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "ですね……。\r\n最終試験のことでいっぱいいっぱいです。",
+      "en_original": "True... It's nothing but the final exam for me.",
+      "en": "True... It's nothing but the final exam for me."
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……ん？",
+      "en_original": "...Hmm?",
+      "en": "...Hmm?"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "うわぁー！\r\nみんな、きてきてー！",
+      "en_original": "Wow! Hey guys, come take a look at this!",
+      "en": "Wow! Hey guys, come take a look at this!"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "窓の外！　窓の外！\r\n雪だよ、雪！",
+      "en_original": "Look out the window! It's snowing!",
+      "en": "Look out the window! It's snowing!"
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "わぁー、ホントだ！",
+      "en_original": "Wow, it really is!",
+      "en": "Wow, it really is!"
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "これは積もるかもしれませんね。",
+      "en_original": "It looks like quite a heavy snowfall, too. ",
+      "en": "It looks like quite a heavy snowfall, too. "
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "えっ？",
+      "en_original": "What?!",
+      "en": "What?!"
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……これは\u0007y008n03忍結界！\r\n発生元は校庭です。",
+      "en_original": "...This is a \u0007y008n15shinobi barrier! It's coming from the campus.",
+      "en": "...This is a \u0007y008n15shinobi barrier! It's coming from the campus."
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "行ってみよう！",
+      "en_original": "Let's go check it out!",
+      "en": "Let's go check it out!"
+    }
+  ]
+}

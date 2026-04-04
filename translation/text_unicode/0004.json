@@ -1,0 +1,3781 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "text_unicode",
+  "source": {
+    "en_json": "archives/text/text_unicode.cat.d/entries/0004.json",
+    "jp_json": "archives/text/text_unicode_jp.cat.d/entries/0004.json",
+    "en_sha256": "6737a7ef6bac46508f01a13468401feb6311239b4f3137f31dd854c9473fb712",
+    "jp_sha256": "2218a9d43c0ed255e8cca981415d83a85901778007c12ea182d4656f8729339a",
+    "section": "0004.json"
+  },
+  "records": [
+    {
+      "index": 0,
+      "id": 0,
+      "jp": "基礎訓練",
+      "en_original": "Basic Training",
+      "en": "Basic Training"
+    },
+    {
+      "index": 1,
+      "id": 1,
+      "jp": "雲雀との手合わせ",
+      "en_original": "Spar with Hibari",
+      "en": "Spar with Hibari"
+    },
+    {
+      "index": 2,
+      "id": 2,
+      "jp": "最上級生として",
+      "en_original": "3rd-Year Student",
+      "en": "3rd-Year Student"
+    },
+    {
+      "index": 3,
+      "id": 3,
+      "jp": "平穏の崩壊",
+      "en_original": "The End of Peace",
+      "en": "The End of Peace"
+    },
+    {
+      "index": 4,
+      "id": 4,
+      "jp": "雲雀の瞳の秘密",
+      "en_original": "Secret of Her Eyes",
+      "en": "Secret of Her Eyes"
+    },
+    {
+      "index": 5,
+      "id": 5,
+      "jp": "忍に必要な覚悟",
+      "en_original": "Shinobi Resolve",
+      "en": "Shinobi Resolve"
+    },
+    {
+      "index": 6,
+      "id": 6,
+      "jp": "忍ごっこ",
+      "en_original": "Play Shinobi",
+      "en": "Play Shinobi"
+    },
+    {
+      "index": 7,
+      "id": 7,
+      "jp": "アゲアゲギャル",
+      "en_original": "Hyper Girl",
+      "en": "Hyper Girl"
+    },
+    {
+      "index": 8,
+      "id": 8,
+      "jp": "二重人格令嬢",
+      "en_original": "Princess of Duality",
+      "en": "Princess of Duality"
+    },
+    {
+      "index": 9,
+      "id": 9,
+      "jp": "学炎祭の洗礼",
+      "en_original": "The Battle Begins",
+      "en": "The Battle Begins"
+    },
+    {
+      "index": 10,
+      "id": 10,
+      "jp": "突入、月閃女学館",
+      "en_original": "Target: Gessen",
+      "en": "Target: Gessen"
+    },
+    {
+      "index": 11,
+      "id": 11,
+      "jp": "命に代えても",
+      "en_original": "At Any Cost",
+      "en": "At Any Cost"
+    },
+    {
+      "index": 12,
+      "id": 12,
+      "jp": "新勢力、襲来",
+      "en_original": "New Force Arrives",
+      "en": "New Force Arrives"
+    },
+    {
+      "index": 13,
+      "id": 13,
+      "jp": "ＶS新生蛇女子３人組",
+      "en_original": "Vs. New Hebijo",
+      "en": "Vs. New Hebijo"
+    },
+    {
+      "index": 14,
+      "id": 14,
+      "jp": "絶・秘伝忍法習得訓練",
+      "en_original": "The Ultimate Secret",
+      "en": "The Ultimate Secret"
+    },
+    {
+      "index": 15,
+      "id": 15,
+      "jp": "バカみたいに",
+      "en_original": "Keep it Simple",
+      "en": "Keep it Simple"
+    },
+    {
+      "index": 16,
+      "id": 16,
+      "jp": "忍としての成長",
+      "en_original": "Shinobi Upbringing",
+      "en": "Shinobi Upbringing"
+    },
+    {
+      "index": 17,
+      "id": 17,
+      "jp": "華眼の代償",
+      "en_original": "The Price of Kagan",
+      "en": "The Price of Kagan"
+    },
+    {
+      "index": 18,
+      "id": 18,
+      "jp": "忍たるもの",
+      "en_original": "As a Shinobi",
+      "en": "As a Shinobi"
+    },
+    {
+      "index": 19,
+      "id": 19,
+      "jp": "誰がために",
+      "en_original": "Fighting for You",
+      "en": "Fighting for You"
+    },
+    {
+      "index": 20,
+      "id": 20,
+      "jp": "戦わねばならぬ時",
+      "en_original": "Time for Battle",
+      "en": "Time for Battle"
+    },
+    {
+      "index": 21,
+      "id": 21,
+      "jp": "命のやりとり",
+      "en_original": "Mortal Combat",
+      "en": "Mortal Combat"
+    },
+    {
+      "index": 22,
+      "id": 22,
+      "jp": "失った時間",
+      "en_original": "Lost Time",
+      "en": "Lost Time"
+    },
+    {
+      "index": 23,
+      "id": 23,
+      "jp": "理想の世界",
+      "en_original": "The Ideal World",
+      "en": "The Ideal World"
+    },
+    {
+      "index": 24,
+      "id": 24,
+      "jp": "任務名_ID24",
+      "en_original": "任務名_ID24",
+      "en": "任務名_ID24"
+    },
+    {
+      "index": 25,
+      "id": 25,
+      "jp": "任務名_ID25",
+      "en_original": "任務名_ID25",
+      "en": "任務名_ID25"
+    },
+    {
+      "index": 26,
+      "id": 26,
+      "jp": "任務名_ID26",
+      "en_original": "任務名_ID26",
+      "en": "任務名_ID26"
+    },
+    {
+      "index": 27,
+      "id": 27,
+      "jp": "任務名_ID27",
+      "en_original": "任務名_ID27",
+      "en": "任務名_ID27"
+    },
+    {
+      "index": 28,
+      "id": 28,
+      "jp": "任務名_ID28",
+      "en_original": "任務名_ID28",
+      "en": "任務名_ID28"
+    },
+    {
+      "index": 29,
+      "id": 29,
+      "jp": "任務名_ID29",
+      "en_original": "任務名_ID29",
+      "en": "任務名_ID29"
+    },
+    {
+      "index": 30,
+      "id": 30,
+      "jp": "任務名_ID30",
+      "en_original": "任務名_ID30",
+      "en": "任務名_ID30"
+    },
+    {
+      "index": 31,
+      "id": 31,
+      "jp": "任務名_ID31",
+      "en_original": "任務名_ID31",
+      "en": "任務名_ID31"
+    },
+    {
+      "index": 32,
+      "id": 32,
+      "jp": "任務名_ID32",
+      "en_original": "任務名_ID32",
+      "en": "任務名_ID32"
+    },
+    {
+      "index": 33,
+      "id": 33,
+      "jp": "任務名_ID33",
+      "en_original": "任務名_ID33",
+      "en": "任務名_ID33"
+    },
+    {
+      "index": 34,
+      "id": 34,
+      "jp": "任務名_ID34",
+      "en_original": "任務名_ID34",
+      "en": "任務名_ID34"
+    },
+    {
+      "index": 35,
+      "id": 35,
+      "jp": "任務名_ID35",
+      "en_original": "任務名_ID35",
+      "en": "任務名_ID35"
+    },
+    {
+      "index": 36,
+      "id": 36,
+      "jp": "任務名_ID36",
+      "en_original": "任務名_ID36",
+      "en": "任務名_ID36"
+    },
+    {
+      "index": 37,
+      "id": 37,
+      "jp": "任務名_ID37",
+      "en_original": "任務名_ID37",
+      "en": "任務名_ID37"
+    },
+    {
+      "index": 38,
+      "id": 38,
+      "jp": "任務名_ID38",
+      "en_original": "任務名_ID38",
+      "en": "任務名_ID38"
+    },
+    {
+      "index": 39,
+      "id": 39,
+      "jp": "任務名_ID39",
+      "en_original": "任務名_ID39",
+      "en": "任務名_ID39"
+    },
+    {
+      "index": 40,
+      "id": 40,
+      "jp": "任務名_ID40",
+      "en_original": "任務名_ID40",
+      "en": "任務名_ID40"
+    },
+    {
+      "index": 41,
+      "id": 41,
+      "jp": "任務名_ID41",
+      "en_original": "任務名_ID41",
+      "en": "任務名_ID41"
+    },
+    {
+      "index": 42,
+      "id": 42,
+      "jp": "任務名_ID42",
+      "en_original": "任務名_ID42",
+      "en": "任務名_ID42"
+    },
+    {
+      "index": 43,
+      "id": 43,
+      "jp": "任務名_ID43",
+      "en_original": "任務名_ID43",
+      "en": "任務名_ID43"
+    },
+    {
+      "index": 44,
+      "id": 44,
+      "jp": "任務名_ID44",
+      "en_original": "任務名_ID44",
+      "en": "任務名_ID44"
+    },
+    {
+      "index": 45,
+      "id": 45,
+      "jp": "任務名_ID45",
+      "en_original": "任務名_ID45",
+      "en": "任務名_ID45"
+    },
+    {
+      "index": 46,
+      "id": 46,
+      "jp": "任務名_ID46",
+      "en_original": "任務名_ID46",
+      "en": "任務名_ID46"
+    },
+    {
+      "index": 47,
+      "id": 47,
+      "jp": "任務名_ID47",
+      "en_original": "任務名_ID47",
+      "en": "任務名_ID47"
+    },
+    {
+      "index": 48,
+      "id": 48,
+      "jp": "任務名_ID48",
+      "en_original": "任務名_ID48",
+      "en": "任務名_ID48"
+    },
+    {
+      "index": 49,
+      "id": 49,
+      "jp": "任務名_ID49",
+      "en_original": "任務名_ID49",
+      "en": "任務名_ID49"
+    },
+    {
+      "index": 50,
+      "id": 50,
+      "jp": "任務名_ID50",
+      "en_original": "任務名_ID50",
+      "en": "任務名_ID50"
+    },
+    {
+      "index": 51,
+      "id": 51,
+      "jp": "任務名_ID51",
+      "en_original": "任務名_ID51",
+      "en": "任務名_ID51"
+    },
+    {
+      "index": 52,
+      "id": 52,
+      "jp": "任務名_ID52",
+      "en_original": "任務名_ID52",
+      "en": "任務名_ID52"
+    },
+    {
+      "index": 53,
+      "id": 53,
+      "jp": "任務名_ID53",
+      "en_original": "任務名_ID53",
+      "en": "任務名_ID53"
+    },
+    {
+      "index": 54,
+      "id": 54,
+      "jp": "任務名_ID54",
+      "en_original": "任務名_ID54",
+      "en": "任務名_ID54"
+    },
+    {
+      "index": 55,
+      "id": 55,
+      "jp": "任務名_ID55",
+      "en_original": "任務名_ID55",
+      "en": "任務名_ID55"
+    },
+    {
+      "index": 56,
+      "id": 56,
+      "jp": "任務名_ID56",
+      "en_original": "任務名_ID56",
+      "en": "任務名_ID56"
+    },
+    {
+      "index": 57,
+      "id": 57,
+      "jp": "任務名_ID57",
+      "en_original": "任務名_ID57",
+      "en": "任務名_ID57"
+    },
+    {
+      "index": 58,
+      "id": 58,
+      "jp": "任務名_ID58",
+      "en_original": "任務名_ID58",
+      "en": "任務名_ID58"
+    },
+    {
+      "index": 59,
+      "id": 59,
+      "jp": "任務名_ID59",
+      "en_original": "任務名_ID59",
+      "en": "任務名_ID59"
+    },
+    {
+      "index": 60,
+      "id": 60,
+      "jp": "任務名_ID60",
+      "en_original": "任務名_ID60",
+      "en": "任務名_ID60"
+    },
+    {
+      "index": 61,
+      "id": 61,
+      "jp": "任務名_ID61",
+      "en_original": "任務名_ID61",
+      "en": "任務名_ID61"
+    },
+    {
+      "index": 62,
+      "id": 62,
+      "jp": "任務名_ID62",
+      "en_original": "任務名_ID62",
+      "en": "任務名_ID62"
+    },
+    {
+      "index": 63,
+      "id": 63,
+      "jp": "任務名_ID63",
+      "en_original": "任務名_ID63",
+      "en": "任務名_ID63"
+    },
+    {
+      "index": 64,
+      "id": 64,
+      "jp": "任務名_ID64",
+      "en_original": "任務名_ID64",
+      "en": "任務名_ID64"
+    },
+    {
+      "index": 65,
+      "id": 65,
+      "jp": "任務名_ID65",
+      "en_original": "任務名_ID65",
+      "en": "任務名_ID65"
+    },
+    {
+      "index": 66,
+      "id": 66,
+      "jp": "任務名_ID66",
+      "en_original": "任務名_ID66",
+      "en": "任務名_ID66"
+    },
+    {
+      "index": 67,
+      "id": 67,
+      "jp": "任務名_ID67",
+      "en_original": "任務名_ID67",
+      "en": "任務名_ID67"
+    },
+    {
+      "index": 68,
+      "id": 68,
+      "jp": "任務名_ID68",
+      "en_original": "任務名_ID68",
+      "en": "任務名_ID68"
+    },
+    {
+      "index": 69,
+      "id": 69,
+      "jp": "任務名_ID69",
+      "en_original": "任務名_ID69",
+      "en": "任務名_ID69"
+    },
+    {
+      "index": 70,
+      "id": 70,
+      "jp": "任務名_ID70",
+      "en_original": "任務名_ID70",
+      "en": "任務名_ID70"
+    },
+    {
+      "index": 71,
+      "id": 71,
+      "jp": "任務名_ID71",
+      "en_original": "任務名_ID71",
+      "en": "任務名_ID71"
+    },
+    {
+      "index": 72,
+      "id": 72,
+      "jp": "任務名_ID72",
+      "en_original": "任務名_ID72",
+      "en": "任務名_ID72"
+    },
+    {
+      "index": 73,
+      "id": 73,
+      "jp": "任務名_ID73",
+      "en_original": "任務名_ID73",
+      "en": "任務名_ID73"
+    },
+    {
+      "index": 74,
+      "id": 74,
+      "jp": "任務名_ID74",
+      "en_original": "任務名_ID74",
+      "en": "任務名_ID74"
+    },
+    {
+      "index": 75,
+      "id": 75,
+      "jp": "任務名_ID75",
+      "en_original": "任務名_ID75",
+      "en": "任務名_ID75"
+    },
+    {
+      "index": 76,
+      "id": 76,
+      "jp": "任務名_ID76",
+      "en_original": "任務名_ID76",
+      "en": "任務名_ID76"
+    },
+    {
+      "index": 77,
+      "id": 77,
+      "jp": "任務名_ID77",
+      "en_original": "任務名_ID77",
+      "en": "任務名_ID77"
+    },
+    {
+      "index": 78,
+      "id": 78,
+      "jp": "任務名_ID78",
+      "en_original": "任務名_ID78",
+      "en": "任務名_ID78"
+    },
+    {
+      "index": 79,
+      "id": 79,
+      "jp": "任務名_ID79",
+      "en_original": "任務名_ID79",
+      "en": "任務名_ID79"
+    },
+    {
+      "index": 80,
+      "id": 80,
+      "jp": "任務名_ID80",
+      "en_original": "任務名_ID80",
+      "en": "任務名_ID80"
+    },
+    {
+      "index": 81,
+      "id": 81,
+      "jp": "任務名_ID81",
+      "en_original": "任務名_ID81",
+      "en": "任務名_ID81"
+    },
+    {
+      "index": 82,
+      "id": 82,
+      "jp": "任務名_ID82",
+      "en_original": "任務名_ID82",
+      "en": "任務名_ID82"
+    },
+    {
+      "index": 83,
+      "id": 83,
+      "jp": "任務名_ID83",
+      "en_original": "任務名_ID83",
+      "en": "任務名_ID83"
+    },
+    {
+      "index": 84,
+      "id": 84,
+      "jp": "任務名_ID84",
+      "en_original": "任務名_ID84",
+      "en": "任務名_ID84"
+    },
+    {
+      "index": 85,
+      "id": 85,
+      "jp": "任務名_ID85",
+      "en_original": "任務名_ID85",
+      "en": "任務名_ID85"
+    },
+    {
+      "index": 86,
+      "id": 86,
+      "jp": "任務名_ID86",
+      "en_original": "任務名_ID86",
+      "en": "任務名_ID86"
+    },
+    {
+      "index": 87,
+      "id": 87,
+      "jp": "任務名_ID87",
+      "en_original": "任務名_ID87",
+      "en": "任務名_ID87"
+    },
+    {
+      "index": 88,
+      "id": 88,
+      "jp": "任務名_ID88",
+      "en_original": "任務名_ID88",
+      "en": "任務名_ID88"
+    },
+    {
+      "index": 89,
+      "id": 89,
+      "jp": "任務名_ID89",
+      "en_original": "任務名_ID89",
+      "en": "任務名_ID89"
+    },
+    {
+      "index": 90,
+      "id": 90,
+      "jp": "任務名_ID90",
+      "en_original": "任務名_ID90",
+      "en": "任務名_ID90"
+    },
+    {
+      "index": 91,
+      "id": 91,
+      "jp": "任務名_ID91",
+      "en_original": "任務名_ID91",
+      "en": "任務名_ID91"
+    },
+    {
+      "index": 92,
+      "id": 92,
+      "jp": "任務名_ID92",
+      "en_original": "任務名_ID92",
+      "en": "任務名_ID92"
+    },
+    {
+      "index": 93,
+      "id": 93,
+      "jp": "任務名_ID93",
+      "en_original": "任務名_ID93",
+      "en": "任務名_ID93"
+    },
+    {
+      "index": 94,
+      "id": 94,
+      "jp": "任務名_ID94",
+      "en_original": "任務名_ID94",
+      "en": "任務名_ID94"
+    },
+    {
+      "index": 95,
+      "id": 95,
+      "jp": "任務名_ID95",
+      "en_original": "任務名_ID95",
+      "en": "任務名_ID95"
+    },
+    {
+      "index": 96,
+      "id": 96,
+      "jp": "任務名_ID96",
+      "en_original": "任務名_ID96",
+      "en": "任務名_ID96"
+    },
+    {
+      "index": 97,
+      "id": 97,
+      "jp": "任務名_ID97",
+      "en_original": "任務名_ID97",
+      "en": "任務名_ID97"
+    },
+    {
+      "index": 98,
+      "id": 98,
+      "jp": "任務名_ID98",
+      "en_original": "任務名_ID98",
+      "en": "任務名_ID98"
+    },
+    {
+      "index": 99,
+      "id": 99,
+      "jp": "任務名_ID99",
+      "en_original": "任務名_ID99",
+      "en": "任務名_ID99"
+    },
+    {
+      "index": 100,
+      "id": 100,
+      "jp": "エンジョイライフ",
+      "en_original": "Enjoy Life!",
+      "en": "Enjoy Life!"
+    },
+    {
+      "index": 101,
+      "id": 101,
+      "jp": "厳しくお片づけ",
+      "en_original": "Spartan Cleaning",
+      "en": "Spartan Cleaning"
+    },
+    {
+      "index": 102,
+      "id": 102,
+      "jp": "南都の面",
+      "en_original": "Mask of the South ",
+      "en": "Mask of the South "
+    },
+    {
+      "index": 103,
+      "id": 103,
+      "jp": "善を蝕む悪",
+      "en_original": "Evil Eating Good",
+      "en": "Evil Eating Good"
+    },
+    {
+      "index": 104,
+      "id": 104,
+      "jp": "どんぐりの背比べ",
+      "en_original": "Maturity Contest",
+      "en": "Maturity Contest"
+    },
+    {
+      "index": 105,
+      "id": 105,
+      "jp": "隠鬼の眼",
+      "en_original": "Devil's Eye",
+      "en": "Devil's Eye"
+    },
+    {
+      "index": 106,
+      "id": 106,
+      "jp": "仮面のご令嬢",
+      "en_original": "Masked Princess",
+      "en": "Masked Princess"
+    },
+    {
+      "index": 107,
+      "id": 107,
+      "jp": "快楽至上主義",
+      "en_original": "Supreme Pleasure",
+      "en": "Supreme Pleasure"
+    },
+    {
+      "index": 108,
+      "id": 108,
+      "jp": "善忍VS善忍",
+      "en_original": "Shinobi in Conflict",
+      "en": "Shinobi in Conflict"
+    },
+    {
+      "index": 109,
+      "id": 109,
+      "jp": "善と悪の違い",
+      "en_original": "Good and Evil",
+      "en": "Good and Evil"
+    },
+    {
+      "index": 110,
+      "id": 110,
+      "jp": "見た目通り",
+      "en_original": "Only Skin Deep",
+      "en": "Only Skin Deep"
+    },
+    {
+      "index": 111,
+      "id": 111,
+      "jp": "悪＝悪い？",
+      "en_original": "Is Evil Bad?",
+      "en": "Is Evil Bad?"
+    },
+    {
+      "index": 112,
+      "id": 112,
+      "jp": "帰るべき場所",
+      "en_original": "Place to Return",
+      "en": "Place to Return"
+    },
+    {
+      "index": 113,
+      "id": 113,
+      "jp": "善と悪の生きる道",
+      "en_original": "The Path of Good",
+      "en": "The Path of Good"
+    },
+    {
+      "index": 114,
+      "id": 114,
+      "jp": "意外と読書家",
+      "en_original": "Secret Bibliophile",
+      "en": "Secret Bibliophile"
+    },
+    {
+      "index": 115,
+      "id": 115,
+      "jp": "遊んでくれるひと",
+      "en_original": "Who Wants to Play?",
+      "en": "Who Wants to Play?"
+    },
+    {
+      "index": 116,
+      "id": 116,
+      "jp": "同郷の悪忍",
+      "en_original": "Small World",
+      "en": "Small World"
+    },
+    {
+      "index": 117,
+      "id": 117,
+      "jp": "自由な生き方",
+      "en_original": "Free Spirit",
+      "en": "Free Spirit"
+    },
+    {
+      "index": 118,
+      "id": 118,
+      "jp": "悪の中の光",
+      "en_original": "Light in the Dark",
+      "en": "Light in the Dark"
+    },
+    {
+      "index": 119,
+      "id": 119,
+      "jp": "本当の大人",
+      "en_original": "True Adult",
+      "en": "True Adult"
+    },
+    {
+      "index": 120,
+      "id": 120,
+      "jp": "本当に欲しいもの",
+      "en_original": "What I Really Want",
+      "en": "What I Really Want"
+    },
+    {
+      "index": 121,
+      "id": 121,
+      "jp": "通じ合う気持ち",
+      "en_original": "To Understand",
+      "en": "To Understand"
+    },
+    {
+      "index": 122,
+      "id": 122,
+      "jp": "友のために",
+      "en_original": "For Friends",
+      "en": "For Friends"
+    },
+    {
+      "index": 123,
+      "id": 123,
+      "jp": "悪と交わる善",
+      "en_original": "Flirting with Evil",
+      "en": "Flirting with Evil"
+    },
+    {
+      "index": 124,
+      "id": 124,
+      "jp": "任務名_ID124",
+      "en_original": "任務名_ID124",
+      "en": "任務名_ID124"
+    },
+    {
+      "index": 125,
+      "id": 125,
+      "jp": "任務名_ID125",
+      "en_original": "任務名_ID125",
+      "en": "任務名_ID125"
+    },
+    {
+      "index": 126,
+      "id": 126,
+      "jp": "任務名_ID126",
+      "en_original": "任務名_ID126",
+      "en": "任務名_ID126"
+    },
+    {
+      "index": 127,
+      "id": 127,
+      "jp": "任務名_ID127",
+      "en_original": "任務名_ID127",
+      "en": "任務名_ID127"
+    },
+    {
+      "index": 128,
+      "id": 128,
+      "jp": "任務名_ID128",
+      "en_original": "任務名_ID128",
+      "en": "任務名_ID128"
+    },
+    {
+      "index": 129,
+      "id": 129,
+      "jp": "任務名_ID129",
+      "en_original": "任務名_ID129",
+      "en": "任務名_ID129"
+    },
+    {
+      "index": 130,
+      "id": 130,
+      "jp": "任務名_ID130",
+      "en_original": "任務名_ID130",
+      "en": "任務名_ID130"
+    },
+    {
+      "index": 131,
+      "id": 131,
+      "jp": "任務名_ID131",
+      "en_original": "任務名_ID131",
+      "en": "任務名_ID131"
+    },
+    {
+      "index": 132,
+      "id": 132,
+      "jp": "任務名_ID132",
+      "en_original": "任務名_ID132",
+      "en": "任務名_ID132"
+    },
+    {
+      "index": 133,
+      "id": 133,
+      "jp": "任務名_ID133",
+      "en_original": "任務名_ID133",
+      "en": "任務名_ID133"
+    },
+    {
+      "index": 134,
+      "id": 134,
+      "jp": "任務名_ID134",
+      "en_original": "任務名_ID134",
+      "en": "任務名_ID134"
+    },
+    {
+      "index": 135,
+      "id": 135,
+      "jp": "任務名_ID135",
+      "en_original": "任務名_ID135",
+      "en": "任務名_ID135"
+    },
+    {
+      "index": 136,
+      "id": 136,
+      "jp": "任務名_ID136",
+      "en_original": "任務名_ID136",
+      "en": "任務名_ID136"
+    },
+    {
+      "index": 137,
+      "id": 137,
+      "jp": "任務名_ID137",
+      "en_original": "任務名_ID137",
+      "en": "任務名_ID137"
+    },
+    {
+      "index": 138,
+      "id": 138,
+      "jp": "任務名_ID138",
+      "en_original": "任務名_ID138",
+      "en": "任務名_ID138"
+    },
+    {
+      "index": 139,
+      "id": 139,
+      "jp": "任務名_ID139",
+      "en_original": "任務名_ID139",
+      "en": "任務名_ID139"
+    },
+    {
+      "index": 140,
+      "id": 140,
+      "jp": "任務名_ID140",
+      "en_original": "任務名_ID140",
+      "en": "任務名_ID140"
+    },
+    {
+      "index": 141,
+      "id": 141,
+      "jp": "任務名_ID141",
+      "en_original": "任務名_ID141",
+      "en": "任務名_ID141"
+    },
+    {
+      "index": 142,
+      "id": 142,
+      "jp": "任務名_ID142",
+      "en_original": "任務名_ID142",
+      "en": "任務名_ID142"
+    },
+    {
+      "index": 143,
+      "id": 143,
+      "jp": "任務名_ID143",
+      "en_original": "任務名_ID143",
+      "en": "任務名_ID143"
+    },
+    {
+      "index": 144,
+      "id": 144,
+      "jp": "任務名_ID144",
+      "en_original": "任務名_ID144",
+      "en": "任務名_ID144"
+    },
+    {
+      "index": 145,
+      "id": 145,
+      "jp": "任務名_ID145",
+      "en_original": "任務名_ID145",
+      "en": "任務名_ID145"
+    },
+    {
+      "index": 146,
+      "id": 146,
+      "jp": "任務名_ID146",
+      "en_original": "任務名_ID146",
+      "en": "任務名_ID146"
+    },
+    {
+      "index": 147,
+      "id": 147,
+      "jp": "任務名_ID147",
+      "en_original": "任務名_ID147",
+      "en": "任務名_ID147"
+    },
+    {
+      "index": 148,
+      "id": 148,
+      "jp": "任務名_ID148",
+      "en_original": "任務名_ID148",
+      "en": "任務名_ID148"
+    },
+    {
+      "index": 149,
+      "id": 149,
+      "jp": "任務名_ID149",
+      "en_original": "任務名_ID149",
+      "en": "任務名_ID149"
+    },
+    {
+      "index": 150,
+      "id": 150,
+      "jp": "任務名_ID150",
+      "en_original": "任務名_ID150",
+      "en": "任務名_ID150"
+    },
+    {
+      "index": 151,
+      "id": 151,
+      "jp": "任務名_ID151",
+      "en_original": "任務名_ID151",
+      "en": "任務名_ID151"
+    },
+    {
+      "index": 152,
+      "id": 152,
+      "jp": "任務名_ID152",
+      "en_original": "任務名_ID152",
+      "en": "任務名_ID152"
+    },
+    {
+      "index": 153,
+      "id": 153,
+      "jp": "任務名_ID153",
+      "en_original": "任務名_ID153",
+      "en": "任務名_ID153"
+    },
+    {
+      "index": 154,
+      "id": 154,
+      "jp": "任務名_ID154",
+      "en_original": "任務名_ID154",
+      "en": "任務名_ID154"
+    },
+    {
+      "index": 155,
+      "id": 155,
+      "jp": "任務名_ID155",
+      "en_original": "任務名_ID155",
+      "en": "任務名_ID155"
+    },
+    {
+      "index": 156,
+      "id": 156,
+      "jp": "任務名_ID156",
+      "en_original": "任務名_ID156",
+      "en": "任務名_ID156"
+    },
+    {
+      "index": 157,
+      "id": 157,
+      "jp": "任務名_ID157",
+      "en_original": "任務名_ID157",
+      "en": "任務名_ID157"
+    },
+    {
+      "index": 158,
+      "id": 158,
+      "jp": "任務名_ID158",
+      "en_original": "任務名_ID158",
+      "en": "任務名_ID158"
+    },
+    {
+      "index": 159,
+      "id": 159,
+      "jp": "任務名_ID159",
+      "en_original": "任務名_ID159",
+      "en": "任務名_ID159"
+    },
+    {
+      "index": 160,
+      "id": 160,
+      "jp": "任務名_ID160",
+      "en_original": "任務名_ID160",
+      "en": "任務名_ID160"
+    },
+    {
+      "index": 161,
+      "id": 161,
+      "jp": "任務名_ID161",
+      "en_original": "任務名_ID161",
+      "en": "任務名_ID161"
+    },
+    {
+      "index": 162,
+      "id": 162,
+      "jp": "任務名_ID162",
+      "en_original": "任務名_ID162",
+      "en": "任務名_ID162"
+    },
+    {
+      "index": 163,
+      "id": 163,
+      "jp": "任務名_ID163",
+      "en_original": "任務名_ID163",
+      "en": "任務名_ID163"
+    },
+    {
+      "index": 164,
+      "id": 164,
+      "jp": "任務名_ID164",
+      "en_original": "任務名_ID164",
+      "en": "任務名_ID164"
+    },
+    {
+      "index": 165,
+      "id": 165,
+      "jp": "任務名_ID165",
+      "en_original": "任務名_ID165",
+      "en": "任務名_ID165"
+    },
+    {
+      "index": 166,
+      "id": 166,
+      "jp": "任務名_ID166",
+      "en_original": "任務名_ID166",
+      "en": "任務名_ID166"
+    },
+    {
+      "index": 167,
+      "id": 167,
+      "jp": "任務名_ID167",
+      "en_original": "任務名_ID167",
+      "en": "任務名_ID167"
+    },
+    {
+      "index": 168,
+      "id": 168,
+      "jp": "任務名_ID168",
+      "en_original": "任務名_ID168",
+      "en": "任務名_ID168"
+    },
+    {
+      "index": 169,
+      "id": 169,
+      "jp": "任務名_ID169",
+      "en_original": "任務名_ID169",
+      "en": "任務名_ID169"
+    },
+    {
+      "index": 170,
+      "id": 170,
+      "jp": "任務名_ID170",
+      "en_original": "任務名_ID170",
+      "en": "任務名_ID170"
+    },
+    {
+      "index": 171,
+      "id": 171,
+      "jp": "任務名_ID171",
+      "en_original": "任務名_ID171",
+      "en": "任務名_ID171"
+    },
+    {
+      "index": 172,
+      "id": 172,
+      "jp": "任務名_ID172",
+      "en_original": "任務名_ID172",
+      "en": "任務名_ID172"
+    },
+    {
+      "index": 173,
+      "id": 173,
+      "jp": "任務名_ID173",
+      "en_original": "任務名_ID173",
+      "en": "任務名_ID173"
+    },
+    {
+      "index": 174,
+      "id": 174,
+      "jp": "任務名_ID174",
+      "en_original": "任務名_ID174",
+      "en": "任務名_ID174"
+    },
+    {
+      "index": 175,
+      "id": 175,
+      "jp": "任務名_ID175",
+      "en_original": "任務名_ID175",
+      "en": "任務名_ID175"
+    },
+    {
+      "index": 176,
+      "id": 176,
+      "jp": "任務名_ID176",
+      "en_original": "任務名_ID176",
+      "en": "任務名_ID176"
+    },
+    {
+      "index": 177,
+      "id": 177,
+      "jp": "任務名_ID177",
+      "en_original": "任務名_ID177",
+      "en": "任務名_ID177"
+    },
+    {
+      "index": 178,
+      "id": 178,
+      "jp": "任務名_ID178",
+      "en_original": "任務名_ID178",
+      "en": "任務名_ID178"
+    },
+    {
+      "index": 179,
+      "id": 179,
+      "jp": "任務名_ID179",
+      "en_original": "任務名_ID179",
+      "en": "任務名_ID179"
+    },
+    {
+      "index": 180,
+      "id": 180,
+      "jp": "任務名_ID180",
+      "en_original": "任務名_ID180",
+      "en": "任務名_ID180"
+    },
+    {
+      "index": 181,
+      "id": 181,
+      "jp": "任務名_ID181",
+      "en_original": "任務名_ID181",
+      "en": "任務名_ID181"
+    },
+    {
+      "index": 182,
+      "id": 182,
+      "jp": "任務名_ID182",
+      "en_original": "任務名_ID182",
+      "en": "任務名_ID182"
+    },
+    {
+      "index": 183,
+      "id": 183,
+      "jp": "任務名_ID183",
+      "en_original": "任務名_ID183",
+      "en": "任務名_ID183"
+    },
+    {
+      "index": 184,
+      "id": 184,
+      "jp": "任務名_ID184",
+      "en_original": "任務名_ID184",
+      "en": "任務名_ID184"
+    },
+    {
+      "index": 185,
+      "id": 185,
+      "jp": "任務名_ID185",
+      "en_original": "任務名_ID185",
+      "en": "任務名_ID185"
+    },
+    {
+      "index": 186,
+      "id": 186,
+      "jp": "任務名_ID186",
+      "en_original": "任務名_ID186",
+      "en": "任務名_ID186"
+    },
+    {
+      "index": 187,
+      "id": 187,
+      "jp": "任務名_ID187",
+      "en_original": "任務名_ID187",
+      "en": "任務名_ID187"
+    },
+    {
+      "index": 188,
+      "id": 188,
+      "jp": "任務名_ID188",
+      "en_original": "任務名_ID188",
+      "en": "任務名_ID188"
+    },
+    {
+      "index": 189,
+      "id": 189,
+      "jp": "任務名_ID189",
+      "en_original": "任務名_ID189",
+      "en": "任務名_ID189"
+    },
+    {
+      "index": 190,
+      "id": 190,
+      "jp": "任務名_ID190",
+      "en_original": "任務名_ID190",
+      "en": "任務名_ID190"
+    },
+    {
+      "index": 191,
+      "id": 191,
+      "jp": "任務名_ID191",
+      "en_original": "任務名_ID191",
+      "en": "任務名_ID191"
+    },
+    {
+      "index": 192,
+      "id": 192,
+      "jp": "任務名_ID192",
+      "en_original": "任務名_ID192",
+      "en": "任務名_ID192"
+    },
+    {
+      "index": 193,
+      "id": 193,
+      "jp": "任務名_ID193",
+      "en_original": "任務名_ID193",
+      "en": "任務名_ID193"
+    },
+    {
+      "index": 194,
+      "id": 194,
+      "jp": "任務名_ID194",
+      "en_original": "任務名_ID194",
+      "en": "任務名_ID194"
+    },
+    {
+      "index": 195,
+      "id": 195,
+      "jp": "任務名_ID195",
+      "en_original": "任務名_ID195",
+      "en": "任務名_ID195"
+    },
+    {
+      "index": 196,
+      "id": 196,
+      "jp": "任務名_ID196",
+      "en_original": "任務名_ID196",
+      "en": "任務名_ID196"
+    },
+    {
+      "index": 197,
+      "id": 197,
+      "jp": "任務名_ID197",
+      "en_original": "任務名_ID197",
+      "en": "任務名_ID197"
+    },
+    {
+      "index": 198,
+      "id": 198,
+      "jp": "任務名_ID198",
+      "en_original": "任務名_ID198",
+      "en": "任務名_ID198"
+    },
+    {
+      "index": 199,
+      "id": 199,
+      "jp": "任務名_ID199",
+      "en_original": "任務名_ID199",
+      "en": "任務名_ID199"
+    },
+    {
+      "index": 200,
+      "id": 200,
+      "jp": "復活の狼煙",
+      "en_original": "New Hebijo's Signal",
+      "en": "New Hebijo's Signal"
+    },
+    {
+      "index": 201,
+      "id": 201,
+      "jp": "選抜メンバー探し",
+      "en_original": "Assemble a Team",
+      "en": "Assemble a Team"
+    },
+    {
+      "index": 202,
+      "id": 202,
+      "jp": "禍魂の力",
+      "en_original": "Power of Calamity",
+      "en": "Power of Calamity"
+    },
+    {
+      "index": 203,
+      "id": 203,
+      "jp": "魔弾の射手",
+      "en_original": "Der Freischütz",
+      "en": "Der Freischütz"
+    },
+    {
+      "index": 204,
+      "id": 204,
+      "jp": "バレットバレリーナ",
+      "en_original": "Bullet Ballerina",
+      "en": "Bullet Ballerina"
+    },
+    {
+      "index": 205,
+      "id": 205,
+      "jp": "いわれなき復讐",
+      "en_original": "Live for Revenge",
+      "en": "Live for Revenge"
+    },
+    {
+      "index": 206,
+      "id": 206,
+      "jp": "復讐の年季",
+      "en_original": "Vengeance Master",
+      "en": "Vengeance Master"
+    },
+    {
+      "index": 207,
+      "id": 207,
+      "jp": "みだれ髪",
+      "en_original": "Tousled Hair",
+      "en": "Tousled Hair"
+    },
+    {
+      "index": 208,
+      "id": 208,
+      "jp": "弱さの代償",
+      "en_original": "Price of Weakness",
+      "en": "Price of Weakness"
+    },
+    {
+      "index": 209,
+      "id": 209,
+      "jp": "本当の力",
+      "en_original": "True Power",
+      "en": "True Power"
+    },
+    {
+      "index": 210,
+      "id": 210,
+      "jp": "月閃からの招待状",
+      "en_original": "Gessen's Invitation",
+      "en": "Gessen's Invitation"
+    },
+    {
+      "index": 211,
+      "id": 211,
+      "jp": "蛇女の誇り",
+      "en_original": "The Pride of Hebijo",
+      "en": "The Pride of Hebijo"
+    },
+    {
+      "index": 212,
+      "id": 212,
+      "jp": "裏切りの理由",
+      "en_original": "Reason for Treason",
+      "en": "Reason for Treason"
+    },
+    {
+      "index": 213,
+      "id": 213,
+      "jp": "べべたんといっしょ",
+      "en_original": "With Bebeby",
+      "en": "With Bebeby"
+    },
+    {
+      "index": 214,
+      "id": 214,
+      "jp": "黒炎と白氷の輪舞曲",
+      "en_original": "Black Fire, White Ice",
+      "en": "Black Fire, White Ice"
+    },
+    {
+      "index": 215,
+      "id": 215,
+      "jp": "需要と供給のバランス",
+      "en_original": "Supply and Demand",
+      "en": "Supply and Demand"
+    },
+    {
+      "index": 216,
+      "id": 216,
+      "jp": "そのまま",
+      "en_original": "As It Is",
+      "en": "As It Is"
+    },
+    {
+      "index": 217,
+      "id": 217,
+      "jp": "絆",
+      "en_original": "The Bond",
+      "en": "The Bond"
+    },
+    {
+      "index": 218,
+      "id": 218,
+      "jp": "願いと誇り",
+      "en_original": "Wishes and Pride",
+      "en": "Wishes and Pride"
+    },
+    {
+      "index": 219,
+      "id": 219,
+      "jp": "散り際の言葉",
+      "en_original": "The Last Word",
+      "en": "The Last Word"
+    },
+    {
+      "index": 220,
+      "id": 220,
+      "jp": "狂い始めた歯車",
+      "en_original": "Wheels Coming Off",
+      "en": "Wheels Coming Off"
+    },
+    {
+      "index": 221,
+      "id": 221,
+      "jp": "愚直な引き金",
+      "en_original": "Point of No Return",
+      "en": "Point of No Return"
+    },
+    {
+      "index": 222,
+      "id": 222,
+      "jp": "復讐の終い",
+      "en_original": "No More Vengeance",
+      "en": "No More Vengeance"
+    },
+    {
+      "index": 223,
+      "id": 223,
+      "jp": "忍にとって必要なもの",
+      "en_original": "What Shinobi Need",
+      "en": "What Shinobi Need"
+    },
+    {
+      "index": 224,
+      "id": 224,
+      "jp": "任務名_ID224",
+      "en_original": "任務名_ID224",
+      "en": "任務名_ID224"
+    },
+    {
+      "index": 225,
+      "id": 225,
+      "jp": "任務名_ID225",
+      "en_original": "任務名_ID225",
+      "en": "任務名_ID225"
+    },
+    {
+      "index": 226,
+      "id": 226,
+      "jp": "任務名_ID226",
+      "en_original": "任務名_ID226",
+      "en": "任務名_ID226"
+    },
+    {
+      "index": 227,
+      "id": 227,
+      "jp": "任務名_ID227",
+      "en_original": "任務名_ID227",
+      "en": "任務名_ID227"
+    },
+    {
+      "index": 228,
+      "id": 228,
+      "jp": "任務名_ID228",
+      "en_original": "任務名_ID228",
+      "en": "任務名_ID228"
+    },
+    {
+      "index": 229,
+      "id": 229,
+      "jp": "任務名_ID229",
+      "en_original": "任務名_ID229",
+      "en": "任務名_ID229"
+    },
+    {
+      "index": 230,
+      "id": 230,
+      "jp": "任務名_ID230",
+      "en_original": "任務名_ID230",
+      "en": "任務名_ID230"
+    },
+    {
+      "index": 231,
+      "id": 231,
+      "jp": "任務名_ID231",
+      "en_original": "任務名_ID231",
+      "en": "任務名_ID231"
+    },
+    {
+      "index": 232,
+      "id": 232,
+      "jp": "任務名_ID232",
+      "en_original": "任務名_ID232",
+      "en": "任務名_ID232"
+    },
+    {
+      "index": 233,
+      "id": 233,
+      "jp": "任務名_ID233",
+      "en_original": "任務名_ID233",
+      "en": "任務名_ID233"
+    },
+    {
+      "index": 234,
+      "id": 234,
+      "jp": "任務名_ID234",
+      "en_original": "任務名_ID234",
+      "en": "任務名_ID234"
+    },
+    {
+      "index": 235,
+      "id": 235,
+      "jp": "任務名_ID235",
+      "en_original": "任務名_ID235",
+      "en": "任務名_ID235"
+    },
+    {
+      "index": 236,
+      "id": 236,
+      "jp": "任務名_ID236",
+      "en_original": "任務名_ID236",
+      "en": "任務名_ID236"
+    },
+    {
+      "index": 237,
+      "id": 237,
+      "jp": "任務名_ID237",
+      "en_original": "任務名_ID237",
+      "en": "任務名_ID237"
+    },
+    {
+      "index": 238,
+      "id": 238,
+      "jp": "任務名_ID238",
+      "en_original": "任務名_ID238",
+      "en": "任務名_ID238"
+    },
+    {
+      "index": 239,
+      "id": 239,
+      "jp": "任務名_ID239",
+      "en_original": "任務名_ID239",
+      "en": "任務名_ID239"
+    },
+    {
+      "index": 240,
+      "id": 240,
+      "jp": "任務名_ID240",
+      "en_original": "任務名_ID240",
+      "en": "任務名_ID240"
+    },
+    {
+      "index": 241,
+      "id": 241,
+      "jp": "任務名_ID241",
+      "en_original": "任務名_ID241",
+      "en": "任務名_ID241"
+    },
+    {
+      "index": 242,
+      "id": 242,
+      "jp": "任務名_ID242",
+      "en_original": "任務名_ID242",
+      "en": "任務名_ID242"
+    },
+    {
+      "index": 243,
+      "id": 243,
+      "jp": "任務名_ID243",
+      "en_original": "任務名_ID243",
+      "en": "任務名_ID243"
+    },
+    {
+      "index": 244,
+      "id": 244,
+      "jp": "任務名_ID244",
+      "en_original": "任務名_ID244",
+      "en": "任務名_ID244"
+    },
+    {
+      "index": 245,
+      "id": 245,
+      "jp": "任務名_ID245",
+      "en_original": "任務名_ID245",
+      "en": "任務名_ID245"
+    },
+    {
+      "index": 246,
+      "id": 246,
+      "jp": "任務名_ID246",
+      "en_original": "任務名_ID246",
+      "en": "任務名_ID246"
+    },
+    {
+      "index": 247,
+      "id": 247,
+      "jp": "任務名_ID247",
+      "en_original": "任務名_ID247",
+      "en": "任務名_ID247"
+    },
+    {
+      "index": 248,
+      "id": 248,
+      "jp": "任務名_ID248",
+      "en_original": "任務名_ID248",
+      "en": "任務名_ID248"
+    },
+    {
+      "index": 249,
+      "id": 249,
+      "jp": "任務名_ID249",
+      "en_original": "任務名_ID249",
+      "en": "任務名_ID249"
+    },
+    {
+      "index": 250,
+      "id": 250,
+      "jp": "任務名_ID250",
+      "en_original": "任務名_ID250",
+      "en": "任務名_ID250"
+    },
+    {
+      "index": 251,
+      "id": 251,
+      "jp": "任務名_ID251",
+      "en_original": "任務名_ID251",
+      "en": "任務名_ID251"
+    },
+    {
+      "index": 252,
+      "id": 252,
+      "jp": "任務名_ID252",
+      "en_original": "任務名_ID252",
+      "en": "任務名_ID252"
+    },
+    {
+      "index": 253,
+      "id": 253,
+      "jp": "任務名_ID253",
+      "en_original": "任務名_ID253",
+      "en": "任務名_ID253"
+    },
+    {
+      "index": 254,
+      "id": 254,
+      "jp": "任務名_ID254",
+      "en_original": "任務名_ID254",
+      "en": "任務名_ID254"
+    },
+    {
+      "index": 255,
+      "id": 255,
+      "jp": "任務名_ID255",
+      "en_original": "任務名_ID255",
+      "en": "任務名_ID255"
+    },
+    {
+      "index": 256,
+      "id": 256,
+      "jp": "任務名_ID256",
+      "en_original": "任務名_ID256",
+      "en": "任務名_ID256"
+    },
+    {
+      "index": 257,
+      "id": 257,
+      "jp": "任務名_ID257",
+      "en_original": "任務名_ID257",
+      "en": "任務名_ID257"
+    },
+    {
+      "index": 258,
+      "id": 258,
+      "jp": "任務名_ID258",
+      "en_original": "任務名_ID258",
+      "en": "任務名_ID258"
+    },
+    {
+      "index": 259,
+      "id": 259,
+      "jp": "任務名_ID259",
+      "en_original": "任務名_ID259",
+      "en": "任務名_ID259"
+    },
+    {
+      "index": 260,
+      "id": 260,
+      "jp": "任務名_ID260",
+      "en_original": "任務名_ID260",
+      "en": "任務名_ID260"
+    },
+    {
+      "index": 261,
+      "id": 261,
+      "jp": "任務名_ID261",
+      "en_original": "任務名_ID261",
+      "en": "任務名_ID261"
+    },
+    {
+      "index": 262,
+      "id": 262,
+      "jp": "任務名_ID262",
+      "en_original": "任務名_ID262",
+      "en": "任務名_ID262"
+    },
+    {
+      "index": 263,
+      "id": 263,
+      "jp": "任務名_ID263",
+      "en_original": "任務名_ID263",
+      "en": "任務名_ID263"
+    },
+    {
+      "index": 264,
+      "id": 264,
+      "jp": "任務名_ID264",
+      "en_original": "任務名_ID264",
+      "en": "任務名_ID264"
+    },
+    {
+      "index": 265,
+      "id": 265,
+      "jp": "任務名_ID265",
+      "en_original": "任務名_ID265",
+      "en": "任務名_ID265"
+    },
+    {
+      "index": 266,
+      "id": 266,
+      "jp": "任務名_ID266",
+      "en_original": "任務名_ID266",
+      "en": "任務名_ID266"
+    },
+    {
+      "index": 267,
+      "id": 267,
+      "jp": "任務名_ID267",
+      "en_original": "任務名_ID267",
+      "en": "任務名_ID267"
+    },
+    {
+      "index": 268,
+      "id": 268,
+      "jp": "任務名_ID268",
+      "en_original": "任務名_ID268",
+      "en": "任務名_ID268"
+    },
+    {
+      "index": 269,
+      "id": 269,
+      "jp": "任務名_ID269",
+      "en_original": "任務名_ID269",
+      "en": "任務名_ID269"
+    },
+    {
+      "index": 270,
+      "id": 270,
+      "jp": "任務名_ID270",
+      "en_original": "任務名_ID270",
+      "en": "任務名_ID270"
+    },
+    {
+      "index": 271,
+      "id": 271,
+      "jp": "任務名_ID271",
+      "en_original": "任務名_ID271",
+      "en": "任務名_ID271"
+    },
+    {
+      "index": 272,
+      "id": 272,
+      "jp": "任務名_ID272",
+      "en_original": "任務名_ID272",
+      "en": "任務名_ID272"
+    },
+    {
+      "index": 273,
+      "id": 273,
+      "jp": "任務名_ID273",
+      "en_original": "任務名_ID273",
+      "en": "任務名_ID273"
+    },
+    {
+      "index": 274,
+      "id": 274,
+      "jp": "任務名_ID274",
+      "en_original": "任務名_ID274",
+      "en": "任務名_ID274"
+    },
+    {
+      "index": 275,
+      "id": 275,
+      "jp": "任務名_ID275",
+      "en_original": "任務名_ID275",
+      "en": "任務名_ID275"
+    },
+    {
+      "index": 276,
+      "id": 276,
+      "jp": "任務名_ID276",
+      "en_original": "任務名_ID276",
+      "en": "任務名_ID276"
+    },
+    {
+      "index": 277,
+      "id": 277,
+      "jp": "任務名_ID277",
+      "en_original": "任務名_ID277",
+      "en": "任務名_ID277"
+    },
+    {
+      "index": 278,
+      "id": 278,
+      "jp": "任務名_ID278",
+      "en_original": "任務名_ID278",
+      "en": "任務名_ID278"
+    },
+    {
+      "index": 279,
+      "id": 279,
+      "jp": "任務名_ID279",
+      "en_original": "任務名_ID279",
+      "en": "任務名_ID279"
+    },
+    {
+      "index": 280,
+      "id": 280,
+      "jp": "任務名_ID280",
+      "en_original": "任務名_ID280",
+      "en": "任務名_ID280"
+    },
+    {
+      "index": 281,
+      "id": 281,
+      "jp": "任務名_ID281",
+      "en_original": "任務名_ID281",
+      "en": "任務名_ID281"
+    },
+    {
+      "index": 282,
+      "id": 282,
+      "jp": "任務名_ID282",
+      "en_original": "任務名_ID282",
+      "en": "任務名_ID282"
+    },
+    {
+      "index": 283,
+      "id": 283,
+      "jp": "任務名_ID283",
+      "en_original": "任務名_ID283",
+      "en": "任務名_ID283"
+    },
+    {
+      "index": 284,
+      "id": 284,
+      "jp": "任務名_ID284",
+      "en_original": "任務名_ID284",
+      "en": "任務名_ID284"
+    },
+    {
+      "index": 285,
+      "id": 285,
+      "jp": "任務名_ID285",
+      "en_original": "任務名_ID285",
+      "en": "任務名_ID285"
+    },
+    {
+      "index": 286,
+      "id": 286,
+      "jp": "任務名_ID286",
+      "en_original": "任務名_ID286",
+      "en": "任務名_ID286"
+    },
+    {
+      "index": 287,
+      "id": 287,
+      "jp": "任務名_ID287",
+      "en_original": "任務名_ID287",
+      "en": "任務名_ID287"
+    },
+    {
+      "index": 288,
+      "id": 288,
+      "jp": "任務名_ID288",
+      "en_original": "任務名_ID288",
+      "en": "任務名_ID288"
+    },
+    {
+      "index": 289,
+      "id": 289,
+      "jp": "任務名_ID289",
+      "en_original": "任務名_ID289",
+      "en": "任務名_ID289"
+    },
+    {
+      "index": 290,
+      "id": 290,
+      "jp": "任務名_ID290",
+      "en_original": "任務名_ID290",
+      "en": "任務名_ID290"
+    },
+    {
+      "index": 291,
+      "id": 291,
+      "jp": "任務名_ID291",
+      "en_original": "任務名_ID291",
+      "en": "任務名_ID291"
+    },
+    {
+      "index": 292,
+      "id": 292,
+      "jp": "任務名_ID292",
+      "en_original": "任務名_ID292",
+      "en": "任務名_ID292"
+    },
+    {
+      "index": 293,
+      "id": 293,
+      "jp": "任務名_ID293",
+      "en_original": "任務名_ID293",
+      "en": "任務名_ID293"
+    },
+    {
+      "index": 294,
+      "id": 294,
+      "jp": "任務名_ID294",
+      "en_original": "任務名_ID294",
+      "en": "任務名_ID294"
+    },
+    {
+      "index": 295,
+      "id": 295,
+      "jp": "任務名_ID295",
+      "en_original": "任務名_ID295",
+      "en": "任務名_ID295"
+    },
+    {
+      "index": 296,
+      "id": 296,
+      "jp": "任務名_ID296",
+      "en_original": "任務名_ID296",
+      "en": "任務名_ID296"
+    },
+    {
+      "index": 297,
+      "id": 297,
+      "jp": "任務名_ID297",
+      "en_original": "任務名_ID297",
+      "en": "任務名_ID297"
+    },
+    {
+      "index": 298,
+      "id": 298,
+      "jp": "任務名_ID298",
+      "en_original": "任務名_ID298",
+      "en": "任務名_ID298"
+    },
+    {
+      "index": 299,
+      "id": 299,
+      "jp": "任務名_ID299",
+      "en_original": "任務名_ID299",
+      "en": "任務名_ID299"
+    },
+    {
+      "index": 300,
+      "id": 300,
+      "jp": "朝飯前の実戦形式訓練",
+      "en_original": "Training at Dawn",
+      "en": "Training at Dawn"
+    },
+    {
+      "index": 301,
+      "id": 301,
+      "jp": "ご馳走をかけた戦い",
+      "en_original": "Battle for the Feast",
+      "en": "Battle for the Feast"
+    },
+    {
+      "index": 302,
+      "id": 302,
+      "jp": "パパラッチ春花",
+      "en_original": "Paparazzo Haruka",
+      "en": "Paparazzo Haruka"
+    },
+    {
+      "index": 303,
+      "id": 303,
+      "jp": "惹かれあう宿命",
+      "en_original": "Inevitable Destiny",
+      "en": "Inevitable Destiny"
+    },
+    {
+      "index": 304,
+      "id": 304,
+      "jp": "覚えのない因縁",
+      "en_original": "Unfamiliar Fate",
+      "en": "Unfamiliar Fate"
+    },
+    {
+      "index": 305,
+      "id": 305,
+      "jp": "忍の家のラプンツェル",
+      "en_original": "Rapunzel the Shinobi",
+      "en": "Rapunzel the Shinobi"
+    },
+    {
+      "index": 306,
+      "id": 306,
+      "jp": "買い物上手の若奥さん",
+      "en_original": "Wifely Shopping",
+      "en": "Wifely Shopping"
+    },
+    {
+      "index": 307,
+      "id": 307,
+      "jp": "SとM",
+      "en_original": "S ＆ M",
+      "en": "S ＆ M"
+    },
+    {
+      "index": 308,
+      "id": 308,
+      "jp": "わかりあえない二人",
+      "en_original": "Oil and Water",
+      "en": "Oil and Water"
+    },
+    {
+      "index": 309,
+      "id": 309,
+      "jp": "暗躍する者",
+      "en_original": "Pulling the Strings",
+      "en": "Pulling the Strings"
+    },
+    {
+      "index": 310,
+      "id": 310,
+      "jp": "思い出の場所",
+      "en_original": "Place of Memories",
+      "en": "Place of Memories"
+    },
+    {
+      "index": 311,
+      "id": 311,
+      "jp": "話の通じない相手",
+      "en_original": "Talking to the Wall",
+      "en": "Talking to the Wall"
+    },
+    {
+      "index": 312,
+      "id": 312,
+      "jp": "チョズいてるKY",
+      "en_original": "Cocky Wet Blanket",
+      "en": "Cocky Wet Blanket"
+    },
+    {
+      "index": 313,
+      "id": 313,
+      "jp": "大人の遊び",
+      "en_original": "Fun for Adults",
+      "en": "Fun for Adults"
+    },
+    {
+      "index": 314,
+      "id": 314,
+      "jp": "炎vs氷",
+      "en_original": "Flame vs. Ice",
+      "en": "Flame vs. Ice"
+    },
+    {
+      "index": 315,
+      "id": 315,
+      "jp": "冒涜的な創作料理",
+      "en_original": "Cook Angry",
+      "en": "Cook Angry"
+    },
+    {
+      "index": 316,
+      "id": 316,
+      "jp": "元気が出るクスリ",
+      "en_original": "Uplifting Drug",
+      "en": "Uplifting Drug"
+    },
+    {
+      "index": 317,
+      "id": 317,
+      "jp": "妖怪キャラかぶり",
+      "en_original": "Dark Reflection",
+      "en": "Dark Reflection"
+    },
+    {
+      "index": 318,
+      "id": 318,
+      "jp": "尊敬できるお姉さん",
+      "en_original": "Respectful Sister",
+      "en": "Respectful Sister"
+    },
+    {
+      "index": 319,
+      "id": 319,
+      "jp": "抜忍のゆくさき",
+      "en_original": "A Renegade's Life",
+      "en": "A Renegade's Life"
+    },
+    {
+      "index": 320,
+      "id": 320,
+      "jp": "行き場のない想い",
+      "en_original": "Unthinkable",
+      "en": "Unthinkable"
+    },
+    {
+      "index": 321,
+      "id": 321,
+      "jp": "戦う理由",
+      "en_original": "Reason to Fight",
+      "en": "Reason to Fight"
+    },
+    {
+      "index": 322,
+      "id": 322,
+      "jp": "匿名の裏側",
+      "en_original": "Anonymous Friends",
+      "en": "Anonymous Friends"
+    },
+    {
+      "index": 323,
+      "id": 323,
+      "jp": "狂い咲きの華園へ",
+      "en_original": "Garden of Chaos",
+      "en": "Garden of Chaos"
+    },
+    {
+      "index": 324,
+      "id": 324,
+      "jp": "覚悟を以て進む道",
+      "en_original": "Path of Resolve",
+      "en": "Path of Resolve"
+    },
+    {
+      "index": 325,
+      "id": 325,
+      "jp": "任務名_ID325",
+      "en_original": "任務名_ID325",
+      "en": "任務名_ID325"
+    },
+    {
+      "index": 326,
+      "id": 326,
+      "jp": "任務名_ID326",
+      "en_original": "任務名_ID326",
+      "en": "任務名_ID326"
+    },
+    {
+      "index": 327,
+      "id": 327,
+      "jp": "任務名_ID327",
+      "en_original": "任務名_ID327",
+      "en": "任務名_ID327"
+    },
+    {
+      "index": 328,
+      "id": 328,
+      "jp": "任務名_ID328",
+      "en_original": "任務名_ID328",
+      "en": "任務名_ID328"
+    },
+    {
+      "index": 329,
+      "id": 329,
+      "jp": "任務名_ID329",
+      "en_original": "任務名_ID329",
+      "en": "任務名_ID329"
+    },
+    {
+      "index": 330,
+      "id": 330,
+      "jp": "任務名_ID330",
+      "en_original": "任務名_ID330",
+      "en": "任務名_ID330"
+    },
+    {
+      "index": 331,
+      "id": 331,
+      "jp": "任務名_ID331",
+      "en_original": "任務名_ID331",
+      "en": "任務名_ID331"
+    },
+    {
+      "index": 332,
+      "id": 332,
+      "jp": "任務名_ID332",
+      "en_original": "任務名_ID332",
+      "en": "任務名_ID332"
+    },
+    {
+      "index": 333,
+      "id": 333,
+      "jp": "任務名_ID333",
+      "en_original": "任務名_ID333",
+      "en": "任務名_ID333"
+    },
+    {
+      "index": 334,
+      "id": 334,
+      "jp": "任務名_ID334",
+      "en_original": "任務名_ID334",
+      "en": "任務名_ID334"
+    },
+    {
+      "index": 335,
+      "id": 335,
+      "jp": "任務名_ID335",
+      "en_original": "任務名_ID335",
+      "en": "任務名_ID335"
+    },
+    {
+      "index": 336,
+      "id": 336,
+      "jp": "任務名_ID336",
+      "en_original": "任務名_ID336",
+      "en": "任務名_ID336"
+    },
+    {
+      "index": 337,
+      "id": 337,
+      "jp": "任務名_ID337",
+      "en_original": "任務名_ID337",
+      "en": "任務名_ID337"
+    },
+    {
+      "index": 338,
+      "id": 338,
+      "jp": "任務名_ID338",
+      "en_original": "任務名_ID338",
+      "en": "任務名_ID338"
+    },
+    {
+      "index": 339,
+      "id": 339,
+      "jp": "任務名_ID339",
+      "en_original": "任務名_ID339",
+      "en": "任務名_ID339"
+    },
+    {
+      "index": 340,
+      "id": 340,
+      "jp": "任務名_ID340",
+      "en_original": "任務名_ID340",
+      "en": "任務名_ID340"
+    },
+    {
+      "index": 341,
+      "id": 341,
+      "jp": "任務名_ID341",
+      "en_original": "任務名_ID341",
+      "en": "任務名_ID341"
+    },
+    {
+      "index": 342,
+      "id": 342,
+      "jp": "任務名_ID342",
+      "en_original": "任務名_ID342",
+      "en": "任務名_ID342"
+    },
+    {
+      "index": 343,
+      "id": 343,
+      "jp": "任務名_ID343",
+      "en_original": "任務名_ID343",
+      "en": "任務名_ID343"
+    },
+    {
+      "index": 344,
+      "id": 344,
+      "jp": "任務名_ID344",
+      "en_original": "任務名_ID344",
+      "en": "任務名_ID344"
+    },
+    {
+      "index": 345,
+      "id": 345,
+      "jp": "任務名_ID345",
+      "en_original": "任務名_ID345",
+      "en": "任務名_ID345"
+    },
+    {
+      "index": 346,
+      "id": 346,
+      "jp": "任務名_ID346",
+      "en_original": "任務名_ID346",
+      "en": "任務名_ID346"
+    },
+    {
+      "index": 347,
+      "id": 347,
+      "jp": "任務名_ID347",
+      "en_original": "任務名_ID347",
+      "en": "任務名_ID347"
+    },
+    {
+      "index": 348,
+      "id": 348,
+      "jp": "任務名_ID348",
+      "en_original": "任務名_ID348",
+      "en": "任務名_ID348"
+    },
+    {
+      "index": 349,
+      "id": 349,
+      "jp": "任務名_ID349",
+      "en_original": "任務名_ID349",
+      "en": "任務名_ID349"
+    },
+    {
+      "index": 350,
+      "id": 350,
+      "jp": "任務名_ID350",
+      "en_original": "任務名_ID350",
+      "en": "任務名_ID350"
+    },
+    {
+      "index": 351,
+      "id": 351,
+      "jp": "任務名_ID351",
+      "en_original": "任務名_ID351",
+      "en": "任務名_ID351"
+    },
+    {
+      "index": 352,
+      "id": 352,
+      "jp": "任務名_ID352",
+      "en_original": "任務名_ID352",
+      "en": "任務名_ID352"
+    },
+    {
+      "index": 353,
+      "id": 353,
+      "jp": "任務名_ID353",
+      "en_original": "任務名_ID353",
+      "en": "任務名_ID353"
+    },
+    {
+      "index": 354,
+      "id": 354,
+      "jp": "任務名_ID354",
+      "en_original": "任務名_ID354",
+      "en": "任務名_ID354"
+    },
+    {
+      "index": 355,
+      "id": 355,
+      "jp": "任務名_ID355",
+      "en_original": "任務名_ID355",
+      "en": "任務名_ID355"
+    },
+    {
+      "index": 356,
+      "id": 356,
+      "jp": "任務名_ID356",
+      "en_original": "任務名_ID356",
+      "en": "任務名_ID356"
+    },
+    {
+      "index": 357,
+      "id": 357,
+      "jp": "任務名_ID357",
+      "en_original": "任務名_ID357",
+      "en": "任務名_ID357"
+    },
+    {
+      "index": 358,
+      "id": 358,
+      "jp": "任務名_ID358",
+      "en_original": "任務名_ID358",
+      "en": "任務名_ID358"
+    },
+    {
+      "index": 359,
+      "id": 359,
+      "jp": "任務名_ID359",
+      "en_original": "任務名_ID359",
+      "en": "任務名_ID359"
+    },
+    {
+      "index": 360,
+      "id": 360,
+      "jp": "任務名_ID360",
+      "en_original": "任務名_ID360",
+      "en": "任務名_ID360"
+    },
+    {
+      "index": 361,
+      "id": 361,
+      "jp": "任務名_ID361",
+      "en_original": "任務名_ID361",
+      "en": "任務名_ID361"
+    },
+    {
+      "index": 362,
+      "id": 362,
+      "jp": "任務名_ID362",
+      "en_original": "任務名_ID362",
+      "en": "任務名_ID362"
+    },
+    {
+      "index": 363,
+      "id": 363,
+      "jp": "任務名_ID363",
+      "en_original": "任務名_ID363",
+      "en": "任務名_ID363"
+    },
+    {
+      "index": 364,
+      "id": 364,
+      "jp": "任務名_ID364",
+      "en_original": "任務名_ID364",
+      "en": "任務名_ID364"
+    },
+    {
+      "index": 365,
+      "id": 365,
+      "jp": "任務名_ID365",
+      "en_original": "任務名_ID365",
+      "en": "任務名_ID365"
+    },
+    {
+      "index": 366,
+      "id": 366,
+      "jp": "任務名_ID366",
+      "en_original": "任務名_ID366",
+      "en": "任務名_ID366"
+    },
+    {
+      "index": 367,
+      "id": 367,
+      "jp": "任務名_ID367",
+      "en_original": "任務名_ID367",
+      "en": "任務名_ID367"
+    },
+    {
+      "index": 368,
+      "id": 368,
+      "jp": "任務名_ID368",
+      "en_original": "任務名_ID368",
+      "en": "任務名_ID368"
+    },
+    {
+      "index": 369,
+      "id": 369,
+      "jp": "任務名_ID369",
+      "en_original": "任務名_ID369",
+      "en": "任務名_ID369"
+    },
+    {
+      "index": 370,
+      "id": 370,
+      "jp": "任務名_ID370",
+      "en_original": "任務名_ID370",
+      "en": "任務名_ID370"
+    },
+    {
+      "index": 371,
+      "id": 371,
+      "jp": "任務名_ID371",
+      "en_original": "任務名_ID371",
+      "en": "任務名_ID371"
+    },
+    {
+      "index": 372,
+      "id": 372,
+      "jp": "任務名_ID372",
+      "en_original": "任務名_ID372",
+      "en": "任務名_ID372"
+    },
+    {
+      "index": 373,
+      "id": 373,
+      "jp": "任務名_ID373",
+      "en_original": "任務名_ID373",
+      "en": "任務名_ID373"
+    },
+    {
+      "index": 374,
+      "id": 374,
+      "jp": "任務名_ID374",
+      "en_original": "任務名_ID374",
+      "en": "任務名_ID374"
+    },
+    {
+      "index": 375,
+      "id": 375,
+      "jp": "任務名_ID375",
+      "en_original": "任務名_ID375",
+      "en": "任務名_ID375"
+    },
+    {
+      "index": 376,
+      "id": 376,
+      "jp": "任務名_ID376",
+      "en_original": "任務名_ID376",
+      "en": "任務名_ID376"
+    },
+    {
+      "index": 377,
+      "id": 377,
+      "jp": "任務名_ID377",
+      "en_original": "任務名_ID377",
+      "en": "任務名_ID377"
+    },
+    {
+      "index": 378,
+      "id": 378,
+      "jp": "任務名_ID378",
+      "en_original": "任務名_ID378",
+      "en": "任務名_ID378"
+    },
+    {
+      "index": 379,
+      "id": 379,
+      "jp": "任務名_ID379",
+      "en_original": "任務名_ID379",
+      "en": "任務名_ID379"
+    },
+    {
+      "index": 380,
+      "id": 380,
+      "jp": "任務名_ID380",
+      "en_original": "任務名_ID380",
+      "en": "任務名_ID380"
+    },
+    {
+      "index": 381,
+      "id": 381,
+      "jp": "任務名_ID381",
+      "en_original": "任務名_ID381",
+      "en": "任務名_ID381"
+    },
+    {
+      "index": 382,
+      "id": 382,
+      "jp": "任務名_ID382",
+      "en_original": "任務名_ID382",
+      "en": "任務名_ID382"
+    },
+    {
+      "index": 383,
+      "id": 383,
+      "jp": "任務名_ID383",
+      "en_original": "任務名_ID383",
+      "en": "任務名_ID383"
+    },
+    {
+      "index": 384,
+      "id": 384,
+      "jp": "任務名_ID384",
+      "en_original": "任務名_ID384",
+      "en": "任務名_ID384"
+    },
+    {
+      "index": 385,
+      "id": 385,
+      "jp": "任務名_ID385",
+      "en_original": "任務名_ID385",
+      "en": "任務名_ID385"
+    },
+    {
+      "index": 386,
+      "id": 386,
+      "jp": "任務名_ID386",
+      "en_original": "任務名_ID386",
+      "en": "任務名_ID386"
+    },
+    {
+      "index": 387,
+      "id": 387,
+      "jp": "任務名_ID387",
+      "en_original": "任務名_ID387",
+      "en": "任務名_ID387"
+    },
+    {
+      "index": 388,
+      "id": 388,
+      "jp": "任務名_ID388",
+      "en_original": "任務名_ID388",
+      "en": "任務名_ID388"
+    },
+    {
+      "index": 389,
+      "id": 389,
+      "jp": "任務名_ID389",
+      "en_original": "任務名_ID389",
+      "en": "任務名_ID389"
+    },
+    {
+      "index": 390,
+      "id": 390,
+      "jp": "任務名_ID390",
+      "en_original": "任務名_ID390",
+      "en": "任務名_ID390"
+    },
+    {
+      "index": 391,
+      "id": 391,
+      "jp": "任務名_ID391",
+      "en_original": "任務名_ID391",
+      "en": "任務名_ID391"
+    },
+    {
+      "index": 392,
+      "id": 392,
+      "jp": "任務名_ID392",
+      "en_original": "任務名_ID392",
+      "en": "任務名_ID392"
+    },
+    {
+      "index": 393,
+      "id": 393,
+      "jp": "任務名_ID393",
+      "en_original": "任務名_ID393",
+      "en": "任務名_ID393"
+    },
+    {
+      "index": 394,
+      "id": 394,
+      "jp": "任務名_ID394",
+      "en_original": "任務名_ID394",
+      "en": "任務名_ID394"
+    },
+    {
+      "index": 395,
+      "id": 395,
+      "jp": "任務名_ID395",
+      "en_original": "任務名_ID395",
+      "en": "任務名_ID395"
+    },
+    {
+      "index": 396,
+      "id": 396,
+      "jp": "任務名_ID396",
+      "en_original": "任務名_ID396",
+      "en": "任務名_ID396"
+    },
+    {
+      "index": 397,
+      "id": 397,
+      "jp": "任務名_ID397",
+      "en_original": "任務名_ID397",
+      "en": "任務名_ID397"
+    },
+    {
+      "index": 398,
+      "id": 398,
+      "jp": "任務名_ID398",
+      "en_original": "任務名_ID398",
+      "en": "任務名_ID398"
+    },
+    {
+      "index": 399,
+      "id": 399,
+      "jp": "任務名_ID399",
+      "en_original": "任務名_ID399",
+      "en": "任務名_ID399"
+    },
+    {
+      "index": 400,
+      "id": 400,
+      "jp": "太巻きの具材を求めて",
+      "en_original": "Sushi Ingredients",
+      "en": "Sushi Ingredients"
+    },
+    {
+      "index": 401,
+      "id": 401,
+      "jp": "だし汁昆布を求めて",
+      "en_original": "Looking for Kelp",
+      "en": "Looking for Kelp"
+    },
+    {
+      "index": 402,
+      "id": 402,
+      "jp": "１年干しスルメを求めて",
+      "en_original": "Looking for Squid",
+      "en": "Looking for Squid"
+    },
+    {
+      "index": 403,
+      "id": 403,
+      "jp": "無農薬もやしを求めて",
+      "en_original": "Looking for Sprouts",
+      "en": "Looking for Sprouts"
+    },
+    {
+      "index": 404,
+      "id": 404,
+      "jp": "生クリームを求めて？",
+      "en_original": "Looking for Cream",
+      "en": "Looking for Cream"
+    },
+    {
+      "index": 405,
+      "id": 405,
+      "jp": "風紀の乱れの取り締まり",
+      "en_original": "Discipline",
+      "en": "Discipline"
+    },
+    {
+      "index": 406,
+      "id": 406,
+      "jp": "公序良俗違反の取り締まり",
+      "en_original": "Morality",
+      "en": "Morality"
+    },
+    {
+      "index": 407,
+      "id": 407,
+      "jp": "公然わいせつの取り締まり",
+      "en_original": "Decency",
+      "en": "Decency"
+    },
+    {
+      "index": 408,
+      "id": 408,
+      "jp": "引きこもりの取り締まり",
+      "en_original": "Social Aptitude",
+      "en": "Social Aptitude"
+    },
+    {
+      "index": 409,
+      "id": 409,
+      "jp": "わたくしがルール！",
+      "en_original": "I am the Enforcer!",
+      "en": "I am the Enforcer!"
+    },
+    {
+      "index": 410,
+      "id": 410,
+      "jp": "新しい獲物を探して",
+      "en_original": "Hunting New Prey",
+      "en": "Hunting New Prey"
+    },
+    {
+      "index": 411,
+      "id": 411,
+      "jp": "可変式おっぱい",
+      "en_original": "Variable Boobs",
+      "en": "Variable Boobs"
+    },
+    {
+      "index": 412,
+      "id": 412,
+      "jp": "イケメンおっぱい",
+      "en_original": "Handsome Boobs",
+      "en": "Handsome Boobs"
+    },
+    {
+      "index": 413,
+      "id": 413,
+      "jp": "少しは嫌がれよ！",
+      "en_original": "Aren't You Annoyed?",
+      "en": "Aren't You Annoyed?"
+    },
+    {
+      "index": 414,
+      "id": 414,
+      "jp": "セクハラクイーン決定戦",
+      "en_original": "Cop-A-Feel Contest",
+      "en": "Cop-A-Feel Contest"
+    },
+    {
+      "index": 415,
+      "id": 415,
+      "jp": "ひばりはどこだ！？",
+      "en_original": "Where's Hibari?",
+      "en": "Where's Hibari?"
+    },
+    {
+      "index": 416,
+      "id": 416,
+      "jp": "キャンディ－争奪戦",
+      "en_original": "Candy War",
+      "en": "Candy War"
+    },
+    {
+      "index": 417,
+      "id": 417,
+      "jp": "おせんべい争奪戦",
+      "en_original": "Rice Cracker War",
+      "en": "Rice Cracker War"
+    },
+    {
+      "index": 418,
+      "id": 418,
+      "jp": "ケーキ争奪戦",
+      "en_original": "Cake War",
+      "en": "Cake War"
+    },
+    {
+      "index": 419,
+      "id": 419,
+      "jp": "ひばりを返せ！",
+      "en_original": "Give Hibari Back!",
+      "en": "Give Hibari Back!"
+    },
+    {
+      "index": 420,
+      "id": 420,
+      "jp": "お友達たくさんできるかな",
+      "en_original": "Let's Make Friends!",
+      "en": "Let's Make Friends!"
+    },
+    {
+      "index": 421,
+      "id": 421,
+      "jp": "おせんべいでお友達",
+      "en_original": "Cracker Friends",
+      "en": "Cracker Friends"
+    },
+    {
+      "index": 422,
+      "id": 422,
+      "jp": "キャンディーでお友達",
+      "en_original": "Candy Friends",
+      "en": "Candy Friends"
+    },
+    {
+      "index": 423,
+      "id": 423,
+      "jp": "べべたんと忍兎でお友達",
+      "en_original": "Plushie Friends",
+      "en": "Plushie Friends"
+    },
+    {
+      "index": 424,
+      "id": 424,
+      "jp": "非情な柳生",
+      "en_original": "Cruel Yagyū",
+      "en": "Cruel Yagyū"
+    },
+    {
+      "index": 425,
+      "id": 425,
+      "jp": "焔の持ちネタ探し",
+      "en_original": "My Own Schtick",
+      "en": "My Own Schtick"
+    },
+    {
+      "index": 426,
+      "id": 426,
+      "jp": "動物ものまね",
+      "en_original": "Imitating Animals",
+      "en": "Imitating Animals"
+    },
+    {
+      "index": 427,
+      "id": 427,
+      "jp": "腹話術",
+      "en_original": "Ventriloquism",
+      "en": "Ventriloquism"
+    },
+    {
+      "index": 428,
+      "id": 428,
+      "jp": "ネガティブトーク",
+      "en_original": "Stand-up Comedy",
+      "en": "Stand-up Comedy"
+    },
+    {
+      "index": 429,
+      "id": 429,
+      "jp": "委員長のギャグセンス",
+      "en_original": "Class Rep's Humor",
+      "en": "Class Rep's Humor"
+    },
+    {
+      "index": 430,
+      "id": 430,
+      "jp": "欲しがりません勝つまでは",
+      "en_original": "Not Until We Win",
+      "en": "Not Until We Win"
+    },
+    {
+      "index": 431,
+      "id": 431,
+      "jp": "オシャレ厳禁！",
+      "en_original": "No Dressing Up!",
+      "en": "No Dressing Up!"
+    },
+    {
+      "index": 432,
+      "id": 432,
+      "jp": "贅沢は敵！",
+      "en_original": "Luxury = Enemy!",
+      "en": "Luxury = Enemy!"
+    },
+    {
+      "index": 433,
+      "id": 433,
+      "jp": "質素倹約！",
+      "en_original": "Keep it Simple",
+      "en": "Keep it Simple"
+    },
+    {
+      "index": 434,
+      "id": 434,
+      "jp": "パンが無ければ……",
+      "en_original": "Let Me Eat Cake",
+      "en": "Let Me Eat Cake"
+    },
+    {
+      "index": 435,
+      "id": 435,
+      "jp": "トキメキを探して",
+      "en_original": "Thrillseeker",
+      "en": "Thrillseeker"
+    },
+    {
+      "index": 436,
+      "id": 436,
+      "jp": "漫画はトキメキ？",
+      "en_original": "Thrilling Comics",
+      "en": "Thrilling Comics"
+    },
+    {
+      "index": 437,
+      "id": 437,
+      "jp": "戦いはトキメキ？",
+      "en_original": "Thrilling Fights",
+      "en": "Thrilling Fights"
+    },
+    {
+      "index": 438,
+      "id": 438,
+      "jp": "お菓子はトキメキ？",
+      "en_original": "Thrilling Sweets",
+      "en": "Thrilling Sweets"
+    },
+    {
+      "index": 439,
+      "id": 439,
+      "jp": "べべたんはトキメキ？",
+      "en_original": "Thrilling Bebeby",
+      "en": "Thrilling Bebeby"
+    },
+    {
+      "index": 440,
+      "id": 440,
+      "jp": "聖地巡礼バトルロイヤル",
+      "en_original": "Punching Pilgrims",
+      "en": "Punching Pilgrims"
+    },
+    {
+      "index": 441,
+      "id": 441,
+      "jp": "ガチオタＶＳ可愛い物好き",
+      "en_original": "Nerd vs. Collector",
+      "en": "Nerd vs. Collector"
+    },
+    {
+      "index": 442,
+      "id": 442,
+      "jp": "ガチオタＶＳアニメ好き",
+      "en_original": "Nerd vs. Otaku",
+      "en": "Nerd vs. Otaku"
+    },
+    {
+      "index": 443,
+      "id": 443,
+      "jp": "ガチオタＶＳ引きこもり",
+      "en_original": "Nerd vs. Shut-in",
+      "en": "Nerd vs. Shut-in"
+    },
+    {
+      "index": 444,
+      "id": 444,
+      "jp": "ガチオタＶＳガチオタ",
+      "en_original": "Nerd vs. Nerd",
+      "en": "Nerd vs. Nerd"
+    },
+    {
+      "index": 445,
+      "id": 445,
+      "jp": "いい子になるお薬",
+      "en_original": "Enslaving Drug",
+      "en": "Enslaving Drug"
+    },
+    {
+      "index": 446,
+      "id": 446,
+      "jp": "被験者：葛城",
+      "en_original": "Subject: Katsuragi",
+      "en": "Subject: Katsuragi"
+    },
+    {
+      "index": 447,
+      "id": 447,
+      "jp": "被験者：斑鳩",
+      "en_original": "Subject: Ikaruga",
+      "en": "Subject: Ikaruga"
+    },
+    {
+      "index": 448,
+      "id": 448,
+      "jp": "被験者：忌夢",
+      "en_original": "Subject: Imu",
+      "en": "Subject: Imu"
+    },
+    {
+      "index": 449,
+      "id": 449,
+      "jp": "被験者：両奈",
+      "en_original": "Subject: Ryōna",
+      "en": "Subject: Ryōna"
+    },
+    {
+      "index": 450,
+      "id": 450,
+      "jp": "正義とは？",
+      "en_original": "What is Justice?",
+      "en": "What is Justice?"
+    },
+    {
+      "index": 451,
+      "id": 451,
+      "jp": "色気＝正義？",
+      "en_original": "Sexiness is Justice?",
+      "en": "Sexiness is Justice?"
+    },
+    {
+      "index": 452,
+      "id": 452,
+      "jp": "おいしい＝正義？",
+      "en_original": "Taste is Justice?",
+      "en": "Taste is Justice?"
+    },
+    {
+      "index": 453,
+      "id": 453,
+      "jp": "おっぱい＝正義？",
+      "en_original": "Boobs are Justice?",
+      "en": "Boobs are Justice?"
+    },
+    {
+      "index": 454,
+      "id": 454,
+      "jp": "可愛い＝正義！",
+      "en_original": "Cuteness is Justice!",
+      "en": "Cuteness is Justice!"
+    },
+    {
+      "index": 455,
+      "id": 455,
+      "jp": "お面を返して！",
+      "en_original": "Give My Mask Back!",
+      "en": "Give My Mask Back!"
+    },
+    {
+      "index": 456,
+      "id": 456,
+      "jp": "乙女の恥じらい",
+      "en_original": "Shy Girl",
+      "en": "Shy Girl"
+    },
+    {
+      "index": 457,
+      "id": 457,
+      "jp": "素顔でも十分",
+      "en_original": "Cute Enough",
+      "en": "Cute Enough"
+    },
+    {
+      "index": 458,
+      "id": 458,
+      "jp": "面が無くても",
+      "en_original": "Without a Mask",
+      "en": "Without a Mask"
+    },
+    {
+      "index": 459,
+      "id": 459,
+      "jp": "鬼面の下に自信を",
+      "en_original": "Under the Mask",
+      "en": "Under the Mask"
+    },
+    {
+      "index": 460,
+      "id": 460,
+      "jp": "わしの拳は砕けない",
+      "en_original": "Unbreakable Fists",
+      "en": "Unbreakable Fists"
+    },
+    {
+      "index": 461,
+      "id": 461,
+      "jp": "鉄拳VS狙撃銃",
+      "en_original": "Fists vs. Rifle",
+      "en": "Fists vs. Rifle"
+    },
+    {
+      "index": 462,
+      "id": 462,
+      "jp": "鉄拳VS居合",
+      "en_original": "Fists vs. Quickdraw",
+      "en": "Fists vs. Quickdraw"
+    },
+    {
+      "index": 463,
+      "id": 463,
+      "jp": "鉄拳VS妖刀",
+      "en_original": "Fists vs. Sword",
+      "en": "Fists vs. Sword"
+    },
+    {
+      "index": 464,
+      "id": 464,
+      "jp": "鉄拳VS六爪",
+      "en_original": "Fists vs. Claws",
+      "en": "Fists vs. Claws"
+    },
+    {
+      "index": 465,
+      "id": 465,
+      "jp": "ブログのネタ集め",
+      "en_original": "Stories for My Blog",
+      "en": "Stories for My Blog"
+    },
+    {
+      "index": 466,
+      "id": 466,
+      "jp": "長舌蛇娘",
+      "en_original": "Snake Girl's Tongue",
+      "en": "Snake Girl's Tongue"
+    },
+    {
+      "index": 467,
+      "id": 467,
+      "jp": "アヘ顔バレリーナ",
+      "en_original": "Derpy Ballerina",
+      "en": "Derpy Ballerina"
+    },
+    {
+      "index": 468,
+      "id": 468,
+      "jp": "巨乳なイケメン",
+      "en_original": "Boyish and Busty",
+      "en": "Boyish and Busty"
+    },
+    {
+      "index": 469,
+      "id": 469,
+      "jp": "股間からガトリング",
+      "en_original": "Gatling Surprise",
+      "en": "Gatling Surprise"
+    },
+    {
+      "index": 470,
+      "id": 470,
+      "jp": "とりっくおあとり～と♪",
+      "en_original": "Trick or Treat",
+      "en": "Trick or Treat"
+    },
+    {
+      "index": 471,
+      "id": 471,
+      "jp": "ウサちゃんおせんべい",
+      "en_original": "Rabbit Crackers",
+      "en": "Rabbit Crackers"
+    },
+    {
+      "index": 472,
+      "id": 472,
+      "jp": "ウサちゃんキャンディー",
+      "en_original": "Rabbit Candies",
+      "en": "Rabbit Candies"
+    },
+    {
+      "index": 473,
+      "id": 473,
+      "jp": "とんでもスイーツ",
+      "en_original": "Flying Sweets",
+      "en": "Flying Sweets"
+    },
+    {
+      "index": 474,
+      "id": 474,
+      "jp": "もやしチョコレート",
+      "en_original": "Sprout Chocolates",
+      "en": "Sprout Chocolates"
+    },
+    {
+      "index": 475,
+      "id": 475,
+      "jp": "イケメンじゃない！",
+      "en_original": "I'm No Hunk!",
+      "en": "I'm No Hunk!"
+    },
+    {
+      "index": 476,
+      "id": 476,
+      "jp": "少年漫画の主人公",
+      "en_original": "Comic Book Hero",
+      "en": "Comic Book Hero"
+    },
+    {
+      "index": 477,
+      "id": 477,
+      "jp": "素敵な殿方",
+      "en_original": "Sweet Gentleman",
+      "en": "Sweet Gentleman"
+    },
+    {
+      "index": 478,
+      "id": 478,
+      "jp": "超イケメンじゃん！",
+      "en_original": "You're Really Cool!",
+      "en": "You're Really Cool!"
+    },
+    {
+      "index": 479,
+      "id": 479,
+      "jp": "ボクはそんな雅緋が……",
+      "en_original": "Why I Love Miyabi",
+      "en": "Why I Love Miyabi"
+    },
+    {
+      "index": 480,
+      "id": 480,
+      "jp": "わたしに構わないで……",
+      "en_original": "Leave Me Alone",
+      "en": "Leave Me Alone"
+    },
+    {
+      "index": 481,
+      "id": 481,
+      "jp": "お姉ちゃんを返して……",
+      "en_original": "Give Me My Sister",
+      "en": "Give Me My Sister"
+    },
+    {
+      "index": 482,
+      "id": 482,
+      "jp": "お姉ちゃんなんていらない",
+      "en_original": "I Hate You, Sister",
+      "en": "I Hate You, Sister"
+    },
+    {
+      "index": 483,
+      "id": 483,
+      "jp": "自己否定",
+      "en_original": "Self-denial",
+      "en": "Self-denial"
+    },
+    {
+      "index": 484,
+      "id": 484,
+      "jp": "いらない子",
+      "en_original": "Worthless Child",
+      "en": "Worthless Child"
+    },
+    {
+      "index": 485,
+      "id": 485,
+      "jp": "忌夢の女子力アップ作戦！",
+      "en_original": "Operation: Wiles",
+      "en": "Operation: Wiles"
+    },
+    {
+      "index": 486,
+      "id": 486,
+      "jp": "魅力的？",
+      "en_original": "Attractive?",
+      "en": "Attractive?"
+    },
+    {
+      "index": 487,
+      "id": 487,
+      "jp": "可愛さ？",
+      "en_original": "Cute?",
+      "en": "Cute?"
+    },
+    {
+      "index": 488,
+      "id": 488,
+      "jp": "女らしさ？",
+      "en_original": "Girly?",
+      "en": "Girly?"
+    },
+    {
+      "index": 489,
+      "id": 489,
+      "jp": "ボクと雅緋の幸せのために",
+      "en_original": "For Our Happiness",
+      "en": "For Our Happiness"
+    },
+    {
+      "index": 490,
+      "id": 490,
+      "jp": "いわれなき八つ当たり",
+      "en_original": "Unreasonable Anger",
+      "en": "Unreasonable Anger"
+    },
+    {
+      "index": 491,
+      "id": 491,
+      "jp": "和服巨乳",
+      "en_original": "Curves in a Kimono",
+      "en": "Curves in a Kimono"
+    },
+    {
+      "index": 492,
+      "id": 492,
+      "jp": "拳闘巨乳",
+      "en_original": "Boxing Big Boobs",
+      "en": "Boxing Big Boobs"
+    },
+    {
+      "index": 493,
+      "id": 493,
+      "jp": "豊胸術の極意",
+      "en_original": "The Art of Bustiness",
+      "en": "The Art of Bustiness"
+    },
+    {
+      "index": 494,
+      "id": 494,
+      "jp": "乳乳転身！",
+      "en_original": "Bibbity Bobbity Boobs",
+      "en": "Bibbity Bobbity Boobs"
+    },
+    {
+      "index": 495,
+      "id": 495,
+      "jp": "両奈のご主人さま探し",
+      "en_original": "Where's My Master?",
+      "en": "Where's My Master?"
+    },
+    {
+      "index": 496,
+      "id": 496,
+      "jp": "シャルウィダンス？",
+      "en_original": "Shall We Dance?",
+      "en": "Shall We Dance?"
+    },
+    {
+      "index": 497,
+      "id": 497,
+      "jp": "焦らしプレイ？",
+      "en_original": "Teasing?",
+      "en": "Teasing?"
+    },
+    {
+      "index": 498,
+      "id": 498,
+      "jp": "ご主人さまの資格",
+      "en_original": "Master's Criteria",
+      "en": "Master's Criteria"
+    },
+    {
+      "index": 499,
+      "id": 499,
+      "jp": "理想のご主人さま",
+      "en_original": "My Ideal Master",
+      "en": "My Ideal Master"
+    },
+    {
+      "index": 500,
+      "id": 500,
+      "jp": "本当の卒業試験",
+      "en_original": "Final Exam",
+      "en": "Final Exam"
+    },
+    {
+      "index": 501,
+      "id": 501,
+      "jp": "受け継がれる志",
+      "en_original": "Inherited Spirit",
+      "en": "Inherited Spirit"
+    },
+    {
+      "index": 502,
+      "id": 502,
+      "jp": "大乱の死の美",
+      "en_original": "Beauty of Death",
+      "en": "Beauty of Death"
+    },
+    {
+      "index": 503,
+      "id": 503,
+      "jp": "秘めたる想い",
+      "en_original": "Hidden Feelings",
+      "en": "Hidden Feelings"
+    },
+    {
+      "index": 504,
+      "id": 504,
+      "jp": "さらば、半蔵学院",
+      "en_original": "Goodbye, Hanzō",
+      "en": "Goodbye, Hanzō"
+    },
+    {
+      "index": 505,
+      "id": 505,
+      "jp": "最後の授業",
+      "en_original": "The Last Class",
+      "en": "The Last Class"
+    },
+    {
+      "index": 506,
+      "id": 506,
+      "jp": "強さに貪欲であれ",
+      "en_original": "Power Hungry",
+      "en": "Power Hungry"
+    },
+    {
+      "index": 507,
+      "id": 507,
+      "jp": "私達の卒業式",
+      "en_original": "Our Graduation",
+      "en": "Our Graduation"
+    },
+    {
+      "index": 508,
+      "id": 508,
+      "jp": "言葉はいらない",
+      "en_original": "No Need for Words",
+      "en": "No Need for Words"
+    },
+    {
+      "index": 509,
+      "id": 509,
+      "jp": "ラブ＆ピース",
+      "en_original": "Love ＆ Peace",
+      "en": "Love ＆ Peace"
+    },
+    {
+      "index": 510,
+      "id": 510,
+      "jp": "任務名_アーケードID110",
+      "en_original": "任務名_アーケードID110",
+      "en": "任務名_アーケードID110"
+    },
+    {
+      "index": 511,
+      "id": 511,
+      "jp": "任務名_アーケードID111",
+      "en_original": "任務名_アーケードID111",
+      "en": "任務名_アーケードID111"
+    },
+    {
+      "index": 512,
+      "id": 512,
+      "jp": "任務名_アーケードID112",
+      "en_original": "任務名_アーケードID112",
+      "en": "任務名_アーケードID112"
+    },
+    {
+      "index": 513,
+      "id": 513,
+      "jp": "任務名_アーケードID113",
+      "en_original": "任務名_アーケードID113",
+      "en": "任務名_アーケードID113"
+    },
+    {
+      "index": 514,
+      "id": 514,
+      "jp": "任務名_アーケードID114",
+      "en_original": "任務名_アーケードID114",
+      "en": "任務名_アーケードID114"
+    },
+    {
+      "index": 515,
+      "id": 515,
+      "jp": "最強の友達　　　",
+      "en_original": "My Strongest Friend",
+      "en": "My Strongest Friend"
+    },
+    {
+      "index": 516,
+      "id": 516,
+      "jp": "最強の友達　　　",
+      "en_original": "My Strongest Friend",
+      "en": "My Strongest Friend"
+    },
+    {
+      "index": 517,
+      "id": 517,
+      "jp": "連閃攻撃（コンボ）　　　",
+      "en_original": "Hits",
+      "en": "Hits"
+    },
+    {
+      "index": 518,
+      "id": 518,
+      "jp": "ジャンプ攻撃　　　",
+      "en_original": "Aerial Attack",
+      "en": "Aerial Attack"
+    },
+    {
+      "index": 519,
+      "id": 519,
+      "jp": "短距離移動・長距離移動　　　",
+      "en_original": "Dash/Free Run",
+      "en": "Dash/Free Run"
+    },
+    {
+      "index": 520,
+      "id": 520,
+      "jp": "飛翔乱舞　　　",
+      "en_original": "Aerial Rave",
+      "en": "Aerial Rave"
+    },
+    {
+      "index": 521,
+      "id": 521,
+      "jp": "リミットブレイク　　　",
+      "en_original": "Limit Break",
+      "en": "Limit Break"
+    },
+    {
+      "index": 522,
+      "id": 522,
+      "jp": "ガード・弾き　　　",
+      "en_original": "Guard/Parry",
+      "en": "Guard/Parry"
+    },
+    {
+      "index": 523,
+      "id": 523,
+      "jp": "空中受身　　　",
+      "en_original": "Aerial Recover",
+      "en": "Aerial Recover"
+    },
+    {
+      "index": 524,
+      "id": 524,
+      "jp": "挑発　　　",
+      "en_original": "Taunt",
+      "en": "Taunt"
+    },
+    {
+      "index": 525,
+      "id": 525,
+      "jp": "忍転身　　　",
+      "en_original": "Transformation",
+      "en": "Transformation"
+    },
+    {
+      "index": 526,
+      "id": 526,
+      "jp": "命駆　　　",
+      "en_original": "Frantic Mode",
+      "en": "Frantic Mode"
+    },
+    {
+      "index": 527,
+      "id": 527,
+      "jp": "秘伝忍法　　　",
+      "en_original": "Secret Ninja Art",
+      "en": "Secret Ninja Art"
+    },
+    {
+      "index": 528,
+      "id": 528,
+      "jp": "自由訓練中！　　　",
+      "en_original": "Free Training!",
+      "en": "Free Training!"
+    },
+    {
+      "index": 529,
+      "id": 529,
+      "jp": "仮説明_0002",
+      "en_original": "仮説明_0002",
+      "en": "仮説明_0002"
+    },
+    {
+      "index": 530,
+      "id": 530,
+      "jp": "仮説明_0003",
+      "en_original": "仮説明_0003",
+      "en": "仮説明_0003"
+    },
+    {
+      "index": 531,
+      "id": 531,
+      "jp": "仮説明_0004",
+      "en_original": "仮説明_0004",
+      "en": "仮説明_0004"
+    },
+    {
+      "index": 532,
+      "id": 532,
+      "jp": "仮説明_0005",
+      "en_original": "仮説明_0005",
+      "en": "仮説明_0005"
+    },
+    {
+      "index": 533,
+      "id": 533,
+      "jp": "仮説明_0006",
+      "en_original": "仮説明_0006",
+      "en": "仮説明_0006"
+    },
+    {
+      "index": 534,
+      "id": 534,
+      "jp": "仮説明_0007",
+      "en_original": "仮説明_0007",
+      "en": "仮説明_0007"
+    },
+    {
+      "index": 535,
+      "id": 535,
+      "jp": "仮説明_0008",
+      "en_original": "仮説明_0008",
+      "en": "仮説明_0008"
+    },
+    {
+      "index": 536,
+      "id": 536,
+      "jp": "仮説明_0009",
+      "en_original": "仮説明_0009",
+      "en": "仮説明_0009"
+    },
+    {
+      "index": 537,
+      "id": 537,
+      "jp": "仮説明_0010",
+      "en_original": "仮説明_0010",
+      "en": "仮説明_0010"
+    }
+  ]
+}

@@ -1,0 +1,925 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0054_script_sto_00_019_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0054_script_sto_00_019_d_no_00_demo.bin/payload.json",
+    "en_sha256": "5e9c76a561507cb611c3ff112eb47e9b0d43dae50294b7377da726ea41121764",
+    "jp_sha256": "739423b5b64b8dd222e0a3a4b4850d5c2326c224e349919ef91be6013edb0a6e",
+    "archive": "script_story_00.cat",
+    "entry": "0054_script_sto_00_019_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "横殴りの冷たい風に目を細め、水道の蛇口をひねる。▽\n\r\n桶に水を張って、墓地の小路を真っ直ぐ歩く。▽\n\r\nオレは立派な墓石の前で立ち止まる。\n\r墓前には新鮮な花が供えられていた。\r▽\n\n線香の灰の感じからして、さっきまで両親が\nきていたのだろう。□",
+      "en_original": "As I squint from the cold gust that blows around me, I run the\nfaucet.▽\n\nI fill a bucket with water, then walk along the path of the\ncemetery.▽\n\nI stop before a well-kept grave. There are fresh flowers on it.▽\n\nJudging from the incense's ash, I suppose my parents were here\na short while ago.□",
+      "en": "As I squint from the cold gust that blows around me, I run the\nfaucet.▽\n\nI fill a bucket with water, then walk along the path of the\ncemetery.▽\n\nI stop before a well-kept grave. There are fresh flowers on it.▽\n\nJudging from the incense's ash, I suppose my parents were here\na short while ago.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770943",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "桶の水を墓石の頂から流し、オレはささやく。▽\n\n\u0007v1770943柳生「きたぞ、望」▽\n\n今日は妹である望の命日だった。□",
+      "en_original": "I pour water over the grave and whisper.▽\n\n\u0007v1770943\"I'm here, Nozomi.\"▽\n\nToday is the day my sister, Nozomi, died.□",
+      "en": "I pour water over the grave and whisper.▽\n\n\u0007v1770943\"I'm here, Nozomi.\"▽\n\nToday is the day my sister, Nozomi, died.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "オレたちの両親はともに忍で、\nまともな時間に帰ってくることは稀だったから、\n小学生の望は学校を終えると学童保育に通っていた。▽\n\nそして、望を迎えに行くのは、\n中学生だったオレの仕事だった。□",
+      "en_original": "My parents are both shinobi, so they rarely came home early.\nSince Nozomi was an elementary school student, she went to an\nafter-school care center every weekday.▽\n\nAt the time, I was a junior high school student, and it was my\njob to pick her up.□",
+      "en": "My parents are both shinobi, so they rarely came home early.\nSince Nozomi was an elementary school student, she went to an\nafter-school care center every weekday.▽\n\nAt the time, I was a junior high school student, and it was my\njob to pick her up.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771245",
+          "speaker_key": "nozomi",
+          "speaker": "Nozomi",
+          "speaker_jp": "望",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Nozomi"
+      ],
+      "jp": "\u0007v1771245望「お姉ちゃん！」\r▽\n\n黒く長い髪をなびかせて、\n望が学童保育から駆け出してくる。▽\n\r\n迎えにきたオレの手を望は思い切り握ってきた。▽\n\r\n掌から優しい温もりが伝わってくると、\nなんだかオレの心まで温かくなり、気が付くと\n頬が緩んで笑顔になっていた。\r□",
+      "en_original": "\u0007v1771245\"Hey, sis!\"▽\n\nNozomi came running out of the care center toward me, with\nher long black hair streaming in the wind.▽\n\nShe clasped onto my hand.▽\n\nThe warmth of her palm spread all the way to my heart. I found\nmyself smiling.□",
+      "en": "\u0007v1771245\"Hey, sis!\"▽\n\nNozomi came running out of the care center toward me, with\nher long black hair streaming in the wind.▽\n\nShe clasped onto my hand.▽\n\nThe warmth of her palm spread all the way to my heart. I found\nmyself smiling.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "オレたちはいつもすぐには家に帰らず、\n人気のない空き地へと向かう。\r▽\n\nそこでオレは忍になるための自主練習をするのだ。\r▽\n\n中学１年生のオレはすでに進学の目標を\u0007y000n04半蔵学院に\n決めていた。\r▽\n\n両親のような忍になりたくて、そのために少しでも早く\n入学試験の準備をしておきたかったのだ。□",
+      "en_original": "Instead of going home, we would always go to a vacant lot.▽\n\nThere, I would practice my shinobi techniques.▽\n\nI was a first-year middle schooler, but I had already decided to\nenter \u0007y000n13Hanzō Academy.▽\n\nMy goal was to be a shinobi like my parents, so I'd started\npreparing for the entrance exam as soon as I could.□",
+      "en": "Instead of going home, we would always go to a vacant lot.▽\n\nThere, I would practice my shinobi techniques.▽\n\nI was a first-year middle schooler, but I had already decided to\nenter \u0007y000n13Hanzō Academy.▽\n\nMy goal was to be a shinobi like my parents, so I'd started\npreparing for the entrance exam as soon as I could.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771246",
+          "speaker_key": "nozomi",
+          "speaker": "Nozomi",
+          "speaker_jp": "望",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Nozomi"
+      ],
+      "jp": "的に向けてクナイを次々と投げる。\n次第に的に当たり出すと、望が小走りで寄ってくる。▽\n\n\u0007v1771246望「お姉ちゃん、ごはん、できたよ！」▽\n\nおままごとのバケツに、たんぽぽや小石が入っている。\nオレはそれを口に運ぶふりをする。□",
+      "en_original": "I whipped kunai through the air toward the target. As I started\nto show improvement, Nozomi came to me.▽\n\n\u0007v1771246\"Dinner's ready, Sis!\"▽\n\nShe'd gathered up stones and dandelions in a small bucket. I sat\ndown and pretended to eat.□",
+      "en": "I whipped kunai through the air toward the target. As I started\nto show improvement, Nozomi came to me.▽\n\n\u0007v1771246\"Dinner's ready, Sis!\"▽\n\nShe'd gathered up stones and dandelions in a small bucket. I sat\ndown and pretended to eat.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771247",
+          "speaker_key": "nozomi",
+          "speaker": "Nozomi",
+          "speaker_jp": "望",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1770944",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1771248",
+          "speaker_key": "nozomi",
+          "speaker": "Nozomi",
+          "speaker_jp": "望",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Nozomi",
+        "Yagyuu"
+      ],
+      "jp": "\u0007v1771247望「いっぱい食べて、誰にも負けない忍になってね」▽\n\n\u0007v1770944柳生「ああ、わかった。\n　　　それじゃ、もっとごはんを作ってくれ」▽\n\n\u0007v1771248望「うん！　でも、その前に髪、結んで！」□",
+      "en_original": "\u0007v1771247\"Eat all your veggies, 'cause they'll make you an invincible\nshinobi!\"▽\n\n\u0007v1770944\"Hmm, guess you'd better make me some more, then.\"▽\n\n\u0007v1771248\"All righty! But tie my hair first, okay?!\"□",
+      "en": "\u0007v1771247\"Eat all your veggies, 'cause they'll make you an invincible\nshinobi!\"▽\n\n\u0007v1770944\"Hmm, guess you'd better make me some more, then.\"▽\n\n\u0007v1771248\"All righty! But tie my hair first, okay?!\"□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770945",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "望は髪をリボンで結ぶのが好きだった。▽\n\nしかし、自分ではうまくできないので、\nいつもオレが結んでやっていた。▽\n\n\u0007v1770945柳生「よし、これでいい」▽\n\n黒いリボンで２つ結びにしてやると、\n望は喜んで草むらに走っていく。□",
+      "en_original": "Nozomi liked tying her hair with a ribbon.▽\n\nBut she couldn't do it by herself, so I always did it for her.▽\n\n\u0007v1770945\"There you go. Perfect.\"▽\n\nAs soon as I tied her hair into pigtails, she dove straight into a\nbush and played there.□",
+      "en": "Nozomi liked tying her hair with a ribbon.▽\n\nBut she couldn't do it by herself, so I always did it for her.▽\n\n\u0007v1770945\"There you go. Perfect.\"▽\n\nAs soon as I tied her hair into pigtails, she dove straight into a\nbush and played there.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そうしているうちに薄暗くなり、\nオレたちは手を繋いで家へと帰った。\r▽\n\n望がもっと大きくなれば、こんな風に帰ることは\nなくなるのだろう。▽\r\n\nそれはあと数年のことなのかもしれない。\r\nでも、オレはなぜだかいつまでも、望とのこんな時間が\n続くような気がしてならなかった。□",
+      "en_original": "At sunset, we went back home, hand in hand.▽\n\nPart of me knew that one day, she'd grow up, and then maybe\nwe wouldn't have those walks together.▽\n\nBut that was a long way off, and in the meantime, I felt like\nthose moments of ours could last forever.□",
+      "en": "At sunset, we went back home, hand in hand.▽\n\nPart of me knew that one day, she'd grow up, and then maybe\nwe wouldn't have those walks together.▽\n\nBut that was a long way off, and in the meantime, I felt like\nthose moments of ours could last forever.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "幼いもう１人のオレとの、小さくて温かくて優しい時間。▽\n\nそれはオレにとってかけがえのないものだった。□",
+      "en_original": "All those tiny moments, being young with my sister...▽\n\nThey're the best part of...who I used to be.□",
+      "en": "All those tiny moments, being young with my sister...▽\n\nThey're the best part of...who I used to be.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……だから、交通事故で望を失ったとき、\nオレの心の半分は死\rんでしまったのだ。□",
+      "en_original": "...But when Nozomi was killed in a traffic accident, that whole\npart of me died with her.□",
+      "en": "...But when Nozomi was killed in a traffic accident, that whole\npart of me died with her.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "望が死んだ翌日から、朝起きるたびに\n「夢であってくれ」と祈って目を開けた。\r▽\n\nしかし、どれだけ祈っても望の姿はなく、\nそのたびにオレは声を上げて泣いた。▽\n\r\n１日の大半が悲しみで染まり、\nオレは完全に笑顔というものを\r忘れてしまった。□",
+      "en_original": "Every day after that, before I opened my eyes in the morning, I\nwished that her death had been a bad dream.▽\n\nBut no matter how many times I prayed, Nozomi didn't come\nback, and I always rolled over and cried.▽\n\nI spent most of each day drowning in misery. I forgot how to\nsmile.□",
+      "en": "Every day after that, before I opened my eyes in the morning, I\nwished that her death had been a bad dream.▽\n\nBut no matter how many times I prayed, Nozomi didn't come\nback, and I always rolled over and cried.▽\n\nI spent most of each day drowning in misery. I forgot how to\nsmile.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……ところが、だ。□",
+      "en_original": "However...",
+      "en": "However..."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "望を失ってから２年ほど経ったとき、\nオレは自分の心の変化に驚愕した。▽\n\n悲しみが少し薄まっていたのである。▽\n\n気が付けば望のために泣くことも少なくなっていた。▽\n\n以前は毎日のように泣いていたのに……。□",
+      "en_original": "Two years after she died, I found a surprise; a change inside\nmyself.▽\n\nI didn't feel as sad as before.▽\n\nI didn't cry for her so much.▽\n\nAt least, not compared to when I cried every day...□",
+      "en": "Two years after she died, I found a surprise; a change inside\nmyself.▽\n\nI didn't feel as sad as before.▽\n\nI didn't cry for her so much.▽\n\nAt least, not compared to when I cried every day...□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ショックを受けたオレは両親に相談してみた。\r\nすると両親は言った。\r▽\n\n人の心は悲しみで壊れてしまわないように、\nつらいことを忘れ\rるようにできている。▽\n\r\n人は前に向かって歩いていくのだから、\n遠ざかる過去は少しずつ色あせていく。\r\nそれは悪いことではない。▽\n\r\n妹のために流す涙が減ったとしても、それでいいのだ、と。\r□",
+      "en_original": "\nI was so worried something was wrong with me that I told my\nparents. We all sat down together and talked about grief.▽\n\nThey said that sometimes, we have to put sad things aside so\nthe sadness doesn't tear us apart.▽\n\nTime keeps moving forward, so it's natural that the past fades\naway little by little.▽\n\nSo if we don't feel like crying as much anymore, that's okay.□\n",
+      "en": "\nI was so worried something was wrong with me that I told my\nparents. We all sat down together and talked about grief.▽\n\nThey said that sometimes, we have to put sad things aside so\nthe sadness doesn't tear us apart.▽\n\nTime keeps moving forward, so it's natural that the past fades\naway little by little.▽\n\nSo if we don't feel like crying as much anymore, that's okay.□\n"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "オレは納得できなかった。\r▽\n\nオレの中で望が色あせるなど、許すことができなかった。\r▽\n\nしかし、このままでは両親の言う通り、\n妹の記憶は少しずつ薄\rれてしまいそうだった。\r□",
+      "en_original": "I couldn't accept that.▽\n\nIf I forgot Nozomi, I'd never forgive myself.▽\n\nBut just as my parents said, I could feel the memories of my\nsister slipping away.□",
+      "en": "I couldn't accept that.▽\n\nIf I forgot Nozomi, I'd never forgive myself.▽\n\nBut just as my parents said, I could feel the memories of my\nsister slipping away.□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "どうしたらいい？\r▽\n\nどうしたら妹のことをいつまでも強く思っていられる？\r□",
+      "en_original": "I didn't know what to do.▽\n\nI needed some way to keep her memories with me. In front of\nme, always.□",
+      "en": "I didn't know what to do.▽\n\nI needed some way to keep her memories with me. In front of\nme, always.□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そこでオレは望の形見のリボンを手に取った。▽\n\r\nそのリボンで眼帯を作り、オレは自分の右目につけた。▽\n\r\n視界が半分になり、物が見づらくなったが、それでよかった。\r\nこうすれば妹のことを絶対に忘れることはない。▽\r\n\r\n……それがオレが今も眼帯をしている理由だ。\r□",
+      "en_original": "So I grabbed her ribbon.▽\n\nAnd I made an eyepatch and put it on my right eye.▽\n\nIt cut my vision in half and gave me trouble seeing things, but I\ncould live with that. As long as I wore her ribbon, I would\nnever forget her.▽\n\nThat's why I still wear the eyepatch to this day...□",
+      "en": "So I grabbed her ribbon.▽\n\nAnd I made an eyepatch and put it on my right eye.▽\n\nIt cut my vision in half and gave me trouble seeing things, but I\ncould live with that. As long as I wore her ribbon, I would\nnever forget her.▽\n\nThat's why I still wear the eyepatch to this day...□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "墓前で思い出に浸っていると、背後に人の気配を感じた。\r▽\n\nオレが振り返ると、そこにはひばりがいた。□",
+      "en_original": "As I reminisce, I feel someone's presence behind me.▽\n\nI turn around and see Hibari.□",
+      "en": "As I reminisce, I feel someone's presence behind me.▽\n\nI turn around and see Hibari.□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ひばりと望はよく似ている。▽\n\n初めてひばりを見たときは、妹が帰ってきたのかと\n思ったくらいだ。□",
+      "en_original": "She's so much like Nozomi.▽\n\nWhen I first saw Hibari, I thought Nozomi had come back.□",
+      "en": "She's so much like Nozomi.▽\n\nWhen I first saw Hibari, I thought Nozomi had come back.□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770946",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771458",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu",
+        "Hibari"
+      ],
+      "jp": "\u0007v1770946柳生「……ひばり、どうしてここに？」▽\n\n\u0007v1771458雲雀「前に教えてくれたでしょ。\n　　　今日は妹さんの命日だって」▽\n\nひばりは線香を墓前に供えると、合掌して目を閉じる。▽\n\nオレはひばりの横顔をぼんやりと眺めた。□",
+      "en_original": "\u0007v1770946\"...Hibari. What are you doing here?\"▽\n\n\u0007v1771458\"You told me before. Today's the day your sister passed away.\"▽\n\nHibari offers incense to the grave, puts her palms together and\nprays.□",
+      "en": "\u0007v1770946\"...Hibari. What are you doing here?\"▽\n\n\u0007v1771458\"You told me before. Today's the day your sister passed away.\"▽\n\nHibari offers incense to the grave, puts her palms together and\nprays.□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "この世には悲しいことがあふれている。\r▽\n\nいつどこで誰の身に不幸が降りかかるのか。\r\nそんなこと神様ぐらいにしかわからない。▽\n\r\nでは、理不尽な不幸に巻き込まれたらどうしたらいいのか。\r\n大きな悲しみもどうやって乗り越えて行けばいいのか。□",
+      "en_original": "The world is full of sadness.▽\n\nOnly Heaven knows who dies, or when or...or why.▽\n\nWhen that sadness comes to us, what do we do? How do we\ncarry our grief?□",
+      "en": "The world is full of sadness.▽\n\nOnly Heaven knows who dies, or when or...or why.▽\n\nWhen that sadness comes to us, what do we do? How do we\ncarry our grief?□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "正直、オレにもよくわからない。▽\n\nただ、はっきりしているのは、\nそれでも人は生きていくしかないということだ。□",
+      "en_original": "Honestly, I still don't know.▽\n\nAll I can say for certain is that we must continue to live.□",
+      "en": "Honestly, I still don't know.▽\n\nAll I can say for certain is that we must continue to live.□"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "少なくともオレは、眼帯をしたまま笑えるようになった。▽\n\nひばりのお陰で、\u0007y000n04半蔵学院の仲間のお陰で、\nオレは笑顔の作り方を思い出したのだ。▽\n\nだから、生きていくことは正しい。\nきっと、正しい。□",
+      "en_original": "At least I'm now able to smile with my eyepatch on.▽\n\nI remembered how, thanks to Hibari and my other friends at\n\u0007y000n13Hanzō Academy.▽\n\nThere's nothing wrong with enjoying being alive. I know that\nnow.□",
+      "en": "At least I'm now able to smile with my eyepatch on.▽\n\nI remembered how, thanks to Hibari and my other friends at\n\u0007y000n13Hanzō Academy.▽\n\nThere's nothing wrong with enjoying being alive. I know that\nnow.□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771459",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771460",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "\u0007v1771459雲雀「ねえ、柳生ちゃん。もしもの話なんだけど」\r▽\n\nひばりが神妙な顔で言った。\r▽\n\n\u0007v1771460雲雀「もし、ひばりが死んじゃったら、\n　　　妹さんのときみたいに\r眼帯してくれる？」▽\n\r\n変な質問だと思ったが、月閃との戦いを前にして、\n少しナーバスになっているのかもしれない。□",
+      "en_original": "\u0007v1771459\"Hey, Yagyū. This is just a what-if.\"▽\n\nHibari puts her serious face on.▽\n\n\u0007v1771460\"If I die, can you wear an eyepatch like you do for your sister?\"▽\n\nThat's an odd question. I suppose she might be nervous about\nfighting Gessen.□",
+      "en": "\u0007v1771459\"Hey, Yagyū. This is just a what-if.\"▽\n\nHibari puts her serious face on.▽\n\n\u0007v1771460\"If I die, can you wear an eyepatch like you do for your sister?\"▽\n\nThat's an odd question. I suppose she might be nervous about\nfighting Gessen.□"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770947",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "\u0007v1770947柳生「ああ、眼帯をしてやろう」▽\n\nオレはひばりを安心させるように言った。□",
+      "en_original": "\u0007v1770947\"Of course.\"▽\n\nI say that so she won't have to worry.□",
+      "en": "\u0007v1770947\"Of course.\"▽\n\nI say that so she won't have to worry.□"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771461",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771462",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1770948",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hibari",
+        "Yagyuu"
+      ],
+      "jp": "\u0007v1771461雲雀「ありがとう。柳生ちゃん」▽\n\nひばりは嬉しそうな顔をしたが、すぐに小首を傾げだす。▽\n\n\u0007v1771462雲雀「ん？　あれ？」▽\n\n\u0007v1770948柳生「……どうした？」□",
+      "en_original": "\u0007v1771461\"Thank you, Yagyū.\"▽\n\nHibari looks happy. Then she looks confused.▽\n\n\u0007v1771462\"Hmm. Wait.\"▽\n\n\u0007v1770948\"...What's wrong?\"□",
+      "en": "\u0007v1771461\"Thank you, Yagyū.\"▽\n\nHibari looks happy. Then she looks confused.▽\n\n\u0007v1771462\"Hmm. Wait.\"▽\n\n\u0007v1770948\"...What's wrong?\"□"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771463",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1770949",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1771464",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "1770950",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hibari",
+        "Yagyuu"
+      ],
+      "jp": "\u0007v1771463雲雀「柳生ちゃん、どっちの目に眼帯するの？」\r▽\n\n\u0007v1770949柳生「当然、左目になるな」▽\r\n\r\nそこまで話してオレたちは噴き出した。\r▽\n\n\u0007v1771464雲雀「そうしたら、両目が眼帯になっちゃうよ」\r▽\n\n\u0007v1770950柳生「確かにそうだ。何も見えなくなる」\r▽\n\nあまりに馬鹿馬鹿しくて２人で大声を出して笑った。\r□",
+      "en_original": "\u0007v1771463\"Which eye would you put it on?\"▽\n\n\u0007v1770949\"Well, my left, I suppose.\"▽\n\nAfter that, we both burst out laughing.▽\n\n\u0007v1771464\"Then you'll have eyepatches on both eyes.\"▽\n\n\u0007v1770950\"And I'll never take them off. They'll call me the 'Blind\nShinobi.'\"▽\n\nIt's so silly that we can't help but laugh.□",
+      "en": "\u0007v1771463\"Which eye would you put it on?\"▽\n\n\u0007v1770949\"Well, my left, I suppose.\"▽\n\nAfter that, we both burst out laughing.▽\n\n\u0007v1771464\"Then you'll have eyepatches on both eyes.\"▽\n\n\u0007v1770950\"And I'll never take them off. They'll call me the 'Blind\nShinobi.'\"▽\n\nIt's so silly that we can't help but laugh.□"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "オレは心の中で望に話しかけた。▽\n\r\n望のことは忘れていないけれど、\n今のオレはこんな風に笑うことができる。□",
+      "en_original": "I talk to Nozomi in my heart.▽\n\nI've never forgotten you, but now I can smile like this.□",
+      "en": "I talk to Nozomi in my heart.▽\n\nI've never forgotten you, but now I can smile like this.□"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "それでいいよな、望。\n\nこんな風に生きていいよな、望。□",
+      "en_original": "That's okay with you, right, Nozomi? Is it all right to live like\nthis?□",
+      "en": "That's okay with you, right, Nozomi? Is it all right to live like\nthis?□"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770951",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "\u0007v1770951柳生「さ、学校に戻ろう。みんなが待ってる」\r▽\n\n月閃との最後の戦いの前に、\n学校で集合することになっていた。□",
+      "en_original": "\u0007v1770951\"Let's get back to school. Everyone's waiting for us.\"▽\n\nWe're supposed to rally together at school before the final\nbattle.□",
+      "en": "\u0007v1770951\"Let's get back to school. Everyone's waiting for us.\"▽\n\nWe're supposed to rally together at school before the final\nbattle.□"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770952",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "オレは最後にもう一度、望の墓前に手を合わせた。▽\r\n\r\n\u0007v1770952柳生「望、見ていてくれ。オレは誰にも負けない忍になる」□",
+      "en_original": "I pray once more, putting my palms together in front of\nNozomi's grave.▽\n\n\u0007v1770952\"Just you watch, Nozomi. I will be an invincible shinobi.\"□",
+      "en": "I pray once more, putting my palms together in front of\nNozomi's grave.▽\n\n\u0007v1770952\"Just you watch, Nozomi. I will be an invincible shinobi.\"□"
+    }
+  ]
+}

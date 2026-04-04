@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0023_In01C02No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0023_In01C02No07.bin/payload.json",
+    "en_sha256": "929f77f3c562c2f4f26dd0cbab4537c5994397a1b5b4cedd85dc28f08900836a",
+    "jp_sha256": "a52b61c9828f8f2ea6ee907285bb2bd9ea531cc6ab6fb80bf2ba6164c513eee8",
+    "archive": "script_inter_01.cat",
+    "entry": "0023_In01C02No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "月閃女学館では食事中、\nテレビや携帯電話の使用を禁止しています。",
+      "en_original": "Gessen Academy rules don't allow TV or mobile phones\nduring mealtime.",
+      "en": "Gessen Academy rules don't allow TV or mobile phones\nduring mealtime."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "善忍たるもの、食事に対する\n知識や感謝の心を持たなくてはならないのです。",
+      "en_original": "As good shinobi, we have to pay enough attention to\nknow what we're eating, and we have to take the time to\nbe grateful for it.",
+      "en": "As good shinobi, we have to pay enough attention to\nknow what we're eating, and we have to take the time to\nbe grateful for it."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "決して、わしが携帯電話を持っていないから\nひがんでいるわけではありません！",
+      "en_original": "So that's why I'm enforcing the rules. Not because I'm\njealous and don't have a mobile phone. It's not that at all.",
+      "en": "So that's why I'm enforcing the rules. Not because I'm\njealous and don't have a mobile phone. It's not that at all."
+    }
+  ]
+}

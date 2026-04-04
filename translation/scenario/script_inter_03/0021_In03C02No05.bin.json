@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0021_In03C02No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0021_In03C02No05.bin/payload.json",
+    "en_sha256": "8a89852100189d287f76bd236b90b1b59d564e6b92e7284ef53398e16d9fcdbb",
+    "jp_sha256": "a57907e69df5d0625e815902578bd609f08a1b9c36709de59ae723a3ba968757",
+    "archive": "script_inter_03.cat",
+    "entry": "0021_In03C02No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "なあ、さっきから気になっとったんやけど……。",
+      "en_original": "Hey, I'm just wondering...",
+      "en": "Hey, I'm just wondering..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "未来は何でトイレの芳香剤なんて握りしめとるん？",
+      "en_original": "What exactly is Mirai doing with all that perfume in the\nbathroom?",
+      "en": "What exactly is Mirai doing with all that perfume in the\nbathroom?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "ええ臭いだと思ってるんかな？",
+      "en_original": "She must think it smells really good, with the amount she's\nusing...",
+      "en": "She must think it smells really good, with the amount she's\nusing..."
+    }
+  ]
+}

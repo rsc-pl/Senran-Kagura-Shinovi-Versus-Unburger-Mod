@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0015_In03C01No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0015_In03C01No07.bin/payload.json",
+    "en_sha256": "f177db6a33346f82789dd51848aff6fbc1a6f78e3c5cb13ed19ff0924dd1421e",
+    "jp_sha256": "6ab93638abd0de626cba70c0d7669ee4e3415d02880e1e935b787859a5dca13d",
+    "archive": "script_inter_03.cat",
+    "entry": "0015_In03C01No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "ジャージってとても機能的ですの。",
+      "en_original": "Jerseys are pretty practical, you know?",
+      "en": "Jerseys are pretty practical, you know?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "冬でも暖かく、さらに体も動かしやすい……。\n忍装束にも匹敵する完璧さです。",
+      "en_original": "They keep you warm in winter, but they're flexible\nenough for exercise too. They're perfect for shinobi wear!",
+      "en": "They keep you warm in winter, but they're flexible\nenough for exercise too. They're perfect for shinobi wear!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "これに腹巻をプラスすれば、\nもはや言うことなしですわ！",
+      "en_original": "If you wear them with a belly warmer, too, they're just\ndivine!",
+      "en": "If you wear them with a belly warmer, too, they're just\ndivine!"
+    }
+  ]
+}

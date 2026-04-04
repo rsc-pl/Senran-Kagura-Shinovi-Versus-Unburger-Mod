@@ -1,0 +1,622 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0021_script_sto_01_107_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0021_script_sto_01_107_d_no_00_demo.bin/payload.json",
+    "en_sha256": "e972d2e2f5f1ab649b10332aae287399d8f6c7de519d9e95c888e0c6d9124a50",
+    "jp_sha256": "89bc6330fc40de081e4e50012828fcd1221f4ce5774acbbf798ad807ab87b5c1",
+    "archive": "script_story_01.cat",
+    "entry": "0021_script_sto_01_107_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "わしの家は大家族だった。▽\n\nわしが長女で、下に男女混合１１人もの弟と妹がいた。\r▽\n\nみんな年子で双子と三つ子がひと組ずつ。\r\n９年間に１２人も産むとは恐るべき母親だった。\r□",
+      "en_original": "My family is huge.▽\n\nI'm the oldest of twelve brothers and sisters.▽\n\nMom just didn't know when to take a break. Two of the\nyounger ones are twins, and three more of them are triplets.\nMom had twelve kids in nine years. She was amazing.□",
+      "en": "My family is huge.▽\n\nI'm the oldest of twelve brothers and sisters.▽\n\nMom just didn't know when to take a break. Two of the\nyounger ones are twins, and three more of them are triplets.\nMom had twelve kids in nine years. She was amazing.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836214",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "\u0007v1836214夜桜「ほら、みんな静かにしなさい！」\r□",
+      "en_original": "\u0007v1836214\"Hey, guys! Keep it down, will ya?\"□",
+      "en": "\u0007v1836214\"Hey, guys! Keep it down, will ya?\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "家の中は常にお祭り状態だった。▽\n\n赤ちゃんたちは昼夜を問わずに泣きわめき、\n赤ちゃんを卒業した弟妹たちは走り回ったり\nお菓子を奪い合ったり。□",
+      "en_original": "Every day in my house was like a festival.▽\n\nThe babies were crying night and day, and the older ones, just\nout of diapers, ran around playing or scrambling for snacks.□",
+      "en": "Every day in my house was like a festival.▽\n\nThe babies were crying night and day, and the older ones, just\nout of diapers, ran around playing or scrambling for snacks.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "子ども部屋には２段ベッドならぬ５段ベッドが２つあった。\r▽\n\n１歳になって特別扱いの時期が過ぎると、\n自動的にわしたちのベッドが上に増設されていき、\n結果的に５段ベッドなんていう状態になったのだ。\r▽\n\nぎゅうぎゅう詰めの潜水艦のベッドルームのようだった。\r□",
+      "en_original": "We had two quintuple bunk beds in our room.▽\n\nThey didn't start out that way, but when each baby turned one\nyear old, my parents added another bunk on top of the rest. At\nthat time, we had finally gotten up to ten.▽\n\nIt was like sleeping in a submarine.□",
+      "en": "We had two quintuple bunk beds in our room.▽\n\nThey didn't start out that way, but when each baby turned one\nyear old, my parents added another bunk on top of the rest. At\nthat time, we had finally gotten up to ten.▽\n\nIt was like sleeping in a submarine.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "もっとも盛り上がるのが夕ご飯の時間だった。\r▽\n\nいい匂いがし始めると、子供たちがわらわらとキッチンに\n集ま\rってくる。▽\n\r\nケンカしていた妹たちも、昼寝していた弟たちも、\n野生動物の\rような目で料理を運び、箸やコップを並べて\nお手伝いを始める。□",
+      "en_original": "Every day ended with dinnertime.▽\n\nAs soon as everybody smelled what was cooking, they'd all get\ntogether in the kitchen.▽\n\nDidn't matter if they were fighting or taking a nap — they'd\nstop what they were doing and help me carry the food and set\nthe table.□",
+      "en": "Every day ended with dinnertime.▽\n\nAs soon as everybody smelled what was cooking, they'd all get\ntogether in the kitchen.▽\n\nDidn't matter if they were fighting or taking a nap — they'd\nstop what they were doing and help me carry the food and set\nthe table.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "いいしつけを受けたから手伝っているのではない。\r\n目的はその日の献立をできるだけ早い段階で把握し、\n好きな料\r理の前に陣取ることなのだ。▽\n\r\n大家族にありがちな生存競争を勝ち抜くために、\n自ずとそんな\r手伝いをするようになったのである。□",
+      "en_original": "Of course, they weren't helping just to be nice; they were\ntrying to scope out the menu and find the best place to sit.▽\n\nIt's a daily struggle in a family that size, and they figured out\nthat helping me was the best way to win.□",
+      "en": "Of course, they weren't helping just to be nice; they were\ntrying to scope out the menu and find the best place to sit.▽\n\nIt's a daily struggle in a family that size, and they figured out\nthat helping me was the best way to win.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836554１２",
+          "speaker_key": "people",
+          "speaker": "People",
+          "speaker_jp": "人",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "People"
+      ],
+      "jp": "\u0007v1836554１２人「いただきまーす！」▽\n\nそのかけ声とともに料理の争奪戦が行われる。▽\n\nベストポジションを手に入れた子は黙々と好きな料理を\n頬張り、そうでない子は文句を言ったり泣きわめいたり。▽\n\nかと思えば、ご飯がお姉ちゃんより少ないだの、\nにんじんは嫌いだの、俺の肉を食うなだの、\n麦茶は飲みたくないだの、オレンジジュースがいいだの……。□",
+      "en_original": "\u0007v1836554\"Let's eat!\"▽\n\nThat was the battle cry for the Dinner War.▽\n\nWhoever got the best position would eat their favorite food\nand not say anything. Everyone else would push and complain\nand cry.▽\n\n\"She got more rice than me!\" \"Eww, I hate carrots!\" \"He stole my\nbeef!\" \"I didn't want tea! I want orange juice!\" You know how it\ngoes.□",
+      "en": "\u0007v1836554\"Let's eat!\"▽\n\nThat was the battle cry for the Dinner War.▽\n\nWhoever got the best position would eat their favorite food\nand not say anything. Everyone else would push and complain\nand cry.▽\n\n\"She got more rice than me!\" \"Eww, I hate carrots!\" \"He stole my\nbeef!\" \"I didn't want tea! I want orange juice!\" You know how it\ngoes.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836215",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "\u0007v1836215夜桜「はいはい。ケンカしない、ケンカしない」▽\n\nそんな中、わしはみんなが公平に食べられるよう、\n小皿に料理を盛って遠くの子に渡したり、オレンジジュースを\n持ってきてあげたりと動き回った。▽\n\nそうこうしているうちに料理は跡形なく食べ尽くされている。□",
+      "en_original": "\u0007v1836215\"Now, now. No fighting at the table.\"▽\n\nMe, I tried to keep everybody happy, so I walked the main dish\naround for everybody, and brought orange juice for the kids\nwho couldn't drink tea.▽\n\nOf course, while they kept me busy with that, they ate all the\nfood.□",
+      "en": "\u0007v1836215\"Now, now. No fighting at the table.\"▽\n\nMe, I tried to keep everybody happy, so I walked the main dish\naround for everybody, and brought orange juice for the kids\nwho couldn't drink tea.▽\n\nOf course, while they kept me busy with that, they ate all the\nfood.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "わしも本当はお腹いっぱい食べたかった。\r▽\n\nでも仕方なかった。\r\n１２人目を産んだ後、お母ちゃんは忍として職場復帰して\n死んでしまったからだ。□",
+      "en_original": "Would've been nice to just sit down and eat with them like a\nregular kid.▽\n\nBut that's not how it was.▽\n\nBecause our mom died on a mission right after she had her\ntwelfth kid.□",
+      "en": "Would've been nice to just sit down and eat with them like a\nregular kid.▽\n\nBut that's not how it was.▽\n\nBecause our mom died on a mission right after she had her\ntwelfth kid.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "１２年間も実戦から遠ざかっていたのだから、\nいきなり現場で命のやりとりをするのは厳しかったのかも\nしれない。□",
+      "en_original": "Guess she was rusty, being away from the shinobi life for all\nthose years, raising us...□",
+      "en": "Guess she was rusty, being away from the shinobi life for all\nthose years, raising us...□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "だから、わしが、この子たちの母親代わりなのだ。▽\n\nお母ちゃんの死を機にそんな自覚を持って、\n涙も泣き言も一切出すことなく、弟妹たちの１歩上に立って\n明るく振る舞った。\r□",
+      "en_original": "So I had to be everybody's mom from then on.▽\n\nAt least, I decided I had to be. I looked after all of them, and\nsmiled for them all the time no matter how I felt.□",
+      "en": "So I had to be everybody's mom from then on.▽\n\nAt least, I decided I had to be. I looked after all of them, and\nsmiled for them all the time no matter how I felt.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "父は忍の仕事であまり家に帰ってこなかったし、\nそうなると乳飲み子を含めた１１人の生活は、わしの手に\nかかっていると思ったからだ。\r□",
+      "en_original": "Dad was too busy with his shinobi work to come home. So who\nelse was going to look after the little ones but me?□",
+      "en": "Dad was too busy with his shinobi work to come home. So who\nelse was going to look after the little ones but me?□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "きかん坊の１１人の世話は想像以上のものだった。\r▽\n\n毎日が一生懸命で、本気で笑ったり、本気で怒ったり。\r\n勉強を見てあげたり、ケンカの仲裁をしたり、\n成績を褒めてあげたり。▽\n\r\n大変だったが、不満はなかった。\r\n\n大家族が醸し出す空気が、むしろわしの元気の源に\nなっていた。□",
+      "en_original": "Now, taking care of eleven selfish, pushy little kids turned out\nto be a little tougher than I thought.▽\n\nBut I did my best every day. I taught them what I knew, settled\ntheir fights, patted them on the head when they got good\ngrades, scolded them when I had to and laughed when the\nsituation called for it.▽\n\nYeah, it was hard, but I had no complaints.▽\n\nI kind of liked it, actually. All that energy, all around me, kept\nme going.□",
+      "en": "Now, taking care of eleven selfish, pushy little kids turned out\nto be a little tougher than I thought.▽\n\nBut I did my best every day. I taught them what I knew, settled\ntheir fights, patted them on the head when they got good\ngrades, scolded them when I had to and laughed when the\nsituation called for it.▽\n\nYeah, it was hard, but I had no complaints.▽\n\nI kind of liked it, actually. All that energy, all around me, kept\nme going.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そんな中、お母ちゃんの死から１年もしないうちに\nお父ちゃんが死んだ。▽\r\n\nやはり、忍の任務中の出来事だった。\r□",
+      "en_original": "Until a little less than a year after Mom...when Dad died too.▽\n\nSame as Mom, in the line of duty.□",
+      "en": "Until a little less than a year after Mom...when Dad died too.▽\n\nSame as Mom, in the line of duty.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836274",
+          "speaker_key": "relative_1",
+          "speaker": "Relative 1",
+          "speaker_jp": "親戚１",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836311",
+          "speaker_key": "relative_2",
+          "speaker": "Relative 2",
+          "speaker_jp": "親戚２",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Relative 1",
+        "Relative 2"
+      ],
+      "jp": "お父ちゃんの葬式の日、遺体の側で親戚の大人たちが\nひそひそ語りあっていた。▽\n\r\n\u0007v1836274親戚１「次男坊はうちで引き取る」\r▽\n\n\u0007v1836311親戚２「三女はうちで」\r▽\n\nわしは親戚の輪の中に飛び込んだ。\r□",
+      "en_original": "At Dad's funeral, I heard all my relatives whisper around the\ncoffin.▽\n\n\u0007v1836274\"We'll take the second son.\"▽\n\n\u0007v1836311\"Then we'll take the third daughter.\"▽\n\nI jumped right into the middle of them.□",
+      "en": "At Dad's funeral, I heard all my relatives whisper around the\ncoffin.▽\n\n\u0007v1836274\"We'll take the second son.\"▽\n\n\u0007v1836311\"Then we'll take the third daughter.\"▽\n\nI jumped right into the middle of them.□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836216",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "\u0007v1836216夜桜「わしが働く。わしが稼いで弟妹を守るんじゃ！」▽\n\nでも、わしはまだ当時９歳。\n本気の決意ですら相手にされる年齢ではなかった。□",
+      "en_original": "\u0007v1836216\"Let me take care of 'em! I'll work. I'll make enough for all of\n'em. Really, I can do it!\"▽\n\nYeah, picture hearing that from a nine-year-old. Didn't matter\nhow serious I was; nobody believed me. I don't blame them.□",
+      "en": "\u0007v1836216\"Let me take care of 'em! I'll work. I'll make enough for all of\n'em. Really, I can do it!\"▽\n\nYeah, picture hearing that from a nine-year-old. Didn't matter\nhow serious I was; nobody believed me. I don't blame them.□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "結局、弟妹たちは親戚たちにもらわれることになった。\r▽\n\nわしも引き取り先が決まっていたのだが、\nその親戚の家には行\rかずに逃げ出した。\r\n\nわしは１人で生きる。\r\n生きることを証明しなければならない。\r▽\n\n１人で生きることが証明できれば、\n弟妹たちを迎えにいくことができる。□",
+      "en_original": "So all my little brothers and sisters went off with different\nrelatives.▽\n\nI was supposed to go too, but I didn't. First chance I got, I\nducked out and ran away.▽\n\nI could live alone. I had to prove it.▽\n\nIf I showed that to my relatives, they'd definitely let me take\nthe kids.□",
+      "en": "So all my little brothers and sisters went off with different\nrelatives.▽\n\nI was supposed to go too, but I didn't. First chance I got, I\nducked out and ran away.▽\n\nI could live alone. I had to prove it.▽\n\nIf I showed that to my relatives, they'd definitely let me take\nthe kids.□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "とは言え、９歳の浅知恵だ。\r\n生き抜く当てがあったわけではない。▽\n\r\nすぐに持っていたお金はなくなり、公園で夜露を\nしのぐことになった。□",
+      "en_original": "I know, spoken like a nine-year-old child. I had no plan, no real\nexperience, and just a little bit of pocket change.▽\n\nI blew through the change in a day. That night, I found a park\nto sleep in.□",
+      "en": "I know, spoken like a nine-year-old child. I had no plan, no real\nexperience, and just a little bit of pocket change.▽\n\nI blew through the change in a day. That night, I found a park\nto sleep in.□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836280",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "　\n\n\n\n\n\n　　　　　　　\u0007v1836280黒影「……オレのところにこい」\r□",
+      "en_original": "\u0007v1836280\"...Come with me.\"□",
+      "en": "\u0007v1836280\"...Come with me.\"□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そんなときに出会ったのが\u0007y014n02黒影様だった。\r□",
+      "en_original": "That's how I met Master \u0007y014n08Kurokage.□",
+      "en": "That's how I met Master \u0007y014n08Kurokage.□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836217",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "\u0007v1836217夜桜「あなたのところに行ったら……\n　　　弟や妹とまた一緒に暮らせるようになる？」\r▽\n\n疲労と空腹のあまり、わしは掠れた声を出すのが\nやっとだった。▽\n\nすると\u0007y014n02黒影様は大きくごつい手をわしに差し出した。\r□",
+      "en_original": "\u0007v1836217\"If I go with you...will I get to live with my brothers and sisters\nagain?\"▽\n\nMy voice was almost gone. I was so hungry and tired.▽\n\nMaster \u0007y014n08Kurokage held out his hand, the roughest hand I'd ever\nseen.□",
+      "en": "\u0007v1836217\"If I go with you...will I get to live with my brothers and sisters\nagain?\"▽\n\nMy voice was almost gone. I was so hungry and tired.▽\n\nMaster \u0007y014n08Kurokage held out his hand, the roughest hand I'd ever\nseen.□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836281",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "\u0007v1836281黒影「ああ。大事なものを守れる強さを、\n　　　お前に与えてやろう」□",
+      "en_original": "\"\u0007v1836281Yes. I'll give you the strength to look after the people you\nlove.\"□",
+      "en": "\"\u0007v1836281Yes. I'll give you the strength to look after the people you\nlove.\"□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836218",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "わしは力なく右手を\u0007y014n02黒影様に向かって伸ばした。\r▽\n\n\u0007v1836218夜桜「……もっと強くなりてー。弟や妹を守れるように」▽\n\r\n\n黒影様はわしの手をがっしりと握った。\r▽\n\n無骨だけど温かい……黒影様はそんな手をしていた。□",
+      "en_original": "I reached for his outstretched hand.▽\n\n\u0007v1836218\"Please. I wanna get stronger. In order to protect my brothers\nand sisters.\"▽\n\nHe took my hand and held it tightly.▽\n\nRough as it was, his hand was strong and warm. And that's the\nway he raised me.□",
+      "en": "I reached for his outstretched hand.▽\n\n\u0007v1836218\"Please. I wanna get stronger. In order to protect my brothers\nand sisters.\"▽\n\nHe took my hand and held it tightly.▽\n\nRough as it was, his hand was strong and warm. And that's the\nway he raised me.□"
+    }
+  ]
+}

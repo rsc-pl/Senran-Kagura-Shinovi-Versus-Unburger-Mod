@@ -1,0 +1,158 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0042_script_aca_21_105_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0042_script_aca_21_105_a_st_00_demo.bin/payload.json",
+    "en_sha256": "1d1bab2a47f559c440bb8dc907dfd265296cebc9d7420659713f705394d0d3cd",
+    "jp_sha256": "408f8815932bd68737b5a574dd652067195df8d96dbdeaaee308287dd3583230",
+    "archive": "script_arcade.cat",
+    "entry": "0042_script_aca_21_105_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "何年も何年も……。\r\n私が生きているかも死んでいるかもわからないのに……。\r▽\n\nだから、これ以上、待たせるわけにはいかない。▽\n私は大道寺と戦う覚悟を決めた。\r□",
+      "en_original": "All these years...Daidōji has been waiting for me, not knowing\nwhether I was alive or dead...▽\n\nSo I can't keep her waiting any longer.▽\n\nI've made up my mind to accept her challenge.□",
+      "en": "All these years...Daidōji has been waiting for me, not knowing\nwhether I was alive or dead...▽\n\nSo I can't keep her waiting any longer.▽\n\nI've made up my mind to accept her challenge.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、大道寺との戦いの前にやらなくてはならないことが\r\nある。\r□",
+      "en_original": "But there's something I have to do first.□",
+      "en": "But there's something I have to do first.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "大道寺との戦いは私の全てを懸けることになるだろう。\r▽\n\nお互い、あの頃に比べてかなり強くなってしまった。\r\nもしかしたらもう二度と教え子たちには会えないかも\nしれな\rい。▽\n\n\r\nだから、最後に焔たちの成長を確認したかった。\r□",
+      "en_original": "She deserves my best, and I'll have to make sure I can give it to\nher.▽\n\nWe've both become much stronger than before. But more to\nthe point, this may be the last chance I have to see my\nstudents.▽\n\nAnd I want to see them. I want to see for myself, one last time,\nhow much Homura and the others have grown.□",
+      "en": "She deserves my best, and I'll have to make sure I can give it to\nher.▽\n\nWe've both become much stronger than before. But more to\nthe point, this may be the last chance I have to see my\nstudents.▽\n\nAnd I want to see them. I want to see for myself, one last time,\nhow much Homura and the others have grown.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私は善と悪の忍の道を歩いてきた女だ。\r▽\n\nだからこそ、はっきりと言えることがある。\r□",
+      "en_original": "I'm a woman who's walked on the paths of good and evil alike.▽\n\nSo there's one thing I can say with confidence.□",
+      "en": "I'm a woman who's walked on the paths of good and evil alike.▽\n\nSo there's one thing I can say with confidence.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "忍の道は素晴らしい。\r▽\n女が全て懸けて挑むのに相応しい道だ。\r▽\n\nそのことを戦って伝えたい。私の思いを彼女たちに伝えたい。\r□",
+      "en_original": "The Path of the Shinobi is brilliant.▽\n\nA woman can spend her whole life upon it, struggling through\nevery challenge, and look back with pride at the end.▽\n\nI want to teach them this. I want this shinobi ideal to be my\nfinal lesson.□",
+      "en": "The Path of the Shinobi is brilliant.▽\n\nA woman can spend her whole life upon it, struggling through\nevery challenge, and look back with pride at the end.▽\n\nI want to teach them this. I want this shinobi ideal to be my\nfinal lesson.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031929",
+          "speaker_key": "rin",
+          "speaker": "Rin",
+          "speaker_jp": "凛",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Rin"
+      ],
+      "jp": "\u0007v2031929凛「さあ、まずは最後の授業だ。\n　　そして、長年の約束を果たし\rに行こう」□",
+      "en_original": "\u0007v2031929\"The final class comes first. Then I've got a promise to keep.\"□",
+      "en": "\u0007v2031929\"The final class comes first. Then I've got a promise to keep.\"□"
+    }
+  ]
+}

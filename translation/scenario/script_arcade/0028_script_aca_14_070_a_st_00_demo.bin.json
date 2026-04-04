@@ -1,0 +1,226 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0028_script_aca_14_070_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0028_script_aca_14_070_a_st_00_demo.bin/payload.json",
+    "en_sha256": "ba599bbfeb3b7f72359073bfa63f353dcaf95dddf801a778213b0282d668d30e",
+    "jp_sha256": "a61ba159a93269a6546c42e309c54bdec0bd1a69ceca62db78d3d492bd7cae44",
+    "archive": "script_arcade.cat",
+    "entry": "0028_script_aca_14_070_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031724",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "\u0007v2031724美野里「ないないないないないないなーい！\u0007w030\n　　　　みのりのお菓子\rがどこにもなーい！」\r▽\n\nお菓子入れの中にもない！\r\nおもちゃ箱の中にもない！\r\nテレビの裏にもどこにもない！▽\n\r\n誰なの！？\r▽\nみのりのお菓子を食べちゃったのは誰なの！？\r□",
+      "en_original": "\u0007v2031724\"No, no, no, no, no!\u0007w030 Where'd all my yummies go?!\"▽\n\nNot in the sweets box! Not in the toy box! Not behind the TV!▽\n\nWho ate them?!▽\n\nWho?! Who ate my yummies?!□",
+      "en": "\u0007v2031724\"No, no, no, no, no!\u0007w030 Where'd all my yummies go?!\"▽\n\nNot in the sweets box! Not in the toy box! Not behind the TV!▽\n\nWho ate them?!▽\n\nWho?! Who ate my yummies?!□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031658",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031725",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki",
+        "Minori"
+      ],
+      "jp": "\u0007v2031658四季「誰なのって、昨日、全部自分で食べてたじゃん」\r▽\n\nみのりの側にいた四季ちゃんが呆れた顔をする。\r▽\n\n\u0007v2031725美野里「あっ……そうだ」\r▽\n\n言われてみればその通り。\r\nみのりが全部食べちゃったんだ。\r▽\n\nばかばかばかばか！　昨日のみのりのばか！\r□",
+      "en_original": "\u0007v2031658\"Like, seriously? You ate them all yourself, like, yesterday,\nremember?\"▽\n\nI turn to see Shiki standing next to me. She looks confused.▽\n\n\u0007v2031725\"Oh, yeeeah.\"▽\n\nCome to think of it, she's right. I ate every last one.▽\n\nNow I don't have any! You're dumb, Me from Yesterday!□",
+      "en": "\u0007v2031658\"Like, seriously? You ate them all yourself, like, yesterday,\nremember?\"▽\n\nI turn to see Shiki standing next to me. She looks confused.▽\n\n\u0007v2031725\"Oh, yeeeah.\"▽\n\nCome to think of it, she's right. I ate every last one.▽\n\nNow I don't have any! You're dumb, Me from Yesterday!□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも、どうしよう。\r\nお菓子がないなんてガマンできないよ！\r▽\n\nもうこうなったら、あの手を使うしかないね！\r□",
+      "en_original": "Now what? I need yummies to live!▽\n\nOkay. Only one way to do this.□",
+      "en": "Now what? I need yummies to live!▽\n\nOkay. Only one way to do this.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031726",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031659",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031727",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "2031660",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori",
+        "Shiki"
+      ],
+      "jp": "\u0007v2031726美野里「……とりっくおあとりーと！」\r▽\n\n\u0007s0065558みのりはビシッとポーズを決めて言った。\r▽\n\n\u0007v2031659四季「ん？　なんでハロウィン？」\r▽\n\n\u0007v2031727美野里「この呪文を唱えた相手に勝つと、お菓子をたくさん\n　　　　もらえるんだよ！」\r▽\n\n\u0007v2031660四季「いや、違うし。そうじゃないし」\r□",
+      "en_original": "\u0007v2031726\"...Trick or treat!\"▽\n\n\u0007s0065558I do a cool pose when I say that.▽\n\n\u0007v2031659\"...And you're standing like that why?\"▽\n\n\u0007v2031727\"I'm casting a spell! You say 'trick or treat,' and then you beat\npeople up, and they give you candy!\"▽\n\n\u0007v2031660\"That's...not how trick or treat works.\"□",
+      "en": "\u0007v2031726\"...Trick or treat!\"▽\n\n\u0007s0065558I do a cool pose when I say that.▽\n\n\u0007v2031659\"...And you're standing like that why?\"▽\n\n\u0007v2031727\"I'm casting a spell! You say 'trick or treat,' and then you beat\npeople up, and they give you candy!\"▽\n\n\u0007v2031660\"That's...not how trick or treat works.\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "四季ちゃんは違うって言っているけど、そんなこと本当は\nどう\rでもいいの。\r▽\n\nみのりはお菓子がもらえればなんだっていいんだから。\r▽\nさて、そうと決まればおいしいお菓子を持ってそうな人の\nとこ\rろに遊びに行こう。\r□",
+      "en_original": "I don't care if she thinks I'm wrong.▽\n\nI just want yummies. That's it.▽\n\nNow to go trick or treating. Hmm, I wonder who might have\nsome candy...□",
+      "en": "I don't care if she thinks I'm wrong.▽\n\nI just want yummies. That's it.▽\n\nNow to go trick or treating. Hmm, I wonder who might have\nsome candy...□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031728",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "\u0007v2031728美野里「お菓子を出さないとボコボコにしちゃうぞ～。\n　　　　とりっ\rくおあとりーと！」□",
+      "en_original": "\u0007v2031728\"Trick or treat! The trick is you get pounded!\"□",
+      "en": "\u0007v2031728\"Trick or treat! The trick is you get pounded!\"□"
+    }
+  ]
+}

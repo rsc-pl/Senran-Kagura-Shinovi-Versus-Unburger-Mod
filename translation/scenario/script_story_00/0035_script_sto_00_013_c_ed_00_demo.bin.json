@@ -1,0 +1,1094 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0035_script_sto_00_013_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0035_script_sto_00_013_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "6a2d423888e8b5d52fb792f317a3bd4764ffd218b44f966dacace0cb059c286a",
+    "jp_sha256": "bba7db9a8e8857e19beea6f5cb8864e719c54499e77f28cc057d5cbb53d8e57d",
+    "archive": "script_story_00.cat",
+    "entry": "0035_script_sto_00_013_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ず、ずるいよ。\r\n１対１の戦いに割り込んでくるなんて。",
+      "en_original": "Th-that's cheating! We were fighting one on one!",
+      "en": "Th-that's cheating! We were fighting one on one!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "はあ？\r\n命のやりとりにずるいもクソもあるか。",
+      "en_original": "Oh, I'm sorry, did we break the \"rules\" of the deathmatch?\nWhat're you going to do, complain to the referee?\nDumbass.",
+      "en": "Oh, I'm sorry, did we break the \"rules\" of the deathmatch?\nWhat're you going to do, complain to the referee?\nDumbass."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "そもそも、負けたら死ぬって覚悟が足りないから、\nずる\rいなんて言葉が出てくるのよ。",
+      "en_original": "You're not a shinobi at all if you can't die like one!\n'Cheating.' Ha!",
+      "en": "You're not a shinobi at all if you can't die like one!\n'Cheating.' Ha!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "甘ちゃん！　忍の恥！　世間知らず！　偽善者！　\nこのブタ野郎！　私の足でも舐めてなさい！",
+      "en_original": "Spoiled brat! Worthless disgrace! Braindead hypocrite! You\nvile pig! Why don't you just lick the ground I walk on?!",
+      "en": "Spoiled brat! Worthless disgrace! Braindead hypocrite! You\nvile pig! Why don't you just lick the ground I walk on?!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "ううーん！\r\n両備ちゃん、素敵！",
+      "en_original": "Ohh, Ryōbi, you're so amazing!",
+      "en": "Ohh, Ryōbi, you're so amazing!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "ちょうだい！\r\n両奈にも激しい言葉攻めをちょうだい！",
+      "en_original": "Give it to me! Do it to me! More, more!",
+      "en": "Give it to me! Do it to me! More, more!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……いずれにしても、だ。\r\n飛鳥、お前の甘さはよくわかった。",
+      "en_original": "...She's right. You're spoiled. Soft.",
+      "en": "...She's right. You're spoiled. Soft."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "お前ごときに負けた焔は、蛇女の面汚しと\n言わざるを得ないな。",
+      "en_original": "Homura should be ashamed of losing to the likes of you.",
+      "en": "Homura should be ashamed of losing to the likes of you."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……今、なんて言ったの？",
+      "en_original": "...What did you just say?",
+      "en": "...What did you just say?"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "何度でも言ってやる。\r\nお前と焔は忍失格のクズだ。",
+      "en_original": "I'll spell it out for you. You and Homura are worthless\nfailures.",
+      "en": "I'll spell it out for you. You and Homura are worthless\nfailures."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私を悪く言うのはいい。\r\nでも、焔ちゃんを悪く言わないで！",
+      "en_original": "Say what you will about me, but do NOT insult Homura!",
+      "en": "Say what you will about me, but do NOT insult Homura!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "いちいち不愉快だ。\r\n友情ごっこで弱さをごまかすな。",
+      "en_original": "Oh, stop it. You make me positively ill. You think you can\nhide your weakness behind some make-believe friendship?",
+      "en": "Oh, stop it. You make me positively ill. You think you can\nhide your weakness behind some make-believe friendship?"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "友情ごっこなんかじゃない！\r\n私と焔ちゃんは……。",
+      "en_original": "But this isn't make-believe! Homura and I are...",
+      "en": "But this isn't make-believe! Homura and I are..."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "互いを高め合うライバルとでもいうのか？\r\nくだらないな。本当にくだらない。",
+      "en_original": "Are what? Rivals who help each other grow? Ridiculous\nnonsense.",
+      "en": "Are what? Rivals who help each other grow? Ridiculous\nnonsense."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "お前たち、忍をなんだと思っている。\r\nスポーツ漫画の見すぎじゃないのか？",
+      "en_original": "You think this is all a game, with rules and fairness and\nhappy endings. You have no idea what a shinobi truly is.",
+      "en": "You think this is all a game, with rules and fairness and\nhappy endings. You have no idea what a shinobi truly is."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そういうわけじゃ……。",
+      "en_original": "You're wrong...",
+      "en": "You're wrong..."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "今日のところは命まではとらないと思っていたが……。\r\n気が変わった。",
+      "en_original": "And to think I almost considered sparing your life.",
+      "en": "And to think I almost considered sparing your life."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "忍は死と背中合わせということを、\n身をもって知るがいい。",
+      "en_original": "The way of the shinobi is fraught with death. Allow me to\ndemonstrate...",
+      "en": "The way of the shinobi is fraught with death. Allow me to\ndemonstrate..."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……くっ！\r\nまだダメージが残っていて……。",
+      "en_original": "Ugh... I can't catch my breath...",
+      "en": "Ugh... I can't catch my breath..."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "忍にとって弱さとは罪！\r\nその罪は死んで償え！",
+      "en_original": "To shinobi, weakness is a crime. And there is only one\npenalty...",
+      "en": "To shinobi, weakness is a crime. And there is only one\npenalty..."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ダメだ。\r\nやられちゃう。",
+      "en_original": "I can't... Not like this...",
+      "en": "I can't... Not like this..."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "終わりだ！",
+      "en_original": "Die!",
+      "en": "Die!"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "何？",
+      "en_original": "What?",
+      "en": "What?"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "え！？",
+      "en_original": "Huh?!",
+      "en": "Huh?!"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "何をやっている！\r\nでか乳女！",
+      "en_original": "What the hell are you doing, tits-for-brains?!",
+      "en": "What the hell are you doing, tits-for-brains?!"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ほ……焔ちゃん！",
+      "en_original": "H-Homura!",
+      "en": "H-Homura!"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "飛鳥！\r\nお前は私以外に負けるんじゃない！",
+      "en_original": "Nobody else can beat you but me!",
+      "en": "Nobody else can beat you but me!"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "う、うん！",
+      "en_original": "R-Right!",
+      "en": "R-Right!"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……って、違う違う！\r\n私は焔ちゃんにも負けないよ！",
+      "en_original": "...Wait, no! You don't get to beat me either!",
+      "en": "...Wait, no! You don't get to beat me either!"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ふん。\r\nそれでこそ飛鳥だ。",
+      "en_original": "Heh. That's my Asuka.",
+      "en": "Heh. That's my Asuka."
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……焔。\r\n\u0007y009n02善忍を助けるとは……蛇女の誇りを捨て去ったか。",
+      "en_original": "...Homura. You just rescued a \u0007y009n12good shinobi. You would\nthrow away your Hebijo pride?",
+      "en": "...Homura. You just rescued a \u0007y009n12good shinobi. You would\nthrow away your Hebijo pride?"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ふん。笑わせるな。\r\n蛇女の誇りとはそんな安っぽいものではない。",
+      "en_original": "Ha! 'Hebijo pride'? You don't even know what that is.",
+      "en": "Ha! 'Hebijo pride'? You don't even know what that is."
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "そうそう。\r\n\u0007y009n02善忍と仲良くしても悪の誇りまでは失わないわよ。",
+      "en_original": "We might throw \u0007y009n12good shinobi a bone now and then, but\nwe all still delight in being evil, don't we, girls?",
+      "en": "We might throw \u0007y009n12good shinobi a bone now and then, but\nwe all still delight in being evil, don't we, girls?"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "悪は自由だからいいんだ！\r\nこうでなきゃなんて決めつけるのはバカバカしいよ！",
+      "en_original": "Evil is free from any rules! So why should we listen to\nyou?",
+      "en": "Evil is free from any rules! So why should we listen to\nyou?"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "そんな頭の固い人たちに食べさせるもやしは\nございません。",
+      "en_original": "I'm afraid there are no sprouts for stubborn people like\nyou.",
+      "en": "I'm afraid there are no sprouts for stubborn people like\nyou."
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "新しい選抜チームはイライラした連中が多そうやな。\r\nわしが言うのもなんやけど、少し感情を抑えた方が\nええで。",
+      "en_original": "A lot of these \"new Elite\" have some anger issues. You\nguys want to maybe tone it down a notch?",
+      "en": "A lot of these \"new Elite\" have some anger issues. You\nguys want to maybe tone it down a notch?"
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "み、みんな！\r\n元気そうでよかった！",
+      "en_original": "Y-you guys! It's so nice to see you doing well!",
+      "en": "Y-you guys! It's so nice to see you doing well!"
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……この抜忍どもめ。",
+      "en_original": "...You filthy renegades.",
+      "en": "...You filthy renegades."
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "さて、こちらも５人揃ったところで、\n高らかに宣言するとしよう。",
+      "en_original": "I like the sound of that. And now that we're all here...",
+      "en": "I like the sound of that. And now that we're all here..."
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "私たち\u0007y003n04焔紅蓮隊は\u0007y001n07秘立蛇女子学園に\u0007y007n03学炎祭を申し込む！",
+      "en_original": "We, the \u0007y003n13Crimson Squad, declare a \u0007y007n21Shinobi Battle Royale on\n\u0007y001n34Hebijo Clandestine Girls' Academy!",
+      "en": "We, the \u0007y003n13Crimson Squad, declare a \u0007y007n21Shinobi Battle Royale on\n\u0007y001n34Hebijo Clandestine Girls' Academy!"
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ええっ！？",
+      "en_original": "Whaaat?!",
+      "en": "Whaaat?!"
+    },
+    {
+      "index": 41,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "それって、蛇女対蛇女ってこと？",
+      "en_original": "Wait, like Hebijo on Hebijo?",
+      "en": "Wait, like Hebijo on Hebijo?"
+    },
+    {
+      "index": 42,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "抜忍になったとしても、蛇女の魂は私たちにある。\r\nそれを証明してやろう。",
+      "en_original": "Renegades or not, we're the real pride of Hebijo, and we\ncame here to prove it.",
+      "en": "Renegades or not, we're the real pride of Hebijo, and we\ncame here to prove it."
+    },
+    {
+      "index": 43,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……上等だ。受けて立ってやる。\r\n半蔵はあとまわしにして、抜忍の首から刈るとしよう。",
+      "en_original": "...Well said. We accept your challenge. We'll take care of\nthese Hanzō whelps after we put down this insurrection.",
+      "en": "...Well said. We accept your challenge. We'll take care of\nthese Hanzō whelps after we put down this insurrection."
+    },
+    {
+      "index": 44,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……焔ちゃん、まさか私たちを助けてくれたの？",
+      "en_original": "...Homura, you're not doing this for us, are you?",
+      "en": "...Homura, you're not doing this for us, are you?"
+    },
+    {
+      "index": 45,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私たちこのままじゃ、月閃と蛇女の両方を\n相手にしなきゃならなかったから……。",
+      "en_original": "Because at this rate, we would have had to take on both\nschools by ourselves...",
+      "en": "Because at this rate, we would have had to take on both\nschools by ourselves..."
+    },
+    {
+      "index": 46,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "勘違いするな、飛鳥。",
+      "en_original": "Oh, don't get me wrong.",
+      "en": "Oh, don't get me wrong."
+    },
+    {
+      "index": 47,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "私の最強への道を邪魔をする奴らは蹴散らすのみ。\r\n雅緋たちを倒したら次の相手は……飛鳥、お前だ。",
+      "en_original": "Miyabi's in my way right now. After I take care of her...\nAsuka, you'll be next.",
+      "en": "Miyabi's in my way right now. After I take care of her...\nAsuka, you'll be next."
+    },
+    {
+      "index": 48,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……うん。わかった。\r\nそれでこそ、私の知っている焔ちゃんだよ。",
+      "en_original": "...Heh, got it. That's my Homura.",
+      "en": "...Heh, got it. That's my Homura."
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "text_unicode",
+  "source": {
+    "en_json": "archives/text/text_unicode.cat.d/entries/0003.json",
+    "jp_json": "archives/text/text_unicode_jp.cat.d/entries/0003.json",
+    "en_sha256": "4c198b00d266b9dbd946c3506f09d8924bcef802de4524a95ac9b9cac8cb21a0",
+    "jp_sha256": "7dd3a5ae50a18295f3a9fc9d21143c01e7d38b7bc377cb51b4c4fb7f19cfa5f8",
+    "section": "0003.json"
+  },
+  "records": [
+    {
+      "index": 0,
+      "id": 0,
+      "jp": "―",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1,
+      "id": 1,
+      "jp": "飛鳥",
+      "en_original": "Asuka",
+      "en": "Asuka"
+    },
+    {
+      "index": 2,
+      "id": 2,
+      "jp": "斑鳩",
+      "en_original": "Ikaruga",
+      "en": "Ikaruga"
+    },
+    {
+      "index": 3,
+      "id": 3,
+      "jp": "葛城",
+      "en_original": "Katsuragi",
+      "en": "Katsuragi"
+    },
+    {
+      "index": 4,
+      "id": 4,
+      "jp": "柳生",
+      "en_original": "Yagyū",
+      "en": "Yagyū"
+    },
+    {
+      "index": 5,
+      "id": 5,
+      "jp": "雲雀",
+      "en_original": "Hibari",
+      "en": "Hibari"
+    },
+    {
+      "index": 6,
+      "id": 6,
+      "jp": "焔",
+      "en_original": "Homura",
+      "en": "Homura"
+    },
+    {
+      "index": 7,
+      "id": 7,
+      "jp": "詠",
+      "en_original": "Yomi",
+      "en": "Yomi"
+    },
+    {
+      "index": 8,
+      "id": 8,
+      "jp": "日影",
+      "en_original": "Hikage",
+      "en": "Hikage"
+    },
+    {
+      "index": 9,
+      "id": 9,
+      "jp": "未来",
+      "en_original": "Mirai",
+      "en": "Mirai"
+    },
+    {
+      "index": 10,
+      "id": 10,
+      "jp": "春花",
+      "en_original": "Haruka",
+      "en": "Haruka"
+    },
+    {
+      "index": 11,
+      "id": 11,
+      "jp": "雪泉",
+      "en_original": "Yumi",
+      "en": "Yumi"
+    },
+    {
+      "index": 12,
+      "id": 12,
+      "jp": "叢",
+      "en_original": "Murakumo",
+      "en": "Murakumo"
+    },
+    {
+      "index": 13,
+      "id": 13,
+      "jp": "夜桜",
+      "en_original": "Yozakura",
+      "en": "Yozakura"
+    },
+    {
+      "index": 14,
+      "id": 14,
+      "jp": "四季",
+      "en_original": "Shiki",
+      "en": "Shiki"
+    },
+    {
+      "index": 15,
+      "id": 15,
+      "jp": "美野里",
+      "en_original": "Minori",
+      "en": "Minori"
+    },
+    {
+      "index": 16,
+      "id": 16,
+      "jp": "雅緋",
+      "en_original": "Miyabi",
+      "en": "Miyabi"
+    },
+    {
+      "index": 17,
+      "id": 17,
+      "jp": "紫",
+      "en_original": "Murasaki",
+      "en": "Murasaki"
+    },
+    {
+      "index": 18,
+      "id": 18,
+      "jp": "忌夢",
+      "en_original": "Imu",
+      "en": "Imu"
+    },
+    {
+      "index": 19,
+      "id": 19,
+      "jp": "両備",
+      "en_original": "Ryōbi",
+      "en": "Ryōbi"
+    },
+    {
+      "index": 20,
+      "id": 20,
+      "jp": "両奈",
+      "en_original": "Ryōna",
+      "en": "Ryōna"
+    },
+    {
+      "index": 21,
+      "id": 21,
+      "jp": "大道寺先輩",
+      "en_original": "Daidōji",
+      "en": "Daidōji"
+    },
+    {
+      "index": 22,
+      "id": 22,
+      "jp": "凛",
+      "en_original": "Rin",
+      "en": "Rin"
+    },
+    {
+      "index": 23,
+      "id": 23,
+      "jp": "霧夜先生",
+      "en_original": "Master Kiriya",
+      "en": "Master Kiriya"
+    },
+    {
+      "index": 24,
+      "id": 24,
+      "jp": "半蔵じっちゃん",
+      "en_original": "Grandpa Hanzō",
+      "en": "Grandpa Hanzō"
+    },
+    {
+      "index": 25,
+      "id": 25,
+      "jp": "黒影じっちゃん",
+      "en_original": "Kurokage",
+      "en": "Kurokage"
+    },
+    {
+      "index": 26,
+      "id": 26,
+      "jp": "―",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 27,
+      "id": 27,
+      "jp": "専用部屋",
+      "en_original": " players only",
+      "en": " players only"
+    },
+    {
+      "index": 28,
+      "id": 28,
+      "jp": "禁止部屋",
+      "en_original": " is not allowed",
+      "en": " is not allowed"
+    },
+    {
+      "index": 29,
+      "id": 29,
+      "jp": "ちゃん同好会",
+      "en_original": " fan club",
+      "en": " fan club"
+    },
+    {
+      "index": 30,
+      "id": 30,
+      "jp": "は俺の嫁！",
+      "en_original": " is my wife!",
+      "en": " is my wife!"
+    },
+    {
+      "index": 31,
+      "id": 31,
+      "jp": "様信者の会",
+      "en_original": " shrine",
+      "en": " shrine"
+    },
+    {
+      "index": 32,
+      "id": 32,
+      "jp": "狩りの部屋",
+      "en_original": " 's hunting room",
+      "en": " 's hunting room"
+    },
+    {
+      "index": 33,
+      "id": 33,
+      "jp": "使い集合！",
+      "en_original": " players here!",
+      "en": " players here!"
+    },
+    {
+      "index": 34,
+      "id": 34,
+      "jp": "コスプレ広場",
+      "en_original": " cosplay room",
+      "en": " cosplay room"
+    },
+    {
+      "index": 35,
+      "id": 35,
+      "jp": "はいらない子",
+      "en_original": " keep out!",
+      "en": " keep out!"
+    },
+    {
+      "index": 36,
+      "id": 36,
+      "jp": "は頂いた！",
+      "en_original": " is all mine!",
+      "en": " is all mine!"
+    },
+    {
+      "index": 37,
+      "id": 37,
+      "jp": "定型文３７",
+      "en_original": "定型文３７",
+      "en": "定型文３７"
+    },
+    {
+      "index": 38,
+      "id": 38,
+      "jp": "定型文３８",
+      "en_original": "定型文３８",
+      "en": "定型文３８"
+    },
+    {
+      "index": 39,
+      "id": 39,
+      "jp": "定型文３９",
+      "en_original": "定型文３９",
+      "en": "定型文３９"
+    },
+    {
+      "index": 40,
+      "id": 40,
+      "jp": "定型文４０",
+      "en_original": "定型文４０",
+      "en": "定型文４０"
+    },
+    {
+      "index": 41,
+      "id": 41,
+      "jp": "定型文４１",
+      "en_original": "定型文４１",
+      "en": "定型文４１"
+    },
+    {
+      "index": 42,
+      "id": 42,
+      "jp": "定型文４２",
+      "en_original": "定型文４２",
+      "en": "定型文４２"
+    },
+    {
+      "index": 43,
+      "id": 43,
+      "jp": "定型文４３",
+      "en_original": "定型文４３",
+      "en": "定型文４３"
+    },
+    {
+      "index": 44,
+      "id": 44,
+      "jp": "定型文４４",
+      "en_original": "定型文４４",
+      "en": "定型文４４"
+    },
+    {
+      "index": 45,
+      "id": 45,
+      "jp": "定型文４５",
+      "en_original": "定型文４５",
+      "en": "定型文４５"
+    },
+    {
+      "index": 46,
+      "id": 46,
+      "jp": "定型文４６",
+      "en_original": "定型文４６",
+      "en": "定型文４６"
+    },
+    {
+      "index": 47,
+      "id": 47,
+      "jp": "定型文４７",
+      "en_original": "定型文４７",
+      "en": "定型文４７"
+    },
+    {
+      "index": 48,
+      "id": 48,
+      "jp": "定型文４８",
+      "en_original": "定型文４８",
+      "en": "定型文４８"
+    },
+    {
+      "index": 49,
+      "id": 49,
+      "jp": "定型文４９",
+      "en_original": "定型文４９",
+      "en": "定型文４９"
+    },
+    {
+      "index": 50,
+      "id": 50,
+      "jp": "定型文５０",
+      "en_original": "定型文５０",
+      "en": "定型文５０"
+    },
+    {
+      "index": 51,
+      "id": 51,
+      "jp": "定型文５1",
+      "en_original": "定型文５1",
+      "en": "定型文５1"
+    }
+  ]
+}

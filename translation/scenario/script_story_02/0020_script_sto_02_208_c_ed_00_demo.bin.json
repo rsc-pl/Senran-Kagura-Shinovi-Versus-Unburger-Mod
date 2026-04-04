@@ -1,0 +1,390 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0020_script_sto_02_208_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0020_script_sto_02_208_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "47dd78de68253ad1a6a39fb58333d7fa6373b538e2cbead813f88cae23c29455",
+    "jp_sha256": "10b004c11b9b71a43f121f376cc0397a36f75a9dd2a7689628c198d6b9d1c804",
+    "archive": "script_story_02.cat",
+    "entry": "0020_script_sto_02_208_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "……くっ。\r\n……アタイの負けだ。",
+      "en_original": "...Damn...I lost.",
+      "en": "...Damn...I lost."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "なんだい。その満足そうな顔は？",
+      "en_original": "So why are you smiling?",
+      "en": "So why are you smiling?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "負けるわけにはいかなかった……。\r\nいかなかったのに負けちまった……。",
+      "en_original": "I talked all about how 'I HAVE to win,' and you still kicked\nmy ass...",
+      "en": "I talked all about how 'I HAVE to win,' and you still kicked\nmy ass..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "でも……お前と……いい勝負ができたからさ。\r\nついつい……気持ちが良かった、って思っちまった。",
+      "en_original": "But...we had a great match. And it felt really good...to\nfight...a worthy opponent...",
+      "en": "But...we had a great match. And it felt really good...to\nfight...a worthy opponent..."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "なあ。最後に名前を教えてもらえるか？",
+      "en_original": "Hey, before you go, could you give me your name?",
+      "en": "Hey, before you go, could you give me your name?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "お断りだ。",
+      "en_original": "No way.",
+      "en": "No way."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "えっ？",
+      "en_original": "Huh?",
+      "en": "Huh?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "敗者には何もやらない。\r\nなぜなら敗者は全てを失うものだから。",
+      "en_original": "I don't give handouts to losers. Every time I do, they just\nsquander them.",
+      "en": "I don't give handouts to losers. Every time I do, they just\nsquander them."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "気持ちのいい負け？\r\nそんなアマちゃんとは永遠にわかり合えないな。",
+      "en_original": "How can you feel good about losing? That's a bunch of\ngarbage. You'll never catch me thinking that way.",
+      "en": "How can you feel good about losing? That's a bunch of\ngarbage. You'll never catch me thinking that way."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "敗者はここで１人寂しく果てるがいい。",
+      "en_original": "You're a failure. Just lie there and bleed.",
+      "en": "You're a failure. Just lie there and bleed."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "……そうか。\r\n……負けたアタイに……返す言葉はない……な。",
+      "en_original": "I see... So you've got nothing to say...to a failure...like\nme...",
+      "en": "I see... So you've got nothing to say...to a failure...like\nme..."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "手負いの者を相手に思ったより苦戦した。",
+      "en_original": "She was tougher than I thought, considering she was\nwounded.",
+      "en": "She was tougher than I thought, considering she was\nwounded."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ボクにも紫のような\u0007y022n04禍魂の力があれば。",
+      "en_original": "If only I had the \u0007y022n16Root of Calamity like Murasaki.",
+      "en": "If only I had the \u0007y022n16Root of Calamity like Murasaki."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……くそっ。\r\nどうしてボクには\u0007y022n04禍魂の力が覚醒しないんだ……。",
+      "en_original": "Damn it! Why don't I have the power? Is it asleep inside\nme? Is it even there?",
+      "en": "Damn it! Why don't I have the power? Is it asleep inside\nme? Is it even there?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "もし、\u0007y022n04禍魂の力があったら、\n紫に負けることもなかった。そうしたら、\n紫も引きこもりにならなかったかもし\rれない。",
+      "en_original": "If I'd gotten it instead, Murasaki wouldn't have beaten me,\nand she wouldn't have become a shut-in.",
+      "en": "If I'd gotten it instead, Murasaki wouldn't have beaten me,\nand she wouldn't have become a shut-in."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "全てボクが弱かったからいけないんだ……。",
+      "en_original": "It's all because...I'm too weak...",
+      "en": "It's all because...I'm too weak..."
+    }
+  ]
+}

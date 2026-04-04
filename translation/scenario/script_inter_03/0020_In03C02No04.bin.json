@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0020_In03C02No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0020_In03C02No04.bin/payload.json",
+    "en_sha256": "4fb7ff6b3f83abd922dbed04ab3c60aee09d5cb72971b7d8197a7228deffdd52",
+    "jp_sha256": "a5836c2391a821fe909bda3d950afef3766ca231e2f5ad94cc6405f8a2f4b922",
+    "archive": "script_inter_03.cat",
+    "entry": "0020_In03C02No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "感情がなくて面倒なことに\n巻き込まれるんは嫌やけど、今だけは感謝やね。",
+      "en_original": "Not having feelings gets me in trouble sometimes, but\nmaybe now, I ought to be thankful for it.",
+      "en": "Not having feelings gets me in trouble sometimes, but\nmaybe now, I ought to be thankful for it."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "かつての同胞と戦わなあかん\nちゅうことは、きっとしんどいはずやもんなぁ……。",
+      "en_original": "I mean, it can't feel good to fight against old comrades...",
+      "en": "I mean, it can't feel good to fight against old comrades..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "ここはわしに任せとき。\nみんなの代わりに、わしが先陣切ったるで。",
+      "en_original": "So leave it to me. Put me on the front line.",
+      "en": "So leave it to me. Put me on the front line."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "わしには感情がないから、な……。",
+      "en_original": "Because I don't feel anything, you know...?",
+      "en": "Because I don't feel anything, you know...?"
+    }
+  ]
+}

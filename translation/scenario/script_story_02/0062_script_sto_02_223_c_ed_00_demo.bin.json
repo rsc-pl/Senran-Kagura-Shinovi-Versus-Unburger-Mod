@@ -1,0 +1,566 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0062_script_sto_02_223_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0062_script_sto_02_223_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "d854a5de73a2f878d2ae9f68730da88c77f541101d96a2f210216d1ea5446a2c",
+    "jp_sha256": "839172d4cc3c33925e727f93db5058e352f785942f95d6cfd3c4e7b235919721",
+    "archive": "script_story_02.cat",
+    "entry": "0062_script_sto_02_223_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "忌夢！",
+      "en_original": "Imu!",
+      "en": "Imu!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ううう……。",
+      "en_original": "Uuunghh...",
+      "en": "Uuunghh..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "忌夢、しっかりしろ！\r\n目を開けてくれ！",
+      "en_original": "Imu, hey, Imu! Open your eyes!",
+      "en": "Imu, hey, Imu! Open your eyes!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "たとえ……死んでも……。\r\n死んでも……守る……。",
+      "en_original": "Even...if I die...if I die...I'll protect...you.",
+      "en": "Even...if I die...if I die...I'll protect...you."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "バカ！\r\n死んでもなんて言うな！",
+      "en_original": "You fool! Stop saying that!",
+      "en": "You fool! Stop saying that!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "いつまでも私と一緒にいるとお前は言ったじゃないか！\r\n私を……私を１人にしないでくれ！",
+      "en_original": "You told me you'd always be right next to me! Don't...\nDon't leave me!",
+      "en": "You told me you'd always be right next to me! Don't...\nDon't leave me!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……。\r\n…………。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……雅緋？",
+      "en_original": "...Miyabi?",
+      "en": "...Miyabi?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "忌夢！",
+      "en_original": "Imu!",
+      "en": "Imu!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……そうか。\r\n禍魂の力がこんなときに出てしまったのか……。",
+      "en_original": "...I never thought I had that power in me. It felt like I was\nburning up...",
+      "en": "...I never thought I had that power in me. It felt like I was\nburning up..."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……ボクは雅緋に助けられたんだね。",
+      "en_original": "...and you saved me.",
+      "en": "...and you saved me."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "いや、助けてもらったのは私だ。",
+      "en_original": "No, you're the one who saved me.",
+      "en": "No, you're the one who saved me."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "えっ？",
+      "en_original": "Huh?",
+      "en": "Huh?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私はまたお前に助けられた。",
+      "en_original": "You did. You saved me yet again.",
+      "en": "You did. You saved me yet again."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "どういうこと？",
+      "en_original": "What do you mean?",
+      "en": "What do you mean?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私はお前のお陰で、忍にとって本当に必要なものを\n手に入れることができた。",
+      "en_original": "You showed me the key to becoming a true shinobi. The\nmost important thing.",
+      "en": "You showed me the key to becoming a true shinobi. The\nmost important thing."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "本当に必要なもの？",
+      "en_original": "The most important thing?",
+      "en": "The most important thing?"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "仲間だ。\r\n力や技だけではない。",
+      "en_original": "Comrades. Not just power and skill.",
+      "en": "Comrades. Not just power and skill."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "忍として強くなるためには仲間が必要なんだ。",
+      "en_original": "Shinobi can only reach their peak when their comrades are\nbeside them.",
+      "en": "Shinobi can only reach their peak when their comrades are\nbeside them."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……雅緋。",
+      "en_original": "...Miyabi.",
+      "en": "...Miyabi."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "忌夢。お前はそれを私に気付かせてくれた。",
+      "en_original": "I needed you to show me that.",
+      "en": "I needed you to show me that."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "ありがとう、忌夢。\r\n私の仲間。私の親友。",
+      "en_original": "Thank you, Imu. My comrade. My friend.",
+      "en": "Thank you, Imu. My comrade. My friend."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……み、雅緋。\r\n……雅緋、雅緋。",
+      "en_original": "...Mi...Miyabi... Miyabi...\n...Miyabi...",
+      "en": "...Mi...Miyabi... Miyabi...\n...Miyabi..."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……こっちこそ、ありがとう。",
+      "en_original": "...Thank you...too...",
+      "en": "...Thank you...too..."
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ボク、生きていて本当によかった。",
+      "en_original": "I'm so glad to be alive.",
+      "en": "I'm so glad to be alive."
+    }
+  ]
+}

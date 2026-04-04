@@ -1,0 +1,566 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0055_script_sto_03_322_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0055_script_sto_03_322_a_st_00_demo.bin/payload.json",
+    "en_sha256": "a3bc074103c892c6877928c6e455eeeeb13e59140a69b0b3028b9a8381f369d5",
+    "jp_sha256": "bfe586cc83d1b10e1f1179e8dccbdf5d56fc9daecbf1129630928bf1de76899c",
+    "archive": "script_story_03.cat",
+    "entry": "0055_script_sto_03_322_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "焔、先に行って！\r\nここはあたしがやる！",
+      "en_original": "Go on ahead, Homura. I'll take care of her.",
+      "en": "Go on ahead, Homura. I'll take care of her."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "わかった。\r\n未来、気をつけろよ！",
+      "en_original": "All right. Be careful, Mirai!",
+      "en": "All right. Be careful, Mirai!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "それじゃ、はじめるわよ。",
+      "en_original": "Okay, let's get this thing started.",
+      "en": "Okay, let's get this thing started."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "あっ……。\r\nまた……あなたですか。",
+      "en_original": "Ah... It's...you again.",
+      "en": "Ah... It's...you again."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "相変わらずテンション低いわね。\r\nもうちょっと元気出したらどうなの？",
+      "en_original": "In low spirits as always, I see. Don't you ever let loose?",
+      "en": "In low spirits as always, I see. Don't you ever let loose?"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "わたしのことは放っておいてください。\r\nどうせあなたもわたしに興味なんかないと思いますし。",
+      "en_original": "Please...leave me alone. You don't...have any interest in\nme, anyway.",
+      "en": "Please...leave me alone. You don't...have any interest in\nme, anyway."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "そうはいかないのよ。あなたの洗脳を解かないと、いろ\r\nいろと面倒なことになるんだから。",
+      "en_original": "Sorry, but no can do. If I don't knock out that\nbrainwashing of yours, it's just going to get worse.",
+      "en": "Sorry, but no can do. If I don't knock out that\nbrainwashing of yours, it's just going to get worse."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……ああ。早く道元様を守って、家に帰りたい。",
+      "en_original": "...But. I just want to...make sure Master Dōgen is safe\nand...go home.",
+      "en": "...But. I just want to...make sure Master Dōgen is safe\nand...go home."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……いつものペースなら、絶対、今日は「忍の家のラ\r\nプンツェル」の更新があるはずだし……。",
+      "en_original": "Because today is the day...\"Rapunzel the Shinobi\"...is most\nlikely...to get updated",
+      "en": "Because today is the day...\"Rapunzel the Shinobi\"...is most\nlikely...to get updated"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "……ちょっと待って。\r\n「忍の家のラプンツェル」って言ったの？",
+      "en_original": "...Wait. Did you just say \"Rapunzel the Shinobi\"?!",
+      "en": "...Wait. Did you just say \"Rapunzel the Shinobi\"?!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……はい。",
+      "en_original": "...Yes.",
+      "en": "...Yes."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "……。\r\n……まさかとは思うけど……。",
+      "en_original": "It can't be...",
+      "en": "It can't be..."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "一応、念のために聞いておくわね。",
+      "en_original": "This is...kind of silly, but...",
+      "en": "This is...kind of silly, but..."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "はい？",
+      "en_original": "...Yes?",
+      "en": "...Yes?"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "……あなた、ｃｕｔｅ＿ｈｉｋｋｙ？",
+      "en_original": "Are you 'cute_shutin'?",
+      "en": "Are you 'cute_shutin'?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "！？\r\nど、ど、ど、どうしてそれを！？",
+      "en_original": "Aahh! Wh-wh-wh-where did you...?!",
+      "en": "Aahh! Wh-wh-wh-where did you...?!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "……驚いたわ。\r\nネット上でのキャラと全然違うじゃない。",
+      "en_original": "...So you are, then. That's kind of shocking, actually.\nYou're like a completely different person online.",
+      "en": "...So you are, then. That's kind of shocking, actually.\nYou're like a completely different person online."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "な、な、な、なんで！？\r\nどうしてわたしのことを知っているんですか！？",
+      "en_original": "H-h-h-how...do you know...about me?",
+      "en": "H-h-h-how...do you know...about me?"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "それは、あたしが……。",
+      "en_original": "That's because, well...",
+      "en": "That's because, well..."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "まさか……クラッカーなんですか？\r\nそうなんですね。",
+      "en_original": "You must be...a hacker! Yes, that must be it!",
+      "en": "You must be...a hacker! Yes, that must be it!"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "違うわよ！",
+      "en_original": "What? No!",
+      "en": "What? No!"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "きっとそうなんだ……。\r\nわたしの楽しみを奪っていくんだ……。",
+      "en_original": "There's no other explanation... You're a hacker...and\nyou're out...to take my happiness...",
+      "en": "There's no other explanation... You're a hacker...and\nyou're out...to take my happiness..."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "違うって言ってるじゃない！\r\n話を聞いてよ。",
+      "en_original": "You've got it all wrong! Listen to me!",
+      "en": "You've got it all wrong! Listen to me!"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "わたしの秘密を知っている者は生かしてはおけません。\r\n……死んでもらいます！",
+      "en_original": "I can't let anyone who knows my secret live. You will die\nright here!",
+      "en": "I can't let anyone who knows my secret live. You will die\nright here!"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "くっ！\r\n少し落ち着いてもらう必要があるみたいね！",
+      "en_original": "Damn it! Looks like I have to shoot some reason back into\nyou...",
+      "en": "Damn it! Looks like I have to shoot some reason back into\nyou..."
+    }
+  ]
+}

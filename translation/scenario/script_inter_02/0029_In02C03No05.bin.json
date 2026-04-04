@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0029_In02C03No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0029_In02C03No05.bin/payload.json",
+    "en_sha256": "db717f388f51bad4388ed1c2b447303b5cd50f967f1284516b1c76c13dca7ae2",
+    "jp_sha256": "83cac000f92035909824656ebab52724073af952d08070d3dcd1d80626c125f6",
+    "archive": "script_inter_02.cat",
+    "entry": "0029_In02C03No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "両備はこれからも\n悪忍として生きていく覚悟を決めました。",
+      "en_original": "I've made up my mind. I'm going to stay here as an evil\nshinobi.",
+      "en": "I've made up my mind. I'm going to stay here as an evil\nshinobi."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "だって、わかったの。\n悪にも善にも大した違いなんて\nあるわけじゃない……ってね。",
+      "en_original": "I've been 'good,' and I've been 'evil,' and no matter what,\nI'm still the same old me. Doesn't matter what label people\nwant to stick on.",
+      "en": "I've been 'good,' and I've been 'evil,' and no matter what,\nI'm still the same old me. Doesn't matter what label people\nwant to stick on."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "だったら、両備はここで出会った\n本当の仲間たちと共に、\n妖魔殲滅のために戦おうと思うわ。",
+      "en_original": "So I'd rather fight yōma with all my best friends than try\nand start over someplace else.",
+      "en": "So I'd rather fight yōma with all my best friends than try\nand start over someplace else."
+    }
+  ]
+}

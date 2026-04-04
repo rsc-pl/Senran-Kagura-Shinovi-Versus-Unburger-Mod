@@ -1,0 +1,240 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0040_script_aca_20_100_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0040_script_aca_20_100_a_st_00_demo.bin/payload.json",
+    "en_sha256": "4b36d3fa96177c96f2bc226fe43b7978b052bd98b7d0a699849bc280ae2bd441",
+    "jp_sha256": "ddc619ee08df04eda09d50802442a94527ade93ecdf43dc5b3431ae0a056408a",
+    "archive": "script_arcade.cat",
+    "entry": "0040_script_aca_20_100_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y000n04半蔵学院の校庭の中央で、我は腕を組み、静かに目を閉じる。\r□",
+      "en_original": "At the center of the \u0007y000n22Hanzō National Academy campus, I cross\nmy arms and close my eyes quietly.□",
+      "en": "At the center of the \u0007y000n22Hanzō National Academy campus, I cross\nmy arms and close my eyes quietly.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "いよいよ我にとっての本当の卒業試験が近付いてきた。\r▽\n\n凛さんに「まいった」と言わせる……それができたときこそ\n我が\r\u0007y000n04半蔵学院を旅立つときだ。\r▽\n\n\u0007y012n03カグラを目指すことが重要だとは承知しているが、凛さんとの\n戦いに決着をつけなければ、我の忍の道ははじまらない。\r□",
+      "en_original": "Finally, my true graduation exam is drawing near.▽\n\nMaking Rin concede... When I achieve that, I can graduate from\n\u0007y000n22Hanzō National Academy.▽\n\nI'm aware of the importance of being a \u0007y012n06Kagura, but until I\nsettle the battle with Rin, I won't take another step on the\nPath of the Shinobi.□",
+      "en": "Finally, my true graduation exam is drawing near.▽\n\nMaking Rin concede... When I achieve that, I can graduate from\n\u0007y000n22Hanzō National Academy.▽\n\nI'm aware of the importance of being a \u0007y012n06Kagura, but until I\nsettle the battle with Rin, I won't take another step on the\nPath of the Shinobi.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031823",
+          "speaker_key": "kiriya",
+          "speaker": "Kiriya",
+          "speaker_jp": "霧夜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "\u0007v2031823霧夜「まだ時間には早いと思うが」□",
+      "en_original": "\u0007v2031823\"Well, you're certainly here early.\"□",
+      "en": "\u0007v2031823\"Well, you're certainly here early.\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031958",
+          "speaker_key": "daidouji",
+          "speaker": "Daidouji",
+          "speaker_jp": "大道寺",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031824",
+          "speaker_key": "kiriya",
+          "speaker": "Kiriya",
+          "speaker_jp": "霧夜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031683",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Daidouji",
+        "Kiriya",
+        "Asuka"
+      ],
+      "jp": "勝負の立会人である霧夜先生がやってきた。\r\nもちろん、我が早めにきたのには理由がある。\r▽\n\n\u0007v2031958大道寺「飛鳥たちは」\r▽\n\n\u0007v2031824霧夜「ちゃんと呼んである」\r▽\n\n霧夜の後ろから飛鳥たち５人が顔を出した。\r▽\n\n\u0007v2031683飛鳥「大道寺先輩……私たちになんの用ですか？」\r□",
+      "en_original": "Master Kiriya arrives. He will be the judge for this battle. Of\ncourse, I'm here early for a reason.▽\n\n\u0007v2031958\"Where are Asuka and the others?\"▽\n\n\u0007v2031824\"They've been summoned, as you asked.\"▽\n\nAsuka and the others step out from behind Kiriya.▽\n\n\u0007v2031683\"Um, Daidōji... Why did you call us here?\"□",
+      "en": "Master Kiriya arrives. He will be the judge for this battle. Of\ncourse, I'm here early for a reason.▽\n\n\u0007v2031958\"Where are Asuka and the others?\"▽\n\n\u0007v2031824\"They've been summoned, as you asked.\"▽\n\nAsuka and the others step out from behind Kiriya.▽\n\n\u0007v2031683\"Um, Daidōji... Why did you call us here?\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031959",
+          "speaker_key": "daidouji",
+          "speaker": "Daidouji",
+          "speaker_jp": "大道寺",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031630",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Daidouji",
+        "Katsuragi"
+      ],
+      "jp": "\u0007v2031959大道寺「お前たちを呼んだのは外でもない。\n　　　　我の凝り固まった\r体をほぐしてもらいたいのだ」\r▽\n\n\u0007v2031630葛城「えっ！　いいんですか、先輩！？」\r▽\n\nすかさず葛城がいやらしい手つきで寄ってきた。\r\n我が黙ったまま本気で睨むと、葛城は顔を引きつらせて\n後ず\rさりした。\r□",
+      "en_original": "\u0007v2031959\"Why? It's simple. I want you all to help me get this stiff old\nbody of mine in shape.\"▽\n\n\u0007v2031630\"Oh, reeeally, now?!\"▽\n\nImmediately, Katsuragi walks toward me, her fingers poised\nlike snakes. I send her back into line with one silent glare.□",
+      "en": "\u0007v2031959\"Why? It's simple. I want you all to help me get this stiff old\nbody of mine in shape.\"▽\n\n\u0007v2031630\"Oh, reeeally, now?!\"▽\n\nImmediately, Katsuragi walks toward me, her fingers poised\nlike snakes. I send her back into line with one silent glare.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031960",
+          "speaker_key": "daidouji",
+          "speaker": "Daidouji",
+          "speaker_jp": "大道寺",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "\u0007v2031960大道寺「卒業試験の前に体を温めておきたい。\n　　　　相手をしてもら\rえるか？」\r▽\n\n飛鳥たち５人は一斉に大きく頷いた。\r▽\n\nありがとう。後輩たちよ。\r\nこれで悔いなく凛さんとの戦いを迎えられる。\r□",
+      "en_original": "\u0007v2031960\"I want to warm up before the graduation test. Will you spar\nwith me?\"▽\n\nAsuka and the others nod in unison.▽\n\nThank you, my juniors. I can finally have my showdown with\nRin without any regrets.□",
+      "en": "\u0007v2031960\"I want to warm up before the graduation test. Will you spar\nwith me?\"▽\n\nAsuka and the others nod in unison.▽\n\nThank you, my juniors. I can finally have my showdown with\nRin without any regrets.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そして、お前たちの目に焼き付けてもらいたい。\r▽\n\n\n我と凛さんの最後の戦いを。□",
+      "en_original": "Remember this battle well. Engrave it into your memories.▽\n\nThe final battle between Rin and me.□",
+      "en": "Remember this battle well. Engrave it into your memories.▽\n\nThe final battle between Rin and me.□"
+    }
+  ]
+}

@@ -1,0 +1,916 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_sample.cat.d/entries/0013_script_sample_adv1203_osn.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_sample.cat.d/entries/0013_script_sample_adv1203_osn.bin/payload.json",
+    "en_sha256": "40fc2ee710d149f9a5fd7c5b1814cefb919f49185f682f03030ae6010c810020",
+    "jp_sha256": "40fc2ee710d149f9a5fd7c5b1814cefb919f49185f682f03030ae6010c810020",
+    "archive": "script_sample.cat",
+    "entry": "0013_script_sample_adv1203_osn.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あ～。\r\n気持ちい～。",
+      "en_original": "あ～。\r\n気持ちい～。",
+      "en": "あ～。\r\n気持ちい～。"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "やっぱり風呂はいいねえ。\r\nう、あ、あ、あ～んっと！",
+      "en_original": "やっぱり風呂はいいねえ。\r\nう、あ、あ、あ～んっと！",
+      "en": "やっぱり風呂はいいねえ。\r\nう、あ、あ、あ～んっと！"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……葛城さん、変な声出さないでください。",
+      "en_original": "……葛城さん、変な声出さないでください。",
+      "en": "……葛城さん、変な声出さないでください。"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "いいじゃないか。これくらい。\r\nうん、あん、あは～んっと！",
+      "en_original": "いいじゃないか。これくらい。\r\nうん、あん、あは～んっと！",
+      "en": "いいじゃないか。これくらい。\r\nうん、あん、あは～んっと！"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "でも、みんなでお風呂入るのはやっぱりいいね。",
+      "en_original": "でも、みんなでお風呂入るのはやっぱりいいね。",
+      "en": "でも、みんなでお風呂入るのはやっぱりいいね。"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "まだまだ\u0007y007n03学炎祭は続くんだからな。\r\nしっかり裸の付き合いをして、結束を高めようぜ！",
+      "en_original": "まだまだ\u0007y007n03学炎祭は続くんだからな。\r\nしっかり裸の付き合いをして、結束を高めようぜ！",
+      "en": "まだまだ\u0007y007n03学炎祭は続くんだからな。\r\nしっかり裸の付き合いをして、結束を高めようぜ！"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "ひばり、こっちは水でぬるま湯にしてあるからな。\r\n熱かったらオレの方にくればいい。",
+      "en_original": "ひばり、こっちは水でぬるま湯にしてあるからな。\r\n熱かったらオレの方にくればいい。",
+      "en": "ひばり、こっちは水でぬるま湯にしてあるからな。\r\n熱かったらオレの方にくればいい。"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "うん！\r\nありがとう、雲雀ちゃん。",
+      "en_original": "うん！\r\nありがとう、雲雀ちゃん。",
+      "en": "うん！\r\nありがとう、雲雀ちゃん。"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "いやあ。それにしても、あの山、この山。\r\n絶景だねえ。",
+      "en_original": "いやあ。それにしても、あの山、この山。\r\n絶景だねえ。",
+      "en": "いやあ。それにしても、あの山、この山。\r\n絶景だねえ。"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "おや？\r\n斑鳩、またでかくなったんじゃないか？",
+      "en_original": "おや？\r\n斑鳩、またでかくなったんじゃないか？",
+      "en": "おや？\r\n斑鳩、またでかくなったんじゃないか？"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "は？　え？　な、何がですか？\r\nなんのことでしょうか？",
+      "en_original": "は？　え？　な、何がですか？\r\nなんのことでしょうか？",
+      "en": "は？　え？　な、何がですか？\r\nなんのことでしょうか？"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "何って、そんなの決まってるじゃないか。\r\nいっしっしっし。",
+      "en_original": "何って、そんなの決まってるじゃないか。\r\nいっしっしっし。",
+      "en": "何って、そんなの決まってるじゃないか。\r\nいっしっしっし。"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "ちょっと確認しちゃおうかね。\r\nどれどれ……。",
+      "en_original": "ちょっと確認しちゃおうかね。\r\nどれどれ……。",
+      "en": "ちょっと確認しちゃおうかね。\r\nどれどれ……。"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "や、やめてください！\r\nみなさんが見ています！",
+      "en_original": "や、やめてください！\r\nみなさんが見ています！",
+      "en": "や、やめてください！\r\nみなさんが見ています！"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "だったら見えないところで確認してやるよ。",
+      "en_original": "だったら見えないところで確認してやるよ。",
+      "en": "だったら見えないところで確認してやるよ。"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "そ、そういう意味じゃありません！",
+      "en_original": "そ、そういう意味じゃありません！",
+      "en": "そ、そういう意味じゃありません！"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "もう、かつ姉。\r\nお風呂ぐらいゆっくり入ろうよ。",
+      "en_original": "もう、かつ姉。\r\nお風呂ぐらいゆっくり入ろうよ。",
+      "en": "もう、かつ姉。\r\nお風呂ぐらいゆっくり入ろうよ。"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "ほら、ひばり。アヒルさんを持ってきたぞ。\r\nこれでゆっくり遊ぶがいい。",
+      "en_original": "ほら、ひばり。アヒルさんを持ってきたぞ。\r\nこれでゆっくり遊ぶがいい。",
+      "en": "ほら、ひばり。アヒルさんを持ってきたぞ。\r\nこれでゆっくり遊ぶがいい。"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "わぁ。アヒルさんだ！\r\nがーがーがー！",
+      "en_original": "わぁ。アヒルさんだ！\r\nがーがーがー！",
+      "en": "わぁ。アヒルさんだ！\r\nがーがーがー！"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "よしっ！　十分に温まったところで、\nみんなで背中を洗いっこするよ！",
+      "en_original": "よしっ！　十分に温まったところで、\nみんなで背中を洗いっこするよ！",
+      "en": "よしっ！　十分に温まったところで、\nみんなで背中を洗いっこするよ！"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "洗いっこ、ですか？\r\n少し恥ずかしい気もしますが……。",
+      "en_original": "洗いっこ、ですか？\r\n少し恥ずかしい気もしますが……。",
+      "en": "洗いっこ、ですか？\r\n少し恥ずかしい気もしますが……。"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "何、照れてるんだ、斑鳩。\r\n結束を高めるには背中の洗いっこが一番なのさ。",
+      "en_original": "何、照れてるんだ、斑鳩。\r\n結束を高めるには背中の洗いっこが一番なのさ。",
+      "en": "何、照れてるんだ、斑鳩。\r\n結束を高めるには背中の洗いっこが一番なのさ。"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "さぁ、みんな輪になりな！",
+      "en_original": "さぁ、みんな輪になりな！",
+      "en": "さぁ、みんな輪になりな！"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "わーい！\r\n洗いっこ、洗いっこ！",
+      "en_original": "わーい！\r\n洗いっこ、洗いっこ！",
+      "en": "わーい！\r\n洗いっこ、洗いっこ！"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "ひばり、ゾウさんのお風呂セットを用意した。\r\nこれで背中を洗ってやろう。",
+      "en_original": "ひばり、ゾウさんのお風呂セットを用意した。\r\nこれで背中を洗ってやろう。",
+      "en": "ひばり、ゾウさんのお風呂セットを用意した。\r\nこれで背中を洗ってやろう。"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "よし、みんな準備はいいな？\r\nはい！　背中をごしごし♪　綺麗にごしごし♪",
+      "en_original": "よし、みんな準備はいいな？\r\nはい！　背中をごしごし♪　綺麗にごしごし♪",
+      "en": "よし、みんな準備はいいな？\r\nはい！　背中をごしごし♪　綺麗にごしごし♪"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "せ、背中をごしごし♪　きれいにごしごし♪\r\nふふふ。これでいいのでしょうか？",
+      "en_original": "せ、背中をごしごし♪　きれいにごしごし♪\r\nふふふ。これでいいのでしょうか？",
+      "en": "せ、背中をごしごし♪　きれいにごしごし♪\r\nふふふ。これでいいのでしょうか？"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "ひばりをごしごし♪　綺麗にごしごし♪",
+      "en_original": "ひばりをごしごし♪　綺麗にごしごし♪",
+      "en": "ひばりをごしごし♪　綺麗にごしごし♪"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "きゃはは。\r\n泡でふわふわ。わたあめみたい。",
+      "en_original": "きゃはは。\r\n泡でふわふわ。わたあめみたい。",
+      "en": "きゃはは。\r\n泡でふわふわ。わたあめみたい。"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "じゃあ、ぐるっと周って今度は反対の人に！",
+      "en_original": "じゃあ、ぐるっと周って今度は反対の人に！",
+      "en": "じゃあ、ぐるっと周って今度は反対の人に！"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "背中をごしごし♪　きれいにごしごし♪\r\nなんだか楽しいね！",
+      "en_original": "背中をごしごし♪　きれいにごしごし♪\r\nなんだか楽しいね！",
+      "en": "背中をごしごし♪　きれいにごしごし♪\r\nなんだか楽しいね！"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "だろだろ？",
+      "en_original": "だろだろ？",
+      "en": "だろだろ？"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "これから戦いはさらに厳しくなる。\r\n仲間に背中を預けることもあるはずさ。",
+      "en_original": "これから戦いはさらに厳しくなる。\r\n仲間に背中を預けることもあるはずさ。",
+      "en": "これから戦いはさらに厳しくなる。\r\n仲間に背中を預けることもあるはずさ。"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "だからきれいに丹念に仲間の背中を洗うように！",
+      "en_original": "だからきれいに丹念に仲間の背中を洗うように！",
+      "en": "だからきれいに丹念に仲間の背中を洗うように！"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "なるほど。\r\nそうですね。",
+      "en_original": "なるほど。\r\nそうですね。",
+      "en": "なるほど。\r\nそうですね。"
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ふ、ふふふふふ。\r\n斑鳩さん、ちょっ、くすぐったいよー。",
+      "en_original": "ふ、ふふふふふ。\r\n斑鳩さん、ちょっ、くすぐったいよー。",
+      "en": "ふ、ふふふふふ。\r\n斑鳩さん、ちょっ、くすぐったいよー。"
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "動いたらダメですよ、飛鳥さん。\r\nきれいにすみずみまで洗うんですから。",
+      "en_original": "動いたらダメですよ、飛鳥さん。\r\nきれいにすみずみまで洗うんですから。",
+      "en": "動いたらダメですよ、飛鳥さん。\r\nきれいにすみずみまで洗うんですから。"
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "だ、だめ……もう耐えられない！\r\nあはははははは！",
+      "en_original": "だ、だめ……もう耐えられない！\r\nあはははははは！",
+      "en": "だ、だめ……もう耐えられない！\r\nあはははははは！"
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "あ、待ってください！\r\n逃げちゃダメですよー！",
+      "en_original": "あ、待ってください！\r\n逃げちゃダメですよー！",
+      "en": "あ、待ってください！\r\n逃げちゃダメですよー！"
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 25,
+        "speaker_key": null,
+        "speaker": null,
+        "speaker_jp": null,
+        "source": "tams_command_opcode_3",
+        "confidence": "metadata_only"
+      },
+      "dialogue_segments": [],
+      "speakers": [],
+      "jp": "そうじゃ！\r\n逃げてはいかんぞ、飛鳥！",
+      "en_original": "そうじゃ！\r\n逃げてはいかんぞ、飛鳥！",
+      "en": "そうじゃ！\r\n逃げてはいかんぞ、飛鳥！"
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "えっ？\r\nこの声は？",
+      "en_original": "えっ？\r\nこの声は？",
+      "en": "えっ？\r\nこの声は？"
+    }
+  ]
+}

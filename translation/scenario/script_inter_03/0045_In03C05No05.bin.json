@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0045_In03C05No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0045_In03C05No05.bin/payload.json",
+    "en_sha256": "8bce810c46166c988428844e80807955598477f899b300c6547d0ac3ce9e1734",
+    "jp_sha256": "2151dd225f2b81b09ea5716613c83d086ce6b5774f6a47ff69827070b953edc9",
+    "archive": "script_inter_03.cat",
+    "entry": "0045_In03C05No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "……………………。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "大道寺……。\nもう何年待たせているのだろう。",
+      "en_original": "Daidōji... How long have I been keeping her waiting?",
+      "en": "Daidōji... How long have I been keeping her waiting?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "これ以上、待たせるわけにはいかない。",
+      "en_original": "I can't keep putting it off.",
+      "en": "I can't keep putting it off."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "決着をつけねば。",
+      "en_original": "It's time to settle things with her.",
+      "en": "It's time to settle things with her."
+    }
+  ]
+}

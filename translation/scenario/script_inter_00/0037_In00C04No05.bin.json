@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0037_In00C04No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0037_In00C04No05.bin/payload.json",
+    "en_sha256": "11ed9e36db8013a51bc4873127d612b4916757502e6652ff0cc781d46d285a84",
+    "jp_sha256": "c97df584fc3f35edca96278891972b6c9ddcfa2f5148f15d0c00a3cead88eabe",
+    "archive": "script_inter_00.cat",
+    "entry": "0037_In00C04No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "今度ね、みのりちゃんと一緒に\nスイーツ食べ放題に行くんだ♪",
+      "en_original": "I'm going to the candy shop with Minori! ♪",
+      "en": "I'm going to the candy shop with Minori! ♪"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "柳生ちゃんも誘ったんだけど、\n絶対に行かないって言うの……。",
+      "en_original": "I asked Yagyū too, but she said she didn't want to go....",
+      "en": "I asked Yagyū too, but she said she didn't want to go...."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "なんでだろう？",
+      "en_original": "I wonder why...",
+      "en": "I wonder why..."
+    }
+  ]
+}

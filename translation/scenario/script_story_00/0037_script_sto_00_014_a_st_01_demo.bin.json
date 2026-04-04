@@ -1,0 +1,566 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0037_script_sto_00_014_a_st_01_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0037_script_sto_00_014_a_st_01_demo.bin/payload.json",
+    "en_sha256": "890b597ee1b498daeeb03ae909ecca024502e4f85b224f908021680f66c49f28",
+    "jp_sha256": "47b230669a12ecb46307439152b16f0ca83129850e5d8a07b5c18ea945c2792a",
+    "archive": "script_story_00.cat",
+    "entry": "0037_script_sto_00_014_a_st_01_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "みんな、聞け。\r\nこれまでの戦いで月閃のレベルがわかったことだろう。",
+      "en_original": "All right, everyone, listen up. We all know how strong the\nGessen students are.",
+      "en": "All right, everyone, listen up. We all know how strong the\nGessen students are."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……はい。",
+      "en_original": "That's for sure.",
+      "en": "That's for sure."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "今後の\u0007y007n03学炎祭だが、\n互いに学校を攻め合って決着がつかなかったので、\n最後は決戦場で雌雄を決することになる。",
+      "en_original": "For the \u0007y007n21Shinobi Battle Royale, since both sides attacked\nand neither had a clear victory, there's going to be a final\nshowdown on the field of honor.",
+      "en": "For the \u0007y007n21Shinobi Battle Royale, since both sides attacked\nand neither had a clear victory, there's going to be a final\nshowdown on the field of honor."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "でも……。\r\n正直に言って、今のままではわたくしたちに\n勝ち目は……。",
+      "en_original": "Honestly, I don't know if I like our chances at this point...",
+      "en": "Honestly, I don't know if I like our chances at this point..."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "確かにそうかもしれない。",
+      "en_original": "It's...going to be rough.",
+      "en": "It's...going to be rough."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "そこで、だ。\r\nお前たちには絶・秘伝忍法を習得してもらう。",
+      "en_original": "Which is why all of you need to master the Ultimate\nSecret Ninja Arts.",
+      "en": "Which is why all of you need to master the Ultimate\nSecret Ninja Arts."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "絶・秘伝忍法？",
+      "en_original": "Ultimate Secret Ninja Arts?",
+      "en": "Ultimate Secret Ninja Arts?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "秘伝忍法より更に上位の究極忍法……\nそれが絶・秘伝忍法だ。自分の中に眠っている力を\n強制的に引き出す荒業だ。",
+      "en_original": "The highest level of Secret Ninja Art... A way to manifest\nyour full potential.",
+      "en": "The highest level of Secret Ninja Art... A way to manifest\nyour full potential."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "眠っている力を引き出す……。\r\n確かにそんな忍法を習得できたら……。",
+      "en_original": "Our full potential... Well, if we can master that...",
+      "en": "Our full potential... Well, if we can master that..."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ひばりたちにも勝ち目が出てくるね。",
+      "en_original": "We might be able to win!",
+      "en": "We might be able to win!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "霧夜先生！\r\n絶・秘伝忍法のための修行をお願いします！",
+      "en_original": "Master Kiriya! Please, show us how!",
+      "en": "Master Kiriya! Please, show us how!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "いや、絶・秘伝忍法は相反する力が激突したときに\n生まれると言われている。",
+      "en_original": "I would, if it were that easy. The only way to master this\nart, so it's said, is by doing battle with opposing forces.",
+      "en": "I would, if it were that easy. The only way to master this\nart, so it's said, is by doing battle with opposing forces."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "相反する力？",
+      "en_original": "Meaning...?",
+      "en": "Meaning...?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "善と悪。光と影。陽と陰。\r\nつまり、私たちというわけだ。",
+      "en_original": "Good and evil. Light and shadow. Yin and yang. In other\nwords, us.",
+      "en": "Good and evil. Light and shadow. Yin and yang. In other\nwords, us."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "焔ちゃん！？",
+      "en_original": "Homura?!",
+      "en": "Homura?!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "飛鳥、お前たちの修行の相手は焔たちだ。",
+      "en_original": "Everyone, meet your new trainers.",
+      "en": "Everyone, meet your new trainers."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "焔ちゃんが協力してくれるなんて……。\r\nこれはもう百人力だよ！",
+      "en_original": "Whoa, this I didn't expect! Wow, this is great!",
+      "en": "Whoa, this I didn't expect! Wow, this is great!"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "今回は特別だ。\r\n霧夜に感謝するんだな。",
+      "en_original": "It's a one-time deal. You should thank Kiriya.",
+      "en": "It's a one-time deal. You should thank Kiriya."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "霧夜先生に？",
+      "en_original": "Master Kiriya? Why?",
+      "en": "Master Kiriya? Why?"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "さあ、時間もそんなにありません。\r\nペアを組んで修行をはじめましょうか。",
+      "en_original": "Well, there's no time to waste. Let's all partner up and get\nto work.",
+      "en": "Well, there's no time to waste. Let's all partner up and get\nto work."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "わたくしの相手はもちろん斑鳩さんです。",
+      "en_original": "My partner, of course, will be Ikaruga.",
+      "en": "My partner, of course, will be Ikaruga."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "詠さん、よろしくお願いします。",
+      "en_original": "Thank you, Yomi. I'll do my best.",
+      "en": "Thank you, Yomi. I'll do my best."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "よし、それではおのおの修行を始めろ。",
+      "en_original": "Now then, begin your training.",
+      "en": "Now then, begin your training."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "斑鳩さん、では行きますよ！",
+      "en_original": "Ikaruga, prepare yourself!",
+      "en": "Ikaruga, prepare yourself!"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "はい！",
+      "en_original": "En garde!",
+      "en": "En garde!"
+    }
+  ]
+}

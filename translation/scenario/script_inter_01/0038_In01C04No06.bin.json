@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0038_In01C04No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0038_In01C04No06.bin/payload.json",
+    "en_sha256": "dec80c39ffc2f09a48dd0e9a90bd8c290f4c04f7128675ea861266a8ded2380e",
+    "jp_sha256": "abac6434793b1c91420d586fe1809538640bf7a1d057222f202b37b3e97dce68",
+    "archive": "script_inter_01.cat",
+    "entry": "0038_In01C04No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ウサちゃんおせんべい、美味しいね！",
+      "en_original": "Aren't Mr. Bunny crackers yummy?",
+      "en": "Aren't Mr. Bunny crackers yummy?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "この前、戸棚にあったの見つけちゃったんだ♪",
+      "en_original": "I found a bunch of 'em in the cabinet the other day. ♪",
+      "en": "I found a bunch of 'em in the cabinet the other day. ♪"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "もう全部食べちゃったけど、\n誰のだったんだろう？",
+      "en_original": "So I ate 'em all! ...Hmm, they were probably somebody\nelse's, though, huh?",
+      "en": "So I ate 'em all! ...Hmm, they were probably somebody\nelse's, though, huh?"
+    }
+  ]
+}

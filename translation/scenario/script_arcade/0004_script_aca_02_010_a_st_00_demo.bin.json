@@ -1,0 +1,216 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0004_script_aca_02_010_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0004_script_aca_02_010_a_st_00_demo.bin/payload.json",
+    "en_sha256": "9d725a64a79ac5512df6c416dcedc177297408fe61b21ac5bd084ccf57310d27",
+    "jp_sha256": "744354d435d9f2ff817362094afc79934834945487fd6989b741d6f77fbd9f85",
+    "archive": "script_arcade.cat",
+    "entry": "0004_script_aca_02_010_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031616",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031617",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v2031616葛城「そーれ！　もみもみっと！」\r▽\n\nアタイはひばりの胸を背後から両手で鷲掴みにした。▽\nぷにっ、と極上の柔らかさが掌を喜ばせる。\r▽\n\n\u0007v2031617葛城「むふふ。お譲ちゃん、いい乳、持ってまんな。これじゃ、\r\n　　　肩が凝って仕方がないんじゃおまへんか？」\r□",
+      "en_original": "\u0007v2031616\"Here we go! Squeezy-squeezy!\"▽\n\nI grab Hibari's boobs from behind with both hands. Her\nextreme tenderness electrifies my fingertips.▽\n\n\u0007v2031617\"Hehehe, baby, you have nice boobs, don't you? I bet your\nshoulders always get stiff because of these.\"□",
+      "en": "\u0007v2031616\"Here we go! Squeezy-squeezy!\"▽\n\nI grab Hibari's boobs from behind with both hands. Her\nextreme tenderness electrifies my fingertips.▽\n\n\u0007v2031617\"Hehehe, baby, you have nice boobs, don't you? I bet your\nshoulders always get stiff because of these.\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031851",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031852",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031618",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hibari",
+        "Katsuragi"
+      ],
+      "jp": "\u0007v2031851雲雀「うん？　別にそんなことないよ」\r▽\n\nやけに薄い反応が返ってきて、アタイは軽いショックを受ける。\r▽\n\n\u0007v2031852雲雀「かつ姉、もういい？　\n　　　ひばり、買い物に行きたいんだけど」▽\r\n\n\u0007v2031618葛城「あ、ああ……そうか。すまなかったな」\r▽\n\n\u0007s3670048アタイが胸から手を離すと、ひばりはスタスタと\n歩いて行った。\r□",
+      "en_original": "\u0007v2031851\"Hm? Not really.\"▽\n\nI'm a little shocked at her mild reaction.▽\n\n\u0007v2031852\"Are you done, Kat? I wanna go shopping now.\"▽\n\n\u0007v2031618\"O-oh, really...? I see. Sorry to bother you.\"▽\n\n\u0007s3670048I let go of her boobs, and she just walks away.□",
+      "en": "\u0007v2031851\"Hm? Not really.\"▽\n\nI'm a little shocked at her mild reaction.▽\n\n\u0007v2031852\"Are you done, Kat? I wanna go shopping now.\"▽\n\n\u0007v2031618\"O-oh, really...? I see. Sorry to bother you.\"▽\n\n\u0007s3670048I let go of her boobs, and she just walks away.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……つまらない。\r▽\nアタイは今、モーレツにつまらない。▽\n\r\n少し前までは「きゃー！」だの「いやーん！」だの初々しい\n悲鳴をあげていたというのに……。\r\n最近、アタイのセクハラにみんなが慣れてきたようで、\nリアクションが妙に薄くなっているのだ。\r▽\n\nこれじゃあデク人形を相手にセクハラしているのとたいして\n変\rわりがない。\r□",
+      "en_original": "...I'm bored.▽\n\nI'm really bored right now.▽\n\nNot long ago, Hibari and the others would scream every time I\ngrabbed their boobs... But I guess they're used to it these days.\nThey don't react anymore.▽\n\nI feel like I'm molesting puppets.□",
+      "en": "...I'm bored.▽\n\nI'm really bored right now.▽\n\nNot long ago, Hibari and the others would scream every time I\ngrabbed their boobs... But I guess they're used to it these days.\nThey don't react anymore.▽\n\nI feel like I'm molesting puppets.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031619",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "セクハラとは手と耳で味わうもの。\r\nいやがる女の子の悲鳴がなければ楽しみは半減してしまう。\r▽\n\n\u0007v2031619葛城「うう。このままじゃアタイの心がどうにか\n　　　なっちまうよ」\r□",
+      "en_original": "You experience sexual harassment with your hands and ears. If\ngirls didn't scream and try to run, half the fun would be gone.▽\n\n\u0007v2031619\"Aww, at this rate, I'm gonna go crazy.\"□",
+      "en": "You experience sexual harassment with your hands and ears. If\ngirls didn't scream and try to run, half the fun would be gone.▽\n\n\u0007v2031619\"Aww, at this rate, I'm gonna go crazy.\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "こうなったら新しい標的を探すしかない。\r\nうぶで、清らかで、セクハラに耐性のない純真な女の子を……。\r▽\n\n\nそうだ。\r▽\n\n\nアタイは可愛い女の子を目指し夢を追い続ける。\r□",
+      "en_original": "What I need is a new target. Someone...innocent and pure.\nSomebody who'll never see me coming.▽\n\nThat's right.▽\n\nI now, chasing my dreams, will make those glands mine.□",
+      "en": "What I need is a new target. Someone...innocent and pure.\nSomebody who'll never see me coming.▽\n\nThat's right.▽\n\nI now, chasing my dreams, will make those glands mine.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031620",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v2031620葛城「世はまさに、大セクハラ時代！」□",
+      "en_original": "\u0007v2031620\"The world is about to witness a great invasion of privacy!\"□",
+      "en": "\u0007v2031620\"The world is about to witness a great invasion of privacy!\"□"
+    }
+  ]
+}

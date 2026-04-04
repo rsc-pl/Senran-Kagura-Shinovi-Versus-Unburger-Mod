@@ -1,0 +1,36 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "text_unicode",
+  "source": {
+    "en_json": "archives/text/text_unicode.cat.d/entries/0002.json",
+    "jp_json": "archives/text/text_unicode_jp.cat.d/entries/0002.json",
+    "en_sha256": "e265efee3be6b09cb973dc02c7793dc4cac3e461f30493092e87e13cc85599a3",
+    "jp_sha256": "e265efee3be6b09cb973dc02c7793dc4cac3e461f30493092e87e13cc85599a3",
+    "section": "0002.json"
+  },
+  "records": [
+    {
+      "index": 0,
+      "id": 0,
+      "jp": "屋上へ向かう道は……。",
+      "en_original": "屋上へ向かう道は……。",
+      "en": "屋上へ向かう道は……。"
+    },
+    {
+      "index": 1,
+      "id": 1,
+      "jp": "囲まれたっ！？",
+      "en_original": "囲まれたっ！？",
+      "en": "囲まれたっ！？"
+    },
+    {
+      "index": 2,
+      "id": 2,
+      "jp": "たしか体育館は校舎の右側のはず…。",
+      "en_original": "たしか体育館は校舎の右側のはず…。",
+      "en": "たしか体育館は校舎の右側のはず…。"
+    }
+  ]
+}

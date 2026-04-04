@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0005_In02C00No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0005_In02C00No05.bin/payload.json",
+    "en_sha256": "9812aec0824280a542660b2b76456b4981b827e5cc7b822db4b29712e7423bf6",
+    "jp_sha256": "5793bb57e89c0cc94eccc7f08084178fa23231eb426184058f076cdcb95d0008",
+    "archive": "script_inter_02.cat",
+    "entry": "0005_In02C00No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "ずっとひとりで戦っていると思っていたが、\n本当は忌夢やみんなに支えられていたんだな。",
+      "en_original": "At first, I thought I stood alone, but all of you, Imu and\nthe rest, have been here with me. For me.",
+      "en": "At first, I thought I stood alone, but all of you, Imu and\nthe rest, have been here with me. For me."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "技術や力は、\nこれからの修行の中でいくらでも手に入るだろう。\nだが仲間は違う。",
+      "en_original": "I've gained power and technique through training alone,\nbut friends aren't made so easily.",
+      "en": "I've gained power and technique through training alone,\nbut friends aren't made so easily."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私は幸せ者だな。\nだからこそもう何も失わないために、\nもっともっと強くなってみせるぞ！",
+      "en_original": "I'm very fortunate to have you all here. So I swear to be\nstrong enough never to lose you.",
+      "en": "I'm very fortunate to have you all here. So I swear to be\nstrong enough never to lose you."
+    }
+  ]
+}

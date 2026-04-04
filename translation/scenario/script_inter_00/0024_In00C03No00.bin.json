@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0024_In00C03No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0024_In00C03No00.bin/payload.json",
+    "en_sha256": "971567a1fbb47abe1792f519aa1f6b07efb60fb908c8c57b0555aaaad29a78bb",
+    "jp_sha256": "12d7abe7b1b2266638af7deee710b98815a09a7b88e130e7ddb1c39ec262ce6a",
+    "archive": "script_inter_00.cat",
+    "entry": "0024_In00C03No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "入学して早１年……。\nひばりと過ごせる時間は残り２年か……。",
+      "en_original": "One year has already passed since I enrolled in this\nschool... That means I have only two years left to spend\nwith Hibari...",
+      "en": "One year has already passed since I enrolled in this\nschool... That means I have only two years left to spend\nwith Hibari..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "うむ……。\n日々は１日たりとも無駄にはできないな……。",
+      "en_original": "...I can't waste even one day...",
+      "en": "...I can't waste even one day..."
+    }
+  ]
+}

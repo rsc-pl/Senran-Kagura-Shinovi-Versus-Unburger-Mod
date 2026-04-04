@@ -1,0 +1,1322 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0002_script_sto_02_200_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0002_script_sto_02_200_d_no_00_demo.bin/payload.json",
+    "en_sha256": "6e972ef3c701d68be88beec5dc4a17b2ce074b14d1c3adf0bdce28c413dc1261",
+    "jp_sha256": "10834e54e06cc9b1928c9abcf1ceb352f7312804c0df541b5b327b19572b1da2",
+    "archive": "script_story_02.cat",
+    "entry": "0002_script_sto_02_200_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "河川敷のしめった風が頬を撫でた。\r▽\n\nうっそうと茂る夏草が音を立てて揺らぎ、\n水面は満月の光を浴びて輝いている。□",
+      "en_original": "A damp breeze from the riverbed brushes my cheek.▽\n\nThe river's calm surface reflects the full moon. The breeze\nrustles the thick summer grass all around me.□",
+      "en": "A damp breeze from the riverbed brushes my cheek.▽\n\nThe river's calm surface reflects the full moon. The breeze\nrustles the thick summer grass all around me.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "車椅子に乗った私はぼんやりと、\n流れていく景色を眺めていた。□",
+      "en_original": "From my wheelchair, I stare at the scenery, taking none of it\nto memory.□",
+      "en": "From my wheelchair, I stare at the scenery, taking none of it\nto memory.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901893",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007v1901893雅緋「……空っぽだ」\r□",
+      "en_original": "\u0007v1901893\"...empty.\"□",
+      "en": "\u0007v1901893\"...empty.\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901894",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007v1901894雅緋「……私は空っぽだ」\r□",
+      "en_original": "\u0007v1901894\"...I'm empty.\"□",
+      "en": "\u0007v1901894\"...I'm empty.\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902240",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902241",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902240忌夢「……雅緋」▽\n\n\u0007v1902241忌夢「……雅緋？」□",
+      "en_original": "\u0007v1902240\"...Miyabi.\"▽\n\n\u0007v1902241\"...Miyabi?\"□",
+      "en": "\u0007v1902240\"...Miyabi.\"▽\n\n\u0007v1902241\"...Miyabi?\"□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902242",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902242忌夢「雅緋、何か言った？」\r▽\n\n背中越しに忌夢の声が聞こえた。\r□",
+      "en_original": "\u0007v1902242\"Miyabi, did you say something?\"▽\n\nThe vague muffling of a girl's voice calls out from behind me.□",
+      "en": "\u0007v1902242\"Miyabi, did you say something?\"▽\n\nThe vague muffling of a girl's voice calls out from behind me.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902243",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "私が返事をしないでいると、\n忌夢は静かに車椅子を押した。▽\n\n\u0007v1902243忌夢「……そろそろ戻ろうか」□",
+      "en_original": "When I don't respond, she quietly resumes pushing the\nwheelchair.▽\n\n\u0007v1902243\"...Let's head back.\"□",
+      "en": "When I don't respond, she quietly resumes pushing the\nwheelchair.▽\n\n\u0007v1902243\"...Let's head back.\"□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "何を言われても何も思わない。\r▽\n\n何をされても何も感じない。\r▽\n\n空っぽだ。\r\n私は空っぽだ。\r□",
+      "en_original": "Her words don't ever reach me.▽\n\nI don't react to anything. Even on the inside, there isn't the\nfaintest twinge of acknowledgment.▽\n\nI'm empty. Just...empty.□",
+      "en": "Her words don't ever reach me.▽\n\nI don't react to anything. Even on the inside, there isn't the\nfaintest twinge of acknowledgment.▽\n\nI'm empty. Just...empty.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "どうして私はこんな風になってしまったのか。\r▽\n\nそれについても考えることもない。\r\nなぜなら、私は空っぽだからだ。\r□",
+      "en_original": "How did this happen to me?▽\n\nThat might be something one would normally ask, but I'm\nhardly aware enough to think of it myself.□",
+      "en": "How did this happen to me?▽\n\nThat might be something one would normally ask, but I'm\nhardly aware enough to think of it myself.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902244",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902244忌夢「雅緋。ほら、\u0007y001n07秘立蛇女子学園だ」\r▽\n\n忌夢が車椅子を止めて何かを指差した。\r□",
+      "en_original": "\u0007v1902244\"Look, Miyabi. It's \u0007y001n33Hebijo Clandestine Girls' Academy.\"▽\n\nThe girl stops the wheelchair and points to something up\nahead.□",
+      "en": "\u0007v1902244\"Look, Miyabi. It's \u0007y001n33Hebijo Clandestine Girls' Academy.\"▽\n\nThe girl stops the wheelchair and points to something up\nahead.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902245",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "言われるままに指先を目で追うと、\nそこには月夜に浮かぶ天守閣があった。▽\n\n\u0007v1902245忌夢「あそこにボクと雅緋が修行を積んでいた\n　　　蛇女が移転したんだ」□",
+      "en_original": "I follow her finger toward a castle keep, a structure so tall\nthat it would have stretched high enough for its top to\ndissolve into the clouds, if there were any. At the moment,\nhowever, the sky was distinctly clear.▽\n\n\u0007v1902245\"That's where Hebijo moved to. The Hebijo where you and I\nused to train. Remember?\"□",
+      "en": "I follow her finger toward a castle keep, a structure so tall\nthat it would have stretched high enough for its top to\ndissolve into the clouds, if there were any. At the moment,\nhowever, the sky was distinctly clear.▽\n\n\u0007v1902245\"That's where Hebijo moved to. The Hebijo where you and I\nused to train. Remember?\"□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……蛇女。\r▽\n\n蛇女、蛇女、蛇女。□",
+      "en_original": "...Hebijo.▽\n\nHebijo, Hebijo, Hebijo...□",
+      "en": "...Hebijo.▽\n\nHebijo, Hebijo, Hebijo...□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "空っぽな心に何かが響く。▽\n\n蛇女という言葉に、私の心は揺さぶられる。▽\n\nなぜだ。\nなぜだろう。□",
+      "en_original": "Something echoes inside my vacant heart.▽\n\nI hear the word 'Hebijo' rising up with every beat of my pulse.▽\n\nI don't know why.□",
+      "en": "Something echoes inside my vacant heart.▽\n\nI hear the word 'Hebijo' rising up with every beat of my pulse.▽\n\nI don't know why.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901895",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007v1901895雅緋「……なっ？」\r▽\n\nふいに全身が総毛だった。\r▽\n\n天守閣の方から妙な気配を感じる。□",
+      "en_original": "\u0007v1901895\"...Wha?\"▽\n\nMy hair stands on end.▽\n\nI can sense a strange energy coming from the castle keep.□",
+      "en": "\u0007v1901895\"...Wha?\"▽\n\nMy hair stands on end.▽\n\nI can sense a strange energy coming from the castle keep.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902246",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902246忌夢「\u0007y008n03忍結界だ。蛇女の方からだ。\n　　　しかも、１つじゃない」□",
+      "en_original": "\u0007v1902246\"A \u0007y008n15shinobi barrier. It's coming from Hebijo. And there's more\nthan one of them.\"□",
+      "en": "\u0007v1902246\"A \u0007y008n15shinobi barrier. It's coming from Hebijo. And there's more\nthan one of them.\"□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y008n03忍結界……。\n\n私が感じているのは、\n忍結界というものなのか。▽\n\n不思議だ。\n忍結界を感じていると、全身の血が熱くなる。□",
+      "en_original": "A \u0007y008n15shinobi barrier...\n\nIs that what I'm feeling?▽\n\nWhy is it making my blood boil...?□",
+      "en": "A \u0007y008n15shinobi barrier...\n\nIs that what I'm feeling?▽\n\nWhy is it making my blood boil...?□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902247",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902247忌夢「蛇女が攻め込まれるなんて……\n　　　ボクたちがいない間に何をやってるんだ……」▽\n\r\n忌夢が苛立ったような声を発した。\r□",
+      "en_original": "\u0007v1902247\"Hebijo's being invaded... What the hell? How could anyone let\nthis happen?\"▽\n\nHer voice lowers into a growl.□",
+      "en": "\u0007v1902247\"Hebijo's being invaded... What the hell? How could anyone let\nthis happen?\"▽\n\nHer voice lowers into a growl.□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しばらくすると\u0007y008n03忍結界が１つ消えた。□",
+      "en_original": "A short while later, one of the \u0007y008n16shinobi barriers disappears.□",
+      "en": "A short while later, one of the \u0007y008n16shinobi barriers disappears.□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あとに続くように、１つ、また１つと忍結界が消えていく。□",
+      "en_original": "Then, one by one, that same, offbeat feeling generated by the\nrest of them disappears as well.□",
+      "en": "Then, one by one, that same, offbeat feeling generated by the\nrest of them disappears as well.□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902248",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901896",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu",
+        "Miyabi"
+      ],
+      "jp": "\u0007v1902248忌夢「決着がついたみたいだ……」▽\n\n\u0007v1901896雅緋「……決着？」\r▽\n\n私には決着がついたようには思えなかった。\r□",
+      "en_original": "\u0007v1902248\"It looks like it's over...\"▽\n\n\u0007v1901896\"...'Over'?\"▽\n\nNo, it's not. Whatever's happening, the worst is yet to come. I\ncan see that, even if she can't.□",
+      "en": "\u0007v1902248\"It looks like it's over...\"▽\n\n\u0007v1901896\"...'Over'?\"▽\n\nNo, it's not. Whatever's happening, the worst is yet to come. I\ncan see that, even if she can't.□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "なぜなら、\u0007y008n03忍結界が消えるごとに、\n別の気配が大きく膨らんでいたからだ。▽\n\nしかも、ただの気配ではない。▽\n\n吐き気をもよおすような禍々しい気配だ。□",
+      "en_original": "As each \u0007y008n15shinobi barrier vanishes, another presence takes its\nplace.▽\n\nAnd the presence is far from ordinary.▽\n\nIt is dark, sinister. Weightless and nothing, yet palpable\nenough to choke the senses. Enough to make me nauseous.□",
+      "en": "As each \u0007y008n15shinobi barrier vanishes, another presence takes its\nplace.▽\n\nAnd the presence is far from ordinary.▽\n\nIt is dark, sinister. Weightless and nothing, yet palpable\nenough to choke the senses. Enough to make me nauseous.□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902249",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "いきなり耳をつんざく轟音が響いた。\r\n蛇女の天守閣が激しく揺れている。\r▽\n\n\u0007v1902249忌夢「な、なんだ！？」\r□",
+      "en_original": "All of a sudden, a thunderous roar shatters my ears.▽\n\n\u0007v1902249\"Wh-what is this?!\"□",
+      "en": "All of a sudden, a thunderous roar shatters my ears.▽\n\n\u0007v1902249\"Wh-what is this?!\"□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "轟音と一緒に私の中で何かが暴れ始めた。\r▽\n\nまるで体の内側から獣が飛び出そうとしているみたいだ。\r□",
+      "en_original": "...And with it, something inside me begins to go berserk.▽\n\nIt feels like a beast is trying to viciously rend its way out of\nmy body— tearing at blood, muscle, skin and all.□",
+      "en": "...And with it, something inside me begins to go berserk.▽\n\nIt feels like a beast is trying to viciously rend its way out of\nmy body— tearing at blood, muscle, skin and all.□"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901897",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902250",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Imu"
+      ],
+      "jp": "\u0007v1901897雅緋「うう……うああぁ！」▽\n\n\u0007v1902250忌夢「雅緋！？」□",
+      "en_original": "\u0007v1901897\"Ngh...AAAH!\"▽\n\n\u0007v1902250\"Miyabi?!\"□",
+      "en": "\u0007v1901897\"Ngh...AAAH!\"▽\n\n\u0007v1902250\"Miyabi?!\"□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私は苦しみのあまり髪の毛をかきむしった。▽\n\n霞んだ視界に崩れ行く天守閣が映る。□",
+      "en_original": "I frantically claw at my hair.▽\n\nMy eyes blur, but I still see the silhouette of the castle from\nbeyond the mist. It's crumbling.□",
+      "en": "I frantically claw at my hair.▽\n\nMy eyes blur, but I still see the silhouette of the castle from\nbeyond the mist. It's crumbling.□"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902251",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902251忌夢「蛇女が……崩れる……」\r▽\n\n忌夢がそう呟いたときだ。\r\n天守閣の中から巨大な何かがゆっくりと立ち上がる。□",
+      "en_original": "\u0007v1902251\"Hebijo's...falling...\"▽\n\nAt the girl's words, there's a sudden shift in the distance.\nThere it is. From inside the keep, a huge, imposing shadow\nslowly rises.□",
+      "en": "\u0007v1902251\"Hebijo's...falling...\"▽\n\nAt the girl's words, there's a sudden shift in the distance.\nThere it is. From inside the keep, a huge, imposing shadow\nslowly rises.□"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902252",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "それは何本もの首を持った異形の化け物だった。▽\n\n\u0007v1902252忌夢「あれは……\u0007y011n02妖魔？」□",
+      "en_original": "Two shadows. Three. No — just one; one enormous,\notherworldly beast with many heads.▽\n\n\u0007v1902252\"Is that...a \u0007y011n04yōma?\"□",
+      "en": "Two shadows. Three. No — just one; one enormous,\notherworldly beast with many heads.▽\n\n\u0007v1902252\"Is that...a \u0007y011n04yōma?\"□"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "化け物の咆哮が、私の体を貫いた。\r\nその瞬間、鮮明に蘇った。▽\r\n\r\n仲間たちの悲鳴と血で綴られた恐ろしい記憶が……。\r□",
+      "en_original": "The beast's bellow pierces my body, and with it comes all the\nthings I should never have forgotten.▽\n\nThe agonizing screams of my allies. That horrifying,\nbloodstained memory...□",
+      "en": "The beast's bellow pierces my body, and with it comes all the\nthings I should never have forgotten.▽\n\nThe agonizing screams of my allies. That horrifying,\nbloodstained memory...□"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ふいに私の目から一筋の涙が流れた。\r▽\n\n空っぽだったのではない。\r\n逆だ。\r▽\n\n私の心はあふれるほどに満ちていたのだ。▽\r\n\r\nあまりに大きな、怒りと後悔と悲しみに……。\r□",
+      "en_original": "A single tear falls from my cheek.▽\n\nI'm not empty. In fact, I'm the opposite.▽\n\nMy heart is too full...▽\n\nSo much rage...regret...sorrow...□",
+      "en": "A single tear falls from my cheek.▽\n\nI'm not empty. In fact, I'm the opposite.▽\n\nMy heart is too full...▽\n\nSo much rage...regret...sorrow...□"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902253",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902253忌夢「雅緋、大丈夫？」▽\r\n\r\nそう、私は雅緋。\r\n\u0007y001n07秘立蛇女子学園の選抜メンバーだ。□",
+      "en_original": "\u0007v1902253\"Miyabi, are you all right?!\"▽\n\nYes, my name is Miyabi. I'm an Elite member of Hebijo Private\nGirls' Academy.□",
+      "en": "\u0007v1902253\"Miyabi, are you all right?!\"▽\n\nYes, my name is Miyabi. I'm an Elite member of Hebijo Private\nGirls' Academy.□"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……いや。\n選抜メンバーだった、\nと言うのが正しいに違いない。▽\n\nおそらく、あの事件から、\n私はずっと心を閉ざしていたはずだから。□",
+      "en_original": "...Or rather, I used to be.▽\n\nAfter that...incident, I was myself no longer. I had completely\nshut down. But that changes now.□",
+      "en": "...Or rather, I used to be.▽\n\nAfter that...incident, I was myself no longer. I had completely\nshut down. But that changes now.□"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902254",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "私は車椅子から降りて自分の足で立った。\r▽\n\n\u0007v1902254忌夢「雅緋？」\r▽\n\n忌夢が驚いた声を上げたので、\n私は振り返って小さく頷いた。\r□",
+      "en_original": "I stand up out of my wheelchair.▽\n\n\u0007v1902254\"Miyabi?!\"▽\n\nNo doubt out of concern, whatever growls she had reserved\nfor the ugly sight before her devolve into a softened yelp of\nsurprise. I look to her and nod slightly.□",
+      "en": "I stand up out of my wheelchair.▽\n\n\u0007v1902254\"Miyabi?!\"▽\n\nNo doubt out of concern, whatever growls she had reserved\nfor the ugly sight before her devolve into a softened yelp of\nsurprise. I look to her and nod slightly.□"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902255",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902255忌夢「も、戻ったんだね？」▽\n\n確かに戻っていた。\n記憶も力も。□",
+      "en_original": "\u0007v1902255\"You're...back?\"▽\n\nI am back. I can stand again. And I remember.□",
+      "en": "\u0007v1902255\"You're...back?\"▽\n\nI am back. I can stand again. And I remember.□"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902256",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901898",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu",
+        "Miyabi"
+      ],
+      "jp": "目の前にいるのは、忌夢。\r\n私の幼なじみだ。\r▽\n\n\u0007v1902256忌夢「雅緋……ボクは……ボクはどれだけこの瞬間を……」\r▽\n\n忌夢の目に涙があふれ出す。▽\n\r\n\u0007v1901898雅緋「忌夢、泣いている場合じゃない」\r□",
+      "en_original": "The girl in front of me is Imu. My childhood friend.▽\n\n\u0007v1902256\"Miyabi, you...you don't know how long I've been...\"\n▽\n\nImu weeps. Her eyes flutter while she struggles not to blink, as\nif she refuses to look away from me for even a moment.▽\n\n\n\u0007v1901898\"Imu, now's not the time to cry.\"\n□",
+      "en": "The girl in front of me is Imu. My childhood friend.▽\n\n\u0007v1902256\"Miyabi, you...you don't know how long I've been...\"\n▽\n\nImu weeps. Her eyes flutter while she struggles not to blink, as\nif she refuses to look away from me for even a moment.▽\n\n\n\u0007v1901898\"Imu, now's not the time to cry.\"\n□"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901899",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007v1901899雅緋「\u0007y011n02妖魔か」▽\n\n私の視線の先には、炎に照らされて暴れ狂う\n妖魔の姿があった。▽\n\n過去に資料で見たことがある。\nあれは怨楼血という妖魔だ。□",
+      "en_original": "\u0007v1901899\"That's a \u0007y011n04yōma.\"▽\n\nThough its overwhelming presence alone is enough of a\nconfirmation, the ominous beast's identity is unmistakable in\nthe light of the crackling flames.▽\n\nIt's just as it was told in the Scrolls. It is far, far, beyond that\nof any yōma. This is the one they call 'Orochi.'□",
+      "en": "\u0007v1901899\"That's a \u0007y011n04yōma.\"▽\n\nThough its overwhelming presence alone is enough of a\nconfirmation, the ominous beast's identity is unmistakable in\nthe light of the crackling flames.▽\n\nIt's just as it was told in the Scrolls. It is far, far, beyond that\nof any yōma. This is the one they call 'Orochi.'□"
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901900",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902257",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Imu"
+      ],
+      "jp": "\u0007v1901900雅緋「忌夢、戻るぞ！　私たちの蛇女に！」\r▽\n\n私は駆け出そうとしたものの、\nまだ足が思うようには動かなか\rった。▽\n\r\n力が戻ったとは言っても、車椅子の生活が長かったせいで、\n足が萎えてしまったらしい。▽\n\r\n\u0007v1902257忌夢「さあ、掴まって」\r▽\n\n忌夢の肩を借りて、私はゆっくりと足を動かした。\r□",
+      "en_original": "\u0007v1901900\"We have to go, Imu! To our Hebijo!\"▽\n\nDecided as I may be, it takes just a single step for me to realize\nmy legs won't move the way they should.▽\n\nAnd why would they? Even if I am 'back,' I've been in that\nwheelchair so long that my muscles have atrophied into\nnothing.▽\n\n\u0007v1902257\"Here, hold on to me.\"▽\n\nI lean on Imu's shoulder and stagger forward.□",
+      "en": "\u0007v1901900\"We have to go, Imu! To our Hebijo!\"▽\n\nDecided as I may be, it takes just a single step for me to realize\nmy legs won't move the way they should.▽\n\nAnd why would they? Even if I am 'back,' I've been in that\nwheelchair so long that my muscles have atrophied into\nnothing.▽\n\n\u0007v1902257\"Here, hold on to me.\"▽\n\nI lean on Imu's shoulder and stagger forward.□"
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "数十分ほど歩いただろうか。\r▽\n\nやっと辿り着いた\u0007y001n05蛇女子学園に残っていたのは……\n瓦礫と死体の山だった。□",
+      "en_original": "It takes several minutes of struggling to get there.▽\n\nWhen we finally reach the rubble that was Hebijo Private\nGirls' Academy, all that remains is...a mountain of corpses and\ndebris.□",
+      "en": "It takes several minutes of struggling to get there.▽\n\nWhen we finally reach the rubble that was Hebijo Private\nGirls' Academy, all that remains is...a mountain of corpses and\ndebris.□"
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902258",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "あの巨大な怨楼血はなぜか姿形もなかった。▽\n\n\u0007v1902258忌夢「なんてことだ……」▽\n\n忌夢はあまりの惨状を前に、ショックのあまり膝をついた。\n私も血が出るほどに拳を握り締めた。□",
+      "en_original": "The demonic Orochi is nowhere to be seen.▽\n\n\u0007v1902258\"This can't be...\"▽\n\nImu's knees buckle at the sight of the destruction. I clench my\nfist until it I break the skin of my palm, warm blood rimming\nthe edges of my nails.□",
+      "en": "The demonic Orochi is nowhere to be seen.▽\n\n\u0007v1902258\"This can't be...\"▽\n\nImu's knees buckle at the sight of the destruction. I clench my\nfist until it I break the skin of my palm, warm blood rimming\nthe edges of my nails.□"
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あのとき……。\r\nあの任務のとき……。\r▽\n\n私が自分の力を制御できていれば……。\r▽\n\nそうすれば私は選抜筆頭として、\n蛇女に残っていたはずだ。□",
+      "en_original": "That time... That one time, on that one mission...▽\n\nIf only I'd had more control...▽\n\nI could've stayed in Hebijo as the head of the Elites.□",
+      "en": "That time... That one time, on that one mission...▽\n\nIf only I'd had more control...▽\n\nI could've stayed in Hebijo as the head of the Elites.□"
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、今は後悔している場合ではない。\r▽\n\n私は、座り込んだままの忌夢の腕を掴んだ。□",
+      "en_original": "But there is no time for regrets.▽\n\nI grip Imu's arm and tug. She doesn't move.□",
+      "en": "But there is no time for regrets.▽\n\nI grip Imu's arm and tug. She doesn't move.□"
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901901",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902259",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1901902",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Imu"
+      ],
+      "jp": "\u0007v1901901雅緋「忌夢、立て」▽\n\n\u0007v1902259忌夢「……雅緋」▽\n\n忌夢がすがるような目で私を見上げる。▽\n\n\u0007v1901902雅緋「……ぐずぐずしている暇はないぞ」□",
+      "en_original": "\u0007v1901901\"Get up, Imu.\"▽\n\n\u0007v1902259\"...Miyabi.\"▽\n\nImu looks up at me with a beaten expression.▽\n\n\u0007v1901902\"There's no time to waste.\"□",
+      "en": "\u0007v1901901\"Get up, Imu.\"▽\n\n\u0007v1902259\"...Miyabi.\"▽\n\nImu looks up at me with a beaten expression.▽\n\n\u0007v1901902\"There's no time to waste.\"□"
+    },
+    {
+      "index": 41,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901903",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902260",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Imu"
+      ],
+      "jp": "蛇女を襲撃した奴。\r\n襲撃から蛇女を守れなかった奴。\r▽\n\n蛇女の誇りを汚した奴らを、私は許さない。▽\r\n\r\n\u0007v1901903雅緋「……取り戻すんだ」\r▽\n\n\u0007v1902260忌夢「取り戻す？　何を？」\r□",
+      "en_original": "Whoever invaded Hebijo... Whoever failed to protect it...▽\n\nThey have stained my school's honor. I'll never forgive them.▽\n\n\u0007v1901903\"...We have to get it back.\"▽\n\n\u0007v1902260\"Get it back? What are you talking about?\"□",
+      "en": "Whoever invaded Hebijo... Whoever failed to protect it...▽\n\nThey have stained my school's honor. I'll never forgive them.▽\n\n\u0007v1901903\"...We have to get it back.\"▽\n\n\u0007v1902260\"Get it back? What are you talking about?\"□"
+    },
+    {
+      "index": 42,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901904",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私は忌夢の腕を力強く引いた。\r▽\n\n忌夢はよろけながらも立ち上がった。\r▽\n\n\u0007v1901904雅緋「決まっているだろ」\r□",
+      "en_original": "This time, I pull Imu's arm with more force.▽\n\nShe stumbles at first, but she quickly manages to stand upright.▽\n\n\u0007v1901904\"You know what I'm talking about.\"□",
+      "en": "This time, I pull Imu's arm with more force.▽\n\nShe stumbles at first, but she quickly manages to stand upright.▽\n\n\u0007v1901904\"You know what I'm talking about.\"□"
+    },
+    {
+      "index": 43,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901905",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私は石垣だけになった校舎を見ながら言った。\r▽\n\n\u0007v1901905雅緋「止まってしまった時間と……蛇女の誇りだ！」□",
+      "en_original": "As I speak, I stare at the ruins of my former home.▽\n\n\u0007v1901905\"We're making up for lost time...and taking back our honor.\"□",
+      "en": "As I speak, I stare at the ruins of my former home.▽\n\n\u0007v1901905\"We're making up for lost time...and taking back our honor.\"□"
+    }
+  ]
+}

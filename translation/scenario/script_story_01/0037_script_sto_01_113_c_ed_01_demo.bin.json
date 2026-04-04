@@ -1,0 +1,412 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0037_script_sto_01_113_c_ed_01_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0037_script_sto_01_113_c_ed_01_demo.bin/payload.json",
+    "en_sha256": "e3588f104eec3377ff4e8981e56be5a8dfedc81f57f4632f9c4dfebbfd72c85c",
+    "jp_sha256": "ea688fc99c7ba6cd95f7b53f366ef302c2816c5b215415e43e21ef01c6025f30",
+    "archive": "script_story_01.cat",
+    "entry": "0037_script_sto_01_113_c_ed_01_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "今回の\u0007y007n03学炎祭は私たちの完全勝利です。\r\nきっとおじい様もお喜びになるでしょう。",
+      "en_original": "We completely dominated the \u0007y007n21Shinobi Battle Royale.\nCertainly, our grandfather will be proud.",
+      "en": "We completely dominated the \u0007y007n21Shinobi Battle Royale.\nCertainly, our grandfather will be proud."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "よかった～。\r\n戦ったかいがあったね！",
+      "en_original": "Woo! Totally worth all those grody bruises!",
+      "en": "Woo! Totally worth all those grody bruises!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "みのりもすごく頑張ったんだよ！\r\nくろかげおじいちゃん、みのりを褒めてくれるかな？",
+      "en_original": "I did real good too! You think Grandpa Kurokage will be\nhappy?",
+      "en": "I did real good too! You think Grandpa Kurokage will be\nhappy?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "ええ。\r\nきっと頭をなでなでしてくれますよ。",
+      "en_original": "Sure. I bet he'd give your head a good patting for this.",
+      "en": "Sure. I bet he'd give your head a good patting for this."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ほんと？\r\nやったー！",
+      "en_original": "Really? Yaaaay!",
+      "en": "Really? Yaaaay!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "……ってか本当にこれでよかったんだよね？",
+      "en_original": "...Hey, um... We did the right thing here, didn't we?",
+      "en": "...Hey, um... We did the right thing here, didn't we?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "どういうことですか？",
+      "en_original": "What do you mean?",
+      "en": "What do you mean?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "いや、別に深い意味はないんだけどさー。\r\nただ\u0007y010n02悪忍ってのが意外になんていうか……。",
+      "en_original": "Well, I mean, maybe it's nothing, but I feel like those \u0007y010n04evil\n\u0007y010n07shinobi weren't exactly, you know...",
+      "en": "Well, I mean, maybe it's nothing, but I feel like those \u0007y010n04evil\n\u0007y010n07shinobi weren't exactly, you know..."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……思っていたものと違った……ってことですね。",
+      "en_original": "...They were different from what we thought. That's what\nyou mean, right?",
+      "en": "...They were different from what we thought. That's what\nyou mean, right?"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……我も……それは少し感じた。",
+      "en_original": "I...got that same feeling.",
+      "en": "I...got that same feeling."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……\u0007y010n02悪忍は滅ぶべきもの。\r\nそれ以上でもそれ以下でもありません。",
+      "en_original": "...Listen. \u0007y010n12Evil shinobi must be eliminated. Nothing else will\ndo.",
+      "en": "...Listen. \u0007y010n12Evil shinobi must be eliminated. Nothing else will\ndo."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "戦いに迷いは禁物です。\r\nつまらないことに気を囚われないように……。",
+      "en_original": "Hesitation kills in battle. Don't let these petty doubts\ndistract you.",
+      "en": "Hesitation kills in battle. Don't let these petty doubts\ndistract you."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "う、うん。\r\nわかってるって。",
+      "en_original": "Y-yeah, I know...",
+      "en": "Y-yeah, I know..."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "それじゃ、みんな帰ろ！",
+      "en_original": "Come on, everybody. Let's go home!",
+      "en": "Come on, everybody. Let's go home!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……雅緋さんを守ろうとした忌夢さんの気持ち……\n果たしてあの気持ちも悪と呼べるのでしょうか。",
+      "en_original": "Imu would have sacrificed herself to protect Miyabi...\nCould that be considered evil?",
+      "en": "Imu would have sacrificed herself to protect Miyabi...\nCould that be considered evil?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "忌夢さんの行動は……悪には見えませんでした。\r\nだから、私は雅緋さんと忌夢さんを滅ぼすことが\nできなかった。",
+      "en_original": "Nothing about that looked evil to me. That... That was\nwhy I hesitated. Why I couldn't end it. ",
+      "en": "Nothing about that looked evil to me. That... That was\nwhy I hesitated. Why I couldn't end it. "
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "しかし……本当にこれでよかったのでしょうか。",
+      "en_original": "But...did I make the right decision?",
+      "en": "But...did I make the right decision?"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……おじい様。",
+      "en_original": "...Grandfather...",
+      "en": "...Grandfather..."
+    }
+  ]
+}

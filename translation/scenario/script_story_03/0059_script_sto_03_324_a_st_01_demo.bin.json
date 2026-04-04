@@ -1,0 +1,478 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0059_script_sto_03_324_a_st_01_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0059_script_sto_03_324_a_st_01_demo.bin/payload.json",
+    "en_sha256": "f466b5f58acb9995cfeb3ec9ca1c26caae1ed532a295d4ef25579ec8c94d93a5",
+    "jp_sha256": "4fbc9e26c4259164f29aa05bba25d8307c444347ec78ec26a5e8b0d6b0c3a411",
+    "archive": "script_story_03.cat",
+    "entry": "0059_script_sto_03_324_a_st_01_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "くっ……。\r\n頭が割れるようだ……。",
+      "en_original": "Ugh... My head...feels like it's going to explode...",
+      "en": "Ugh... My head...feels like it's going to explode..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "雅緋、洗脳は解けたか？",
+      "en_original": "Has the spell been broken, Miyabi?",
+      "en": "Has the spell been broken, Miyabi?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "焔……。\r\n道元を斬ったのか？",
+      "en_original": "Homura! Did you kill Dōgen?",
+      "en": "Homura! Did you kill Dōgen?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……ああ。\r\nだから私たちが争う理由もない。",
+      "en_original": "I did. So we should have no reason to fight anymore.",
+      "en": "I did. So we should have no reason to fight anymore."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "何をする！\r\nくっ！　まだ洗脳が解けてないのか！？",
+      "en_original": "What are you doing?! Dammit! Is the brainwashing still in\neffect?!",
+      "en": "What are you doing?! Dammit! Is the brainwashing still in\neffect?!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……いいや、私はまともだ。\r\n始めから洗脳などされていない。",
+      "en_original": "Oh, no, not at all. I was never under its influence in the\nfirst place.",
+      "en": "Oh, no, not at all. I was never under its influence in the\nfirst place."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "道元に操られていたわけではないというのか？",
+      "en_original": "You mean...you were never under Dōgen's control?",
+      "en": "You mean...you were never under Dōgen's control?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "その通り。\r\n他のメンバーは道元の術にかかっていたと思うがな。",
+      "en_original": "That's correct. Though the other Hebijo students certainly\nwere.",
+      "en": "That's correct. Though the other Hebijo students certainly\nwere."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "でも、お前だけは自らの意思で、道元の野望に手を貸し\r\nていたというのか！？",
+      "en_original": "So...you were backing Dōgen willingly?!",
+      "en": "So...you were backing Dōgen willingly?!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……。\r\n……私の父は蛇女の学園長だ。",
+      "en_original": "...My father is the principal at Hebijo.",
+      "en": "...My father is the principal at Hebijo."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私が道元に逆らえば、父は失脚するだろう。\r\nそれが今の蛇女の状態だ。",
+      "en_original": "If I were to oppose Dōgen, he'd lose his position. I'm sure\nyou can understand.",
+      "en": "If I were to oppose Dōgen, he'd lose his position. I'm sure\nyou can understand."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "しかし、蛇女の再建のためには、絶対に父の存在がなく\r\nてはならない。",
+      "en_original": "And in order to rebuild the school, my father absolutely\nmust stay in power.",
+      "en": "And in order to rebuild the school, my father absolutely\nmust stay in power."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "父のため、蛇女のため、私は道元に操られたふりをする\r\nしかなかった。",
+      "en_original": "For his sake, and for Hebijo's, I had no choice but to\npretend that I was affected.",
+      "en": "For his sake, and for Hebijo's, I had no choice but to\npretend that I was affected."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "本末転倒だな。\r\nそれが蛇女のためになると思ったか。",
+      "en_original": "In that case, you really need to rethink your priorities. Did\nyou honestly think any of this would've been GOOD for\nHebijo?!",
+      "en": "In that case, you really need to rethink your priorities. Did\nyou honestly think any of this would've been GOOD for\nHebijo?!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "早々に蛇女を捨てたお前にはわからん！\r\n私の苦しみは！",
+      "en_original": "As if you'd know any better! You turned your back on this\ninstitution. You can't possibly know what I'm going\nthrough!",
+      "en": "As if you'd know any better! You turned your back on this\ninstitution. You can't possibly know what I'm going\nthrough!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "くっ！",
+      "en_original": "...!",
+      "en": "...!"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私は……私なりのやり方で蛇女を再建してみせる！",
+      "en_original": "I... I will work toward Hebijo's reconstruction however I\nplease!",
+      "en": "I... I will work toward Hebijo's reconstruction however I\nplease!"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "行くぞ、焔！\r\n雅緋、悪の誇りを舞い掲げる！",
+      "en_original": "I'm coming for you, Homura! I, Miyabi, dance for the honor\nof evil!",
+      "en": "I'm coming for you, Homura! I, Miyabi, dance for the honor\nof evil!"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "いいだろう。\r\n私も私なりのやり方で蛇女を救ってやる！",
+      "en_original": "We both fight for Hebijo, then. Let's get this over with.",
+      "en": "We both fight for Hebijo, then. Let's get this over with."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "焔！\r\n紅蓮の道を舞い進む！",
+      "en_original": "I submit myself to the dance of the crimson flame!",
+      "en": "I submit myself to the dance of the crimson flame!"
+    }
+  ]
+}

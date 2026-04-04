@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0018_In03C02No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0018_In03C02No02.bin/payload.json",
+    "en_sha256": "37e77e7ec5e8a54bd3a78eb95db69affe70391af1704b5ee3bcc3de864b5589c",
+    "jp_sha256": "3fc496fb88bbc51acc2f028ea29a2e56627162475a927f2c666f17ba90fb5d5f",
+    "archive": "script_inter_03.cat",
+    "entry": "0018_In03C02No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "わしには感情っちゅーもんはわからんが、\nそれでも人を傷つけるゆうんはええ気せんな。",
+      "en_original": "I don't know much about feelings, but I know I don't feel\ngood about hurting people.",
+      "en": "I don't know much about feelings, but I know I don't feel\ngood about hurting people."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "誰か人付き合いの上手な奴に\nレクチャーしてもらえへんかな？\nうちらの中やったら誰やと思う？",
+      "en_original": "So maybe somebody here could give me a lesson in people\nskills. Who do you think I should talk to?",
+      "en": "So maybe somebody here could give me a lesson in people\nskills. Who do you think I should talk to?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "……………………。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "……なんでそこで黙るん？",
+      "en_original": "...Why aren't you saying anything?",
+      "en": "...Why aren't you saying anything?"
+    }
+  ]
+}

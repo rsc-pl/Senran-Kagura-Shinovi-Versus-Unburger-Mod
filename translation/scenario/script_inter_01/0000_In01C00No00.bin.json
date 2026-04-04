@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0000_In01C00No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0000_In01C00No00.bin/payload.json",
+    "en_sha256": "ec27c279b57bde589d1916feb3b0f3f1605687ca4e62318731305f83555d3a8b",
+    "jp_sha256": "91346a4ca13fbd893c6385238cf2d82cfb78c60e1c01559e1433680c5414d0a5",
+    "archive": "script_inter_01.cat",
+    "entry": "0000_In01C00No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "よくもおじい様の好物であるいちご大福を……。",
+      "en_original": "Hanzō... How dare he eat Grandfather's treats right in\nfront of us?",
+      "en": "Hanzō... How dare he eat Grandfather's treats right in\nfront of us?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "半蔵……。\n伝説の善忍とは名ばかりの\n変態老人だったようですね……。",
+      "en_original": "The legends are all false as can be. He is nothing more\nthan a filthy old pervert.",
+      "en": "The legends are all false as can be. He is nothing more\nthan a filthy old pervert."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "この恨み、\n学炎祭で必ず晴らしてみせましょう！",
+      "en_original": "This Shinobi Battle Royale will be our revenge!",
+      "en": "This Shinobi Battle Royale will be our revenge!"
+    }
+  ]
+}

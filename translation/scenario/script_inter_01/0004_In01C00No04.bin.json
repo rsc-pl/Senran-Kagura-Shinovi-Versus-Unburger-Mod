@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0004_In01C00No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0004_In01C00No04.bin/payload.json",
+    "en_sha256": "3abbe19ad7b241dd17c16159e82211563635e1a08016e4b8e707832f04c88f46",
+    "jp_sha256": "71e69e31f7bfa8841f17b8e3938cf12b69e4626cd0fe3aa1a5aa06c7356b9ca9",
+    "archive": "script_inter_01.cat",
+    "entry": "0004_In01C00No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "善と悪は相容れないはず……。",
+      "en_original": "Good and evil should repel each other, not attract...",
+      "en": "Good and evil should repel each other, not attract..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "それなのに、\n飛鳥さんは悪忍と憎しみ合わず、\n悪忍を許容している……。",
+      "en_original": "And yet, Asuka walks among the people she's meant to\nhate...",
+      "en": "And yet, Asuka walks among the people she's meant to\nhate..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "善と悪の意味を知るため、\nもう一度、半蔵学院へ学炎祭を仕掛けます！",
+      "en_original": "I have to see this Shinobi Battle Royale through to the\nend. Then we shall see what good and evil truly stand for!",
+      "en": "I have to see this Shinobi Battle Royale through to the\nend. Then we shall see what good and evil truly stand for!"
+    }
+  ]
+}

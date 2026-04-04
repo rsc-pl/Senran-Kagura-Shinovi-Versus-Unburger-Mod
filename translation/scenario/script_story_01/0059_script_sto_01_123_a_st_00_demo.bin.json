@@ -1,0 +1,478 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0059_script_sto_01_123_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0059_script_sto_01_123_a_st_00_demo.bin/payload.json",
+    "en_sha256": "7eee00afc1c772e69c3e748c5cedb1a001f754467a009e65a40c7409a4cc474a",
+    "jp_sha256": "f49a243d5f8e83ce8f8638fe9ef4fb584cc0e8eb8a7828730fbc27c971265fa7",
+    "archive": "script_story_01.cat",
+    "entry": "0059_script_sto_01_123_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉ちゃん、いよいよ私たちの番だね。",
+      "en_original": "Well, Yumi, it's finally our turn.",
+      "en": "Well, Yumi, it's finally our turn."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ええ。",
+      "en_original": "Indeed.",
+      "en": "Indeed."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "飛鳥さん、今日の私は一味違います。\r\n覚悟はいいですか？",
+      "en_original": "I am not the same woman you fought before. Are you\nprepared?",
+      "en": "I am not the same woman you fought before. Are you\nprepared?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉ちゃん、覚悟するのはそっちだよ。",
+      "en_original": "Oh, I'm prepared. How about you?",
+      "en": "Oh, I'm prepared. How about you?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私、焔ちゃんに修行の相手をしてもらったから、\nかなりパワーアップしてるよ。",
+      "en_original": "I'm so much stronger now that I've trained with Homura.",
+      "en": "I'm so much stronger now that I've trained with Homura."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "焔さんが修行の相手？",
+      "en_original": "You trained with Homura?",
+      "en": "You trained with Homura?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あっ、また怒っちゃう？\r\n\u0007y009n02善忍が\u0007y010n02悪忍と付き合っちゃって……。",
+      "en_original": "Does that make you mad? That a \u0007y009n12good shinobi got along\nwith an \u0007y010n12evil shinobi?",
+      "en": "Does that make you mad? That a \u0007y009n12good shinobi got along\nwith an \u0007y010n12evil shinobi?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "いいえ。\u0007y007n03学炎祭で戦ってみてわかりました。\r\n悪にもいろんな人がいることを。",
+      "en_original": "No, if this \u0007y007n21Shinobi Battle Royale has taught me anything, it\nis that 'evil' comes in many forms.",
+      "en": "No, if this \u0007y007n21Shinobi Battle Royale has taught me anything, it\nis that 'evil' comes in many forms."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そうだよね。\r\n焔ちゃんとか一緒にいると面白いもんねー。",
+      "en_original": "That's right. And Homura's good company. You should get\nto know her.",
+      "en": "That's right. And Homura's good company. You should get\nto know her."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ふふ。\r\n焔さんは飛鳥さんが大好きみたいでしたよ。",
+      "en_original": "Hee hee. I've spoken with her. She likes you, you know. As\nin, she LIKE likes you.",
+      "en": "Hee hee. I've spoken with her. She likes you, you know. As\nin, she LIKE likes you."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "えー！？\r\n本当に？",
+      "en_original": "What?! Are you sure?!",
+      "en": "What?! Are you sure?!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも焔ちゃんは私に会うといっつもガミガミ言うよ？\r\n修行はしてるか！？　なまけていないか！？　ってさ。",
+      "en_original": "I mean, every time we talk, she starts ragging on me.\nAlways asking if I'm keeping up with training and not\nbeing lazy...",
+      "en": "I mean, every time we talk, she starts ragging on me.\nAlways asking if I'm keeping up with training and not\nbeing lazy..."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "まあ、その口うるさい感じが、\nちょっと癖になっちゃったりするんだけどね。\nえへへへ。",
+      "en_original": "...Well, I guess maybe that does grow on you a little,\nthough... Hee hee...",
+      "en": "...Well, I guess maybe that does grow on you a little,\nthough... Hee hee..."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……\u0007y010n02悪忍と仲の良い\u0007y009n02善忍など、\n少し前の私なら絶対に許せなかった。",
+      "en_original": "Not long ago, I couldn't have accepted good and evil\nshinobi being friends.",
+      "en": "Not long ago, I couldn't have accepted good and evil\nshinobi being friends."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも今は？",
+      "en_original": "And how about now?",
+      "en": "And how about now?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "そうですね。\r\n少しだけ考えを改めました。",
+      "en_original": "How about now, indeed? I suppose my mind's been\nchanged, just a bit.",
+      "en": "How about now, indeed? I suppose my mind's been\nchanged, just a bit."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "少しだけ？",
+      "en_original": "Just a bit?",
+      "en": "Just a bit?"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "完全に考えを改めるのは、飛鳥さん、\nあなたと限界ギリギリの勝負をしてからです！",
+      "en_original": "Perhaps we can explain it to each other in battle. To the\nlimit, Asuka!",
+      "en": "Perhaps we can explain it to each other in battle. To the\nlimit, Asuka!"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……うん。わかった！\r\n勝負だよ、雪泉ちゃん！",
+      "en_original": "All right, I accept your challenge! Let's fight, Yumi!",
+      "en": "All right, I accept your challenge! Let's fight, Yumi!"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "善でも悪でもない。\r\nただの忍として私の全てをぶつけます。",
+      "en_original": "Not as good or evil shinobi, but simply as shinobi. Let us\ngive this battle our all!",
+      "en": "Not as good or evil shinobi, but simply as shinobi. Let us\ngive this battle our all!"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "見ててください！　おじい様！",
+      "en_original": "Watch me, Grandfather!",
+      "en": "Watch me, Grandfather!"
+    }
+  ]
+}

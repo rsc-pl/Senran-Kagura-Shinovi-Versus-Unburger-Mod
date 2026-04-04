@@ -1,0 +1,874 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0011_script_sto_03_304_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0011_script_sto_03_304_a_st_00_demo.bin/payload.json",
+    "en_sha256": "52bc58490ab1765bd8e8fc69e9d7cec7f6c3cec52d1469d883a8889c6c94bbd8",
+    "jp_sha256": "5736b7238f893731646a31245d30be84ea3673529aff6bc58c271ef12e60400e",
+    "archive": "script_story_03.cat",
+    "entry": "0011_script_sto_03_304_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "はあ。抜忍狩りとはなあ。\r\nなんやえらい忙しくなりそうやね。",
+      "en_original": "Renegade hunting, huh? Seems we're gonna be busy for a\nwhile.",
+      "en": "Renegade hunting, huh? Seems we're gonna be busy for a\nwhile."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "日影！",
+      "en_original": "Hikage!",
+      "en": "Hikage!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "ん？\r\n誰かわしを呼んだやろか？",
+      "en_original": "Hmm? Someone call my name?",
+      "en": "Hmm? Someone call my name?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ボクだよ、日影！\r\n\u0007y001n07秘立蛇女子学園３年、忌夢だ！",
+      "en_original": "It's me, Hikage! Imu, third-year student at \u0007y001n06Hebijo\n\u0007y001n26Clandestine Girls' Academy!",
+      "en": "It's me, Hikage! Imu, third-year student at \u0007y001n06Hebijo\n\u0007y001n26Clandestine Girls' Academy!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ここで会ったが１００年目！\r\n今日こそ数々の恨み晴らさせてもらうぞ！",
+      "en_original": "Today's the day. Today, I put an end to my boundless\nhatred for you!",
+      "en": "Today's the day. Today, I put an end to my boundless\nhatred for you!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "あんた、蛇女の人か？\r\nずいぶんと鼻息荒くしてどないしたんや。",
+      "en_original": "You're a Hebijo, huh? What's up? You seem awfully fired\nup.",
+      "en": "You're a Hebijo, huh? What's up? You seem awfully fired\nup."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……ちょっと待て日影。\r\nボクのこと……忘れてないよな？",
+      "en_original": "...Hold on, Hikage. Don't tell me...you've forgotten me?",
+      "en": "...Hold on, Hikage. Don't tell me...you've forgotten me?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "……どちら様や？",
+      "en_original": "...Who are you again?",
+      "en": "...Who are you again?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "バ、バカな！！\r\nボクのことを完全に忘れているのか！？",
+      "en_original": "Y-you...you couldn't possibly have forgotten me! Do you\nseriously have no idea who I am?!",
+      "en": "Y-you...you couldn't possibly have forgotten me! Do you\nseriously have no idea who I am?!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "そりゃボクは雅緋の世話で長く休学してたけど、それで\r\nも最近は少しずつ学校に顔を出していたんだ！",
+      "en_original": "I mean, yeah, I was out taking care of Miyabi...but I still\nshowed up to school every now and again!",
+      "en": "I mean, yeah, I was out taking care of Miyabi...but I still\nshowed up to school every now and again!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "はあ。",
+      "en_original": "O...kay...",
+      "en": "O...kay..."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "自分たちの前の選抜メンバーの名前も知らないのか！？",
+      "en_original": "How do you not know the names of the Elites that came\nbefore you?!",
+      "en": "How do you not know the names of the Elites that came\nbefore you?!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "ほお。",
+      "en_original": "Oh?",
+      "en": "Oh?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "はあとかほおじゃない！\r\nで、ボクのことを思い出したのか！？",
+      "en_original": "Don't brush me off! Do you remember me, or don't you?!",
+      "en": "Don't brush me off! Do you remember me, or don't you?!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "いやあ。すまんのお。",
+      "en_original": "Afraid I don't. Sorry.",
+      "en": "Afraid I don't. Sorry."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "幾度となくボクにいやがらせをしたじゃないか！\r\n年上のボクに何度も何度も何度も何度も！",
+      "en_original": "You mocked me all the damned time! I'm an upperclassman\n— your senior! — yet you still did it again and again and\nagain and again!",
+      "en": "You mocked me all the damned time! I'm an upperclassman\n— your senior! — yet you still did it again and again and\nagain and again!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "……そうなん？\r\nわしには身に覚えがないんやけど。",
+      "en_original": "...I did? I don't remember anything like that.",
+      "en": "...I did? I don't remember anything like that."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ふ、ふ、ふ、ふざけるな！",
+      "en_original": "D-d-don't play coy with me, missy!",
+      "en": "D-d-don't play coy with me, missy!"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ボクは忘れていないぞ！\r\nあの忌々しいボクサーパンツ事件を……。",
+      "en_original": "I haven't forgotten what you've done! That infamous\nboxer shorts incident...",
+      "en": "I haven't forgotten what you've done! That infamous\nboxer shorts incident..."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "なんや面白そうな事件やね。\r\nぜひ聞きたいわ。",
+      "en_original": "Now, that sounds like a good story. Let me hear it.",
+      "en": "Now, that sounds like a good story. Let me hear it."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "あの日はボクはたまたま下着を全部洗ってしまってい\r\nたんだ……。",
+      "en_original": "Well, it was the day I wound up accidentally washing all\nmy underwear at once...",
+      "en": "Well, it was the day I wound up accidentally washing all\nmy underwear at once..."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "コンビニに下着を買いに行ったけど、女性用の下着は全\r\n部売り切れていて……。",
+      "en_original": "I had none to wear, so I went to go buy some, but the\nwomen's were all sold out...",
+      "en": "I had none to wear, so I went to go buy some, but the\nwomen's were all sold out..."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "それでボクは……仕方なく男性用のボクサーパンツを\r\n買ったんだ。",
+      "en_original": "So...I had no choice but to buy men's boxers.",
+      "en": "So...I had no choice but to buy men's boxers."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "ほう。",
+      "en_original": "Oh, I see.",
+      "en": "Oh, I see."
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "絶対にばれるはずがなかった……。\r\nでも、廊下でお前がボクにぶつかってきて……。",
+      "en_original": "I did pretty well keeping it hidden, but then you crashed\ninto me in the hall...",
+      "en": "I did pretty well keeping it hidden, but then you crashed\ninto me in the hall..."
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "その場で倒れたボクは……周囲のみんなにボクサーパン\r\nツをはいているのを見られてしまったんだ！",
+      "en_original": "And right then and there, everybody saw what I was\nwearing!",
+      "en": "And right then and there, everybody saw what I was\nwearing!"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "あちゃあ。\r\nそれは災難やったな。",
+      "en_original": "Oooh. That sucks.",
+      "en": "Oooh. That sucks."
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "災難ですむか！\r\nそれからのボクのあだ名は「プロボクサー忌夢」だぞ！",
+      "en_original": "\"Sucks\" doesn't begin to cover it! Ever since then, people\nhave been calling me \"Imu, the Pro Boxer\"!",
+      "en": "\"Sucks\" doesn't begin to cover it! Ever since then, people\nhave been calling me \"Imu, the Pro Boxer\"!"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "格好良いやん。\r\nスタイリッシュなあだ名やん。",
+      "en_original": "That sounds cool. It's got flair.",
+      "en": "That sounds cool. It's got flair."
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "屈辱的な事件はそれだけじゃない！",
+      "en_original": "Oh, but wait, there's more!",
+      "en": "Oh, but wait, there's more!"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "メガネがサングラス化事件だって、制服がいつのまにか\r\nシースルー事件だって……。",
+      "en_original": "There's also the glasses-to-sunglasses incident, the\ninvisible uniform incident...",
+      "en": "There's also the glasses-to-sunglasses incident, the\ninvisible uniform incident..."
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "全部お前が原因じゃないか！",
+      "en_original": "Every last one of them, all your fault!",
+      "en": "Every last one of them, all your fault!"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "すまん。\r\n１つも覚えてない。",
+      "en_original": "Sorry, I don't have a clue about any of that.",
+      "en": "Sorry, I don't have a clue about any of that."
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ボクはお前に何度も果たし状を送ったんだぞ！\r\n選抜メンバーの座をかけて戦え！　って。",
+      "en_original": "But...I sent you challenges! I challenged you to duel after\nduel! I told you to put your Elite class seat on the line in a\nfight with me!",
+      "en": "But...I sent you challenges! I challenged you to duel after\nduel! I told you to put your Elite class seat on the line in a\nfight with me!"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "気ぃつかんかったか、あるいは興味がなかったんやね。\r\nすまんすまん。",
+      "en_original": "I either didn't notice or didn't care. Again, sorry.",
+      "en": "I either didn't notice or didn't care. Again, sorry."
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "あーそうやそうや、半蔵と戦っとったから忙しかった\r\nんや。",
+      "en_original": "I was off fighting the Hanzō, so I was pretty busy all the\ntime.",
+      "en": "I was off fighting the Hanzō, so I was pretty busy all the\ntime."
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "もういい！\r\nお前が覚えていなくても関係ない！",
+      "en_original": "That's enough! I don't care if you remember or not!",
+      "en": "That's enough! I don't care if you remember or not!"
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "恨み晴らさでおくべきか！\r\n日影、殺してやる！",
+      "en_original": "I'm going to end this once and for all! It's time to die,\nHikage!",
+      "en": "I'm going to end this once and for all! It's time to die,\nHikage!"
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "まあ、そういう理由じゃ仕方ないのう。\r\n相手になるで。",
+      "en_original": "Seems reasonable. Okay. I'll take you on.",
+      "en": "Seems reasonable. Okay. I'll take you on."
+    }
+  ]
+}

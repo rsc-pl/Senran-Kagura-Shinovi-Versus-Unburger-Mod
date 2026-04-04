@@ -1,0 +1,434 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0057_script_sto_03_323_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0057_script_sto_03_323_a_st_00_demo.bin/payload.json",
+    "en_sha256": "73690024d2b2bb948d36c0cb2de6744d06f6e696935d0e686a2fc9cd157019ab",
+    "jp_sha256": "5a7e48ec4e88aec2706da48aad042e3b14afef14e84288fc99da0954caa26b38",
+    "archive": "script_story_03.cat",
+    "entry": "0057_script_sto_03_323_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "焔ちゃん、道元のところまでもうすぐよ！\r\nここはわたしにまかせて！",
+      "en_original": "Homura, we're getting close to Dōgen. Leave this fight to\nme!",
+      "en": "Homura, we're getting close to Dōgen. Leave this fight to\nme!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "春花、大丈夫か。",
+      "en_original": "Are you going to be all right, Haruka?",
+      "en": "Are you going to be all right, Haruka?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "もちろん。\r\nそれに、ここにいる相手とは、ちょっとわけありでね。",
+      "en_original": "Of course! Besides, I have some unfinished business to\ntake care of with her...",
+      "en": "Of course! Besides, I have some unfinished business to\ntake care of with her..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "そうか。\r\nではまかせた。",
+      "en_original": "I see. All right, then. She's all yours.",
+      "en": "I see. All right, then. She's all yours."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "はうあ！\r\n春花ちゃん！",
+      "en_original": "Aaah!! Haruka!",
+      "en": "Aaah!! Haruka!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "両奈ちゃん、きちんと大人しくしていたかしら？",
+      "en_original": "Ryōna! Have you been a good girl?",
+      "en": "Ryōna! Have you been a good girl?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "うんうんうん！\r\n両奈ちゃんね、我慢してたよ！",
+      "en_original": "Yes, yes, yes! I've been very obedient!",
+      "en": "Yes, yes, yes! I've been very obedient!"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "絶対、絶対、春花ちゃんにイジメてもらうんだって我慢\r\nしてたよ！",
+      "en_original": "I've been waiting for Mistress Haruka to hurt me again!\nAnd hoping it would be even more brutal than ever\nbefore!",
+      "en": "I've been waiting for Mistress Haruka to hurt me again!\nAnd hoping it would be even more brutal than ever\nbefore!"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "本当かしら？\r\n我慢できずに一人でおイタしたんじゃないの？",
+      "en_original": "Are you sure you've been good? You haven't resorted to\nhurting yourself, have you?",
+      "en": "Are you sure you've been good? You haven't resorted to\nhurting yourself, have you?"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "してないよ！\r\n絶対してないよ！",
+      "en_original": "No, no, I swear!",
+      "en": "No, no, I swear!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "ううう……もう我慢できないよ！\r\n春花ちゃん！　春花ちゃん！",
+      "en_original": "Oooh... I can't take it anymore! Haruka! Haruka!",
+      "en": "Oooh... I can't take it anymore! Haruka! Haruka!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "はやくしよ？\r\nね？　ね？　早く始めようよ！",
+      "en_original": "Can we start now? Please? Please?! I want to feel your\npunishment right this minute!",
+      "en": "Can we start now? Please? Please?! I want to feel your\npunishment right this minute!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "待て！",
+      "en_original": "No! Wait!",
+      "en": "No! Wait!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "きゃいん！",
+      "en_original": "Woof!",
+      "en": "Woof!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "焦っちゃだめよ。\r\nここまで我慢したんだから、じっくり、ゆっくりね。",
+      "en_original": "Easy there, girl. You've made it this far. Why not savor\nthe moment, now that it's here?",
+      "en": "Easy there, girl. You've made it this far. Why not savor\nthe moment, now that it's here?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "……とは言っても、わたしももう限界みたいね。\r\n両奈ちゃんをいっぱいイジメたくなっちゃってる。",
+      "en_original": "...Though I must admit, I'm right on the edge as well. I\nreally want to mess you up, Ryōna!",
+      "en": "...Though I must admit, I'm right on the edge as well. I\nreally want to mess you up, Ryōna!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "いっぱいイジメてください！\r\n絶対、絶対、いっぱいしてください！",
+      "en_original": "Please, do everything to me! I beg of you! Hurt me every\nway your mind can invent!",
+      "en": "Please, do everything to me! I beg of you! Hurt me every\nway your mind can invent!"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "じゃあ始めましょう。\r\nいざ、狂い咲きの華園へ……。",
+      "en_original": "All right. Let's begin, then. Into the garden of madness...",
+      "en": "All right. Let's begin, then. Into the garden of madness..."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "どこまででもいっちゃうよ！",
+      "en_original": "I'll follow you to hell itself if I can feel the burn!",
+      "en": "I'll follow you to hell itself if I can feel the burn!"
+    }
+  ]
+}

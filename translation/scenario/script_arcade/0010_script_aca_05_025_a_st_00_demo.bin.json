@@ -1,0 +1,281 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0010_script_aca_05_025_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0010_script_aca_05_025_a_st_00_demo.bin/payload.json",
+    "en_sha256": "de904219220b4fbe66b4834b96477d5e7df00381d20fb2933af45301c5473c47",
+    "jp_sha256": "f57fa83357d06c43e2661ec06fb2932abe1b1635afc61bdd156f6201f2168ad6",
+    "archive": "script_arcade.cat",
+    "entry": "0010_script_aca_05_025_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "つい先日のことだ。\r□",
+      "en_original": "The other day...□",
+      "en": "The other day...□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "自主特訓を終えてアジトに戻ると、忍部屋の方から詠たちの\n笑\rい声が聞こえてきた。\r▽\n修行もせずにヘラヘラ笑っているとはどういうことだ。\r▽\n\n私は少しムッとした。\r□",
+      "en_original": "As I came back to the hideout, I heard Yomi and the others\nlaughing. What were they up to?▽\n\nWere they just fooling around? What about their training?▽\n\nI curled a fist as I marched inside.□",
+      "en": "As I came back to the hideout, I heard Yomi and the others\nlaughing. What were they up to?▽\n\nWere they just fooling around? What about their training?▽\n\nI curled a fist as I marched inside.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031834",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\u0007v2031834焔「お前たち抜忍としての自覚が足りないぞ」\r▽\n\n私は忍部屋に入り、厳しめに言った。□",
+      "en_original": "\u0007v2031834\"Hey! You guys have to remember that we're renegades..\"▽\n\nThat's how I made my entrance.□",
+      "en": "\u0007v2031834\"Hey! You guys have to remember that we're renegades..\"▽\n\nThat's how I made my entrance.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031766",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031705",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031895",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "2031835",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi",
+        "Mirai",
+        "Haruka",
+        "Homura"
+      ],
+      "jp": "\u0007v2031766詠「あら、焔ちゃん」▽\n\n\u0007v2031705未来「笑いすぎてお腹痛い！」▽\n\n\u0007v2031895春花「日影ちゃんのクシャミがおかしくって！」▽\n\nだるそうな日影をみんなが取り囲んで笑っているようだ。\r▽\n\n\u0007v2031835焔「クシャミの何がおかしいんだ？」\r□",
+      "en_original": "\u0007v2031766\"Oh, Homura.\"▽\n\n\u0007v2031705\"My stomach hurts from laughing so hard!\"▽\n\n\u0007v2031895\"Hikage's sneeze is hilarious!\"▽\n\nEveryone was laughing in a circle around Hikage, who looked\ntired.▽\n\n\u0007v2031835\"Why is her sneeze so funny?\"□",
+      "en": "\u0007v2031766\"Oh, Homura.\"▽\n\n\u0007v2031705\"My stomach hurts from laughing so hard!\"▽\n\n\u0007v2031895\"Hikage's sneeze is hilarious!\"▽\n\nEveryone was laughing in a circle around Hikage, who looked\ntired.▽\n\n\u0007v2031835\"Why is her sneeze so funny?\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031782",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031783",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031704３",
+          "speaker_key": "people",
+          "speaker": "People",
+          "speaker_jp": "人",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hikage",
+        "People"
+      ],
+      "jp": "\u0007v2031782日影「ア\u0007w010、ア、\u0007w010ア\u0007exs020ーグジョン！　ズルズル……ピー！！」\r▽\n\n日影がくしゃみをした。\r\nすると詠たちが大笑いを始めた。\r▽\n\n\u0007v2031783日影「風邪ひいたみたいやわ。\u0007w020ア\u0007exs010ーグジョン！　\n　　　ズルズル……\rピー！！　ピー！！　ピー！！」\r▽\n\n\u0007v2031704３人「はーははははは！」\r▽\n\n私と日影以外の３人はどっかんどっかんウケている。\r□",
+      "en_original": "\u0007v2031782\"A...a...achooo! Slurp...peep!!\"▽\n\nHikage sneezed again, and everyone burst right back into\nlaughter.▽\n\n\u0007v2031783\"I guess I caught a cold. \u0007w020A\u0007exs010chooo! Slurp...peep! Peep! Peep!!\"▽\n\n\u0007v2031704\"HA HA HA HA HA!\"▽\n\nThe only ones who weren't laughing were me and Hikage.□",
+      "en": "\u0007v2031782\"A...a...achooo! Slurp...peep!!\"▽\n\nHikage sneezed again, and everyone burst right back into\nlaughter.▽\n\n\u0007v2031783\"I guess I caught a cold. \u0007w020A\u0007exs010chooo! Slurp...peep! Peep! Peep!!\"▽\n\n\u0007v2031704\"HA HA HA HA HA!\"▽\n\nThe only ones who weren't laughing were me and Hikage.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031767",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "\u0007v2031767詠「はぁ、これで全員、鉄板の持ちネタができましたわね。\n　　日影さんは謎のクシャミ。わたくしは貧乏自虐ネタ。\n　　春花さんが\rドＳ、未来さんが……」▽\r\n\n話のまだ途中で、未来が詠を肘で突いた。\r▽\n詠が私の顔を見てハッとする。\r□",
+      "en_original": "\u0007v2031767\"*sigh* We all have so much great material. Hikage has that\nsneeze, I have all my old 'I was so poor' stories, Haruka has her\nsadistic nature, and Mirai...\"▽\n\nMirai jabbed Yomi with her elbow. Yomi looked at me and\nstiffened up.□",
+      "en": "\u0007v2031767\"*sigh* We all have so much great material. Hikage has that\nsneeze, I have all my old 'I was so poor' stories, Haruka has her\nsadistic nature, and Mirai...\"▽\n\nMirai jabbed Yomi with her elbow. Yomi looked at me and\nstiffened up.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "みんなの視線が私に集まった。\r▽\n\n\nなんだ。\r▽\n\n\nこの人を見下すような、哀れみに満ちた目は……。\r▽\n\n私にだけ笑いの持ちネタがないと言いたいのか。\r\nなんか知らないが、異様に悔しくなってきた。\r□",
+      "en_original": "Everyone averted their eyes towards me.▽\n\nWhat was going on?▽\n\nThey almost looked like they felt sorry for me...▽\n\nAre they implying that I have no funny material? I don't know\nwhy but I became surprisingly frustrated.□",
+      "en": "Everyone averted their eyes towards me.▽\n\nWhat was going on?▽\n\nThey almost looked like they felt sorry for me...▽\n\nAre they implying that I have no funny material? I don't know\nwhy but I became surprisingly frustrated.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "とは言え、私は修行で忙しい。\r\nダラダラと時間をかけて持ちネタを習得するような暇はない。\r▽\n\nとりあえず誰かに相談してみることにしよう。□",
+      "en_original": "But I'm busy with my training. I don't have the time to squabble\nfor good material.▽\n\nI'll just ask somebody for now.□",
+      "en": "But I'm busy with my training. I don't have the time to squabble\nfor good material.▽\n\nI'll just ask somebody for now.□"
+    }
+  ]
+}

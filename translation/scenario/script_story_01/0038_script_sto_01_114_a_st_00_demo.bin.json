@@ -1,0 +1,632 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0038_script_sto_01_114_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0038_script_sto_01_114_a_st_00_demo.bin/payload.json",
+    "en_sha256": "362b04eaa09496c15818a8d497b6f94469eb32616948f1818cfb4f9a17d713bb",
+    "jp_sha256": "4f6a821aeb4015cdd41e01d6e45cf2060214d9f286f90bca2f7f09ddedc2f805",
+    "archive": "script_story_01.cat",
+    "entry": "0038_script_sto_01_114_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "蛇女の抜忍がいるのはここですね。",
+      "en_original": "This is where the renegades hide.",
+      "en": "This is where the renegades hide."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "野放しの\u0007y010n02悪忍ほど危険なものはありません。\r\n……確実に始末しないと。",
+      "en_original": "Nothing is more dangerous than \u0007y010n12evil shinobi at large. We\nneed to get rid of them without fail.",
+      "en": "Nothing is more dangerous than \u0007y010n12evil shinobi at large. We\nneed to get rid of them without fail."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "誰かと思ってきてみれば……。\r\n飛鳥たちにちょっかいを出した\u0007y009n02善忍じゃないか。",
+      "en_original": "Well, I was wondering who might've dropped by. You're\nthe 'good' shinobi who attacked Asuka and the others.",
+      "en": "Well, I was wondering who might've dropped by. You're\nthe 'good' shinobi who attacked Asuka and the others."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "どうした？\r\n今度は私たちと\u0007y007n03学炎祭をやりにきたか？",
+      "en_original": "What brings you here? You want a \u0007y007n21Shinobi Battle Royale\nwith us?",
+      "en": "What brings you here? You want a \u0007y007n21Shinobi Battle Royale\nwith us?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "私たち\u0007y003n04焔紅蓮隊は学校ではないが、\n団体戦ならいつでも受けてやるぞ。",
+      "en_original": "We're not a school, techinically. We're \u0007y003n16Homura's Crimson\n\u0007y003n05Squad. But our team's always up for a fight.",
+      "en": "We're not a school, techinically. We're \u0007y003n16Homura's Crimson\n\u0007y003n05Squad. But our team's always up for a fight."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……悪の存在は善を惑わします。\r\nやはり見過ごすわけにはいきません。",
+      "en_original": "The existence of evil is a blight upon this world. We\ncannot possibly abide you.",
+      "en": "The existence of evil is a blight upon this world. We\ncannot possibly abide you."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "悪は許せないというわけか。\r\nまるで昔の私を見ているようだな。",
+      "en_original": "So you hate evil unconditionally. I used to sound a lot like\nyou.",
+      "en": "So you hate evil unconditionally. I used to sound a lot like\nyou."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "もっとも、私が許せなかったのは善だったがな。",
+      "en_original": "Except in my case, I hated 'good' unconditionally.",
+      "en": "Except in my case, I hated 'good' unconditionally."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "あなたと同じにしないでください。",
+      "en_original": "Don't lump me in with the likes of you.",
+      "en": "Don't lump me in with the likes of you."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "まあ、話し合ったところでわかりあえるものでもない。\r\n忍なら戦って白黒つけようじゃないか。",
+      "en_original": "Well, we're certainly not going to talk this out, are we?\nWe're shinobi. You know how we settle things.",
+      "en": "Well, we're certainly not going to talk this out, are we?\nWe're shinobi. You know how we settle things."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "いいでしょう。\r\n望むところです。",
+      "en_original": "Absolutely. That's what we came here for.",
+      "en": "Absolutely. That's what we came here for."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ほいほーい！\r\nじゃあ最初はあたしがやっちゃうよー。",
+      "en_original": "Suh-weet! Let me go first!",
+      "en": "Suh-weet! Let me go first!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "焔、だったら初めはあたしがやるよ。",
+      "en_original": "Homura, let me fight her.",
+      "en": "Homura, let me fight her."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "未来か。\r\n頼んだぞ。",
+      "en_original": "Mirai? All right, I'm counting on you.",
+      "en": "Mirai? All right, I'm counting on you."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あたしは四季。よろしく～。\r\n未来ちんがあたしの相手ってわけね。",
+      "en_original": "I'm Shiki! Totally nice to meet you. So my opponent's\nMirairai? Like, I'm totally down with that.",
+      "en": "I'm Shiki! Totally nice to meet you. So my opponent's\nMirairai? Like, I'm totally down with that."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "な、なんなの。このギャルっぽい子は？",
+      "en_original": "Wh-what? Is she some kind of valley girl?",
+      "en": "Wh-what? Is she some kind of valley girl?"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "……でも、こういう人と話したことないから、\nもしかしたら小説のネタになるかもしれない。",
+      "en_original": "...Hmm, I've never talked to people like her. This might\ngive me some good material for the novel...",
+      "en": "...Hmm, I've never talked to people like her. This might\ngive me some good material for the novel..."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "えっ。未来ちんって小説書く人？",
+      "en_original": "Whoa, you're writing a novel?",
+      "en": "Whoa, you're writing a novel?"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "ちょ、ちょっと人の独り言を勝手に\n聞かないでくれる！？",
+      "en_original": "H-hey! It's rude to listen to someone else's monologue!",
+      "en": "H-hey! It's rude to listen to someone else's monologue!"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "だって聞こえたんだからしょーがないじゃん。\r\nっていうか、\u0007y010n02悪忍の書く小説って興味あるんだけど。",
+      "en_original": "Oh, I wasn't trying to eavesdrop. Just kinda curious what\nan \u0007y010n12evil shinobi's novel reads like, you know?",
+      "en": "Oh, I wasn't trying to eavesdrop. Just kinda curious what\nan \u0007y010n12evil shinobi's novel reads like, you know?"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "意外ね。\r\nあんた読書しなさそうな顔してるのに。",
+      "en_original": "Oh. You read books? You...don't look like much of a\nreader...",
+      "en": "Oh. You read books? You...don't look like much of a\nreader..."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あっ、超失礼じゃない。それ。\r\nあたし、こう見えても読書家だし。",
+      "en_original": "Hey, don't be all mean! I read books, like, all the time! Like\none of those bookworms, you know?",
+      "en": "Hey, don't be all mean! I read books, like, all the time! Like\none of those bookworms, you know?"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "そうなの？",
+      "en_original": "Really?",
+      "en": "Really?"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "毎日１冊は本読んでるしー。\r\nオールジャンルかかってこいだしー。",
+      "en_original": "Y'ah! I read a book, like every day, you know. All kinds.",
+      "en": "Y'ah! I read a book, like every day, you know. All kinds."
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "漫画を書く友達にもアドバイスしてるしー。\r\n関係ないけど般若心経が趣味だしー。",
+      "en_original": "My friend draws comics, and I give her feedback. Also, I\nread the Heart Sutra, like, all the time. Not really a 'book'\nbook, but...you know.",
+      "en": "My friend draws comics, and I give her feedback. Also, I\nread the Heart Sutra, like, all the time. Not really a 'book'\nbook, but...you know."
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "しーしーしーしー、うるさい！",
+      "en_original": "Stop saying \"you know\"!",
+      "en": "Stop saying \"you know\"!"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "もう！\r\nさっさと戦うわよ！",
+      "en_original": "Geez! Let's just get started!",
+      "en": "Geez! Let's just get started!"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "じゃ、１つ約束。\nあたしが勝ったら未来ちんの小説\n読ませてもらうからね！",
+      "en_original": "Sure, whatever. But if I win, you have to let me read your\nnovel!",
+      "en": "Sure, whatever. But if I win, you have to let me read your\nnovel!"
+    }
+  ]
+}

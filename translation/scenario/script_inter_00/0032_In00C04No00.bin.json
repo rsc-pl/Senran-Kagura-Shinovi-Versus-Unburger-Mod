@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0032_In00C04No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0032_In00C04No00.bin/payload.json",
+    "en_sha256": "db49d7e07f5e12bfd87908e6a2402ee3ab09211ef23e77bd38bdb349181a7cc5",
+    "jp_sha256": "f62987dd2d3646702aed8b9e58b86f57dd581553ffb19e3d0482e3548768a49e",
+    "archive": "script_inter_00.cat",
+    "entry": "0032_In00C04No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "もうすぐ２年生！\nひばり、ちょっとはお姉さんっぽくなったかな？",
+      "en_original": "I'm gonna be a 2nd-Year soon! What do you think, have I\nbeen acting more like a big sister lately?",
+      "en": "I'm gonna be a 2nd-Year soon! What do you think, have I\nbeen acting more like a big sister lately?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "春になったら後輩も入ってくるし……。\n抜かれないように頑張らなきゃ！",
+      "en_original": "When spring gets here, I'll have juniors... I've gotta be the\nbest role model I can be!",
+      "en": "When spring gets here, I'll have juniors... I've gotta be the\nbest role model I can be!"
+    }
+  ]
+}

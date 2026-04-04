@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0014_In00C01No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0014_In00C01No06.bin/payload.json",
+    "en_sha256": "4ced149d3a9d0347d84f93ddf7e8680d96e5f338fd5e28d7b07739c231581711",
+    "jp_sha256": "92546f262dce96c8415954af88415f953fa69016a7de0d7c45b9534d2a158f8d",
+    "archive": "script_inter_00.cat",
+    "entry": "0014_In00C01No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "修行が厳しいからでしょうか……。",
+      "en_original": "Maybe I've been training too hard lately.",
+      "en": "Maybe I've been training too hard lately."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "以前よりも、\n服の破け具合が酷くなった気がするのです……。",
+      "en_original": "My clothes are getting ripped all the time now, worse than\nbefore.",
+      "en": "My clothes are getting ripped all the time now, worse than\nbefore."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "この前など、ほぼ……。\nは、裸同然のような格好で……！",
+      "en_original": "The other day, I was fighting nearly naked!",
+      "en": "The other day, I was fighting nearly naked!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "気を付けなければ……。\nあんな姿を殿方に見られたら……。\nわたくし、もうお嫁にいけません！",
+      "en_original": "I need to be really careful from now on. If a man sees me\nlike that, I'll never be clean again!",
+      "en": "I need to be really careful from now on. If a man sees me\nlike that, I'll never be clean again!"
+    }
+  ]
+}

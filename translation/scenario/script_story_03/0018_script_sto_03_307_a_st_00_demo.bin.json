@@ -1,0 +1,390 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0018_script_sto_03_307_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0018_script_sto_03_307_a_st_00_demo.bin/payload.json",
+    "en_sha256": "049ef115379ce40fa0d2ecae5aa21bce180bdc3994c6f823b2cf58684489b7f5",
+    "jp_sha256": "aab9a8fe0e2f669972c1009ec608bae3de284cf7dcde8965c89382e1243f47a6",
+    "archive": "script_story_03.cat",
+    "entry": "0018_script_sto_03_307_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "あっ！　いたいたいた！\r\n絶対この辺にいると思ったんだよね！",
+      "en_original": "Aha, there you are! I thought I'd find you here!",
+      "en": "Aha, there you are! I thought I'd find you here!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "あら。蛇女の変態さんじゃない。",
+      "en_original": "Well, now, if it isn't Hebijo's resident pervert.",
+      "en": "Well, now, if it isn't Hebijo's resident pervert."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "うんうん！　そうだよ！\r\n蛇女の両奈ちゃんだよ！",
+      "en_original": "That's me, all right! I'm Ryōna, of Hebijo.",
+      "en": "That's me, all right! I'm Ryōna, of Hebijo."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "両奈ちゃん、春花ちゃんのパシンパシンってやつがなん\r\nだか忘れられなくてさ～。",
+      "en_original": "I couldn't get my mind off that beating you gave me...",
+      "en": "I couldn't get my mind off that beating you gave me..."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "思わず探しまくっちゃった。\r\nえへへへへ～。",
+      "en_original": "I just kept thinking about it, and I knew I had to find you!\nEheh heh heh...",
+      "en": "I just kept thinking about it, and I knew I had to find you!\nEheh heh heh..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "あらあら。\r\n完全にわたしの虜ね。",
+      "en_original": "So...I've thoroughly ensnared you, have I?",
+      "en": "So...I've thoroughly ensnared you, have I?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "でも……わたしもあなたのこと、忘れられなかったわ\rよ。\r\n両奈ちゃんの悲鳴……とってもステキだったわ！",
+      "en_original": "To be honest, I couldn't get my mind off of you either.\nYour cries were so...fulfilling.",
+      "en": "To be honest, I couldn't get my mind off of you either.\nYour cries were so...fulfilling."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "きゃいん！　きゃいん！\r\nじゃあさ、じゃあさ、もっと二人で楽しもうよ！",
+      "en_original": "Oh! Oh! Then let's do this! Let's have more fun with one\nanother!",
+      "en": "Oh! Oh! Then let's do this! Let's have more fun with one\nanother!"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "絶対、絶対、楽しいと思うんだよね！",
+      "en_original": "It'll be a wonderful time, I'm sure of it!",
+      "en": "It'll be a wonderful time, I'm sure of it!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "でも、ここは人が多いわよ？\r\nこんな大勢の前でそんなこと……。",
+      "en_original": "We're surrounded by people, though. Do you really want\nme to do the same thing in public like this?",
+      "en": "We're surrounded by people, though. Do you really want\nme to do the same thing in public like this?"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "だからいいの！",
+      "en_original": "That's the key!",
+      "en": "That's the key!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "辱められる両奈ちゃんを、いっぱいの人に見てもらいた\r\nいの！",
+      "en_original": "I want everyone to see me getting punished and\nhumiliated!",
+      "en": "I want everyone to see me getting punished and\nhumiliated!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "ふふ。ふふふふふ。\r\n筋金入りの変態ちゃんね。",
+      "en_original": "Pffft. Ha ha ha ha ha! You really are a pervert among\nperverts.",
+      "en": "Pffft. Ha ha ha ha ha! You really are a pervert among\nperverts."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "いいわ。\r\nそこまで言ってくれるなら……わたしも火がついちゃ\rった。",
+      "en_original": "Very well. If you're that insistent...you shall have my\nundivided attention.",
+      "en": "Very well. If you're that insistent...you shall have my\nundivided attention."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "たくさんの人に見てもらうがいいわ！\r\n両奈ちゃんのだらしないお顔をね！",
+      "en_original": "I'll put you on display. Your battered face will be seen by\nevery one of these people!",
+      "en": "I'll put you on display. Your battered face will be seen by\nevery one of these people!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "きゃいんきゃいん！\r\nはい！　見てもらいます！",
+      "en_original": "Oh, yes! YES! Please, show everyone what a bad girl I am!",
+      "en": "Oh, yes! YES! Please, show everyone what a bad girl I am!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "それじゃ、いくわよ！",
+      "en_original": "All right. Let's begin!",
+      "en": "All right. Let's begin!"
+    }
+  ]
+}

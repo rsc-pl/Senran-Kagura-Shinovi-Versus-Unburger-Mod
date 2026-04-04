@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0028_In02C03No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0028_In02C03No04.bin/payload.json",
+    "en_sha256": "213b30761644e839413a2e3b2b51615514c37248de14a2085bc2d35f59cf8243",
+    "jp_sha256": "9a9d9f3bcf44f9c1ec16cd0b9b8bd9bde7465f1d5e33f17c758b58cdebf959ac",
+    "archive": "script_inter_02.cat",
+    "entry": "0028_In02C03No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "悲願達成おめでとう。",
+      "en_original": "Well, there it is! You fought hard, and you got what you\nwanted. Congratulations.",
+      "en": "Well, there it is! You fought hard, and you got what you\nwanted. Congratulations."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "心の底から。\n全力で。\n全身全霊かけてお祝いするわ。",
+      "en_original": "From the bottom of my heart, I really do mean it.",
+      "en": "From the bottom of my heart, I really do mean it."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "……そういうわけで、ほら両奈、\nボサッとしてないでお祝いの準備、行くわよ？",
+      "en_original": "...Ryōna and I got you a little something, by the way. We'll\nbe right back.",
+      "en": "...Ryōna and I got you a little something, by the way. We'll\nbe right back."
+    }
+  ]
+}

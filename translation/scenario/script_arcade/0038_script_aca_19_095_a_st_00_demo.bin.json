@@ -1,0 +1,144 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0038_script_aca_19_095_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0038_script_aca_19_095_a_st_00_demo.bin/payload.json",
+    "en_sha256": "ee3067def2620440717bb35c9c17d12a960144857a44c1248d8f93a13bec7050",
+    "jp_sha256": "547d105a1f56cc3eb4c74a3f9bad9f0152805ec97393de293b89116de5de30b9",
+    "archive": "script_arcade.cat",
+    "entry": "0038_script_aca_19_095_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031694",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "いつものように両奈ちゃんはＣＤプレイヤーの再生ボタンを\r\n押した。▽\n他には誰もいない忍部屋に「白鳥の湖」が流れ出す。\r▽\n\n\u0007v2031694両奈「ふ～んふふふふふ～ん♪」\r▽\n\n音に合わせて一人でバレエを踊る。▽\n忍ということを少しだけ忘れて、両奈ちゃんだけの時間が\n過\rぎていく。\r□",
+      "en_original": "I push the play button on the CD player, like I've done so many\ntimes before.▽\n\nThe music of \"Swan Lake\" quietly fills the Ninja Room. Nobody\nis here but me.▽\n\n\u0007v2031694\"Hmmm hmm hmmm... ♪\"▽\n\nI dance ballet to the music.▽\n\nForgetting that I'm a shinobi for now, I enjoy this moment\nalone.□",
+      "en": "I push the play button on the CD player, like I've done so many\ntimes before.▽\n\nThe music of \"Swan Lake\" quietly fills the Ninja Room. Nobody\nis here but me.▽\n\n\u0007v2031694\"Hmmm hmm hmmm... ♪\"▽\n\nI dance ballet to the music.▽\n\nForgetting that I'm a shinobi for now, I enjoy this moment\nalone.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031695",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "すごく楽しいけど、ちょっと物足りない。\r▽\n\n\u0007v2031695両奈「誰か一緒に踊ってくれる人がいないかなあ」\r▽\n\nそう。\r\n両奈ちゃんは一緒に踊ってくれるご主人様を探しているの。\r▽\n\n激しく。\u0007w010\n厳しく。\u0007w010\nしつこく。\u0007w010\nねちねちと。\r▽\n\nそんな風に両奈ちゃんを可愛がってくれるご主人様を。\r□",
+      "en_original": "It's always a pleasure doing this, but it's not enough to satisfy\nme.▽\n\n\u0007v2031695\"Isn't there somebody out there who'd dance with me?\"▽\n\nYes. What I need is a master who can share the dance.▽\n\nEnthusiastically, strictly, relentlessly and tenaciously.▽\n\nA master who can stroke me in all those ways and more.□",
+      "en": "It's always a pleasure doing this, but it's not enough to satisfy\nme.▽\n\n\u0007v2031695\"Isn't there somebody out there who'd dance with me?\"▽\n\nYes. What I need is a master who can share the dance.▽\n\nEnthusiastically, strictly, relentlessly and tenaciously.▽\n\nA master who can stroke me in all those ways and more.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031696",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "\u0007v2031696両奈「ああ、そんなご主人様と踊りたい。快感の絶頂に\n　　　登りつ\rめたい」\r▽\n\n妄想を膨らませているうちに、両奈ちゃんは我慢できなくなっ\rて\nきた。\r□",
+      "en_original": "\u0007v2031696\"I want that dance. I want to climb to the peak of pleasure.\"▽\n\nThe fantasy becomes so intense that it consumes me. I can't\nthink of anything else.□",
+      "en": "\u0007v2031696\"I want that dance. I want to climb to the peak of pleasure.\"▽\n\nThe fantasy becomes so intense that it consumes me. I can't\nthink of anything else.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031697",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "\u0007v2031697両奈「これはもうご主人様を探しにいくしかないね。絶対！」□",
+      "en_original": "\u0007v2031697\"There's only one thing to do. I have to go find a master,\nwithout fail!\"□",
+      "en": "\u0007v2031697\"There's only one thing to do. I have to go find a master,\nwithout fail!\"□"
+    }
+  ]
+}

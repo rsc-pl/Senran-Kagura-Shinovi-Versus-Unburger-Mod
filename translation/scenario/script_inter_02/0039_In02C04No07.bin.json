@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0039_In02C04No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0039_In02C04No07.bin/payload.json",
+    "en_sha256": "2c324cbf552d7d9b60bca78f9d7a6b7c06ab0b0f57de5c97030fcef87ad2df89",
+    "jp_sha256": "ba301ce0760d284779984a2f592212958880b31b3e5e95af9b5a31bf28e85abe",
+    "archive": "script_inter_02.cat",
+    "entry": "0039_In02C04No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "こんな風に蛇女の娘たちと\n仲良くする日がくるなんて……。\n絶対、思ってなかったよ……。",
+      "en_original": "You know, if you'd told me years ago that I'd be palling\naround with Hebijo, never mind being one of them myself,\nI'd have laughed.",
+      "en": "You know, if you'd told me years ago that I'd be palling\naround with Hebijo, never mind being one of them myself,\nI'd have laughed."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "善忍だったお姉ちゃんの事、\n忘れたわけじゃないけど……。",
+      "en_original": "And you know, my sister, she was a good shinobi. She was\nthe best. I haven't forgotten her...",
+      "en": "And you know, my sister, she was a good shinobi. She was\nthe best. I haven't forgotten her..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "でも善忍とか悪忍とか、もう関係ないかなって。",
+      "en_original": "But I don't think it matters if they call you good or evil.",
+      "en": "But I don't think it matters if they call you good or evil."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "だって悪いのは妖魔だし。\n両奈ちゃん、これからは妖魔\n殲滅のために頑張っちゃうよ！",
+      "en_original": "We all know what the real evil is. It's those yōma. And I'm\ngonna help wipe them out!",
+      "en": "We all know what the real evil is. It's those yōma. And I'm\ngonna help wipe them out!"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0030_In03C03No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0030_In03C03No06.bin/payload.json",
+    "en_sha256": "ffe8e41c028897ad1a3ce3add0b475c8afc3e58a8c0f7bc8731ecb0265de348c",
+    "jp_sha256": "7ae174815db87e62c143e347226fe17ce23614dcfa36d2df4fcfae03eb16e173",
+    "archive": "script_inter_03.cat",
+    "entry": "0030_In03C03No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "あうう……。\nお腹痛い……。",
+      "en_original": "Ooogh... My stomach hurts...",
+      "en": "Ooogh... My stomach hurts..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "でも、胸を大きくするため……。\n頑張るんだから！",
+      "en_original": "But to make my boobs bigger, I've gotta keep trying!",
+      "en": "But to make my boobs bigger, I've gotta keep trying!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "半蔵の葛城ってやつが言ってた。",
+      "en_original": "Katsuragi from Hanzō taught me this trick.",
+      "en": "Katsuragi from Hanzō taught me this trick."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "毎日、逆立ちして２Ｌの牛乳を\n一気飲みすると、おっぱい大きくなるって！",
+      "en_original": "If I drink two liters of milk while handstanding every day,\nmy boobs will grow!",
+      "en": "If I drink two liters of milk while handstanding every day,\nmy boobs will grow!"
+    }
+  ]
+}

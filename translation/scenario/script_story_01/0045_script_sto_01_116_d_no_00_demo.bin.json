@@ -1,0 +1,356 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0045_script_sto_01_116_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0045_script_sto_01_116_d_no_00_demo.bin/payload.json",
+    "en_sha256": "0b886e8144c9685c3ed6dfcdd077e925eb4552591f2d05b31412771efd21fcfb",
+    "jp_sha256": "85adf87f9648231b7794aee410fc5edefd44a08b18c89441d68ffa6565eb5fff",
+    "archive": "script_story_01.cat",
+    "entry": "0045_script_sto_01_116_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉たちに言わせれば、我と言えばお面、\nお面と言えば我なのだという。\r▽\n\nそう言いたくなる気持ちもわからないではない。\r▽\n\n雪泉たちからすれば、我は出会ったころから、\nずっとお面を被\rっているのだから。□",
+      "en_original": "Yumi and the others say they think of me every time they see\na mask.▽\n\nI can understand why.▽\n\nI've been wearing a mask since the first time I met them.□",
+      "en": "Yumi and the others say they think of me every time they see\na mask.▽\n\nI can understand why.▽\n\nI've been wearing a mask since the first time I met them.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "我とお面との付き合いは、かれこれ８年になる。▽\n\n素性を知られないことは忍にとって武器だ。\nその意味では我にとって、お面は生活の必需品に\nなっている。□",
+      "en_original": "I put on my first mask half a lifetime ago.▽\n\nShinobi live in secrecy, so hiding my face makes sense on that\nlevel.□",
+      "en": "I put on my first mask half a lifetime ago.▽\n\nShinobi live in secrecy, so hiding my face makes sense on that\nlevel.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、我がお面をすることになったきっかけは、\nとても悲しいものだった。\r□",
+      "en_original": "But my own mask has a sadder story.□",
+      "en": "But my own mask has a sadder story.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "我は両親との３人家族だったが、食卓を囲むときには\n近所の女の子も一緒にいた。▽\n\r\n２つくらい年下でブロンドの髪の毛がよく似合う子だった。\r□",
+      "en_original": "I grew up in a family of four, but when we had dinner, we ate\nwith a girl who lived in the neighborhood.▽\n\nShe was a year younger than I, with pretty blonde hair.□",
+      "en": "I grew up in a family of four, but when we had dinner, we ate\nwith a girl who lived in the neighborhood.▽\n\nShe was a year younger than I, with pretty blonde hair.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "彼女の両親は仕事で不在が多く、\nそれで我が家に招いていたりした。▽\n\n我ら家族の輪の中で、嬉しそうに具なし味噌汁をすすり、\n野草の漬け物をかじる彼女の顔は今でも忘れられない。□",
+      "en_original": "Her parents were too busy to come home very often. That's\nwhy we invited her to our house on these occasions.▽\n\nI can still remember the look on her face as she happily took\nher first sip of our miso soup, with no ingredients to speak of\nsave for a few wild bean sprouts.□",
+      "en": "Her parents were too busy to come home very often. That's\nwhy we invited her to our house on these occasions.▽\n\nI can still remember the look on her face as she happily took\nher first sip of our miso soup, with no ingredients to speak of\nsave for a few wild bean sprouts.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "我は姉妹のように、その子とよく一緒に遊んだ。\r▽\n\nおままごとやおはじき、あやとりにゴム段、\n公園の池で裸になって泳いだりもした。▽\n\r\n我たちは陽が暮れるまで思い切り遊ぶと、\n仲良く手を繋ぎ、バ\rナナが腐ったような匂いのする\n貧民街を歩いた。□",
+      "en_original": "We were as close as real sisters, and I played with her all the\ntime.▽\n\nWe played house, marbles and cat's cradle, jumped rope and\nswam in the lake at the park.▽\n\nThe two of us would stay out until it got dark, then walk\nhome, holding hands, through the putrid stench of the slums.□",
+      "en": "We were as close as real sisters, and I played with her all the\ntime.▽\n\nWe played house, marbles and cat's cradle, jumped rope and\nswam in the lake at the park.▽\n\nThe two of us would stay out until it got dark, then walk\nhome, holding hands, through the putrid stench of the slums.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "忍だった両親が事故で死んだと聞かされたのは、\n我が小学校５年生の頃だった。▽\n\r\n車にはねられたとお父さんの知り合いは言っていたが、\nそれが嘘だということぐらいは子供の我でも察しがついた。▽\n\r\n我の両親は忍の任務で死んだに違いない。\r□",
+      "en_original": "When I was a still a child, I was told my parents had died in an\naccident.▽\n\nMy father's friend told me they were hit by a car. Even as\nyoung as I was, though, I could tell he was lying.▽\n\nI was sure they were killed in action.□",
+      "en": "When I was a still a child, I was told my parents had died in an\naccident.▽\n\nMy father's friend told me they were hit by a car. Even as\nyoung as I was, though, I could tell he was lying.▽\n\nI was sure they were killed in action.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "両親を失ったショックで、我は心を閉ざし、\nゴミ袋で顔を隠す\rようになった。\r▽\n\nすると仲のよかったあの子は……。\r□",
+      "en_original": "I was so shocked that I completely withdrew into myself. I\nstarted hiding my face under a bag.▽\n\nThe other girl would then do the same.□",
+      "en": "I was so shocked that I completely withdrew into myself. I\nstarted hiding my face under a bag.▽\n\nThe other girl would then do the same.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836081",
+          "speaker_key": "girl",
+          "speaker": "Girl",
+          "speaker_jp": "少女",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Girl"
+      ],
+      "jp": "\u0007v1836081少女「ほら、見て」▽\n\n彼女は、もやしの袋をつぎはぎして、\n同じように頭から被ってくれた。▽\n\n我と一緒にみんなに笑われても、彼女は一切気にしなかった。▽\n\nあの子は我にとって本当に大切な友達だった。□",
+      "en_original": "\u0007v1836081\"Hey, look at this.\"▽\n\nShe taped bags of bean sprouts together and wore them like a\nmask.▽\n\nAnd she didn't care if people made fun of her. She just kept on\ndoing it, out of a sense of solidarity...for me.▽\n\nShe was the best friend I ever could have had.□",
+      "en": "\u0007v1836081\"Hey, look at this.\"▽\n\nShe taped bags of bean sprouts together and wore them like a\nmask.▽\n\nAnd she didn't care if people made fun of her. She just kept on\ndoing it, out of a sense of solidarity...for me.▽\n\nShe was the best friend I ever could have had.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "だから、\u0007y014n02黒影様に引きとられるときに、\n別れを言えなかったの\rは辛かった。\r▽\n\nしかし、忍の道に進むのなら、今までの人間関係は\n捨てるぐらいの覚悟が必要だとも思ったのだ。□",
+      "en_original": "So when Master \u0007y014n08Kurokage adopted me, I was heartbroken\nabout not being able to say goodbye to her.▽\n\nBut I also thought I needed to leave behind all of my\nrelationships to be a shinobi.□",
+      "en": "So when Master \u0007y014n08Kurokage adopted me, I was heartbroken\nabout not being able to say goodbye to her.▽\n\nBut I also thought I needed to leave behind all of my\nrelationships to be a shinobi.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そして、今……。\r▽\n\n我は信じがたい光景を前に動揺している。\r▽\n\nあの子が倒すべき\u0007y010n02悪忍として、我の目の前に立っているのだ。\r□",
+      "en_original": "And now...▽\n\nI can hardly believe what I'm seeing.▽\n\nThat same girl is standing in front of me right now — as an\n\u0007y010n12evil shinobi I have to defeat.□",
+      "en": "And now...▽\n\nI can hardly believe what I'm seeing.▽\n\nThat same girl is standing in front of me right now — as an\n\u0007y010n12evil shinobi I have to defeat.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "詠という名前で……。\r□",
+      "en_original": "She's called Yomi now...□",
+      "en": "She's called Yomi now...□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "なんでこんなことになってしまったのか。\r▽\n\n詠と再会することがあれば、昔話に花を咲かせたり、\n別れを言えなかったことを謝りたいと思っていたのに……。\r□",
+      "en_original": "Why did this have to happen?▽\n\nI dreamed of catching up with her and apologizing about not\nsaying goodbye...□",
+      "en": "Why did this have to happen?▽\n\nI dreamed of catching up with her and apologizing about not\nsaying goodbye...□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、相手が\u0007y010n02悪忍ならば、詠であっても戦うしかない。\r▽\n\n嫌でも戦うしかないのだ。\r\n楽しかった思い出を振り切ってでも……。\r□",
+      "en_original": "But if she's an \u0007y010n12evil shinobi, I have to fight her.▽\n\nI have to kill her. And even after that, I have to forget all\nabout our times together.□",
+      "en": "But if she's an \u0007y010n12evil shinobi, I have to fight her.▽\n\nI have to kill her. And even after that, I have to forget all\nabout our times together.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……できるのか、我に？\r▽\n\nいや、やるしかないのだ。我は。□",
+      "en_original": "Do I have it in me to do that?▽\n\n...There's no question. I must. I have no choice.□",
+      "en": "Do I have it in me to do that?▽\n\n...There's no question. I must. I have no choice.□"
+    }
+  ]
+}

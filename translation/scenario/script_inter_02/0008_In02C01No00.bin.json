@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0008_In02C01No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0008_In02C01No00.bin/payload.json",
+    "en_sha256": "6f16a4cc5a0d46399b780b954fe236bf743659f7eb805e66e3479239b27a6f6c",
+    "jp_sha256": "48b580000b7aa28f540a00e5268ff0d333614d246c48a7866ee9cc2091fcfe1b",
+    "archive": "script_inter_02.cat",
+    "entry": "0008_In02C01No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "ここが……蛇女子学園……。\n初めて来たけど、部屋がいっぱいで迷路みたい。",
+      "en_original": "This is...Hebijo Academy... It's my first time here. So many\nrooms... It's like a maze...",
+      "en": "This is...Hebijo Academy... It's my first time here. So many\nrooms... It's like a maze..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "よくわかんないし……。\nなんか怖い……。\nやっぱり、帰っちゃおうか……。",
+      "en_original": "I don't know where to go... This is scary... M-maybe I\nshould j-just go home...",
+      "en": "I don't know where to go... This is scary... M-maybe I\nshould j-just go home..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "ね、べべたん？",
+      "en_original": "What do you think, Bebeby?",
+      "en": "What do you think, Bebeby?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……うん、そうだよね。\nやっとお姉ちゃんの力になれるんだもんね……。",
+      "en_original": "...You're right. I should stay. For Sis...",
+      "en": "...You're right. I should stay. For Sis..."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0016_In03C02No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0016_In03C02No00.bin/payload.json",
+    "en_sha256": "3fa9348c60927b27239f1a28d59b803f6264083c683ffc11c2ded793a6f44328",
+    "jp_sha256": "37f7f184123b8ea015d0965e7b18e56960c865e7c52c80f79c7169dd496c5d6d",
+    "archive": "script_inter_03.cat",
+    "entry": "0016_In03C02No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "『しあわせバラエティ計画♪\n芸人100人抜き！\n最後まで笑わなかったら夢の100万円！』",
+      "en_original": "\"It's Legion of Laughter! Face a hundred comedians! If you\ndon't laugh, you'll win a million yen!\"",
+      "en": "\"It's Legion of Laughter! Face a hundred comedians! If you\ndon't laugh, you'll win a million yen!\""
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "電気屋のテレビでそんな番組見たんやけど、\nこれならわしでも楽に稼げそうやと思わん？",
+      "en_original": "I caught that show at the electronics store. Seems like I\ncould win and get rich quick.",
+      "en": "I caught that show at the electronics store. Seems like I\ncould win and get rich quick."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "ただ……こういうのって\nどうやって参加するんやろか？",
+      "en_original": "But...how do you get to be a contestant?",
+      "en": "But...how do you get to be a contestant?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "３日考えても、ようわからんかったわ。",
+      "en_original": "I've been thinking about it for three days, but I still don't\nhave a clue.",
+      "en": "I've been thinking about it for three days, but I still don't\nhave a clue."
+    }
+  ]
+}

@@ -1,0 +1,9213 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "text_unicode",
+  "source": {
+    "en_json": "archives/text/text_unicode.cat.d/entries/0000.json",
+    "jp_json": "archives/text/text_unicode_jp.cat.d/entries/0000.json",
+    "en_sha256": "47dee531574cba3e92681b4a5f36d8f18b0d53a9e7dbe39e390fcac3b011bc73",
+    "jp_sha256": "eb1463c3bdc86812e483582f77e3b14d1b1eee87de961ca661c10eeb96986df1",
+    "section": "0000.json"
+  },
+  "records": [
+    {
+      "index": 0,
+      "id": 0,
+      "jp": "閃乱カグラ SHINOVI VERSUS",
+      "en_original": " -SENRAN KAGURA-",
+      "en": " -SENRAN KAGURA-"
+    },
+    {
+      "index": 1,
+      "id": 1,
+      "jp": "-少女達の証明-",
+      "en_original": "  SHINOVI VERSUS",
+      "en": "  SHINOVI VERSUS"
+    },
+    {
+      "index": 2,
+      "id": 2,
+      "jp": "システムファイル",
+      "en_original": "  System File",
+      "en": "  System File"
+    },
+    {
+      "index": 3,
+      "id": 3,
+      "jp": "飛鳥",
+      "en_original": "Asuka",
+      "en": "Asuka"
+    },
+    {
+      "index": 4,
+      "id": 4,
+      "jp": "斑鳩",
+      "en_original": "Ikaruga",
+      "en": "Ikaruga"
+    },
+    {
+      "index": 5,
+      "id": 5,
+      "jp": "葛城",
+      "en_original": "Katsuragi",
+      "en": "Katsuragi"
+    },
+    {
+      "index": 6,
+      "id": 6,
+      "jp": "柳生",
+      "en_original": "Yagyū",
+      "en": "Yagyū"
+    },
+    {
+      "index": 7,
+      "id": 7,
+      "jp": "雲雀",
+      "en_original": "Hibari",
+      "en": "Hibari"
+    },
+    {
+      "index": 8,
+      "id": 8,
+      "jp": "焔",
+      "en_original": "Homura",
+      "en": "Homura"
+    },
+    {
+      "index": 9,
+      "id": 9,
+      "jp": "詠",
+      "en_original": "Yomi",
+      "en": "Yomi"
+    },
+    {
+      "index": 10,
+      "id": 10,
+      "jp": "日影",
+      "en_original": "Hikage",
+      "en": "Hikage"
+    },
+    {
+      "index": 11,
+      "id": 11,
+      "jp": "未来",
+      "en_original": "Mirai",
+      "en": "Mirai"
+    },
+    {
+      "index": 12,
+      "id": 12,
+      "jp": "春花",
+      "en_original": "Haruka",
+      "en": "Haruka"
+    },
+    {
+      "index": 13,
+      "id": 13,
+      "jp": "雪泉",
+      "en_original": "Yumi",
+      "en": "Yumi"
+    },
+    {
+      "index": 14,
+      "id": 14,
+      "jp": "叢",
+      "en_original": "Murakumo",
+      "en": "Murakumo"
+    },
+    {
+      "index": 15,
+      "id": 15,
+      "jp": "夜桜",
+      "en_original": "Yozakura",
+      "en": "Yozakura"
+    },
+    {
+      "index": 16,
+      "id": 16,
+      "jp": "四季",
+      "en_original": "Shiki",
+      "en": "Shiki"
+    },
+    {
+      "index": 17,
+      "id": 17,
+      "jp": "美野里",
+      "en_original": "Minori",
+      "en": "Minori"
+    },
+    {
+      "index": 18,
+      "id": 18,
+      "jp": "雅緋",
+      "en_original": "Miyabi",
+      "en": "Miyabi"
+    },
+    {
+      "index": 19,
+      "id": 19,
+      "jp": "紫",
+      "en_original": "Murasaki",
+      "en": "Murasaki"
+    },
+    {
+      "index": 20,
+      "id": 20,
+      "jp": "忌夢",
+      "en_original": "Imu",
+      "en": "Imu"
+    },
+    {
+      "index": 21,
+      "id": 21,
+      "jp": "両備",
+      "en_original": "Ryōbi",
+      "en": "Ryōbi"
+    },
+    {
+      "index": 22,
+      "id": 22,
+      "jp": "両奈",
+      "en_original": "Ryōna",
+      "en": "Ryōna"
+    },
+    {
+      "index": 23,
+      "id": 23,
+      "jp": "大道寺先輩",
+      "en_original": "Daidōji",
+      "en": "Daidōji"
+    },
+    {
+      "index": 24,
+      "id": 24,
+      "jp": "凛",
+      "en_original": "Rin",
+      "en": "Rin"
+    },
+    {
+      "index": 25,
+      "id": 25,
+      "jp": "アニメ",
+      "en_original": "アニメ",
+      "en": "アニメ"
+    },
+    {
+      "index": 26,
+      "id": 26,
+      "jp": "傀儡子",
+      "en_original": "Puppet",
+      "en": "Puppet"
+    },
+    {
+      "index": 27,
+      "id": 27,
+      "jp": "下忍",
+      "en_original": "Lesser",
+      "en": "Lesser"
+    },
+    {
+      "index": 28,
+      "id": 28,
+      "jp": "中忍",
+      "en_original": "Middle",
+      "en": "Middle"
+    },
+    {
+      "index": 29,
+      "id": 29,
+      "jp": "上忍",
+      "en_original": "Greater",
+      "en": "Greater"
+    },
+    {
+      "index": 30,
+      "id": 30,
+      "jp": "隠密・狢",
+      "en_original": "Tanuki",
+      "en": "Tanuki"
+    },
+    {
+      "index": 31,
+      "id": 31,
+      "jp": "隠密・狼",
+      "en_original": "Wolf",
+      "en": "Wolf"
+    },
+    {
+      "index": 32,
+      "id": 32,
+      "jp": "隠密・鴉",
+      "en_original": "Crow",
+      "en": "Crow"
+    },
+    {
+      "index": 33,
+      "id": 33,
+      "jp": "隠密・熊",
+      "en_original": "Bear",
+      "en": "Bear"
+    },
+    {
+      "index": 34,
+      "id": 34,
+      "jp": "隠密・鼠",
+      "en_original": "Rat",
+      "en": "Rat"
+    },
+    {
+      "index": 35,
+      "id": 35,
+      "jp": "隠密・亀",
+      "en_original": "Turtle",
+      "en": "Turtle"
+    },
+    {
+      "index": 36,
+      "id": 36,
+      "jp": "一般生徒",
+      "en_original": "Student",
+      "en": "Student"
+    },
+    {
+      "index": 37,
+      "id": 37,
+      "jp": "ザコ12",
+      "en_original": "ザコ12",
+      "en": "ザコ12"
+    },
+    {
+      "index": 38,
+      "id": 38,
+      "jp": "半蔵学院制服（スカーフ）",
+      "en_original": "Hanzō Uniform (Scarf)",
+      "en": "Hanzō Uniform (Scarf)"
+    },
+    {
+      "index": 39,
+      "id": 39,
+      "jp": "半蔵学院制服（飛鳥用）",
+      "en_original": "Hanzō Uniform (Asuka)",
+      "en": "Hanzō Uniform (Asuka)"
+    },
+    {
+      "index": 40,
+      "id": 40,
+      "jp": "半蔵学院制服",
+      "en_original": "Hanzō Uniform.",
+      "en": "Hanzō Uniform."
+    },
+    {
+      "index": 41,
+      "id": 41,
+      "jp": "半蔵学院制服（斑鳩用）",
+      "en_original": "Hanzō Uniform (Ikaruga)",
+      "en": "Hanzō Uniform (Ikaruga)"
+    },
+    {
+      "index": 42,
+      "id": 42,
+      "jp": "半蔵学院制服（胸元開き）",
+      "en_original": "Open Hanzō Uniform",
+      "en": "Open Hanzō Uniform"
+    },
+    {
+      "index": 43,
+      "id": 43,
+      "jp": "半蔵学院制服（葛城用）",
+      "en_original": "Hanzō Uniform (Kat)",
+      "en": "Hanzō Uniform (Kat)"
+    },
+    {
+      "index": 44,
+      "id": 44,
+      "jp": "半蔵学院制服",
+      "en_original": "Hanzō Uniform",
+      "en": "Hanzō Uniform"
+    },
+    {
+      "index": 45,
+      "id": 45,
+      "jp": "半蔵学院制服（柳生用）",
+      "en_original": "Hanzō Uniform(Yagyū)",
+      "en": "Hanzō Uniform(Yagyū)"
+    },
+    {
+      "index": 46,
+      "id": 46,
+      "jp": "半蔵学院制服",
+      "en_original": "Hanzō Uniform",
+      "en": "Hanzō Uniform"
+    },
+    {
+      "index": 47,
+      "id": 47,
+      "jp": "半蔵学院制服（雲雀用）",
+      "en_original": "Hanzō Uniform (Hibari)",
+      "en": "Hanzō Uniform (Hibari)"
+    },
+    {
+      "index": 48,
+      "id": 48,
+      "jp": "『踊り子号』",
+      "en_original": "\"The Dancer\"",
+      "en": "\"The Dancer\""
+    },
+    {
+      "index": 49,
+      "id": 49,
+      "jp": "『疾風迅雷』",
+      "en_original": "\"Lightning Speed\"",
+      "en": "\"Lightning Speed\""
+    },
+    {
+      "index": 50,
+      "id": 50,
+      "jp": "母校のジャージ（緑）",
+      "en_original": "School Jersey (Green)",
+      "en": "School Jersey (Green)"
+    },
+    {
+      "index": 51,
+      "id": 51,
+      "jp": "母校のジャージ（赤）",
+      "en_original": "School Jersey (Red)",
+      "en": "School Jersey (Red)"
+    },
+    {
+      "index": 52,
+      "id": 52,
+      "jp": "冬物セーター（赤）",
+      "en_original": "Sweater (Red)",
+      "en": "Sweater (Red)"
+    },
+    {
+      "index": 53,
+      "id": 53,
+      "jp": "冬物セーター（白）",
+      "en_original": "Sweater (White)",
+      "en": "Sweater (White)"
+    },
+    {
+      "index": 54,
+      "id": 54,
+      "jp": "お子様キャミソール（桃）",
+      "en_original": "Camisole (Pink)",
+      "en": "Camisole (Pink)"
+    },
+    {
+      "index": 55,
+      "id": 55,
+      "jp": "お子様キャミソール（水色）",
+      "en_original": "Camisole (Aqua)",
+      "en": "Camisole (Aqua)"
+    },
+    {
+      "index": 56,
+      "id": 56,
+      "jp": "セクシーセーター（黄）",
+      "en_original": "Sexy Sweater (Yellow)",
+      "en": "Sexy Sweater (Yellow)"
+    },
+    {
+      "index": 57,
+      "id": 57,
+      "jp": "セクシーセーター（桃）",
+      "en_original": "Sexy Sweater (Pink)",
+      "en": "Sexy Sweater (Pink)"
+    },
+    {
+      "index": 58,
+      "id": 58,
+      "jp": "月閃女学館制服",
+      "en_original": "Gessen Uniform",
+      "en": "Gessen Uniform"
+    },
+    {
+      "index": 59,
+      "id": 59,
+      "jp": "月閃女学館制服（雪泉用）",
+      "en_original": "Gessen Uniform (Yumi)",
+      "en": "Gessen Uniform (Yumi)"
+    },
+    {
+      "index": 60,
+      "id": 60,
+      "jp": "月閃女学館制服",
+      "en_original": "Gessen Uniform",
+      "en": "Gessen Uniform"
+    },
+    {
+      "index": 61,
+      "id": 61,
+      "jp": "月閃女学館制服（叢用）",
+      "en_original": "Gessen Uniform (Kumo)",
+      "en": "Gessen Uniform (Kumo)"
+    },
+    {
+      "index": 62,
+      "id": 62,
+      "jp": "月閃女学館制服",
+      "en_original": "Gessen Uniform",
+      "en": "Gessen Uniform"
+    },
+    {
+      "index": 63,
+      "id": 63,
+      "jp": "月閃女学館制服（夜桜用）",
+      "en_original": "Gessen Uniform (Yoza)",
+      "en": "Gessen Uniform (Yoza)"
+    },
+    {
+      "index": 64,
+      "id": 64,
+      "jp": "月閃女学館制服",
+      "en_original": "Gessen Uniform",
+      "en": "Gessen Uniform"
+    },
+    {
+      "index": 65,
+      "id": 65,
+      "jp": "月閃女学館制服（四季用）",
+      "en_original": "Gessen Uniform (Shiki)",
+      "en": "Gessen Uniform (Shiki)"
+    },
+    {
+      "index": 66,
+      "id": 66,
+      "jp": "月閃女学館制服",
+      "en_original": "Gessen Uniform",
+      "en": "Gessen Uniform"
+    },
+    {
+      "index": 67,
+      "id": 67,
+      "jp": "月閃女学館制服（美野里用）",
+      "en_original": "Gessen Uniform (Minori)",
+      "en": "Gessen Uniform (Minori)"
+    },
+    {
+      "index": 68,
+      "id": 68,
+      "jp": "蛇女子学園制服（スパッツ）",
+      "en_original": "Hebijo Uniform (Spats)",
+      "en": "Hebijo Uniform (Spats)"
+    },
+    {
+      "index": 69,
+      "id": 69,
+      "jp": "蛇女子学園制服（雅緋用）",
+      "en_original": "Hebijo Uniform (Miyabi)",
+      "en": "Hebijo Uniform (Miyabi)"
+    },
+    {
+      "index": 70,
+      "id": 70,
+      "jp": "蛇女子学園制服",
+      "en_original": "Hebijo Uniform",
+      "en": "Hebijo Uniform"
+    },
+    {
+      "index": 71,
+      "id": 71,
+      "jp": "蛇女子学園制服（紫用）",
+      "en_original": "Hebijo Uniform (Saki)",
+      "en": "Hebijo Uniform (Saki)"
+    },
+    {
+      "index": 72,
+      "id": 72,
+      "jp": "蛇女子学園制服",
+      "en_original": "Hebijo Uniform",
+      "en": "Hebijo Uniform"
+    },
+    {
+      "index": 73,
+      "id": 73,
+      "jp": "蛇女子学園制服（忌夢用）",
+      "en_original": "Hebijo Uniform (Imu)",
+      "en": "Hebijo Uniform (Imu)"
+    },
+    {
+      "index": 74,
+      "id": 74,
+      "jp": "蛇女子学園制服",
+      "en_original": "Hebijo Uniform ",
+      "en": "Hebijo Uniform "
+    },
+    {
+      "index": 75,
+      "id": 75,
+      "jp": "蛇女子学園制服（両備用）",
+      "en_original": "Hebijo Uniform (Ryōbi)",
+      "en": "Hebijo Uniform (Ryōbi)"
+    },
+    {
+      "index": 76,
+      "id": 76,
+      "jp": "蛇女子学園制服",
+      "en_original": "Hebijo Uniform",
+      "en": "Hebijo Uniform"
+    },
+    {
+      "index": 77,
+      "id": 77,
+      "jp": "蛇女子学園制服（両奈用）",
+      "en_original": "Hebijo Uniform (Ryōna)",
+      "en": "Hebijo Uniform (Ryōna)"
+    },
+    {
+      "index": 78,
+      "id": 78,
+      "jp": "旧・半蔵学院制服（紺）",
+      "en_original": "Old Hanzō Uniform (Igo.)",
+      "en": "Old Hanzō Uniform (Igo.)"
+    },
+    {
+      "index": 79,
+      "id": 79,
+      "jp": "旧・半蔵学院制服（茶）",
+      "en_original": "Old Hanzō Uniform (Brwn.)",
+      "en": "Old Hanzō Uniform (Brwn.)"
+    },
+    {
+      "index": 80,
+      "id": 80,
+      "jp": "女教師衣装（黒）",
+      "en_original": "Female Instructor (Blk.)",
+      "en": "Female Instructor (Blk.)"
+    },
+    {
+      "index": 81,
+      "id": 81,
+      "jp": "女教師衣装（赤）",
+      "en_original": "Female Instructor (Red)",
+      "en": "Female Instructor (Red)"
+    },
+    {
+      "index": 82,
+      "id": 82,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 83,
+      "id": 83,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 84,
+      "id": 84,
+      "jp": "体操服",
+      "en_original": "Gym Clothes (Red)",
+      "en": "Gym Clothes (Red)"
+    },
+    {
+      "index": 85,
+      "id": 85,
+      "jp": "体操服（色違い）",
+      "en_original": "Gym Clothes (Blue)",
+      "en": "Gym Clothes (Blue)"
+    },
+    {
+      "index": 86,
+      "id": 86,
+      "jp": "スクール水着",
+      "en_original": "School Swimsuit (Indigo)",
+      "en": "School Swimsuit (Indigo)"
+    },
+    {
+      "index": 87,
+      "id": 87,
+      "jp": "スクール水着（色違い）",
+      "en_original": "School Swimsuit (White)",
+      "en": "School Swimsuit (White)"
+    },
+    {
+      "index": 88,
+      "id": 88,
+      "jp": "ブレザー（紺）",
+      "en_original": "Blazer (Indigo)",
+      "en": "Blazer (Indigo)"
+    },
+    {
+      "index": 89,
+      "id": 89,
+      "jp": "ブレザー（茶）",
+      "en_original": "Blazer (Brown)",
+      "en": "Blazer (Brown)"
+    },
+    {
+      "index": 90,
+      "id": 90,
+      "jp": "セーラー（紺）",
+      "en_original": "School Uniform (Indigo)",
+      "en": "School Uniform (Indigo)"
+    },
+    {
+      "index": 91,
+      "id": 91,
+      "jp": "セーラー（赤）",
+      "en_original": "School Uniform (Red)",
+      "en": "School Uniform (Red)"
+    },
+    {
+      "index": 92,
+      "id": 92,
+      "jp": "冬物セーラー服（紺）",
+      "en_original": "Winter Uniform (Indigo)",
+      "en": "Winter Uniform (Indigo)"
+    },
+    {
+      "index": 93,
+      "id": 93,
+      "jp": "冬物セーラー服（薄緑）",
+      "en_original": "Winter Uniform (Green)",
+      "en": "Winter Uniform (Green)"
+    },
+    {
+      "index": 94,
+      "id": 94,
+      "jp": "セーター制服（ベージュ）",
+      "en_original": "Uniform w. Sweater (Bge.)",
+      "en": "Uniform w. Sweater (Bge.)"
+    },
+    {
+      "index": 95,
+      "id": 95,
+      "jp": "セーター制服（緑）",
+      "en_original": "Uniform w. Sweater (Grn.)",
+      "en": "Uniform w. Sweater (Grn.)"
+    },
+    {
+      "index": 96,
+      "id": 96,
+      "jp": "セーラー＆スク水",
+      "en_original": "Uniform ＆ Swimsuit",
+      "en": "Uniform ＆ Swimsuit"
+    },
+    {
+      "index": 97,
+      "id": 97,
+      "jp": "セーラー＆スク水（色違い）",
+      "en_original": "Uniform ＆ Swimsuit (Alt.)",
+      "en": "Uniform ＆ Swimsuit (Alt.)"
+    },
+    {
+      "index": 98,
+      "id": 98,
+      "jp": "セーラー＆ニーソ",
+      "en_original": "Ufm. ＆ Thigh Highs",
+      "en": "Ufm. ＆ Thigh Highs"
+    },
+    {
+      "index": 99,
+      "id": 99,
+      "jp": "セーラー＆ニーソ（色違い）",
+      "en_original": "Ufm. ＆ Thigh Highs (Alt.)",
+      "en": "Ufm. ＆ Thigh Highs (Alt.)"
+    },
+    {
+      "index": 100,
+      "id": 100,
+      "jp": "フリルセーラー（赤）",
+      "en_original": "Frilly Uniform (Red)",
+      "en": "Frilly Uniform (Red)"
+    },
+    {
+      "index": 101,
+      "id": 101,
+      "jp": "フリルセーラー（緑）",
+      "en_original": "Frilly Uniform (Green)",
+      "en": "Frilly Uniform (Green)"
+    },
+    {
+      "index": 102,
+      "id": 102,
+      "jp": "ジャージ＆スパッツ（赤）",
+      "en_original": "Jersey ＆ Spats (Red)",
+      "en": "Jersey ＆ Spats (Red)"
+    },
+    {
+      "index": 103,
+      "id": 103,
+      "jp": "ジャージ＆スパッツ（紫）",
+      "en_original": "Jersey ＆ Spats (Purple)",
+      "en": "Jersey ＆ Spats (Purple)"
+    },
+    {
+      "index": 104,
+      "id": 104,
+      "jp": "学ラン＆スパッツ（黒）",
+      "en_original": "Jacket ＆ Spats (Black)",
+      "en": "Jacket ＆ Spats (Black)"
+    },
+    {
+      "index": 105,
+      "id": 105,
+      "jp": "学ラン＆スパッツ（灰）",
+      "en_original": "Jacket ＆ Spats (Gray)",
+      "en": "Jacket ＆ Spats (Gray)"
+    },
+    {
+      "index": 106,
+      "id": 106,
+      "jp": "ワンピース（白）",
+      "en_original": "Girl's One-Piece (White)",
+      "en": "Girl's One-Piece (White)"
+    },
+    {
+      "index": 107,
+      "id": 107,
+      "jp": "ワンピース（桃）",
+      "en_original": "Girl's One-Piece (Pink)",
+      "en": "Girl's One-Piece (Pink)"
+    },
+    {
+      "index": 108,
+      "id": 108,
+      "jp": "飛鳥の忍装束",
+      "en_original": "Asuka's Outfit",
+      "en": "Asuka's Outfit"
+    },
+    {
+      "index": 109,
+      "id": 109,
+      "jp": "飛鳥の忍装束（桃）",
+      "en_original": "Asuka's Outfit (Pink)",
+      "en": "Asuka's Outfit (Pink)"
+    },
+    {
+      "index": 110,
+      "id": 110,
+      "jp": "斑鳩の忍装束",
+      "en_original": "Ikaruga's Outfit",
+      "en": "Ikaruga's Outfit"
+    },
+    {
+      "index": 111,
+      "id": 111,
+      "jp": "斑鳩の忍装束（黒）",
+      "en_original": "Ikaruga's Outfit (Black)",
+      "en": "Ikaruga's Outfit (Black)"
+    },
+    {
+      "index": 112,
+      "id": 112,
+      "jp": "葛城の忍装束",
+      "en_original": "Katsuragi's Outfit",
+      "en": "Katsuragi's Outfit"
+    },
+    {
+      "index": 113,
+      "id": 113,
+      "jp": "葛城の忍装束（青黄）",
+      "en_original": "Katsuragi's Outfit (Bl./Yel.)",
+      "en": "Katsuragi's Outfit (Bl./Yel.)"
+    },
+    {
+      "index": 114,
+      "id": 114,
+      "jp": "柳生の忍装束",
+      "en_original": "Yagyū's Outfit",
+      "en": "Yagyū's Outfit"
+    },
+    {
+      "index": 115,
+      "id": 115,
+      "jp": "柳生の忍装束（紫）",
+      "en_original": "Yagyū's Outfit (Purple)",
+      "en": "Yagyū's Outfit (Purple)"
+    },
+    {
+      "index": 116,
+      "id": 116,
+      "jp": "雲雀の忍装束",
+      "en_original": "Hibari's Outfit",
+      "en": "Hibari's Outfit"
+    },
+    {
+      "index": 117,
+      "id": 117,
+      "jp": "雲雀の忍装束（黄）",
+      "en_original": "Hibari's Outfit (Yellow)",
+      "en": "Hibari's Outfit (Yellow)"
+    },
+    {
+      "index": 118,
+      "id": 118,
+      "jp": "焔の忍装束",
+      "en_original": "Homura's Outfit",
+      "en": "Homura's Outfit"
+    },
+    {
+      "index": 119,
+      "id": 119,
+      "jp": "焔の忍装束（紫）",
+      "en_original": "Homura's Outfit (Purple)",
+      "en": "Homura's Outfit (Purple)"
+    },
+    {
+      "index": 120,
+      "id": 120,
+      "jp": "詠の忍装束",
+      "en_original": "Yomi's Outfit",
+      "en": "Yomi's Outfit"
+    },
+    {
+      "index": 121,
+      "id": 121,
+      "jp": "詠の忍装束（桃）",
+      "en_original": "Yomi's Outfit (Pink)",
+      "en": "Yomi's Outfit (Pink)"
+    },
+    {
+      "index": 122,
+      "id": 122,
+      "jp": "日影の忍装束",
+      "en_original": "Hikage's Outfit",
+      "en": "Hikage's Outfit"
+    },
+    {
+      "index": 123,
+      "id": 123,
+      "jp": "日影の忍装束（赤）",
+      "en_original": "Hikage's Outfit (Red)",
+      "en": "Hikage's Outfit (Red)"
+    },
+    {
+      "index": 124,
+      "id": 124,
+      "jp": "未来の忍装束",
+      "en_original": "Mirai's Outfit",
+      "en": "Mirai's Outfit"
+    },
+    {
+      "index": 125,
+      "id": 125,
+      "jp": "未来の忍装束（茶）",
+      "en_original": "Mirai's Outfit (Brown)",
+      "en": "Mirai's Outfit (Brown)"
+    },
+    {
+      "index": 126,
+      "id": 126,
+      "jp": "春花の忍装束",
+      "en_original": "Haruka's Outfit",
+      "en": "Haruka's Outfit"
+    },
+    {
+      "index": 127,
+      "id": 127,
+      "jp": "春花の忍装束（水色）",
+      "en_original": "Haruka's Outfit (Aqua)",
+      "en": "Haruka's Outfit (Aqua)"
+    },
+    {
+      "index": 128,
+      "id": 128,
+      "jp": "雪泉の忍装束",
+      "en_original": "Yumi's Outfit",
+      "en": "Yumi's Outfit"
+    },
+    {
+      "index": 129,
+      "id": 129,
+      "jp": "雪泉の忍装束（桃）",
+      "en_original": "Yumi's Outfit (Pink)",
+      "en": "Yumi's Outfit (Pink)"
+    },
+    {
+      "index": 130,
+      "id": 130,
+      "jp": "叢の忍装束",
+      "en_original": "Murakumo's Outfit",
+      "en": "Murakumo's Outfit"
+    },
+    {
+      "index": 131,
+      "id": 131,
+      "jp": "叢の忍装束（青）",
+      "en_original": "Murakumo's Outfit (Blue)",
+      "en": "Murakumo's Outfit (Blue)"
+    },
+    {
+      "index": 132,
+      "id": 132,
+      "jp": "夜桜の忍装束",
+      "en_original": "Yozakura's Outfit",
+      "en": "Yozakura's Outfit"
+    },
+    {
+      "index": 133,
+      "id": 133,
+      "jp": "夜桜の忍装束（桃）",
+      "en_original": "Yozakura's Outfit (Pink)",
+      "en": "Yozakura's Outfit (Pink)"
+    },
+    {
+      "index": 134,
+      "id": 134,
+      "jp": "四季の忍装束",
+      "en_original": "Shiki's Outfit",
+      "en": "Shiki's Outfit"
+    },
+    {
+      "index": 135,
+      "id": 135,
+      "jp": "四季の忍装束（赤）",
+      "en_original": "Shiki's Outfit (Red)",
+      "en": "Shiki's Outfit (Red)"
+    },
+    {
+      "index": 136,
+      "id": 136,
+      "jp": "美野里の忍装束",
+      "en_original": "Minori's Outfit",
+      "en": "Minori's Outfit"
+    },
+    {
+      "index": 137,
+      "id": 137,
+      "jp": "美野里の忍装束（青紫）",
+      "en_original": "Minori's Outfit (Bl./Pur.)",
+      "en": "Minori's Outfit (Bl./Pur.)"
+    },
+    {
+      "index": 138,
+      "id": 138,
+      "jp": "雅緋の忍装束",
+      "en_original": "Miyabi's Outfit",
+      "en": "Miyabi's Outfit"
+    },
+    {
+      "index": 139,
+      "id": 139,
+      "jp": "雅緋の忍装束（薄緑）",
+      "en_original": "Miyabi's Outfit (Green)",
+      "en": "Miyabi's Outfit (Green)"
+    },
+    {
+      "index": 140,
+      "id": 140,
+      "jp": "紫の忍装束",
+      "en_original": "Murasaki's Outfit",
+      "en": "Murasaki's Outfit"
+    },
+    {
+      "index": 141,
+      "id": 141,
+      "jp": "紫の忍装束（桃）",
+      "en_original": "Murasaki's Outfit (Pink)",
+      "en": "Murasaki's Outfit (Pink)"
+    },
+    {
+      "index": 142,
+      "id": 142,
+      "jp": "忌夢の忍装束",
+      "en_original": "Imu's Outfit",
+      "en": "Imu's Outfit"
+    },
+    {
+      "index": 143,
+      "id": 143,
+      "jp": "忌夢の忍装束（薄紫）",
+      "en_original": "Imu's Outfit (Purple)",
+      "en": "Imu's Outfit (Purple)"
+    },
+    {
+      "index": 144,
+      "id": 144,
+      "jp": "両備の忍装束",
+      "en_original": "Ryōbi's Outfit",
+      "en": "Ryōbi's Outfit"
+    },
+    {
+      "index": 145,
+      "id": 145,
+      "jp": "両備の忍装束（青）",
+      "en_original": "Ryōbi's Outfit (Blue)",
+      "en": "Ryōbi's Outfit (Blue)"
+    },
+    {
+      "index": 146,
+      "id": 146,
+      "jp": "両奈の忍装束",
+      "en_original": "Ryōna's Outfit",
+      "en": "Ryōna's Outfit"
+    },
+    {
+      "index": 147,
+      "id": 147,
+      "jp": "両奈の忍装束（赤黒）",
+      "en_original": "Ryōna's Outfit (Blk./Red)",
+      "en": "Ryōna's Outfit (Blk./Red)"
+    },
+    {
+      "index": 148,
+      "id": 148,
+      "jp": "大道寺先輩の忍装束",
+      "en_original": "Daidōji's Outfit",
+      "en": "Daidōji's Outfit"
+    },
+    {
+      "index": 149,
+      "id": 149,
+      "jp": "大道寺先輩の忍装束（白）",
+      "en_original": "Daidōji's Outfit (White)",
+      "en": "Daidōji's Outfit (White)"
+    },
+    {
+      "index": 150,
+      "id": 150,
+      "jp": "凛の忍装束",
+      "en_original": "Rin's Outfit",
+      "en": "Rin's Outfit"
+    },
+    {
+      "index": 151,
+      "id": 151,
+      "jp": "凛の忍装束（紫）",
+      "en_original": "Rin's Outfit (Purple)",
+      "en": "Rin's Outfit (Purple)"
+    },
+    {
+      "index": 152,
+      "id": 152,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 153,
+      "id": 153,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 154,
+      "id": 154,
+      "jp": "メイド服（黒）",
+      "en_original": "French Maid (Black)",
+      "en": "French Maid (Black)"
+    },
+    {
+      "index": 155,
+      "id": 155,
+      "jp": "メイド服（水色）",
+      "en_original": "French Maid (Blue)",
+      "en": "French Maid (Blue)"
+    },
+    {
+      "index": 156,
+      "id": 156,
+      "jp": "ディーラー制服（赤）",
+      "en_original": "Casino Outfit (Red)",
+      "en": "Casino Outfit (Red)"
+    },
+    {
+      "index": 157,
+      "id": 157,
+      "jp": "ディーラー制服（紫）",
+      "en_original": "Casino Outfit (Purple)",
+      "en": "Casino Outfit (Purple)"
+    },
+    {
+      "index": 158,
+      "id": 158,
+      "jp": "チアガール衣装（黄）",
+      "en_original": "Cheerleader (Yellow)",
+      "en": "Cheerleader (Yellow)"
+    },
+    {
+      "index": 159,
+      "id": 159,
+      "jp": "チアガール衣装（青）",
+      "en_original": "Cheerleader (Blue)",
+      "en": "Cheerleader (Blue)"
+    },
+    {
+      "index": 160,
+      "id": 160,
+      "jp": "巫女服（赤）",
+      "en_original": "Shrine Maiden (Red)",
+      "en": "Shrine Maiden (Red)"
+    },
+    {
+      "index": 161,
+      "id": 161,
+      "jp": "巫女服（紫）",
+      "en_original": "Shrine Maiden (Purple)",
+      "en": "Shrine Maiden (Purple)"
+    },
+    {
+      "index": 162,
+      "id": 162,
+      "jp": "チャイナミニ（赤）",
+      "en_original": "Cheongsam (Red)",
+      "en": "Cheongsam (Red)"
+    },
+    {
+      "index": 163,
+      "id": 163,
+      "jp": "チャイナミニ（青）",
+      "en_original": "Cheongsam (Blue)",
+      "en": "Cheongsam (Blue)"
+    },
+    {
+      "index": 164,
+      "id": 164,
+      "jp": "裸エプロン（白）",
+      "en_original": "Naughty Apron (White)",
+      "en": "Naughty Apron (White)"
+    },
+    {
+      "index": 165,
+      "id": 165,
+      "jp": "裸エプロン（桃）",
+      "en_original": "Naughty Apron (Pink)",
+      "en": "Naughty Apron (Pink)"
+    },
+    {
+      "index": 166,
+      "id": 166,
+      "jp": "パジャマ（黄）",
+      "en_original": "Pajamas (Yellow)",
+      "en": "Pajamas (Yellow)"
+    },
+    {
+      "index": 167,
+      "id": 167,
+      "jp": "パジャマ（桃）",
+      "en_original": "Pajamas (Pink)",
+      "en": "Pajamas (Pink)"
+    },
+    {
+      "index": 168,
+      "id": 168,
+      "jp": "魔法少女衣装（桃）",
+      "en_original": "Magical Girl (Pink)",
+      "en": "Magical Girl (Pink)"
+    },
+    {
+      "index": 169,
+      "id": 169,
+      "jp": "魔法少女衣装（オレンジ）",
+      "en_original": "Magical Girl (Orange)",
+      "en": "Magical Girl (Orange)"
+    },
+    {
+      "index": 170,
+      "id": 170,
+      "jp": "幼稚園スモック（青）",
+      "en_original": "Kindergarten Smock (Bl.)",
+      "en": "Kindergarten Smock (Bl.)"
+    },
+    {
+      "index": 171,
+      "id": 171,
+      "jp": "幼稚園スモック（桃）",
+      "en_original": "Kindergarten Smock (Pk.)",
+      "en": "Kindergarten Smock (Pk.)"
+    },
+    {
+      "index": 172,
+      "id": 172,
+      "jp": "和服",
+      "en_original": "Japanese Dress",
+      "en": "Japanese Dress"
+    },
+    {
+      "index": 173,
+      "id": 173,
+      "jp": "和服（色違い）",
+      "en_original": "Japanese Dress (Yellow)",
+      "en": "Japanese Dress (Yellow)"
+    },
+    {
+      "index": 174,
+      "id": 174,
+      "jp": "ミリタリー服（緑）",
+      "en_original": "Military Uniform (Green)",
+      "en": "Military Uniform (Green)"
+    },
+    {
+      "index": 175,
+      "id": 175,
+      "jp": "ミリタリー服（青）",
+      "en_original": "Military Uniform (Blue)",
+      "en": "Military Uniform (Blue)"
+    },
+    {
+      "index": 176,
+      "id": 176,
+      "jp": "ビキニアーマー（黄）",
+      "en_original": "Armored Bikini (Yellow)",
+      "en": "Armored Bikini (Yellow)"
+    },
+    {
+      "index": 177,
+      "id": 177,
+      "jp": "ビキニアーマー（青）",
+      "en_original": "Armored Bikini (Blue)",
+      "en": "Armored Bikini (Blue)"
+    },
+    {
+      "index": 178,
+      "id": 178,
+      "jp": "全身タイツ（赤）",
+      "en_original": "Spandex Unitard (Red)",
+      "en": "Spandex Unitard (Red)"
+    },
+    {
+      "index": 179,
+      "id": 179,
+      "jp": "全身タイツ（黒）",
+      "en_original": "Spandex Unitard (Black)",
+      "en": "Spandex Unitard (Black)"
+    },
+    {
+      "index": 180,
+      "id": 180,
+      "jp": "ウサ耳（黒）",
+      "en_original": "Rabbit Ears (Black)",
+      "en": "Rabbit Ears (Black)"
+    },
+    {
+      "index": 181,
+      "id": 181,
+      "jp": "ウサ耳（桃）",
+      "en_original": "Rabbit Ears (Pink)",
+      "en": "Rabbit Ears (Pink)"
+    },
+    {
+      "index": 182,
+      "id": 182,
+      "jp": "パオ（赤）",
+      "en_original": "Chinese Hair Buns (Red)",
+      "en": "Chinese Hair Buns (Red)"
+    },
+    {
+      "index": 183,
+      "id": 183,
+      "jp": "パオ（青）",
+      "en_original": "Chinese Hair Buns (Blue)",
+      "en": "Chinese Hair Buns (Blue)"
+    },
+    {
+      "index": 184,
+      "id": 184,
+      "jp": "花の髪飾り（赤）",
+      "en_original": "Flower Headdress (Red)",
+      "en": "Flower Headdress (Red)"
+    },
+    {
+      "index": 185,
+      "id": 185,
+      "jp": "花の髪飾り（黄）",
+      "en_original": "Flower Headdress (Yel.)",
+      "en": "Flower Headdress (Yel.)"
+    },
+    {
+      "index": 186,
+      "id": 186,
+      "jp": "女戦士の頭飾り（青）",
+      "en_original": "Warrior's Headgear (Bl.)",
+      "en": "Warrior's Headgear (Bl.)"
+    },
+    {
+      "index": 187,
+      "id": 187,
+      "jp": "女戦士の頭飾り（黄）",
+      "en_original": "Warrior's Headgear (Yel.)",
+      "en": "Warrior's Headgear (Yel.)"
+    },
+    {
+      "index": 188,
+      "id": 188,
+      "jp": "魔法少女の頭飾り",
+      "en_original": "Magical Girl's Hairpin",
+      "en": "Magical Girl's Hairpin"
+    },
+    {
+      "index": 189,
+      "id": 189,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 190,
+      "id": 190,
+      "jp": "ミリタリー帽（緑）",
+      "en_original": "Military Cap (Green)",
+      "en": "Military Cap (Green)"
+    },
+    {
+      "index": 191,
+      "id": 191,
+      "jp": "ミリタリー帽（青）",
+      "en_original": "Military Cap (Blue)",
+      "en": "Military Cap (Blue)"
+    },
+    {
+      "index": 192,
+      "id": 192,
+      "jp": "幼稚園ぼうし",
+      "en_original": "Kindergarten Hat",
+      "en": "Kindergarten Hat"
+    },
+    {
+      "index": 193,
+      "id": 193,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 194,
+      "id": 194,
+      "jp": "猫耳",
+      "en_original": "Cat Ears",
+      "en": "Cat Ears"
+    },
+    {
+      "index": 195,
+      "id": 195,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 196,
+      "id": 196,
+      "jp": "犬耳",
+      "en_original": "Dog Ears",
+      "en": "Dog Ears"
+    },
+    {
+      "index": 197,
+      "id": 197,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 198,
+      "id": 198,
+      "jp": "ヘッドフォン",
+      "en_original": "Headphones",
+      "en": "Headphones"
+    },
+    {
+      "index": 199,
+      "id": 199,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 200,
+      "id": 200,
+      "jp": "メイドカチューシャ",
+      "en_original": "Maid Headdress",
+      "en": "Maid Headdress"
+    },
+    {
+      "index": 201,
+      "id": 201,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 202,
+      "id": 202,
+      "jp": "麦わら帽子",
+      "en_original": "Sun Hat",
+      "en": "Sun Hat"
+    },
+    {
+      "index": 203,
+      "id": 203,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 204,
+      "id": 204,
+      "jp": "こけし",
+      "en_original": "Wooden Doll",
+      "en": "Wooden Doll"
+    },
+    {
+      "index": 205,
+      "id": 205,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 206,
+      "id": 206,
+      "jp": "ワンピース帽子",
+      "en_original": "One-Piece Sun Hat",
+      "en": "One-Piece Sun Hat"
+    },
+    {
+      "index": 207,
+      "id": 207,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 208,
+      "id": 208,
+      "jp": "黒ぶちメガネ",
+      "en_original": "Black-Rimmed Glasses",
+      "en": "Black-Rimmed Glasses"
+    },
+    {
+      "index": 209,
+      "id": 209,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 210,
+      "id": 210,
+      "jp": "眼帯",
+      "en_original": "Eyepatch",
+      "en": "Eyepatch"
+    },
+    {
+      "index": 211,
+      "id": 211,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 212,
+      "id": 212,
+      "jp": "忍目隠し",
+      "en_original": "Shinobi Blindfold",
+      "en": "Shinobi Blindfold"
+    },
+    {
+      "index": 213,
+      "id": 213,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 214,
+      "id": 214,
+      "jp": "マスカレードマスク",
+      "en_original": "Masquerade Mask",
+      "en": "Masquerade Mask"
+    },
+    {
+      "index": 215,
+      "id": 215,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 216,
+      "id": 216,
+      "jp": "天狗の面",
+      "en_original": "Tengu Mask",
+      "en": "Tengu Mask"
+    },
+    {
+      "index": 217,
+      "id": 217,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 218,
+      "id": 218,
+      "jp": "マスク",
+      "en_original": "Mask",
+      "en": "Mask"
+    },
+    {
+      "index": 219,
+      "id": 219,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 220,
+      "id": 220,
+      "jp": "インテリメガネ",
+      "en_original": "Sophisticated Glasses",
+      "en": "Sophisticated Glasses"
+    },
+    {
+      "index": 221,
+      "id": 221,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 222,
+      "id": 222,
+      "jp": "おしゃぶり",
+      "en_original": "Pacifier",
+      "en": "Pacifier"
+    },
+    {
+      "index": 223,
+      "id": 223,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 224,
+      "id": 224,
+      "jp": "ギャル風サングラス",
+      "en_original": "Flashy Sunglasses",
+      "en": "Flashy Sunglasses"
+    },
+    {
+      "index": 225,
+      "id": 225,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 226,
+      "id": 226,
+      "jp": "あごひげ",
+      "en_original": "Beard",
+      "en": "Beard"
+    },
+    {
+      "index": 227,
+      "id": 227,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 228,
+      "id": 228,
+      "jp": "ウサギの尻尾",
+      "en_original": "Rabbit Tail",
+      "en": "Rabbit Tail"
+    },
+    {
+      "index": 229,
+      "id": 229,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 230,
+      "id": 230,
+      "jp": "犬の尻尾",
+      "en_original": "Dog Tail",
+      "en": "Dog Tail"
+    },
+    {
+      "index": 231,
+      "id": 231,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 232,
+      "id": 232,
+      "jp": "猫の尻尾",
+      "en_original": "Cat Tail",
+      "en": "Cat Tail"
+    },
+    {
+      "index": 233,
+      "id": 233,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 234,
+      "id": 234,
+      "jp": "ランドセル",
+      "en_original": "Backpack",
+      "en": "Backpack"
+    },
+    {
+      "index": 235,
+      "id": 235,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 236,
+      "id": 236,
+      "jp": "レザーの首輪",
+      "en_original": "Collar (Leather)",
+      "en": "Collar (Leather)"
+    },
+    {
+      "index": 237,
+      "id": 237,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 238,
+      "id": 238,
+      "jp": "鈴付き首輪",
+      "en_original": "Collar (Bell)",
+      "en": "Collar (Bell)"
+    },
+    {
+      "index": 239,
+      "id": 239,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 240,
+      "id": 240,
+      "jp": "鎖付き首輪",
+      "en_original": "Collar (Chains)",
+      "en": "Collar (Chains)"
+    },
+    {
+      "index": 241,
+      "id": 241,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 242,
+      "id": 242,
+      "jp": "チアのボンボン",
+      "en_original": "Pom-Pom",
+      "en": "Pom-Pom"
+    },
+    {
+      "index": 243,
+      "id": 243,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 244,
+      "id": 244,
+      "jp": "数珠",
+      "en_original": "Beads",
+      "en": "Beads"
+    },
+    {
+      "index": 245,
+      "id": 245,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 246,
+      "id": 246,
+      "jp": "肉球グローブ",
+      "en_original": "Kitten Mittens",
+      "en": "Kitten Mittens"
+    },
+    {
+      "index": 247,
+      "id": 247,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 248,
+      "id": 248,
+      "jp": "脱ぎ掛けパンツ",
+      "en_original": "Dangling Lingerie",
+      "en": "Dangling Lingerie"
+    },
+    {
+      "index": 249,
+      "id": 249,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 250,
+      "id": 250,
+      "jp": "いつもの髪型",
+      "en_original": "Basic",
+      "en": "Basic"
+    },
+    {
+      "index": 251,
+      "id": 251,
+      "jp": "外ハネショートヘア",
+      "en_original": "Pixie",
+      "en": "Pixie"
+    },
+    {
+      "index": 252,
+      "id": 252,
+      "jp": "ポニーテール",
+      "en_original": "Ponytail",
+      "en": "Ponytail"
+    },
+    {
+      "index": 253,
+      "id": 253,
+      "jp": "ショートボブ",
+      "en_original": "Bob",
+      "en": "Bob"
+    },
+    {
+      "index": 254,
+      "id": 254,
+      "jp": "ツインテール",
+      "en_original": "Pigtails",
+      "en": "Pigtails"
+    },
+    {
+      "index": 255,
+      "id": 255,
+      "jp": "お団子ヘア",
+      "en_original": "Double Buns",
+      "en": "Double Buns"
+    },
+    {
+      "index": 256,
+      "id": 256,
+      "jp": "仕様削除",
+      "en_original": "仕様削除",
+      "en": "仕様削除"
+    },
+    {
+      "index": 257,
+      "id": 257,
+      "jp": "装飾品装備枠拡張１",
+      "en_original": "Accessory Slot 1",
+      "en": "Accessory Slot 1"
+    },
+    {
+      "index": 258,
+      "id": 258,
+      "jp": "装飾品装備枠拡張２",
+      "en_original": "Accessory Slot 2",
+      "en": "Accessory Slot 2"
+    },
+    {
+      "index": 259,
+      "id": 259,
+      "jp": "装飾品装備枠拡張３",
+      "en_original": "Accessory Slot 3",
+      "en": "Accessory Slot 3"
+    },
+    {
+      "index": 260,
+      "id": 260,
+      "jp": "装飾品装備枠拡張４",
+      "en_original": "Accessory Slot 4",
+      "en": "Accessory Slot 4"
+    },
+    {
+      "index": 261,
+      "id": 261,
+      "jp": "ポイント争奪戦(乱戦)",
+      "en_original": "Deathmatch",
+      "en": "Deathmatch"
+    },
+    {
+      "index": 262,
+      "id": 262,
+      "jp": "脱がし合い戦(乱戦)",
+      "en_original": "Strip Battle",
+      "en": "Strip Battle"
+    },
+    {
+      "index": 263,
+      "id": 263,
+      "jp": "パンツ争奪戦(乱戦)",
+      "en_original": "Understorm",
+      "en": "Understorm"
+    },
+    {
+      "index": 264,
+      "id": 264,
+      "jp": "ポイント争奪戦（集団戦）",
+      "en_original": "Team Deathmatch",
+      "en": "Team Deathmatch"
+    },
+    {
+      "index": 265,
+      "id": 265,
+      "jp": "脱がし合い戦（集団戦）",
+      "en_original": "Team Strip Battle",
+      "en": "Team Strip Battle"
+    },
+    {
+      "index": 266,
+      "id": 266,
+      "jp": "パンツ争奪戦（集団戦）",
+      "en_original": "Team Understorm",
+      "en": "Team Understorm"
+    },
+    {
+      "index": 267,
+      "id": 267,
+      "jp": "霧夜",
+      "en_original": "Kiriya",
+      "en": "Kiriya"
+    },
+    {
+      "index": 268,
+      "id": 268,
+      "jp": "悪忍",
+      "en_original": "Evil Shinobi",
+      "en": "Evil Shinobi"
+    },
+    {
+      "index": 269,
+      "id": 269,
+      "jp": "半蔵",
+      "en_original": "Hanzō",
+      "en": "Hanzō"
+    },
+    {
+      "index": 270,
+      "id": 270,
+      "jp": "黒影",
+      "en_original": "Kurokage",
+      "en": "Kurokage"
+    },
+    {
+      "index": 271,
+      "id": 271,
+      "jp": "王牌",
+      "en_original": "Wang Pai",
+      "en": "Wang Pai"
+    },
+    {
+      "index": 272,
+      "id": 272,
+      "jp": "鈴音先生",
+      "en_original": "Suzune",
+      "en": "Suzune"
+    },
+    {
+      "index": 273,
+      "id": 273,
+      "jp": "？？？",
+      "en_original": "???",
+      "en": "???"
+    },
+    {
+      "index": 274,
+      "id": 274,
+      "jp": " ",
+      "en_original": " ",
+      "en": " "
+    },
+    {
+      "index": 275,
+      "id": 275,
+      "jp": "キャラクター",
+      "en_original": "Character",
+      "en": "Character"
+    },
+    {
+      "index": 276,
+      "id": 276,
+      "jp": "レベル",
+      "en_original": "Level",
+      "en": "Level"
+    },
+    {
+      "index": 277,
+      "id": 277,
+      "jp": "達成率",
+      "en_original": "Progress",
+      "en": "Progress"
+    },
+    {
+      "index": 278,
+      "id": 278,
+      "jp": "総プレイ時間",
+      "en_original": "Play Time",
+      "en": "Play Time"
+    },
+    {
+      "index": 279,
+      "id": 279,
+      "jp": "所持金",
+      "en_original": "Money",
+      "en": "Money"
+    },
+    {
+      "index": 280,
+      "id": 280,
+      "jp": "銭",
+      "en_original": "Zeni",
+      "en": "Zeni"
+    },
+    {
+      "index": 281,
+      "id": 281,
+      "jp": "国立半蔵学院",
+      "en_original": "Hanzō National Academy",
+      "en": "Hanzō National Academy"
+    },
+    {
+      "index": 282,
+      "id": 282,
+      "jp": "死塾月閃女学館",
+      "en_original": "Gessen Girls' Academy",
+      "en": "Gessen Girls' Academy"
+    },
+    {
+      "index": 283,
+      "id": 283,
+      "jp": "秘立蛇女子学園",
+      "en_original": "Hebijo Clandestine Girls' Academy",
+      "en": "Hebijo Clandestine Girls' Academy"
+    },
+    {
+      "index": 284,
+      "id": 284,
+      "jp": "焔紅蓮隊",
+      "en_original": "Homura's Crimson Squad",
+      "en": "Homura's Crimson Squad"
+    },
+    {
+      "index": 285,
+      "id": 285,
+      "jp": "任務",
+      "en_original": "Missions",
+      "en": "Missions"
+    },
+    {
+      "index": 286,
+      "id": 286,
+      "jp": "忍道場",
+      "en_original": "Shinobi Dōjō",
+      "en": "Shinobi Dōjō"
+    },
+    {
+      "index": 287,
+      "id": 287,
+      "jp": "更衣室",
+      "en_original": "Dressing Room",
+      "en": "Dressing Room"
+    },
+    {
+      "index": 288,
+      "id": 288,
+      "jp": "資料室",
+      "en_original": "Library",
+      "en": "Library"
+    },
+    {
+      "index": 289,
+      "id": 289,
+      "jp": "購買部",
+      "en_original": "Store",
+      "en": "Store"
+    },
+    {
+      "index": 290,
+      "id": 290,
+      "jp": "交代",
+      "en_original": "Character",
+      "en": "Character"
+    },
+    {
+      "index": 291,
+      "id": 291,
+      "jp": "記録",
+      "en_original": "Records",
+      "en": "Records"
+    },
+    {
+      "index": 292,
+      "id": 292,
+      "jp": "設定",
+      "en_original": "Settings",
+      "en": "Settings"
+    },
+    {
+      "index": 293,
+      "id": 293,
+      "jp": "学校選択",
+      "en_original": "Schools",
+      "en": "Schools"
+    },
+    {
+      "index": 294,
+      "id": 294,
+      "jp": "訓練所",
+      "en_original": "Training Field",
+      "en": "Training Field"
+    },
+    {
+      "index": 295,
+      "id": 295,
+      "jp": "国立半蔵学院-体育館",
+      "en_original": "Hanzō - Gym",
+      "en": "Hanzō - Gym"
+    },
+    {
+      "index": 296,
+      "id": 296,
+      "jp": "国立半蔵学院-校庭",
+      "en_original": "Hanzō - Campus",
+      "en": "Hanzō - Campus"
+    },
+    {
+      "index": 297,
+      "id": 297,
+      "jp": "国立半蔵学院-屋上",
+      "en_original": "Hanzō - Rooftop",
+      "en": "Hanzō - Rooftop"
+    },
+    {
+      "index": 298,
+      "id": 298,
+      "jp": "秘立蛇女子学園-前庭",
+      "en_original": "Hebijo - Garden",
+      "en": "Hebijo - Garden"
+    },
+    {
+      "index": 299,
+      "id": 299,
+      "jp": "秘立蛇女子学園-天守閣",
+      "en_original": "Hebijo - Castle Keep",
+      "en": "Hebijo - Castle Keep"
+    },
+    {
+      "index": 300,
+      "id": 300,
+      "jp": "死塾月閃女学館-１階",
+      "en_original": "Gessen - 1st Floor",
+      "en": "Gessen - 1st Floor"
+    },
+    {
+      "index": 301,
+      "id": 301,
+      "jp": "死塾月閃女学館-屋上",
+      "en_original": "Gessen - Rooftop",
+      "en": "Gessen - Rooftop"
+    },
+    {
+      "index": 302,
+      "id": 302,
+      "jp": "死塾月閃女学館-前庭",
+      "en_original": "Gessen - Garden",
+      "en": "Gessen - Garden"
+    },
+    {
+      "index": 303,
+      "id": 303,
+      "jp": "大蛇山-雑木林",
+      "en_original": "Mt. Orochi - Brush",
+      "en": "Mt. Orochi - Brush"
+    },
+    {
+      "index": 304,
+      "id": 304,
+      "jp": "大蛇山-滝壺",
+      "en_original": "Mt. Orochi - Fall",
+      "en": "Mt. Orochi - Fall"
+    },
+    {
+      "index": 305,
+      "id": 305,
+      "jp": "大蛇山-集落",
+      "en_original": "Mt. Orochi - Village",
+      "en": "Mt. Orochi - Village"
+    },
+    {
+      "index": 306,
+      "id": 306,
+      "jp": "浅草商店街-雷門前",
+      "en_original": "Shop District - Gate",
+      "en": "Shop District - Gate"
+    },
+    {
+      "index": 307,
+      "id": 307,
+      "jp": "浅草商店街-乳見世通り",
+      "en_original": "Shop District - Street",
+      "en": "Shop District - Street"
+    },
+    {
+      "index": 308,
+      "id": 308,
+      "jp": "浅草商店街-浅草寺",
+      "en_original": "Shop District - Temple",
+      "en": "Shop District - Temple"
+    },
+    {
+      "index": 309,
+      "id": 309,
+      "jp": "雪山登山道-雪原",
+      "en_original": "Snow Mountain - Field",
+      "en": "Snow Mountain - Field"
+    },
+    {
+      "index": 310,
+      "id": 310,
+      "jp": "雪山登山道-山頂",
+      "en_original": "Snow Mountain - Peak",
+      "en": "Snow Mountain - Peak"
+    },
+    {
+      "index": 311,
+      "id": 311,
+      "jp": "海水浴場-砂浜",
+      "en_original": "Beach - Sandy Shore",
+      "en": "Beach - Sandy Shore"
+    },
+    {
+      "index": 312,
+      "id": 312,
+      "jp": "決戦場-夕",
+      "en_original": "Battlefield - Dusk",
+      "en": "Battlefield - Dusk"
+    },
+    {
+      "index": 313,
+      "id": 313,
+      "jp": "決戦場-夜",
+      "en_original": "Battlefield - Night",
+      "en": "Battlefield - Night"
+    },
+    {
+      "index": 314,
+      "id": 314,
+      "jp": "一般",
+      "en_original": "Untrained",
+      "en": "Untrained"
+    },
+    {
+      "index": 315,
+      "id": 315,
+      "jp": "新忍",
+      "en_original": "Novice",
+      "en": "Novice"
+    },
+    {
+      "index": 316,
+      "id": 316,
+      "jp": "下忍",
+      "en_original": "Lesser",
+      "en": "Lesser"
+    },
+    {
+      "index": 317,
+      "id": 317,
+      "jp": "中忍",
+      "en_original": "Middle",
+      "en": "Middle"
+    },
+    {
+      "index": 318,
+      "id": 318,
+      "jp": "上忍",
+      "en_original": "Greater",
+      "en": "Greater"
+    },
+    {
+      "index": 319,
+      "id": 319,
+      "jp": "隠密",
+      "en_original": "Assassin",
+      "en": "Assassin"
+    },
+    {
+      "index": 320,
+      "id": 320,
+      "jp": "特上忍",
+      "en_original": "Special",
+      "en": "Special"
+    },
+    {
+      "index": 321,
+      "id": 321,
+      "jp": "最上忍",
+      "en_original": "Superior",
+      "en": "Superior"
+    },
+    {
+      "index": 322,
+      "id": 322,
+      "jp": "天上忍",
+      "en_original": "Elite",
+      "en": "Elite"
+    },
+    {
+      "index": 323,
+      "id": 323,
+      "jp": "極上忍",
+      "en_original": "Major",
+      "en": "Major"
+    },
+    {
+      "index": 324,
+      "id": 324,
+      "jp": "餓忍（九）",
+      "en_original": "Ganin",
+      "en": "Ganin"
+    },
+    {
+      "index": 325,
+      "id": 325,
+      "jp": "絶忍（八）",
+      "en_original": "Zetsunin",
+      "en": "Zetsunin"
+    },
+    {
+      "index": 326,
+      "id": 326,
+      "jp": "轟忍（七）",
+      "en_original": "Gounin",
+      "en": "Gounin"
+    },
+    {
+      "index": 327,
+      "id": 327,
+      "jp": "虚忍（六）",
+      "en_original": "Kyonin",
+      "en": "Kyonin"
+    },
+    {
+      "index": 328,
+      "id": 328,
+      "jp": "影忍（五）",
+      "en_original": "Kagenin",
+      "en": "Kagenin"
+    },
+    {
+      "index": 329,
+      "id": 329,
+      "jp": "殱忍（四）",
+      "en_original": "Sennin",
+      "en": "Sennin"
+    },
+    {
+      "index": 330,
+      "id": 330,
+      "jp": "卍忍（三）",
+      "en_original": "Manjinin",
+      "en": "Manjinin"
+    },
+    {
+      "index": 331,
+      "id": 331,
+      "jp": "朧忍（二）",
+      "en_original": "Oboronin",
+      "en": "Oboronin"
+    },
+    {
+      "index": 332,
+      "id": 332,
+      "jp": "秘忍（一）",
+      "en_original": "Hinin",
+      "en": "Hinin"
+    },
+    {
+      "index": 333,
+      "id": 333,
+      "jp": "カグラ",
+      "en_original": "Kagura",
+      "en": "Kagura"
+    },
+    {
+      "index": 334,
+      "id": 334,
+      "jp": "ショートダッシュ強化",
+      "en_original": "Enhanced Short Dash",
+      "en": "Enhanced Short Dash"
+    },
+    {
+      "index": 335,
+      "id": 335,
+      "jp": "ガード弾き受付時間延長",
+      "en_original": "Advanced Parry",
+      "en": "Advanced Parry"
+    },
+    {
+      "index": 336,
+      "id": 336,
+      "jp": "取得経験値・取得銭増加",
+      "en_original": "Increased EXP and Zeni",
+      "en": "Increased EXP and Zeni"
+    },
+    {
+      "index": 337,
+      "id": 337,
+      "jp": "ガード強化",
+      "en_original": "Enhanced Guard",
+      "en": "Enhanced Guard"
+    },
+    {
+      "index": 338,
+      "id": 338,
+      "jp": "無限飛翔乱舞",
+      "en_original": "Infinite Aerial Rave",
+      "en": "Infinite Aerial Rave"
+    },
+    {
+      "index": 339,
+      "id": 339,
+      "jp": "ショートダッシュ強化",
+      "en_original": "Enhanced Short Dash",
+      "en": "Enhanced Short Dash"
+    },
+    {
+      "index": 340,
+      "id": 340,
+      "jp": "連閃カウンター持続",
+      "en_original": "Combo Counter",
+      "en": "Combo Counter"
+    },
+    {
+      "index": 341,
+      "id": 341,
+      "jp": "挑発で忍法ゲージ回復",
+      "en_original": "NA Gauge Up w/Taunt",
+      "en": "NA Gauge Up w/Taunt"
+    },
+    {
+      "index": 342,
+      "id": 342,
+      "jp": "挑発で体力ゲージ回復",
+      "en_original": "Taunt Restores HP",
+      "en": "Taunt Restores HP"
+    },
+    {
+      "index": 343,
+      "id": 343,
+      "jp": "リミットブレイク強化",
+      "en_original": "Enhanced Limit Break",
+      "en": "Enhanced Limit Break"
+    },
+    {
+      "index": 344,
+      "id": 344,
+      "jp": "ショートダッシュ強化",
+      "en_original": "Enhanced Short Dash",
+      "en": "Enhanced Short Dash"
+    },
+    {
+      "index": 345,
+      "id": 345,
+      "jp": "体力ゲージ自動回復",
+      "en_original": "HP Regeneration",
+      "en": "HP Regeneration"
+    },
+    {
+      "index": 346,
+      "id": 346,
+      "jp": "忍法ゲージ自動回復",
+      "en_original": "Ninja Art Gauge Regen",
+      "en": "Ninja Art Gauge Regen"
+    },
+    {
+      "index": 347,
+      "id": 347,
+      "jp": "忍法ゲージ増加量アップ",
+      "en_original": "NA Gauge Building +",
+      "en": "NA Gauge Building +"
+    },
+    {
+      "index": 348,
+      "id": 348,
+      "jp": "ハイパーアーマー付加",
+      "en_original": "Knockback Resistance",
+      "en": "Knockback Resistance"
+    },
+    {
+      "index": 349,
+      "id": 349,
+      "jp": "半蔵学院５人組",
+      "en_original": "Hanzō Girls",
+      "en": "Hanzō Girls"
+    },
+    {
+      "index": 350,
+      "id": 350,
+      "jp": "焔紅蓮隊５人組",
+      "en_original": "Crimson Squad Girls",
+      "en": "Crimson Squad Girls"
+    },
+    {
+      "index": 351,
+      "id": 351,
+      "jp": "月閃女学館５人組",
+      "en_original": "Gessen Girls",
+      "en": "Gessen Girls"
+    },
+    {
+      "index": 352,
+      "id": 352,
+      "jp": "蛇女子学園５人組",
+      "en_original": "Hebijo Girls",
+      "en": "Hebijo Girls"
+    },
+    {
+      "index": 353,
+      "id": 353,
+      "jp": "朝の乾布摩擦",
+      "en_original": "Morning Dry-Brush",
+      "en": "Morning Dry-Brush"
+    },
+    {
+      "index": 354,
+      "id": 354,
+      "jp": "斑鳩と村雨お兄様",
+      "en_original": "Ikaruga and Murasame",
+      "en": "Ikaruga and Murasame"
+    },
+    {
+      "index": 355,
+      "id": 355,
+      "jp": "葛城とチョコ",
+      "en_original": "Katsuragi and Choco",
+      "en": "Katsuragi and Choco"
+    },
+    {
+      "index": 356,
+      "id": 356,
+      "jp": "雲雀の瞳の秘密",
+      "en_original": "The Secret in Her Eyes",
+      "en": "The Secret in Her Eyes"
+    },
+    {
+      "index": 357,
+      "id": 357,
+      "jp": "柳生と望",
+      "en_original": "Yagyū and Nozomi",
+      "en": "Yagyū and Nozomi"
+    },
+    {
+      "index": 358,
+      "id": 358,
+      "jp": "飛鳥、舞い忍びます！",
+      "en_original": "I Will Not Abide You!",
+      "en": "I Will Not Abide You!"
+    },
+    {
+      "index": 359,
+      "id": 359,
+      "jp": "夜桜と大家族",
+      "en_original": "Yozakura's Big Family",
+      "en": "Yozakura's Big Family"
+    },
+    {
+      "index": 360,
+      "id": 360,
+      "jp": "黒影との出会い",
+      "en_original": "Face Kurokage",
+      "en": "Face Kurokage"
+    },
+    {
+      "index": 361,
+      "id": 361,
+      "jp": "同郷の幼馴染",
+      "en_original": "Hometown Friends ",
+      "en": "Hometown Friends "
+    },
+    {
+      "index": 362,
+      "id": 362,
+      "jp": "和解",
+      "en_original": "Reconciliation",
+      "en": "Reconciliation"
+    },
+    {
+      "index": 363,
+      "id": 363,
+      "jp": "美野里と追いかけっこ",
+      "en_original": "Chasing Grandpa",
+      "en": "Chasing Grandpa"
+    },
+    {
+      "index": 364,
+      "id": 364,
+      "jp": "たたずむ半蔵",
+      "en_original": "The Great Hanzō ",
+      "en": "The Great Hanzō "
+    },
+    {
+      "index": 365,
+      "id": 365,
+      "jp": "復活の狼煙",
+      "en_original": "Sending out a Signal",
+      "en": "Sending out a Signal"
+    },
+    {
+      "index": 366,
+      "id": 366,
+      "jp": "両姫の面影",
+      "en_original": "Memories of Ryōki",
+      "en": "Memories of Ryōki"
+    },
+    {
+      "index": 367,
+      "id": 367,
+      "jp": "復讐の引き金",
+      "en_original": "Trigger of Vengeance",
+      "en": "Trigger of Vengeance"
+    },
+    {
+      "index": 368,
+      "id": 368,
+      "jp": "選抜メンバーの絆",
+      "en_original": "Bonds of Friendship",
+      "en": "Bonds of Friendship"
+    },
+    {
+      "index": 369,
+      "id": 369,
+      "jp": "焔の帰路",
+      "en_original": "Homura Returns ",
+      "en": "Homura Returns "
+    },
+    {
+      "index": 370,
+      "id": 370,
+      "jp": "家電量販店にて執筆",
+      "en_original": "Online Writing",
+      "en": "Online Writing"
+    },
+    {
+      "index": 371,
+      "id": 371,
+      "jp": "幼馴染との再会",
+      "en_original": "Old Friends' Reunion",
+      "en": "Old Friends' Reunion"
+    },
+    {
+      "index": 372,
+      "id": 372,
+      "jp": "ツンデレというもの",
+      "en_original": "...With a Heart of Gold",
+      "en": "...With a Heart of Gold"
+    },
+    {
+      "index": 373,
+      "id": 373,
+      "jp": "Love&Peace",
+      "en_original": "Love ＆ Peace",
+      "en": "Love ＆ Peace"
+    },
+    {
+      "index": 374,
+      "id": 374,
+      "jp": "忍の道を舞い突き進む！",
+      "en_original": "The Way of Shinobi!",
+      "en": "The Way of Shinobi!"
+    },
+    {
+      "index": 375,
+      "id": 375,
+      "jp": "みんなで太巻き！",
+      "en_original": "Sushi with Friends!",
+      "en": "Sushi with Friends!"
+    },
+    {
+      "index": 376,
+      "id": 376,
+      "jp": "世直しの行く末",
+      "en_original": "After Disciplining",
+      "en": "After Disciplining"
+    },
+    {
+      "index": 377,
+      "id": 377,
+      "jp": "セクハラクイーン決定戦！",
+      "en_original": "The Cop-A-Feel Queen!",
+      "en": "The Cop-A-Feel Queen!"
+    },
+    {
+      "index": 378,
+      "id": 378,
+      "jp": "女の戦い",
+      "en_original": "Girl Fight",
+      "en": "Girl Fight"
+    },
+    {
+      "index": 379,
+      "id": 379,
+      "jp": "お誕生日おめでとう！",
+      "en_original": "Happy Birthday!",
+      "en": "Happy Birthday!"
+    },
+    {
+      "index": 380,
+      "id": 380,
+      "jp": "ヤドカリ！",
+      "en_original": "Hermit Crab!",
+      "en": "Hermit Crab!"
+    },
+    {
+      "index": 381,
+      "id": 381,
+      "jp": "パンがないなら……",
+      "en_original": "Let Me Eat Cake",
+      "en": "Let Me Eat Cake"
+    },
+    {
+      "index": 382,
+      "id": 382,
+      "jp": "トキメキのあるひととき",
+      "en_original": "Happy Feelings",
+      "en": "Happy Feelings"
+    },
+    {
+      "index": 383,
+      "id": 383,
+      "jp": "戦国スーパーウォーズごっこ",
+      "en_original": "Sengoku Super Wars ",
+      "en": "Sengoku Super Wars "
+    },
+    {
+      "index": 384,
+      "id": 384,
+      "jp": "被虐の春花",
+      "en_original": "Masochistic Haruka",
+      "en": "Masochistic Haruka"
+    },
+    {
+      "index": 385,
+      "id": 385,
+      "jp": "可愛いは正義！",
+      "en_original": "Cuteness is Justice!",
+      "en": "Cuteness is Justice!"
+    },
+    {
+      "index": 386,
+      "id": 386,
+      "jp": "お面の下の素顔",
+      "en_original": "Her True Face ",
+      "en": "Her True Face "
+    },
+    {
+      "index": 387,
+      "id": 387,
+      "jp": "鉄拳は砕けない",
+      "en_original": "Fists of Steel",
+      "en": "Fists of Steel"
+    },
+    {
+      "index": 388,
+      "id": 388,
+      "jp": "ブログの女王の末路",
+      "en_original": "The Blog Queen Falls",
+      "en": "The Blog Queen Falls"
+    },
+    {
+      "index": 389,
+      "id": 389,
+      "jp": "もやしパラダイス",
+      "en_original": "Bean Sprout Paradise",
+      "en": "Bean Sprout Paradise"
+    },
+    {
+      "index": 390,
+      "id": 390,
+      "jp": "女子ですから",
+      "en_original": "Because I'm a Girl",
+      "en": "Because I'm a Girl"
+    },
+    {
+      "index": 391,
+      "id": 391,
+      "jp": "おやすみべべたん",
+      "en_original": "Good Night, Bebeby",
+      "en": "Good Night, Bebeby"
+    },
+    {
+      "index": 392,
+      "id": 392,
+      "jp": "バラ色の瞬間",
+      "en_original": "Rose-Colored Moments",
+      "en": "Rose-Colored Moments"
+    },
+    {
+      "index": 393,
+      "id": 393,
+      "jp": "こうだったらいいのに……",
+      "en_original": "I Wish I Were Like...",
+      "en": "I Wish I Were Like..."
+    },
+    {
+      "index": 394,
+      "id": 394,
+      "jp": "メス犬の遠吠え",
+      "en_original": "Howling at the Moon",
+      "en": "Howling at the Moon"
+    },
+    {
+      "index": 395,
+      "id": 395,
+      "jp": "卒業",
+      "en_original": "Graduation",
+      "en": "Graduation"
+    },
+    {
+      "index": 396,
+      "id": 396,
+      "jp": "世界に平和をラブ＆ピース！",
+      "en_original": "Love ＆ Peace!",
+      "en": "Love ＆ Peace!"
+    },
+    {
+      "index": 397,
+      "id": 397,
+      "jp": "画像049",
+      "en_original": "画像049",
+      "en": "画像049"
+    },
+    {
+      "index": 398,
+      "id": 398,
+      "jp": "画像050",
+      "en_original": "画像050",
+      "en": "画像050"
+    },
+    {
+      "index": 399,
+      "id": 399,
+      "jp": "画像051",
+      "en_original": "画像051",
+      "en": "画像051"
+    },
+    {
+      "index": 400,
+      "id": 400,
+      "jp": "画像052",
+      "en_original": "画像052",
+      "en": "画像052"
+    },
+    {
+      "index": 401,
+      "id": 401,
+      "jp": "画像053",
+      "en_original": "画像053",
+      "en": "画像053"
+    },
+    {
+      "index": 402,
+      "id": 402,
+      "jp": "画像054",
+      "en_original": "画像054",
+      "en": "画像054"
+    },
+    {
+      "index": 403,
+      "id": 403,
+      "jp": "画像055",
+      "en_original": "画像055",
+      "en": "画像055"
+    },
+    {
+      "index": 404,
+      "id": 404,
+      "jp": "画像056",
+      "en_original": "画像056",
+      "en": "画像056"
+    },
+    {
+      "index": 405,
+      "id": 405,
+      "jp": "画像057",
+      "en_original": "画像057",
+      "en": "画像057"
+    },
+    {
+      "index": 406,
+      "id": 406,
+      "jp": "画像058",
+      "en_original": "画像058",
+      "en": "画像058"
+    },
+    {
+      "index": 407,
+      "id": 407,
+      "jp": "画像059",
+      "en_original": "画像059",
+      "en": "画像059"
+    },
+    {
+      "index": 408,
+      "id": 408,
+      "jp": "画像060",
+      "en_original": "画像060",
+      "en": "画像060"
+    },
+    {
+      "index": 409,
+      "id": 409,
+      "jp": "画像061",
+      "en_original": "画像061",
+      "en": "画像061"
+    },
+    {
+      "index": 410,
+      "id": 410,
+      "jp": "画像062",
+      "en_original": "画像062",
+      "en": "画像062"
+    },
+    {
+      "index": 411,
+      "id": 411,
+      "jp": "画像063",
+      "en_original": "画像063",
+      "en": "画像063"
+    },
+    {
+      "index": 412,
+      "id": 412,
+      "jp": "画像064",
+      "en_original": "画像064",
+      "en": "画像064"
+    },
+    {
+      "index": 413,
+      "id": 413,
+      "jp": "画像065",
+      "en_original": "画像065",
+      "en": "画像065"
+    },
+    {
+      "index": 414,
+      "id": 414,
+      "jp": "画像066",
+      "en_original": "画像066",
+      "en": "画像066"
+    },
+    {
+      "index": 415,
+      "id": 415,
+      "jp": "画像067",
+      "en_original": "画像067",
+      "en": "画像067"
+    },
+    {
+      "index": 416,
+      "id": 416,
+      "jp": "画像068",
+      "en_original": "画像068",
+      "en": "画像068"
+    },
+    {
+      "index": 417,
+      "id": 417,
+      "jp": "画像069",
+      "en_original": "画像069",
+      "en": "画像069"
+    },
+    {
+      "index": 418,
+      "id": 418,
+      "jp": "画像070",
+      "en_original": "画像070",
+      "en": "画像070"
+    },
+    {
+      "index": 419,
+      "id": 419,
+      "jp": "画像071",
+      "en_original": "画像071",
+      "en": "画像071"
+    },
+    {
+      "index": 420,
+      "id": 420,
+      "jp": "画像072",
+      "en_original": "画像072",
+      "en": "画像072"
+    },
+    {
+      "index": 421,
+      "id": 421,
+      "jp": "画像073",
+      "en_original": "画像073",
+      "en": "画像073"
+    },
+    {
+      "index": 422,
+      "id": 422,
+      "jp": "画像074",
+      "en_original": "画像074",
+      "en": "画像074"
+    },
+    {
+      "index": 423,
+      "id": 423,
+      "jp": "画像075",
+      "en_original": "画像075",
+      "en": "画像075"
+    },
+    {
+      "index": 424,
+      "id": 424,
+      "jp": "画像076",
+      "en_original": "画像076",
+      "en": "画像076"
+    },
+    {
+      "index": 425,
+      "id": 425,
+      "jp": "画像077",
+      "en_original": "画像077",
+      "en": "画像077"
+    },
+    {
+      "index": 426,
+      "id": 426,
+      "jp": "画像078",
+      "en_original": "画像078",
+      "en": "画像078"
+    },
+    {
+      "index": 427,
+      "id": 427,
+      "jp": "画像079",
+      "en_original": "画像079",
+      "en": "画像079"
+    },
+    {
+      "index": 428,
+      "id": 428,
+      "jp": "画像080",
+      "en_original": "画像080",
+      "en": "画像080"
+    },
+    {
+      "index": 429,
+      "id": 429,
+      "jp": "画像081",
+      "en_original": "画像081",
+      "en": "画像081"
+    },
+    {
+      "index": 430,
+      "id": 430,
+      "jp": "画像082",
+      "en_original": "画像082",
+      "en": "画像082"
+    },
+    {
+      "index": 431,
+      "id": 431,
+      "jp": "画像083",
+      "en_original": "画像083",
+      "en": "画像083"
+    },
+    {
+      "index": 432,
+      "id": 432,
+      "jp": "画像084",
+      "en_original": "画像084",
+      "en": "画像084"
+    },
+    {
+      "index": 433,
+      "id": 433,
+      "jp": "画像085",
+      "en_original": "画像085",
+      "en": "画像085"
+    },
+    {
+      "index": 434,
+      "id": 434,
+      "jp": "画像086",
+      "en_original": "画像086",
+      "en": "画像086"
+    },
+    {
+      "index": 435,
+      "id": 435,
+      "jp": "画像087",
+      "en_original": "画像087",
+      "en": "画像087"
+    },
+    {
+      "index": 436,
+      "id": 436,
+      "jp": "画像088",
+      "en_original": "画像088",
+      "en": "画像088"
+    },
+    {
+      "index": 437,
+      "id": 437,
+      "jp": "画像089",
+      "en_original": "画像089",
+      "en": "画像089"
+    },
+    {
+      "index": 438,
+      "id": 438,
+      "jp": "画像090",
+      "en_original": "画像090",
+      "en": "画像090"
+    },
+    {
+      "index": 439,
+      "id": 439,
+      "jp": "画像091",
+      "en_original": "画像091",
+      "en": "画像091"
+    },
+    {
+      "index": 440,
+      "id": 440,
+      "jp": "画像092",
+      "en_original": "画像092",
+      "en": "画像092"
+    },
+    {
+      "index": 441,
+      "id": 441,
+      "jp": "画像093",
+      "en_original": "画像093",
+      "en": "画像093"
+    },
+    {
+      "index": 442,
+      "id": 442,
+      "jp": "画像094",
+      "en_original": "画像094",
+      "en": "画像094"
+    },
+    {
+      "index": 443,
+      "id": 443,
+      "jp": "画像095",
+      "en_original": "画像095",
+      "en": "画像095"
+    },
+    {
+      "index": 444,
+      "id": 444,
+      "jp": "画像096",
+      "en_original": "画像096",
+      "en": "画像096"
+    },
+    {
+      "index": 445,
+      "id": 445,
+      "jp": "画像097",
+      "en_original": "画像097",
+      "en": "画像097"
+    },
+    {
+      "index": 446,
+      "id": 446,
+      "jp": "画像098",
+      "en_original": "画像098",
+      "en": "画像098"
+    },
+    {
+      "index": 447,
+      "id": 447,
+      "jp": "画像099",
+      "en_original": "画像099",
+      "en": "画像099"
+    },
+    {
+      "index": 448,
+      "id": 448,
+      "jp": "画像100",
+      "en_original": "画像100",
+      "en": "画像100"
+    },
+    {
+      "index": 449,
+      "id": 449,
+      "jp": "画像101",
+      "en_original": "画像101",
+      "en": "画像101"
+    },
+    {
+      "index": 450,
+      "id": 450,
+      "jp": "画像102",
+      "en_original": "画像102",
+      "en": "画像102"
+    },
+    {
+      "index": 451,
+      "id": 451,
+      "jp": "画像103",
+      "en_original": "画像103",
+      "en": "画像103"
+    },
+    {
+      "index": 452,
+      "id": 452,
+      "jp": "画像104",
+      "en_original": "画像104",
+      "en": "画像104"
+    },
+    {
+      "index": 453,
+      "id": 453,
+      "jp": "画像105",
+      "en_original": "画像105",
+      "en": "画像105"
+    },
+    {
+      "index": 454,
+      "id": 454,
+      "jp": "画像106",
+      "en_original": "画像106",
+      "en": "画像106"
+    },
+    {
+      "index": 455,
+      "id": 455,
+      "jp": "画像107",
+      "en_original": "画像107",
+      "en": "画像107"
+    },
+    {
+      "index": 456,
+      "id": 456,
+      "jp": "画像108",
+      "en_original": "画像108",
+      "en": "画像108"
+    },
+    {
+      "index": 457,
+      "id": 457,
+      "jp": "画像109",
+      "en_original": "画像109",
+      "en": "画像109"
+    },
+    {
+      "index": 458,
+      "id": 458,
+      "jp": "画像110",
+      "en_original": "画像110",
+      "en": "画像110"
+    },
+    {
+      "index": 459,
+      "id": 459,
+      "jp": "画像111",
+      "en_original": "画像111",
+      "en": "画像111"
+    },
+    {
+      "index": 460,
+      "id": 460,
+      "jp": "画像112",
+      "en_original": "画像112",
+      "en": "画像112"
+    },
+    {
+      "index": 461,
+      "id": 461,
+      "jp": "画像113",
+      "en_original": "画像113",
+      "en": "画像113"
+    },
+    {
+      "index": 462,
+      "id": 462,
+      "jp": "画像114",
+      "en_original": "画像114",
+      "en": "画像114"
+    },
+    {
+      "index": 463,
+      "id": 463,
+      "jp": "画像115",
+      "en_original": "画像115",
+      "en": "画像115"
+    },
+    {
+      "index": 464,
+      "id": 464,
+      "jp": "画像116",
+      "en_original": "画像116",
+      "en": "画像116"
+    },
+    {
+      "index": 465,
+      "id": 465,
+      "jp": "画像117",
+      "en_original": "画像117",
+      "en": "画像117"
+    },
+    {
+      "index": 466,
+      "id": 466,
+      "jp": "画像118",
+      "en_original": "画像118",
+      "en": "画像118"
+    },
+    {
+      "index": 467,
+      "id": 467,
+      "jp": "画像119",
+      "en_original": "画像119",
+      "en": "画像119"
+    },
+    {
+      "index": 468,
+      "id": 468,
+      "jp": "画像120",
+      "en_original": "画像120",
+      "en": "画像120"
+    },
+    {
+      "index": 469,
+      "id": 469,
+      "jp": "画像121",
+      "en_original": "画像121",
+      "en": "画像121"
+    },
+    {
+      "index": 470,
+      "id": 470,
+      "jp": "画像122",
+      "en_original": "画像122",
+      "en": "画像122"
+    },
+    {
+      "index": 471,
+      "id": 471,
+      "jp": "画像123",
+      "en_original": "画像123",
+      "en": "画像123"
+    },
+    {
+      "index": 472,
+      "id": 472,
+      "jp": "画像124",
+      "en_original": "画像124",
+      "en": "画像124"
+    },
+    {
+      "index": 473,
+      "id": 473,
+      "jp": "画像125",
+      "en_original": "画像125",
+      "en": "画像125"
+    },
+    {
+      "index": 474,
+      "id": 474,
+      "jp": "画像126",
+      "en_original": "画像126",
+      "en": "画像126"
+    },
+    {
+      "index": 475,
+      "id": 475,
+      "jp": "画像127",
+      "en_original": "画像127",
+      "en": "画像127"
+    },
+    {
+      "index": 476,
+      "id": 476,
+      "jp": "画像128",
+      "en_original": "画像128",
+      "en": "画像128"
+    },
+    {
+      "index": 477,
+      "id": 477,
+      "jp": "閃乱カグラSV OP",
+      "en_original": "Opening Movie",
+      "en": "Opening Movie"
+    },
+    {
+      "index": 478,
+      "id": 478,
+      "jp": "動画02",
+      "en_original": "動画02",
+      "en": "動画02"
+    },
+    {
+      "index": 479,
+      "id": 479,
+      "jp": "動画03",
+      "en_original": "動画03",
+      "en": "動画03"
+    },
+    {
+      "index": 480,
+      "id": 480,
+      "jp": "動画04",
+      "en_original": "動画04",
+      "en": "動画04"
+    },
+    {
+      "index": 481,
+      "id": 481,
+      "jp": "動画05",
+      "en_original": "動画05",
+      "en": "動画05"
+    },
+    {
+      "index": 482,
+      "id": 482,
+      "jp": "動画06",
+      "en_original": "動画06",
+      "en": "動画06"
+    },
+    {
+      "index": 483,
+      "id": 483,
+      "jp": "動画07",
+      "en_original": "動画07",
+      "en": "動画07"
+    },
+    {
+      "index": 484,
+      "id": 484,
+      "jp": "動画08",
+      "en_original": "動画08",
+      "en": "動画08"
+    },
+    {
+      "index": 485,
+      "id": 485,
+      "jp": "動画09",
+      "en_original": "動画09",
+      "en": "動画09"
+    },
+    {
+      "index": 486,
+      "id": 486,
+      "jp": "動画10",
+      "en_original": "動画10",
+      "en": "動画10"
+    },
+    {
+      "index": 487,
+      "id": 487,
+      "jp": "動画11",
+      "en_original": "動画11",
+      "en": "動画11"
+    },
+    {
+      "index": 488,
+      "id": 488,
+      "jp": "動画12",
+      "en_original": "動画12",
+      "en": "動画12"
+    },
+    {
+      "index": 489,
+      "id": 489,
+      "jp": "動画13",
+      "en_original": "動画13",
+      "en": "動画13"
+    },
+    {
+      "index": 490,
+      "id": 490,
+      "jp": "動画14",
+      "en_original": "動画14",
+      "en": "動画14"
+    },
+    {
+      "index": 491,
+      "id": 491,
+      "jp": "動画15",
+      "en_original": "動画15",
+      "en": "動画15"
+    },
+    {
+      "index": 492,
+      "id": 492,
+      "jp": "動画16",
+      "en_original": "動画16",
+      "en": "動画16"
+    },
+    {
+      "index": 493,
+      "id": 493,
+      "jp": "飛鳥ボイスセット",
+      "en_original": "Asuka's Voice Set",
+      "en": "Asuka's Voice Set"
+    },
+    {
+      "index": 494,
+      "id": 494,
+      "jp": "斑鳩ボイスセット",
+      "en_original": "Ikaruga's Voice Set",
+      "en": "Ikaruga's Voice Set"
+    },
+    {
+      "index": 495,
+      "id": 495,
+      "jp": "葛城ボイスセット",
+      "en_original": "Katsuragi's Voice Set",
+      "en": "Katsuragi's Voice Set"
+    },
+    {
+      "index": 496,
+      "id": 496,
+      "jp": "柳生ボイスセット",
+      "en_original": "Yagyū's Voice Set",
+      "en": "Yagyū's Voice Set"
+    },
+    {
+      "index": 497,
+      "id": 497,
+      "jp": "雲雀ボイスセット",
+      "en_original": "Hibari's Voice Set",
+      "en": "Hibari's Voice Set"
+    },
+    {
+      "index": 498,
+      "id": 498,
+      "jp": "焔ボイスセット",
+      "en_original": "Homura's Voice Set",
+      "en": "Homura's Voice Set"
+    },
+    {
+      "index": 499,
+      "id": 499,
+      "jp": "詠ボイスセット",
+      "en_original": "Yomi's Voice Set",
+      "en": "Yomi's Voice Set"
+    },
+    {
+      "index": 500,
+      "id": 500,
+      "jp": "日影ボイスセット",
+      "en_original": "Hikage's Voice Set",
+      "en": "Hikage's Voice Set"
+    },
+    {
+      "index": 501,
+      "id": 501,
+      "jp": "未来ボイスセット",
+      "en_original": "Mirai's Voice Set",
+      "en": "Mirai's Voice Set"
+    },
+    {
+      "index": 502,
+      "id": 502,
+      "jp": "春花ボイスセット",
+      "en_original": "Haruka's Voice Set",
+      "en": "Haruka's Voice Set"
+    },
+    {
+      "index": 503,
+      "id": 503,
+      "jp": "雪泉ボイスセット",
+      "en_original": "Yumi's Voice Set",
+      "en": "Yumi's Voice Set"
+    },
+    {
+      "index": 504,
+      "id": 504,
+      "jp": "叢ボイスセット",
+      "en_original": "Murakumo's Voice Set",
+      "en": "Murakumo's Voice Set"
+    },
+    {
+      "index": 505,
+      "id": 505,
+      "jp": "夜桜ボイスセット",
+      "en_original": "Yozakura's Voice Set",
+      "en": "Yozakura's Voice Set"
+    },
+    {
+      "index": 506,
+      "id": 506,
+      "jp": "四季ボイスセット",
+      "en_original": "Shiki's Voice Set",
+      "en": "Shiki's Voice Set"
+    },
+    {
+      "index": 507,
+      "id": 507,
+      "jp": "美野里ボイスセット",
+      "en_original": "Minori's Voice Set",
+      "en": "Minori's Voice Set"
+    },
+    {
+      "index": 508,
+      "id": 508,
+      "jp": "雅緋ボイスセット",
+      "en_original": "Miyabi's Voice Set",
+      "en": "Miyabi's Voice Set"
+    },
+    {
+      "index": 509,
+      "id": 509,
+      "jp": "紫ボイスセット",
+      "en_original": "Murasaki's Voice Set",
+      "en": "Murasaki's Voice Set"
+    },
+    {
+      "index": 510,
+      "id": 510,
+      "jp": "忌夢ボイスセット",
+      "en_original": "Imu's Voice Set",
+      "en": "Imu's Voice Set"
+    },
+    {
+      "index": 511,
+      "id": 511,
+      "jp": "両備ボイスセット",
+      "en_original": "Ryōbi's Voice Set",
+      "en": "Ryōbi's Voice Set"
+    },
+    {
+      "index": 512,
+      "id": 512,
+      "jp": "両奈ボイスセット",
+      "en_original": "Ryōna's Voice Set",
+      "en": "Ryōna's Voice Set"
+    },
+    {
+      "index": 513,
+      "id": 513,
+      "jp": "大道寺先輩ボイスセット",
+      "en_original": "Daidōji's Voice Set",
+      "en": "Daidōji's Voice Set"
+    },
+    {
+      "index": 514,
+      "id": 514,
+      "jp": "凛ボイスセット",
+      "en_original": "Rin's Voice Set",
+      "en": "Rin's Voice Set"
+    },
+    {
+      "index": 515,
+      "id": 515,
+      "jp": "アニメボイスセット",
+      "en_original": "Anime Voice Set",
+      "en": "Anime Voice Set"
+    },
+    {
+      "index": 516,
+      "id": 516,
+      "jp": "忍の心得",
+      "en_original": "The Shinobi Principle",
+      "en": "The Shinobi Principle"
+    },
+    {
+      "index": 517,
+      "id": 517,
+      "jp": "半蔵学院にて",
+      "en_original": "At Hanzō Academy",
+      "en": "At Hanzō Academy"
+    },
+    {
+      "index": 518,
+      "id": 518,
+      "jp": "蛇女子学園にて",
+      "en_original": "At Hebijo Academy",
+      "en": "At Hebijo Academy"
+    },
+    {
+      "index": 519,
+      "id": 519,
+      "jp": "月閃女学館にて",
+      "en_original": "At Gessen Academy",
+      "en": "At Gessen Academy"
+    },
+    {
+      "index": 520,
+      "id": 520,
+      "jp": "試練の道",
+      "en_original": "The Path of Challenges",
+      "en": "The Path of Challenges"
+    },
+    {
+      "index": 521,
+      "id": 521,
+      "jp": "暴れちゃダメだよ商店街",
+      "en_original": "Shop District Rampage",
+      "en": "Shop District Rampage"
+    },
+    {
+      "index": 522,
+      "id": 522,
+      "jp": "雪山を行く",
+      "en_original": "Snowy Mountain Climb",
+      "en": "Snowy Mountain Climb"
+    },
+    {
+      "index": 523,
+      "id": 523,
+      "jp": "砂浜でプルルン！",
+      "en_original": "Bouncing on the Beach!",
+      "en": "Bouncing on the Beach!"
+    },
+    {
+      "index": 524,
+      "id": 524,
+      "jp": "少女達の証明",
+      "en_original": "Proof of Strength",
+      "en": "Proof of Strength"
+    },
+    {
+      "index": 525,
+      "id": 525,
+      "jp": "半蔵流を背負う",
+      "en_original": "Successor of Hanzō",
+      "en": "Successor of Hanzō"
+    },
+    {
+      "index": 526,
+      "id": 526,
+      "jp": "飛燕使いの器",
+      "en_original": "Hien's Caliber",
+      "en": "Hien's Caliber"
+    },
+    {
+      "index": 527,
+      "id": 527,
+      "jp": "父のため母のため",
+      "en_original": "For Father and Mother",
+      "en": "For Father and Mother"
+    },
+    {
+      "index": 528,
+      "id": 528,
+      "jp": "悲しみのリボン",
+      "en_original": "Ribbon of Sorrow",
+      "en": "Ribbon of Sorrow"
+    },
+    {
+      "index": 529,
+      "id": 529,
+      "jp": "華眼のちから",
+      "en_original": "The Power of Kagan",
+      "en": "The Power of Kagan"
+    },
+    {
+      "index": 530,
+      "id": 530,
+      "jp": "紅い本心",
+      "en_original": "Crimson Heart",
+      "en": "Crimson Heart"
+    },
+    {
+      "index": 531,
+      "id": 531,
+      "jp": "魂をmoyashiて",
+      "en_original": "Sprouts of Fire",
+      "en": "Sprouts of Fire"
+    },
+    {
+      "index": 532,
+      "id": 532,
+      "jp": "影に光",
+      "en_original": "Shadow and Light",
+      "en": "Shadow and Light"
+    },
+    {
+      "index": 533,
+      "id": 533,
+      "jp": "未来と仏麗",
+      "en_original": "Mirai and Futsure",
+      "en": "Mirai and Futsure"
+    },
+    {
+      "index": 534,
+      "id": 534,
+      "jp": "オトナの遊び",
+      "en_original": "Fun for Adults",
+      "en": "Fun for Adults"
+    },
+    {
+      "index": 535,
+      "id": 535,
+      "jp": "黒影様に捧ぐ",
+      "en_original": "For Master Kurokage",
+      "en": "For Master Kurokage"
+    },
+    {
+      "index": 536,
+      "id": 536,
+      "jp": "お面の令嬢",
+      "en_original": "Masked Princess",
+      "en": "Masked Princess"
+    },
+    {
+      "index": 537,
+      "id": 537,
+      "jp": "自由の花吹雪",
+      "en_original": "Floral Freedom",
+      "en": "Floral Freedom"
+    },
+    {
+      "index": 538,
+      "id": 538,
+      "jp": "イガイト・マジ",
+      "en_original": "For Serious",
+      "en": "For Serious"
+    },
+    {
+      "index": 539,
+      "id": 539,
+      "jp": "遊ぶのっ！",
+      "en_original": "Let's Play!",
+      "en": "Let's Play!"
+    },
+    {
+      "index": 540,
+      "id": 540,
+      "jp": "道元に誓う",
+      "en_original": "Swear to Dōgen",
+      "en": "Swear to Dōgen"
+    },
+    {
+      "index": 541,
+      "id": 541,
+      "jp": "傷への償い",
+      "en_original": "For Your Scar",
+      "en": "For Your Scar"
+    },
+    {
+      "index": 542,
+      "id": 542,
+      "jp": "ボクの全て",
+      "en_original": "My Everything",
+      "en": "My Everything"
+    },
+    {
+      "index": 543,
+      "id": 543,
+      "jp": "転じた訳",
+      "en_original": "Wayward Thoughts",
+      "en": "Wayward Thoughts"
+    },
+    {
+      "index": 544,
+      "id": 544,
+      "jp": "超★マゾヒズム",
+      "en_original": "Super Duper Masochism",
+      "en": "Super Duper Masochism"
+    },
+    {
+      "index": 545,
+      "id": 545,
+      "jp": "留まる理由",
+      "en_original": "The Reason to Stay",
+      "en": "The Reason to Stay"
+    },
+    {
+      "index": 546,
+      "id": 546,
+      "jp": "凛として咲く",
+      "en_original": "Blossom",
+      "en": "Blossom"
+    },
+    {
+      "index": 547,
+      "id": 547,
+      "jp": "半蔵集いの間",
+      "en_original": "Hanzō Ninja Room",
+      "en": "Hanzō Ninja Room"
+    },
+    {
+      "index": 548,
+      "id": 548,
+      "jp": "抜忍の隠れ家",
+      "en_original": "Renegades' Hideout",
+      "en": "Renegades' Hideout"
+    },
+    {
+      "index": 549,
+      "id": 549,
+      "jp": "月閃集いの間",
+      "en_original": "Gessen Ninja Room",
+      "en": "Gessen Ninja Room"
+    },
+    {
+      "index": 550,
+      "id": 550,
+      "jp": "蛇女集いの間",
+      "en_original": "Hebijo Ninja Room",
+      "en": "Hebijo Ninja Room"
+    },
+    {
+      "index": 551,
+      "id": 551,
+      "jp": "張り詰めた糸",
+      "en_original": "Strained Strings",
+      "en": "Strained Strings"
+    },
+    {
+      "index": 552,
+      "id": 552,
+      "jp": "ウフフな話",
+      "en_original": "Interesting Story",
+      "en": "Interesting Story"
+    },
+    {
+      "index": 553,
+      "id": 553,
+      "jp": "覚悟と向き合う",
+      "en_original": "Determination",
+      "en": "Determination"
+    },
+    {
+      "index": 554,
+      "id": 554,
+      "jp": "炎に飛び込む",
+      "en_original": "Jump in the Fire",
+      "en": "Jump in the Fire"
+    },
+    {
+      "index": 555,
+      "id": 555,
+      "jp": "その先にあるもの",
+      "en_original": "Things Ahead",
+      "en": "Things Ahead"
+    },
+    {
+      "index": 556,
+      "id": 556,
+      "jp": "あの日あの時……",
+      "en_original": "That Day, That Time...",
+      "en": "That Day, That Time..."
+    },
+    {
+      "index": 557,
+      "id": 557,
+      "jp": "戦いの意味",
+      "en_original": "What it Means to Fight",
+      "en": "What it Means to Fight"
+    },
+    {
+      "index": 558,
+      "id": 558,
+      "jp": "お買い物",
+      "en_original": "Shopping",
+      "en": "Shopping"
+    },
+    {
+      "index": 559,
+      "id": 559,
+      "jp": "華々の覚悟（インスト）",
+      "en_original": "Resolution of Blooms (Inst)",
+      "en": "Resolution of Blooms (Inst)"
+    },
+    {
+      "index": 560,
+      "id": 560,
+      "jp": "華々の覚悟（歌入り）",
+      "en_original": "Resolution of Blooms",
+      "en": "Resolution of Blooms"
+    },
+    {
+      "index": 561,
+      "id": 561,
+      "jp": "月光",
+      "en_original": "Moonlight",
+      "en": "Moonlight"
+    },
+    {
+      "index": 562,
+      "id": 562,
+      "jp": "乱れ咲き",
+      "en_original": "Chaos in Bloom",
+      "en": "Chaos in Bloom"
+    },
+    {
+      "index": 563,
+      "id": 563,
+      "jp": "紅蓮の掟目",
+      "en_original": "The Crimson Law",
+      "en": "The Crimson Law"
+    },
+    {
+      "index": 564,
+      "id": 564,
+      "jp": "BGMバッファ06",
+      "en_original": "BGMバッファ06",
+      "en": "BGMバッファ06"
+    },
+    {
+      "index": 565,
+      "id": 565,
+      "jp": "BGMバッファ07",
+      "en_original": "BGMバッファ07",
+      "en": "BGMバッファ07"
+    },
+    {
+      "index": 566,
+      "id": 566,
+      "jp": "BGMバッファ08",
+      "en_original": "BGMバッファ08",
+      "en": "BGMバッファ08"
+    },
+    {
+      "index": 567,
+      "id": 567,
+      "jp": "BGMバッファ09",
+      "en_original": "BGMバッファ09",
+      "en": "BGMバッファ09"
+    },
+    {
+      "index": 568,
+      "id": 568,
+      "jp": "BGMバッファ10",
+      "en_original": "BGMバッファ10",
+      "en": "BGMバッファ10"
+    },
+    {
+      "index": 569,
+      "id": 569,
+      "jp": "BGMバッファ11",
+      "en_original": "BGMバッファ11",
+      "en": "BGMバッファ11"
+    },
+    {
+      "index": 570,
+      "id": 570,
+      "jp": "BGMバッファ12",
+      "en_original": "BGMバッファ12",
+      "en": "BGMバッファ12"
+    },
+    {
+      "index": 571,
+      "id": 571,
+      "jp": "BGMバッファ13",
+      "en_original": "BGMバッファ13",
+      "en": "BGMバッファ13"
+    },
+    {
+      "index": 572,
+      "id": 572,
+      "jp": "BGMバッファ14",
+      "en_original": "BGMバッファ14",
+      "en": "BGMバッファ14"
+    },
+    {
+      "index": 573,
+      "id": 573,
+      "jp": "BGMバッファ15",
+      "en_original": "BGMバッファ15",
+      "en": "BGMバッファ15"
+    },
+    {
+      "index": 574,
+      "id": 574,
+      "jp": "BGMバッファ16",
+      "en_original": "BGMバッファ16",
+      "en": "BGMバッファ16"
+    },
+    {
+      "index": 575,
+      "id": 575,
+      "jp": "BGMバッファ17",
+      "en_original": "BGMバッファ17",
+      "en": "BGMバッファ17"
+    },
+    {
+      "index": 576,
+      "id": 576,
+      "jp": "BGMバッファ18",
+      "en_original": "BGMバッファ18",
+      "en": "BGMバッファ18"
+    },
+    {
+      "index": 577,
+      "id": 577,
+      "jp": "BGMバッファ19",
+      "en_original": "BGMバッファ19",
+      "en": "BGMバッファ19"
+    },
+    {
+      "index": 578,
+      "id": 578,
+      "jp": "BGMバッファ20",
+      "en_original": "BGMバッファ20",
+      "en": "BGMバッファ20"
+    },
+    {
+      "index": 579,
+      "id": 579,
+      "jp": "BGMバッファ21",
+      "en_original": "BGMバッファ21",
+      "en": "BGMバッファ21"
+    },
+    {
+      "index": 580,
+      "id": 580,
+      "jp": "飛鳥のお気に入り",
+      "en_original": "Asuka's Favorite",
+      "en": "Asuka's Favorite"
+    },
+    {
+      "index": 581,
+      "id": 581,
+      "jp": "斑鳩のお気に入り",
+      "en_original": "Ikaruga's Favorite",
+      "en": "Ikaruga's Favorite"
+    },
+    {
+      "index": 582,
+      "id": 582,
+      "jp": "葛城のお気に入り",
+      "en_original": "Katsuragi's Favorite",
+      "en": "Katsuragi's Favorite"
+    },
+    {
+      "index": 583,
+      "id": 583,
+      "jp": "柳生のお気に入り",
+      "en_original": "Yagyū's Favorite",
+      "en": "Yagyū's Favorite"
+    },
+    {
+      "index": 584,
+      "id": 584,
+      "jp": "雲雀のお気に入り",
+      "en_original": "Hibari's Favorite",
+      "en": "Hibari's Favorite"
+    },
+    {
+      "index": 585,
+      "id": 585,
+      "jp": "焔のお気に入り",
+      "en_original": "Homura's Favorite",
+      "en": "Homura's Favorite"
+    },
+    {
+      "index": 586,
+      "id": 586,
+      "jp": "詠のお気に入り",
+      "en_original": "Yomi's Favorite",
+      "en": "Yomi's Favorite"
+    },
+    {
+      "index": 587,
+      "id": 587,
+      "jp": "日影のお気に入り",
+      "en_original": "Hikage's Favorite",
+      "en": "Hikage's Favorite"
+    },
+    {
+      "index": 588,
+      "id": 588,
+      "jp": "未来のお気に入り",
+      "en_original": "Mirai's Favorite",
+      "en": "Mirai's Favorite"
+    },
+    {
+      "index": 589,
+      "id": 589,
+      "jp": "春花のお気に入り",
+      "en_original": "Haruka's Favorite",
+      "en": "Haruka's Favorite"
+    },
+    {
+      "index": 590,
+      "id": 590,
+      "jp": "雪泉のお気に入り",
+      "en_original": "Yumi's Favorite",
+      "en": "Yumi's Favorite"
+    },
+    {
+      "index": 591,
+      "id": 591,
+      "jp": "叢のお気に入り",
+      "en_original": "Murakumo's Favorite",
+      "en": "Murakumo's Favorite"
+    },
+    {
+      "index": 592,
+      "id": 592,
+      "jp": "夜桜のお気に入り",
+      "en_original": "Yozakura's Favorite",
+      "en": "Yozakura's Favorite"
+    },
+    {
+      "index": 593,
+      "id": 593,
+      "jp": "四季のお気に入り",
+      "en_original": "Shiki's Favorite",
+      "en": "Shiki's Favorite"
+    },
+    {
+      "index": 594,
+      "id": 594,
+      "jp": "美野里のお気に入り",
+      "en_original": "Minori's Favorite",
+      "en": "Minori's Favorite"
+    },
+    {
+      "index": 595,
+      "id": 595,
+      "jp": "雅緋のお気に入り",
+      "en_original": "Miyabi's Favorite",
+      "en": "Miyabi's Favorite"
+    },
+    {
+      "index": 596,
+      "id": 596,
+      "jp": "紫のお気に入り",
+      "en_original": "Murasaki's Favorite",
+      "en": "Murasaki's Favorite"
+    },
+    {
+      "index": 597,
+      "id": 597,
+      "jp": "忌夢のお気に入り",
+      "en_original": "Imu's Favorite",
+      "en": "Imu's Favorite"
+    },
+    {
+      "index": 598,
+      "id": 598,
+      "jp": "両備のお気に入り",
+      "en_original": "Ryōbi's Favorite",
+      "en": "Ryōbi's Favorite"
+    },
+    {
+      "index": 599,
+      "id": 599,
+      "jp": "両奈のお気に入り",
+      "en_original": "Ryōna's Favorite",
+      "en": "Ryōna's Favorite"
+    },
+    {
+      "index": 600,
+      "id": 600,
+      "jp": "大道寺先輩のお気に入り",
+      "en_original": "Daidōji's Favorite",
+      "en": "Daidōji's Favorite"
+    },
+    {
+      "index": 601,
+      "id": 601,
+      "jp": "凛のお気に入り",
+      "en_original": "Rin's Favorite",
+      "en": "Rin's Favorite"
+    },
+    {
+      "index": 602,
+      "id": 602,
+      "jp": "下着000",
+      "en_original": "Lingerie 000",
+      "en": "Lingerie 000"
+    },
+    {
+      "index": 603,
+      "id": 603,
+      "jp": "下着001",
+      "en_original": "Lingerie 001",
+      "en": "Lingerie 001"
+    },
+    {
+      "index": 604,
+      "id": 604,
+      "jp": "下着002",
+      "en_original": "Lingerie 002",
+      "en": "Lingerie 002"
+    },
+    {
+      "index": 605,
+      "id": 605,
+      "jp": "下着003",
+      "en_original": "Lingerie 003",
+      "en": "Lingerie 003"
+    },
+    {
+      "index": 606,
+      "id": 606,
+      "jp": "下着004",
+      "en_original": "Lingerie 004",
+      "en": "Lingerie 004"
+    },
+    {
+      "index": 607,
+      "id": 607,
+      "jp": "下着005",
+      "en_original": "Lingerie 005",
+      "en": "Lingerie 005"
+    },
+    {
+      "index": 608,
+      "id": 608,
+      "jp": "下着006",
+      "en_original": "Lingerie 006",
+      "en": "Lingerie 006"
+    },
+    {
+      "index": 609,
+      "id": 609,
+      "jp": "下着007",
+      "en_original": "Lingerie 007",
+      "en": "Lingerie 007"
+    },
+    {
+      "index": 610,
+      "id": 610,
+      "jp": "下着008",
+      "en_original": "Lingerie 008",
+      "en": "Lingerie 008"
+    },
+    {
+      "index": 611,
+      "id": 611,
+      "jp": "下着009",
+      "en_original": "Lingerie 009",
+      "en": "Lingerie 009"
+    },
+    {
+      "index": 612,
+      "id": 612,
+      "jp": "下着010",
+      "en_original": "Lingerie 010",
+      "en": "Lingerie 010"
+    },
+    {
+      "index": 613,
+      "id": 613,
+      "jp": "下着011",
+      "en_original": "Lingerie 011",
+      "en": "Lingerie 011"
+    },
+    {
+      "index": 614,
+      "id": 614,
+      "jp": "下着012",
+      "en_original": "Lingerie 012",
+      "en": "Lingerie 012"
+    },
+    {
+      "index": 615,
+      "id": 615,
+      "jp": "下着013",
+      "en_original": "Lingerie 013",
+      "en": "Lingerie 013"
+    },
+    {
+      "index": 616,
+      "id": 616,
+      "jp": "下着014",
+      "en_original": "Lingerie 014",
+      "en": "Lingerie 014"
+    },
+    {
+      "index": 617,
+      "id": 617,
+      "jp": "下着015",
+      "en_original": "Lingerie 015",
+      "en": "Lingerie 015"
+    },
+    {
+      "index": 618,
+      "id": 618,
+      "jp": "下着016",
+      "en_original": "Lingerie 016",
+      "en": "Lingerie 016"
+    },
+    {
+      "index": 619,
+      "id": 619,
+      "jp": "下着017",
+      "en_original": "Lingerie 017",
+      "en": "Lingerie 017"
+    },
+    {
+      "index": 620,
+      "id": 620,
+      "jp": "下着018",
+      "en_original": "Lingerie 018",
+      "en": "Lingerie 018"
+    },
+    {
+      "index": 621,
+      "id": 621,
+      "jp": "下着019",
+      "en_original": "Lingerie 019",
+      "en": "Lingerie 019"
+    },
+    {
+      "index": 622,
+      "id": 622,
+      "jp": "下着020",
+      "en_original": "Lingerie 020",
+      "en": "Lingerie 020"
+    },
+    {
+      "index": 623,
+      "id": 623,
+      "jp": "下着021",
+      "en_original": "Lingerie 021",
+      "en": "Lingerie 021"
+    },
+    {
+      "index": 624,
+      "id": 624,
+      "jp": "下着022",
+      "en_original": "Lingerie 022",
+      "en": "Lingerie 022"
+    },
+    {
+      "index": 625,
+      "id": 625,
+      "jp": "下着023",
+      "en_original": "Lingerie 023",
+      "en": "Lingerie 023"
+    },
+    {
+      "index": 626,
+      "id": 626,
+      "jp": "下着024",
+      "en_original": "Lingerie 024",
+      "en": "Lingerie 024"
+    },
+    {
+      "index": 627,
+      "id": 627,
+      "jp": "下着025",
+      "en_original": "Lingerie 025",
+      "en": "Lingerie 025"
+    },
+    {
+      "index": 628,
+      "id": 628,
+      "jp": "下着026",
+      "en_original": "Lingerie 026",
+      "en": "Lingerie 026"
+    },
+    {
+      "index": 629,
+      "id": 629,
+      "jp": "下着027",
+      "en_original": "Lingerie 027",
+      "en": "Lingerie 027"
+    },
+    {
+      "index": 630,
+      "id": 630,
+      "jp": "下着028",
+      "en_original": "Lingerie 028",
+      "en": "Lingerie 028"
+    },
+    {
+      "index": 631,
+      "id": 631,
+      "jp": "下着029",
+      "en_original": "Lingerie 029",
+      "en": "Lingerie 029"
+    },
+    {
+      "index": 632,
+      "id": 632,
+      "jp": "下着030",
+      "en_original": "Lingerie 030",
+      "en": "Lingerie 030"
+    },
+    {
+      "index": 633,
+      "id": 633,
+      "jp": "下着031",
+      "en_original": "Lingerie 031",
+      "en": "Lingerie 031"
+    },
+    {
+      "index": 634,
+      "id": 634,
+      "jp": "下着032",
+      "en_original": "Lingerie 032",
+      "en": "Lingerie 032"
+    },
+    {
+      "index": 635,
+      "id": 635,
+      "jp": "下着033",
+      "en_original": "Lingerie 033",
+      "en": "Lingerie 033"
+    },
+    {
+      "index": 636,
+      "id": 636,
+      "jp": "下着034",
+      "en_original": "Lingerie 034",
+      "en": "Lingerie 034"
+    },
+    {
+      "index": 637,
+      "id": 637,
+      "jp": "下着035",
+      "en_original": "Lingerie 035",
+      "en": "Lingerie 035"
+    },
+    {
+      "index": 638,
+      "id": 638,
+      "jp": "下着036",
+      "en_original": "Lingerie 036",
+      "en": "Lingerie 036"
+    },
+    {
+      "index": 639,
+      "id": 639,
+      "jp": "下着037",
+      "en_original": "Lingerie 037",
+      "en": "Lingerie 037"
+    },
+    {
+      "index": 640,
+      "id": 640,
+      "jp": "下着038",
+      "en_original": "Lingerie 038",
+      "en": "Lingerie 038"
+    },
+    {
+      "index": 641,
+      "id": 641,
+      "jp": "下着039",
+      "en_original": "Lingerie 039",
+      "en": "Lingerie 039"
+    },
+    {
+      "index": 642,
+      "id": 642,
+      "jp": "下着040",
+      "en_original": "Lingerie 040",
+      "en": "Lingerie 040"
+    },
+    {
+      "index": 643,
+      "id": 643,
+      "jp": "下着041",
+      "en_original": "Lingerie 041",
+      "en": "Lingerie 041"
+    },
+    {
+      "index": 644,
+      "id": 644,
+      "jp": "下着042",
+      "en_original": "Lingerie 042",
+      "en": "Lingerie 042"
+    },
+    {
+      "index": 645,
+      "id": 645,
+      "jp": "下着043",
+      "en_original": "Lingerie 043",
+      "en": "Lingerie 043"
+    },
+    {
+      "index": 646,
+      "id": 646,
+      "jp": "下着044",
+      "en_original": "Lingerie 044",
+      "en": "Lingerie 044"
+    },
+    {
+      "index": 647,
+      "id": 647,
+      "jp": "下着045",
+      "en_original": "Lingerie 045",
+      "en": "Lingerie 045"
+    },
+    {
+      "index": 648,
+      "id": 648,
+      "jp": "下着046",
+      "en_original": "Lingerie 046",
+      "en": "Lingerie 046"
+    },
+    {
+      "index": 649,
+      "id": 649,
+      "jp": "下着047",
+      "en_original": "Lingerie 047",
+      "en": "Lingerie 047"
+    },
+    {
+      "index": 650,
+      "id": 650,
+      "jp": "下着048",
+      "en_original": "Lingerie 048",
+      "en": "Lingerie 048"
+    },
+    {
+      "index": 651,
+      "id": 651,
+      "jp": "下着049",
+      "en_original": "Lingerie 049",
+      "en": "Lingerie 049"
+    },
+    {
+      "index": 652,
+      "id": 652,
+      "jp": "下着050",
+      "en_original": "Lingerie 050",
+      "en": "Lingerie 050"
+    },
+    {
+      "index": 653,
+      "id": 653,
+      "jp": "下着051",
+      "en_original": "Lingerie 051",
+      "en": "Lingerie 051"
+    },
+    {
+      "index": 654,
+      "id": 654,
+      "jp": "下着052",
+      "en_original": "Lingerie 052",
+      "en": "Lingerie 052"
+    },
+    {
+      "index": 655,
+      "id": 655,
+      "jp": "下着053",
+      "en_original": "Lingerie 053",
+      "en": "Lingerie 053"
+    },
+    {
+      "index": 656,
+      "id": 656,
+      "jp": "下着054",
+      "en_original": "Lingerie 054",
+      "en": "Lingerie 054"
+    },
+    {
+      "index": 657,
+      "id": 657,
+      "jp": "下着055",
+      "en_original": "Lingerie 055",
+      "en": "Lingerie 055"
+    },
+    {
+      "index": 658,
+      "id": 658,
+      "jp": "下着056",
+      "en_original": "Lingerie 056",
+      "en": "Lingerie 056"
+    },
+    {
+      "index": 659,
+      "id": 659,
+      "jp": "下着057",
+      "en_original": "Lingerie 057",
+      "en": "Lingerie 057"
+    },
+    {
+      "index": 660,
+      "id": 660,
+      "jp": "下着058",
+      "en_original": "Lingerie 058",
+      "en": "Lingerie 058"
+    },
+    {
+      "index": 661,
+      "id": 661,
+      "jp": "下着059",
+      "en_original": "Lingerie 059",
+      "en": "Lingerie 059"
+    },
+    {
+      "index": 662,
+      "id": 662,
+      "jp": "下着060",
+      "en_original": "Lingerie 060",
+      "en": "Lingerie 060"
+    },
+    {
+      "index": 663,
+      "id": 663,
+      "jp": "下着061",
+      "en_original": "Lingerie 061",
+      "en": "Lingerie 061"
+    },
+    {
+      "index": 664,
+      "id": 664,
+      "jp": "下着062",
+      "en_original": "Lingerie 062",
+      "en": "Lingerie 062"
+    },
+    {
+      "index": 665,
+      "id": 665,
+      "jp": "下着063",
+      "en_original": "Lingerie 063",
+      "en": "Lingerie 063"
+    },
+    {
+      "index": 666,
+      "id": 666,
+      "jp": "下着064",
+      "en_original": "Lingerie 064",
+      "en": "Lingerie 064"
+    },
+    {
+      "index": 667,
+      "id": 667,
+      "jp": "下着065",
+      "en_original": "Lingerie 065",
+      "en": "Lingerie 065"
+    },
+    {
+      "index": 668,
+      "id": 668,
+      "jp": "下着066",
+      "en_original": "Lingerie 066",
+      "en": "Lingerie 066"
+    },
+    {
+      "index": 669,
+      "id": 669,
+      "jp": "下着067",
+      "en_original": "Lingerie 067",
+      "en": "Lingerie 067"
+    },
+    {
+      "index": 670,
+      "id": 670,
+      "jp": "下着068",
+      "en_original": "Lingerie 068",
+      "en": "Lingerie 068"
+    },
+    {
+      "index": 671,
+      "id": 671,
+      "jp": "下着069",
+      "en_original": "Lingerie 069",
+      "en": "Lingerie 069"
+    },
+    {
+      "index": 672,
+      "id": 672,
+      "jp": "下着070",
+      "en_original": "Lingerie 070",
+      "en": "Lingerie 070"
+    },
+    {
+      "index": 673,
+      "id": 673,
+      "jp": "下着071",
+      "en_original": "Lingerie 071",
+      "en": "Lingerie 071"
+    },
+    {
+      "index": 674,
+      "id": 674,
+      "jp": "下着072",
+      "en_original": "Lingerie 072",
+      "en": "Lingerie 072"
+    },
+    {
+      "index": 675,
+      "id": 675,
+      "jp": "下着073",
+      "en_original": "Lingerie 073",
+      "en": "Lingerie 073"
+    },
+    {
+      "index": 676,
+      "id": 676,
+      "jp": "下着074",
+      "en_original": "Lingerie 074",
+      "en": "Lingerie 074"
+    },
+    {
+      "index": 677,
+      "id": 677,
+      "jp": "下着075",
+      "en_original": "Lingerie 075",
+      "en": "Lingerie 075"
+    },
+    {
+      "index": 678,
+      "id": 678,
+      "jp": "下着076",
+      "en_original": "Lingerie 076",
+      "en": "Lingerie 076"
+    },
+    {
+      "index": 679,
+      "id": 679,
+      "jp": "下着077",
+      "en_original": "Lingerie 077",
+      "en": "Lingerie 077"
+    },
+    {
+      "index": 680,
+      "id": 680,
+      "jp": "下着078",
+      "en_original": "Lingerie 078",
+      "en": "Lingerie 078"
+    },
+    {
+      "index": 681,
+      "id": 681,
+      "jp": "下着079",
+      "en_original": "Lingerie 079",
+      "en": "Lingerie 079"
+    },
+    {
+      "index": 682,
+      "id": 682,
+      "jp": "下着080",
+      "en_original": "Lingerie 080",
+      "en": "Lingerie 080"
+    },
+    {
+      "index": 683,
+      "id": 683,
+      "jp": "下着081",
+      "en_original": "Lingerie 081",
+      "en": "Lingerie 081"
+    },
+    {
+      "index": 684,
+      "id": 684,
+      "jp": "下着082",
+      "en_original": "Lingerie 082",
+      "en": "Lingerie 082"
+    },
+    {
+      "index": 685,
+      "id": 685,
+      "jp": "下着083",
+      "en_original": "Lingerie 083",
+      "en": "Lingerie 083"
+    },
+    {
+      "index": 686,
+      "id": 686,
+      "jp": "下着084",
+      "en_original": "Lingerie 084",
+      "en": "Lingerie 084"
+    },
+    {
+      "index": 687,
+      "id": 687,
+      "jp": "下着085",
+      "en_original": "Lingerie 085",
+      "en": "Lingerie 085"
+    },
+    {
+      "index": 688,
+      "id": 688,
+      "jp": "下着086",
+      "en_original": "Lingerie 086",
+      "en": "Lingerie 086"
+    },
+    {
+      "index": 689,
+      "id": 689,
+      "jp": "下着087",
+      "en_original": "Lingerie 087",
+      "en": "Lingerie 087"
+    },
+    {
+      "index": 690,
+      "id": 690,
+      "jp": "下着088",
+      "en_original": "Lingerie 088",
+      "en": "Lingerie 088"
+    },
+    {
+      "index": 691,
+      "id": 691,
+      "jp": "下着089",
+      "en_original": "Lingerie 089",
+      "en": "Lingerie 089"
+    },
+    {
+      "index": 692,
+      "id": 692,
+      "jp": "下着090",
+      "en_original": "Lingerie 090",
+      "en": "Lingerie 090"
+    },
+    {
+      "index": 693,
+      "id": 693,
+      "jp": "下着091",
+      "en_original": "Lingerie 091",
+      "en": "Lingerie 091"
+    },
+    {
+      "index": 694,
+      "id": 694,
+      "jp": "下着092",
+      "en_original": "Lingerie 092",
+      "en": "Lingerie 092"
+    },
+    {
+      "index": 695,
+      "id": 695,
+      "jp": "下着093",
+      "en_original": "Lingerie 093",
+      "en": "Lingerie 093"
+    },
+    {
+      "index": 696,
+      "id": 696,
+      "jp": "下着094",
+      "en_original": "Lingerie 094",
+      "en": "Lingerie 094"
+    },
+    {
+      "index": 697,
+      "id": 697,
+      "jp": "下着095",
+      "en_original": "Lingerie 095",
+      "en": "Lingerie 095"
+    },
+    {
+      "index": 698,
+      "id": 698,
+      "jp": "下着096",
+      "en_original": "Lingerie 096",
+      "en": "Lingerie 096"
+    },
+    {
+      "index": 699,
+      "id": 699,
+      "jp": "下着097",
+      "en_original": "Lingerie 097",
+      "en": "Lingerie 097"
+    },
+    {
+      "index": 700,
+      "id": 700,
+      "jp": "下着098",
+      "en_original": "Lingerie 098",
+      "en": "Lingerie 098"
+    },
+    {
+      "index": 701,
+      "id": 701,
+      "jp": "下着099",
+      "en_original": "Lingerie 099",
+      "en": "Lingerie 099"
+    },
+    {
+      "index": 702,
+      "id": 702,
+      "jp": "下着100",
+      "en_original": "Lingerie 100",
+      "en": "Lingerie 100"
+    },
+    {
+      "index": 703,
+      "id": 703,
+      "jp": "下着101",
+      "en_original": "Lingerie 101",
+      "en": "Lingerie 101"
+    },
+    {
+      "index": 704,
+      "id": 704,
+      "jp": "下着102",
+      "en_original": "Lingerie 102",
+      "en": "Lingerie 102"
+    },
+    {
+      "index": 705,
+      "id": 705,
+      "jp": "下着103",
+      "en_original": "Lingerie 103",
+      "en": "Lingerie 103"
+    },
+    {
+      "index": 706,
+      "id": 706,
+      "jp": "下着104",
+      "en_original": "Lingerie 104",
+      "en": "Lingerie 104"
+    },
+    {
+      "index": 707,
+      "id": 707,
+      "jp": "下着105",
+      "en_original": "Lingerie 105",
+      "en": "Lingerie 105"
+    },
+    {
+      "index": 708,
+      "id": 708,
+      "jp": "下着106",
+      "en_original": "Lingerie 106",
+      "en": "Lingerie 106"
+    },
+    {
+      "index": 709,
+      "id": 709,
+      "jp": "下着107",
+      "en_original": "Lingerie 107",
+      "en": "Lingerie 107"
+    },
+    {
+      "index": 710,
+      "id": 710,
+      "jp": "下着108",
+      "en_original": "Lingerie 108",
+      "en": "Lingerie 108"
+    },
+    {
+      "index": 711,
+      "id": 711,
+      "jp": "下着109",
+      "en_original": "Lingerie 109",
+      "en": "Lingerie 109"
+    },
+    {
+      "index": 712,
+      "id": 712,
+      "jp": "下着110",
+      "en_original": "Lingerie 110",
+      "en": "Lingerie 110"
+    },
+    {
+      "index": 713,
+      "id": 713,
+      "jp": "下着111",
+      "en_original": "Lingerie 111",
+      "en": "Lingerie 111"
+    },
+    {
+      "index": 714,
+      "id": 714,
+      "jp": "下着112",
+      "en_original": "Lingerie 112",
+      "en": "Lingerie 112"
+    },
+    {
+      "index": 715,
+      "id": 715,
+      "jp": "下着113",
+      "en_original": "Lingerie 113",
+      "en": "Lingerie 113"
+    },
+    {
+      "index": 716,
+      "id": 716,
+      "jp": "下着114",
+      "en_original": "Lingerie 114",
+      "en": "Lingerie 114"
+    },
+    {
+      "index": 717,
+      "id": 717,
+      "jp": "下着115",
+      "en_original": "Lingerie 115",
+      "en": "Lingerie 115"
+    },
+    {
+      "index": 718,
+      "id": 718,
+      "jp": "下着116",
+      "en_original": "Lingerie 116",
+      "en": "Lingerie 116"
+    },
+    {
+      "index": 719,
+      "id": 719,
+      "jp": "下着117",
+      "en_original": "Lingerie 117",
+      "en": "Lingerie 117"
+    },
+    {
+      "index": 720,
+      "id": 720,
+      "jp": "下着118",
+      "en_original": "Lingerie 118",
+      "en": "Lingerie 118"
+    },
+    {
+      "index": 721,
+      "id": 721,
+      "jp": "下着119",
+      "en_original": "Lingerie 119",
+      "en": "Lingerie 119"
+    },
+    {
+      "index": 722,
+      "id": 722,
+      "jp": "下着120",
+      "en_original": "Lingerie 120",
+      "en": "Lingerie 120"
+    },
+    {
+      "index": 723,
+      "id": 723,
+      "jp": "下着121",
+      "en_original": "Lingerie 121",
+      "en": "Lingerie 121"
+    },
+    {
+      "index": 724,
+      "id": 724,
+      "jp": "下着122",
+      "en_original": "Lingerie 122",
+      "en": "Lingerie 122"
+    },
+    {
+      "index": 725,
+      "id": 725,
+      "jp": "下着123",
+      "en_original": "Lingerie 123",
+      "en": "Lingerie 123"
+    },
+    {
+      "index": 726,
+      "id": 726,
+      "jp": "下着124",
+      "en_original": "Lingerie 124",
+      "en": "Lingerie 124"
+    },
+    {
+      "index": 727,
+      "id": 727,
+      "jp": "下着125",
+      "en_original": "Lingerie 125",
+      "en": "Lingerie 125"
+    },
+    {
+      "index": 728,
+      "id": 728,
+      "jp": "下着126",
+      "en_original": "Lingerie 126",
+      "en": "Lingerie 126"
+    },
+    {
+      "index": 729,
+      "id": 729,
+      "jp": "下着127",
+      "en_original": "Lingerie 127",
+      "en": "Lingerie 127"
+    },
+    {
+      "index": 730,
+      "id": 730,
+      "jp": "下着128",
+      "en_original": "Lingerie 128",
+      "en": "Lingerie 128"
+    },
+    {
+      "index": 731,
+      "id": 731,
+      "jp": "下着129",
+      "en_original": "Lingerie 129",
+      "en": "Lingerie 129"
+    },
+    {
+      "index": 732,
+      "id": 732,
+      "jp": "下着130",
+      "en_original": "Lingerie 130",
+      "en": "Lingerie 130"
+    },
+    {
+      "index": 733,
+      "id": 733,
+      "jp": "下着131",
+      "en_original": "Lingerie 131",
+      "en": "Lingerie 131"
+    },
+    {
+      "index": 734,
+      "id": 734,
+      "jp": "下着132",
+      "en_original": "Lingerie 132",
+      "en": "Lingerie 132"
+    },
+    {
+      "index": 735,
+      "id": 735,
+      "jp": "下着133",
+      "en_original": "Lingerie 133",
+      "en": "Lingerie 133"
+    },
+    {
+      "index": 736,
+      "id": 736,
+      "jp": "下着134",
+      "en_original": "Lingerie 134",
+      "en": "Lingerie 134"
+    },
+    {
+      "index": 737,
+      "id": 737,
+      "jp": "下着135",
+      "en_original": "Lingerie 135",
+      "en": "Lingerie 135"
+    },
+    {
+      "index": 738,
+      "id": 738,
+      "jp": "下着136",
+      "en_original": "Lingerie 136",
+      "en": "Lingerie 136"
+    },
+    {
+      "index": 739,
+      "id": 739,
+      "jp": "下着137",
+      "en_original": "Lingerie 137",
+      "en": "Lingerie 137"
+    },
+    {
+      "index": 740,
+      "id": 740,
+      "jp": "下着138",
+      "en_original": "Lingerie 138",
+      "en": "Lingerie 138"
+    },
+    {
+      "index": 741,
+      "id": 741,
+      "jp": "下着139",
+      "en_original": "Lingerie 139",
+      "en": "Lingerie 139"
+    },
+    {
+      "index": 742,
+      "id": 742,
+      "jp": "下着140",
+      "en_original": "Lingerie 140",
+      "en": "Lingerie 140"
+    },
+    {
+      "index": 743,
+      "id": 743,
+      "jp": "下着141",
+      "en_original": "Lingerie 141",
+      "en": "Lingerie 141"
+    },
+    {
+      "index": 744,
+      "id": 744,
+      "jp": "下着142",
+      "en_original": "Lingerie 142",
+      "en": "Lingerie 142"
+    },
+    {
+      "index": 745,
+      "id": 745,
+      "jp": "下着143",
+      "en_original": "Lingerie 143",
+      "en": "Lingerie 143"
+    },
+    {
+      "index": 746,
+      "id": 746,
+      "jp": "下着144",
+      "en_original": "Lingerie 144",
+      "en": "Lingerie 144"
+    },
+    {
+      "index": 747,
+      "id": 747,
+      "jp": "下着145",
+      "en_original": "Lingerie 145",
+      "en": "Lingerie 145"
+    },
+    {
+      "index": 748,
+      "id": 748,
+      "jp": "下着146",
+      "en_original": "Lingerie 146",
+      "en": "Lingerie 146"
+    },
+    {
+      "index": 749,
+      "id": 749,
+      "jp": "下着147",
+      "en_original": "Lingerie 147",
+      "en": "Lingerie 147"
+    },
+    {
+      "index": 750,
+      "id": 750,
+      "jp": "下着148",
+      "en_original": "Lingerie 148",
+      "en": "Lingerie 148"
+    },
+    {
+      "index": 751,
+      "id": 751,
+      "jp": "下着149",
+      "en_original": "Lingerie 149",
+      "en": "Lingerie 149"
+    },
+    {
+      "index": 752,
+      "id": 752,
+      "jp": "下着150",
+      "en_original": "Lingerie 150",
+      "en": "Lingerie 150"
+    },
+    {
+      "index": 753,
+      "id": 753,
+      "jp": "下着151",
+      "en_original": "Lingerie 151",
+      "en": "Lingerie 151"
+    },
+    {
+      "index": 754,
+      "id": 754,
+      "jp": "下着152",
+      "en_original": "Lingerie 152",
+      "en": "Lingerie 152"
+    },
+    {
+      "index": 755,
+      "id": 755,
+      "jp": "下着153",
+      "en_original": "Lingerie 153",
+      "en": "Lingerie 153"
+    },
+    {
+      "index": 756,
+      "id": 756,
+      "jp": "下着154",
+      "en_original": "Lingerie 154",
+      "en": "Lingerie 154"
+    },
+    {
+      "index": 757,
+      "id": 757,
+      "jp": "下着155",
+      "en_original": "Lingerie 155",
+      "en": "Lingerie 155"
+    },
+    {
+      "index": 758,
+      "id": 758,
+      "jp": "下着156",
+      "en_original": "Lingerie 156",
+      "en": "Lingerie 156"
+    },
+    {
+      "index": 759,
+      "id": 759,
+      "jp": "下着157",
+      "en_original": "Lingerie 157",
+      "en": "Lingerie 157"
+    },
+    {
+      "index": 760,
+      "id": 760,
+      "jp": "下着158",
+      "en_original": "Lingerie 158",
+      "en": "Lingerie 158"
+    },
+    {
+      "index": 761,
+      "id": 761,
+      "jp": "下着159",
+      "en_original": "Lingerie 159",
+      "en": "Lingerie 159"
+    },
+    {
+      "index": 762,
+      "id": 762,
+      "jp": "下着160",
+      "en_original": "Lingerie 160",
+      "en": "Lingerie 160"
+    },
+    {
+      "index": 763,
+      "id": 763,
+      "jp": "下着161",
+      "en_original": "Lingerie 161",
+      "en": "Lingerie 161"
+    },
+    {
+      "index": 764,
+      "id": 764,
+      "jp": "下着162",
+      "en_original": "Lingerie 162",
+      "en": "Lingerie 162"
+    },
+    {
+      "index": 765,
+      "id": 765,
+      "jp": "下着163",
+      "en_original": "Lingerie 163",
+      "en": "Lingerie 163"
+    },
+    {
+      "index": 766,
+      "id": 766,
+      "jp": "下着164",
+      "en_original": "Lingerie 164",
+      "en": "Lingerie 164"
+    },
+    {
+      "index": 767,
+      "id": 767,
+      "jp": "下着165",
+      "en_original": "Lingerie 165",
+      "en": "Lingerie 165"
+    },
+    {
+      "index": 768,
+      "id": 768,
+      "jp": "下着166",
+      "en_original": "Lingerie 166",
+      "en": "Lingerie 166"
+    },
+    {
+      "index": 769,
+      "id": 769,
+      "jp": "下着167",
+      "en_original": "Lingerie 167",
+      "en": "Lingerie 167"
+    },
+    {
+      "index": 770,
+      "id": 770,
+      "jp": "下着168",
+      "en_original": "Lingerie 168",
+      "en": "Lingerie 168"
+    },
+    {
+      "index": 771,
+      "id": 771,
+      "jp": "下着169",
+      "en_original": "Lingerie 169",
+      "en": "Lingerie 169"
+    },
+    {
+      "index": 772,
+      "id": 772,
+      "jp": "下着170",
+      "en_original": "Lingerie 170",
+      "en": "Lingerie 170"
+    },
+    {
+      "index": 773,
+      "id": 773,
+      "jp": "下着171",
+      "en_original": "Lingerie 171",
+      "en": "Lingerie 171"
+    },
+    {
+      "index": 774,
+      "id": 774,
+      "jp": "下着172",
+      "en_original": "Lingerie 172",
+      "en": "Lingerie 172"
+    },
+    {
+      "index": 775,
+      "id": 775,
+      "jp": "下着173",
+      "en_original": "Lingerie 173",
+      "en": "Lingerie 173"
+    },
+    {
+      "index": 776,
+      "id": 776,
+      "jp": "下着174",
+      "en_original": "Lingerie 174",
+      "en": "Lingerie 174"
+    },
+    {
+      "index": 777,
+      "id": 777,
+      "jp": "下着175",
+      "en_original": "Lingerie 175",
+      "en": "Lingerie 175"
+    },
+    {
+      "index": 778,
+      "id": 778,
+      "jp": "下着176",
+      "en_original": "Lingerie 176",
+      "en": "Lingerie 176"
+    },
+    {
+      "index": 779,
+      "id": 779,
+      "jp": "下着177",
+      "en_original": "Lingerie 177",
+      "en": "Lingerie 177"
+    },
+    {
+      "index": 780,
+      "id": 780,
+      "jp": "下着178",
+      "en_original": "Lingerie 178",
+      "en": "Lingerie 178"
+    },
+    {
+      "index": 781,
+      "id": 781,
+      "jp": "下着179",
+      "en_original": "Lingerie 179",
+      "en": "Lingerie 179"
+    },
+    {
+      "index": 782,
+      "id": 782,
+      "jp": "下着180",
+      "en_original": "Lingerie 180",
+      "en": "Lingerie 180"
+    },
+    {
+      "index": 783,
+      "id": 783,
+      "jp": "下着181",
+      "en_original": "Lingerie 181",
+      "en": "Lingerie 181"
+    },
+    {
+      "index": 784,
+      "id": 784,
+      "jp": "下着182",
+      "en_original": "Lingerie 182",
+      "en": "Lingerie 182"
+    },
+    {
+      "index": 785,
+      "id": 785,
+      "jp": "下着183",
+      "en_original": "Lingerie 183",
+      "en": "Lingerie 183"
+    },
+    {
+      "index": 786,
+      "id": 786,
+      "jp": "下着184",
+      "en_original": "Lingerie 184",
+      "en": "Lingerie 184"
+    },
+    {
+      "index": 787,
+      "id": 787,
+      "jp": "下着185",
+      "en_original": "Lingerie 185",
+      "en": "Lingerie 185"
+    },
+    {
+      "index": 788,
+      "id": 788,
+      "jp": "下着186",
+      "en_original": "Lingerie 186",
+      "en": "Lingerie 186"
+    },
+    {
+      "index": 789,
+      "id": 789,
+      "jp": "下着187",
+      "en_original": "Lingerie 187",
+      "en": "Lingerie 187"
+    },
+    {
+      "index": 790,
+      "id": 790,
+      "jp": "下着188",
+      "en_original": "Lingerie 188",
+      "en": "Lingerie 188"
+    },
+    {
+      "index": 791,
+      "id": 791,
+      "jp": "下着189",
+      "en_original": "Lingerie 189",
+      "en": "Lingerie 189"
+    },
+    {
+      "index": 792,
+      "id": 792,
+      "jp": "下着190",
+      "en_original": "Lingerie 190",
+      "en": "Lingerie 190"
+    },
+    {
+      "index": 793,
+      "id": 793,
+      "jp": "下着191",
+      "en_original": "Lingerie 191",
+      "en": "Lingerie 191"
+    },
+    {
+      "index": 794,
+      "id": 794,
+      "jp": "下着192",
+      "en_original": "Lingerie 192",
+      "en": "Lingerie 192"
+    },
+    {
+      "index": 795,
+      "id": 795,
+      "jp": "下着193",
+      "en_original": "Lingerie 193",
+      "en": "Lingerie 193"
+    },
+    {
+      "index": 796,
+      "id": 796,
+      "jp": "下着194",
+      "en_original": "Lingerie 194",
+      "en": "Lingerie 194"
+    },
+    {
+      "index": 797,
+      "id": 797,
+      "jp": "下着195",
+      "en_original": "Lingerie 195",
+      "en": "Lingerie 195"
+    },
+    {
+      "index": 798,
+      "id": 798,
+      "jp": "下着196",
+      "en_original": "Lingerie 196",
+      "en": "Lingerie 196"
+    },
+    {
+      "index": 799,
+      "id": 799,
+      "jp": "下着197",
+      "en_original": "Lingerie 197",
+      "en": "Lingerie 197"
+    },
+    {
+      "index": 800,
+      "id": 800,
+      "jp": "下着198",
+      "en_original": "Lingerie 198",
+      "en": "Lingerie 198"
+    },
+    {
+      "index": 801,
+      "id": 801,
+      "jp": "下着199",
+      "en_original": "Lingerie 199",
+      "en": "Lingerie 199"
+    },
+    {
+      "index": 802,
+      "id": 802,
+      "jp": "下着200",
+      "en_original": "Lingerie 200",
+      "en": "Lingerie 200"
+    },
+    {
+      "index": 803,
+      "id": 803,
+      "jp": "下着201",
+      "en_original": "Lingerie 201",
+      "en": "Lingerie 201"
+    },
+    {
+      "index": 804,
+      "id": 804,
+      "jp": "下着202",
+      "en_original": "Lingerie 202",
+      "en": "Lingerie 202"
+    },
+    {
+      "index": 805,
+      "id": 805,
+      "jp": "下着203",
+      "en_original": "Lingerie 203",
+      "en": "Lingerie 203"
+    },
+    {
+      "index": 806,
+      "id": 806,
+      "jp": "下着204",
+      "en_original": "Lingerie 204",
+      "en": "Lingerie 204"
+    },
+    {
+      "index": 807,
+      "id": 807,
+      "jp": "下着205",
+      "en_original": "Lingerie 205",
+      "en": "Lingerie 205"
+    },
+    {
+      "index": 808,
+      "id": 808,
+      "jp": "下着206",
+      "en_original": "Lingerie 206",
+      "en": "Lingerie 206"
+    },
+    {
+      "index": 809,
+      "id": 809,
+      "jp": "下着207",
+      "en_original": "Lingerie 207",
+      "en": "Lingerie 207"
+    },
+    {
+      "index": 810,
+      "id": 810,
+      "jp": "下着208",
+      "en_original": "Lingerie 208",
+      "en": "Lingerie 208"
+    },
+    {
+      "index": 811,
+      "id": 811,
+      "jp": "下着209",
+      "en_original": "Lingerie 209",
+      "en": "Lingerie 209"
+    },
+    {
+      "index": 812,
+      "id": 812,
+      "jp": "下着210",
+      "en_original": "Lingerie 210",
+      "en": "Lingerie 210"
+    },
+    {
+      "index": 813,
+      "id": 813,
+      "jp": "下着211",
+      "en_original": "Lingerie 211",
+      "en": "Lingerie 211"
+    },
+    {
+      "index": 814,
+      "id": 814,
+      "jp": "下着212",
+      "en_original": "Lingerie 212",
+      "en": "Lingerie 212"
+    },
+    {
+      "index": 815,
+      "id": 815,
+      "jp": "下着213",
+      "en_original": "Lingerie 213",
+      "en": "Lingerie 213"
+    },
+    {
+      "index": 816,
+      "id": 816,
+      "jp": "下着214",
+      "en_original": "Lingerie 214",
+      "en": "Lingerie 214"
+    },
+    {
+      "index": 817,
+      "id": 817,
+      "jp": "下着215",
+      "en_original": "Lingerie 215",
+      "en": "Lingerie 215"
+    },
+    {
+      "index": 818,
+      "id": 818,
+      "jp": "下着216",
+      "en_original": "Lingerie 216",
+      "en": "Lingerie 216"
+    },
+    {
+      "index": 819,
+      "id": 819,
+      "jp": "下着217",
+      "en_original": "Lingerie 217",
+      "en": "Lingerie 217"
+    },
+    {
+      "index": 820,
+      "id": 820,
+      "jp": "下着218",
+      "en_original": "Lingerie 218",
+      "en": "Lingerie 218"
+    },
+    {
+      "index": 821,
+      "id": 821,
+      "jp": "下着219",
+      "en_original": "Lingerie 219",
+      "en": "Lingerie 219"
+    },
+    {
+      "index": 822,
+      "id": 822,
+      "jp": "下着220",
+      "en_original": "Lingerie 220",
+      "en": "Lingerie 220"
+    },
+    {
+      "index": 823,
+      "id": 823,
+      "jp": "下着221",
+      "en_original": "Lingerie 221",
+      "en": "Lingerie 221"
+    },
+    {
+      "index": 824,
+      "id": 824,
+      "jp": "下着222",
+      "en_original": "Lingerie 222",
+      "en": "Lingerie 222"
+    },
+    {
+      "index": 825,
+      "id": 825,
+      "jp": "下着223",
+      "en_original": "Lingerie 223",
+      "en": "Lingerie 223"
+    },
+    {
+      "index": 826,
+      "id": 826,
+      "jp": "下着224",
+      "en_original": "Lingerie 224",
+      "en": "Lingerie 224"
+    },
+    {
+      "index": 827,
+      "id": 827,
+      "jp": "下着225",
+      "en_original": "Lingerie 225",
+      "en": "Lingerie 225"
+    },
+    {
+      "index": 828,
+      "id": 828,
+      "jp": "下着226",
+      "en_original": "Lingerie 226",
+      "en": "Lingerie 226"
+    },
+    {
+      "index": 829,
+      "id": 829,
+      "jp": "下着227",
+      "en_original": "Lingerie 227",
+      "en": "Lingerie 227"
+    },
+    {
+      "index": 830,
+      "id": 830,
+      "jp": "下着228",
+      "en_original": "Lingerie 228",
+      "en": "Lingerie 228"
+    },
+    {
+      "index": 831,
+      "id": 831,
+      "jp": "下着229",
+      "en_original": "Lingerie 229",
+      "en": "Lingerie 229"
+    },
+    {
+      "index": 832,
+      "id": 832,
+      "jp": "下着230",
+      "en_original": "Lingerie 230",
+      "en": "Lingerie 230"
+    },
+    {
+      "index": 833,
+      "id": 833,
+      "jp": "下着231",
+      "en_original": "Lingerie 231",
+      "en": "Lingerie 231"
+    },
+    {
+      "index": 834,
+      "id": 834,
+      "jp": "下着232",
+      "en_original": "Lingerie 232",
+      "en": "Lingerie 232"
+    },
+    {
+      "index": 835,
+      "id": 835,
+      "jp": "下着233",
+      "en_original": "Lingerie 233",
+      "en": "Lingerie 233"
+    },
+    {
+      "index": 836,
+      "id": 836,
+      "jp": "下着234",
+      "en_original": "Lingerie 234",
+      "en": "Lingerie 234"
+    },
+    {
+      "index": 837,
+      "id": 837,
+      "jp": "下着235",
+      "en_original": "Lingerie 235",
+      "en": "Lingerie 235"
+    },
+    {
+      "index": 838,
+      "id": 838,
+      "jp": "下着236",
+      "en_original": "Lingerie 236",
+      "en": "Lingerie 236"
+    },
+    {
+      "index": 839,
+      "id": 839,
+      "jp": "下着237",
+      "en_original": "Lingerie 237",
+      "en": "Lingerie 237"
+    },
+    {
+      "index": 840,
+      "id": 840,
+      "jp": "下着238",
+      "en_original": "Lingerie 238",
+      "en": "Lingerie 238"
+    },
+    {
+      "index": 841,
+      "id": 841,
+      "jp": "下着239",
+      "en_original": "Lingerie 239",
+      "en": "Lingerie 239"
+    },
+    {
+      "index": 842,
+      "id": 842,
+      "jp": "下着240",
+      "en_original": "Lingerie 240",
+      "en": "Lingerie 240"
+    },
+    {
+      "index": 843,
+      "id": 843,
+      "jp": "下着241",
+      "en_original": "Lingerie 241",
+      "en": "Lingerie 241"
+    },
+    {
+      "index": 844,
+      "id": 844,
+      "jp": "下着242",
+      "en_original": "Lingerie 242",
+      "en": "Lingerie 242"
+    },
+    {
+      "index": 845,
+      "id": 845,
+      "jp": "下着243",
+      "en_original": "Lingerie 243",
+      "en": "Lingerie 243"
+    },
+    {
+      "index": 846,
+      "id": 846,
+      "jp": "下着244",
+      "en_original": "Lingerie 244",
+      "en": "Lingerie 244"
+    },
+    {
+      "index": 847,
+      "id": 847,
+      "jp": "下着245",
+      "en_original": "Lingerie 245",
+      "en": "Lingerie 245"
+    },
+    {
+      "index": 848,
+      "id": 848,
+      "jp": "下着246",
+      "en_original": "Lingerie 246",
+      "en": "Lingerie 246"
+    },
+    {
+      "index": 849,
+      "id": 849,
+      "jp": "下着247",
+      "en_original": "Lingerie 247",
+      "en": "Lingerie 247"
+    },
+    {
+      "index": 850,
+      "id": 850,
+      "jp": "下着248",
+      "en_original": "Lingerie 248",
+      "en": "Lingerie 248"
+    },
+    {
+      "index": 851,
+      "id": 851,
+      "jp": "下着249",
+      "en_original": "Lingerie 249",
+      "en": "Lingerie 249"
+    },
+    {
+      "index": 852,
+      "id": 852,
+      "jp": "下着250",
+      "en_original": "Lingerie 250",
+      "en": "Lingerie 250"
+    },
+    {
+      "index": 853,
+      "id": 853,
+      "jp": "下着251",
+      "en_original": "Lingerie 251",
+      "en": "Lingerie 251"
+    },
+    {
+      "index": 854,
+      "id": 854,
+      "jp": "下着252",
+      "en_original": "Lingerie 252",
+      "en": "Lingerie 252"
+    },
+    {
+      "index": 855,
+      "id": 855,
+      "jp": "下着253",
+      "en_original": "Lingerie 253",
+      "en": "Lingerie 253"
+    },
+    {
+      "index": 856,
+      "id": 856,
+      "jp": "下着254",
+      "en_original": "Lingerie 254",
+      "en": "Lingerie 254"
+    },
+    {
+      "index": 857,
+      "id": 857,
+      "jp": "下着255",
+      "en_original": "Lingerie 255",
+      "en": "Lingerie 255"
+    },
+    {
+      "index": 858,
+      "id": 858,
+      "jp": "下着256",
+      "en_original": "Lingerie 256",
+      "en": "Lingerie 256"
+    },
+    {
+      "index": 859,
+      "id": 859,
+      "jp": "下着257",
+      "en_original": "Lingerie 257",
+      "en": "Lingerie 257"
+    },
+    {
+      "index": 860,
+      "id": 860,
+      "jp": "下着258",
+      "en_original": "Lingerie 258",
+      "en": "Lingerie 258"
+    },
+    {
+      "index": 861,
+      "id": 861,
+      "jp": "下着259",
+      "en_original": "Lingerie 259",
+      "en": "Lingerie 259"
+    },
+    {
+      "index": 862,
+      "id": 862,
+      "jp": "下着260",
+      "en_original": "Lingerie 260",
+      "en": "Lingerie 260"
+    },
+    {
+      "index": 863,
+      "id": 863,
+      "jp": "下着261",
+      "en_original": "Lingerie 261",
+      "en": "Lingerie 261"
+    },
+    {
+      "index": 864,
+      "id": 864,
+      "jp": "下着262",
+      "en_original": "Lingerie 262",
+      "en": "Lingerie 262"
+    },
+    {
+      "index": 865,
+      "id": 865,
+      "jp": "下着263",
+      "en_original": "Lingerie 263",
+      "en": "Lingerie 263"
+    },
+    {
+      "index": 866,
+      "id": 866,
+      "jp": "下着264",
+      "en_original": "Lingerie 264",
+      "en": "Lingerie 264"
+    },
+    {
+      "index": 867,
+      "id": 867,
+      "jp": "下着265",
+      "en_original": "Lingerie 265",
+      "en": "Lingerie 265"
+    },
+    {
+      "index": 868,
+      "id": 868,
+      "jp": "下着266",
+      "en_original": "Lingerie 266",
+      "en": "Lingerie 266"
+    },
+    {
+      "index": 869,
+      "id": 869,
+      "jp": "下着267",
+      "en_original": "Lingerie 267",
+      "en": "Lingerie 267"
+    },
+    {
+      "index": 870,
+      "id": 870,
+      "jp": "下着268",
+      "en_original": "Lingerie 268",
+      "en": "Lingerie 268"
+    },
+    {
+      "index": 871,
+      "id": 871,
+      "jp": "下着269",
+      "en_original": "Lingerie 269",
+      "en": "Lingerie 269"
+    },
+    {
+      "index": 872,
+      "id": 872,
+      "jp": "下着270",
+      "en_original": "Lingerie 270",
+      "en": "Lingerie 270"
+    },
+    {
+      "index": 873,
+      "id": 873,
+      "jp": "下着271",
+      "en_original": "Lingerie 271",
+      "en": "Lingerie 271"
+    },
+    {
+      "index": 874,
+      "id": 874,
+      "jp": "下着272",
+      "en_original": "Lingerie 272",
+      "en": "Lingerie 272"
+    },
+    {
+      "index": 875,
+      "id": 875,
+      "jp": "下着273",
+      "en_original": "Lingerie 273",
+      "en": "Lingerie 273"
+    },
+    {
+      "index": 876,
+      "id": 876,
+      "jp": "下着274",
+      "en_original": "Lingerie 274",
+      "en": "Lingerie 274"
+    },
+    {
+      "index": 877,
+      "id": 877,
+      "jp": "下着275",
+      "en_original": "Lingerie 275",
+      "en": "Lingerie 275"
+    },
+    {
+      "index": 878,
+      "id": 878,
+      "jp": "下着276",
+      "en_original": "Lingerie 276",
+      "en": "Lingerie 276"
+    },
+    {
+      "index": 879,
+      "id": 879,
+      "jp": "下着277",
+      "en_original": "Lingerie 277",
+      "en": "Lingerie 277"
+    },
+    {
+      "index": 880,
+      "id": 880,
+      "jp": "下着278",
+      "en_original": "Lingerie 278",
+      "en": "Lingerie 278"
+    },
+    {
+      "index": 881,
+      "id": 881,
+      "jp": "下着279",
+      "en_original": "Lingerie 279",
+      "en": "Lingerie 279"
+    },
+    {
+      "index": 882,
+      "id": 882,
+      "jp": "下着280",
+      "en_original": "Lingerie 280",
+      "en": "Lingerie 280"
+    },
+    {
+      "index": 883,
+      "id": 883,
+      "jp": "下着281",
+      "en_original": "Lingerie 281",
+      "en": "Lingerie 281"
+    },
+    {
+      "index": 884,
+      "id": 884,
+      "jp": "下着282",
+      "en_original": "Lingerie 282",
+      "en": "Lingerie 282"
+    },
+    {
+      "index": 885,
+      "id": 885,
+      "jp": "下着283",
+      "en_original": "Lingerie 283",
+      "en": "Lingerie 283"
+    },
+    {
+      "index": 886,
+      "id": 886,
+      "jp": "下着284",
+      "en_original": "Lingerie 284",
+      "en": "Lingerie 284"
+    },
+    {
+      "index": 887,
+      "id": 887,
+      "jp": "下着285",
+      "en_original": "Lingerie 285",
+      "en": "Lingerie 285"
+    },
+    {
+      "index": 888,
+      "id": 888,
+      "jp": "下着286",
+      "en_original": "Lingerie 286",
+      "en": "Lingerie 286"
+    },
+    {
+      "index": 889,
+      "id": 889,
+      "jp": "下着287",
+      "en_original": "Lingerie 287",
+      "en": "Lingerie 287"
+    },
+    {
+      "index": 890,
+      "id": 890,
+      "jp": "下着288",
+      "en_original": "Lingerie 288",
+      "en": "Lingerie 288"
+    },
+    {
+      "index": 891,
+      "id": 891,
+      "jp": "下着289",
+      "en_original": "Lingerie 289",
+      "en": "Lingerie 289"
+    },
+    {
+      "index": 892,
+      "id": 892,
+      "jp": "下着290",
+      "en_original": "Lingerie 290",
+      "en": "Lingerie 290"
+    },
+    {
+      "index": 893,
+      "id": 893,
+      "jp": "下着291",
+      "en_original": "Lingerie 291",
+      "en": "Lingerie 291"
+    },
+    {
+      "index": 894,
+      "id": 894,
+      "jp": "下着292",
+      "en_original": "Lingerie 292",
+      "en": "Lingerie 292"
+    },
+    {
+      "index": 895,
+      "id": 895,
+      "jp": "下着293",
+      "en_original": "Lingerie 293",
+      "en": "Lingerie 293"
+    },
+    {
+      "index": 896,
+      "id": 896,
+      "jp": "下着294",
+      "en_original": "Lingerie 294",
+      "en": "Lingerie 294"
+    },
+    {
+      "index": 897,
+      "id": 897,
+      "jp": "下着295",
+      "en_original": "Lingerie 295",
+      "en": "Lingerie 295"
+    },
+    {
+      "index": 898,
+      "id": 898,
+      "jp": "下着296",
+      "en_original": "Lingerie 296",
+      "en": "Lingerie 296"
+    },
+    {
+      "index": 899,
+      "id": 899,
+      "jp": "下着297",
+      "en_original": "Lingerie 297",
+      "en": "Lingerie 297"
+    },
+    {
+      "index": 900,
+      "id": 900,
+      "jp": "下着298",
+      "en_original": "Lingerie 298",
+      "en": "Lingerie 298"
+    },
+    {
+      "index": 901,
+      "id": 901,
+      "jp": "下着299",
+      "en_original": "Lingerie 299",
+      "en": "Lingerie 299"
+    },
+    {
+      "index": 902,
+      "id": 902,
+      "jp": "半蔵闘諍録",
+      "en_original": "Hanzo Battle Records",
+      "en": "Hanzo Battle Records"
+    },
+    {
+      "index": 903,
+      "id": 903,
+      "jp": "月閃闘諍録",
+      "en_original": "Gessen Battle Records",
+      "en": "Gessen Battle Records"
+    },
+    {
+      "index": 904,
+      "id": 904,
+      "jp": "蛇女闘諍録",
+      "en_original": "Hebijo Battle Records",
+      "en": "Hebijo Battle Records"
+    },
+    {
+      "index": 905,
+      "id": 905,
+      "jp": "紅蓮闘諍録",
+      "en_original": "Crimson Squad Records",
+      "en": "Crimson Squad Records"
+    },
+    {
+      "index": 906,
+      "id": 906,
+      "jp": "百華繚乱記",
+      "en_original": "Shinobi Girl's Heart",
+      "en": "Shinobi Girl's Heart"
+    },
+    {
+      "index": 907,
+      "id": 907,
+      "jp": "（色違い）",
+      "en_original": "2",
+      "en": "2"
+    },
+    {
+      "index": 908,
+      "id": 908,
+      "jp": "登録人数：",
+      "en_original": "Players:",
+      "en": "Players:"
+    },
+    {
+      "index": 909,
+      "id": 909,
+      "jp": "忍",
+      "en_original": " ",
+      "en": " "
+    },
+    {
+      "index": 910,
+      "id": 910,
+      "jp": "てっぺん結び",
+      "en_original": "Top Knot",
+      "en": "Top Knot"
+    },
+    {
+      "index": 911,
+      "id": 911,
+      "jp": "真ん中分け",
+      "en_original": "Parted Bangs",
+      "en": "Parted Bangs"
+    },
+    {
+      "index": 912,
+      "id": 912,
+      "jp": "片結び",
+      "en_original": "Side Tail",
+      "en": "Side Tail"
+    },
+    {
+      "index": 913,
+      "id": 913,
+      "jp": "縦巻きロール",
+      "en_original": "Drill Pigtails",
+      "en": "Drill Pigtails"
+    },
+    {
+      "index": 914,
+      "id": 914,
+      "jp": "みつあみ",
+      "en_original": "Braided Pigtails",
+      "en": "Braided Pigtails"
+    },
+    {
+      "index": 915,
+      "id": 915,
+      "jp": "ナチュラルパーマ",
+      "en_original": "Wavy",
+      "en": "Wavy"
+    },
+    {
+      "index": 916,
+      "id": 916,
+      "jp": "目隠しヘア",
+      "en_original": "Blind Cut",
+      "en": "Blind Cut"
+    },
+    {
+      "index": 917,
+      "id": 917,
+      "jp": "花魁ヘア",
+      "en_original": "Traditional Hair",
+      "en": "Traditional Hair"
+    },
+    {
+      "index": 918,
+      "id": 918,
+      "jp": "三つ編み束ねヘア",
+      "en_original": "Braided Bundle",
+      "en": "Braided Bundle"
+    },
+    {
+      "index": 919,
+      "id": 919,
+      "jp": "二つ結び",
+      "en_original": "Double Knot",
+      "en": "Double Knot"
+    },
+    {
+      "index": 920,
+      "id": 920,
+      "jp": "ロリヘアー",
+      "en_original": "Lolita Cut",
+      "en": "Lolita Cut"
+    },
+    {
+      "index": 921,
+      "id": 921,
+      "jp": "片目隠しヘア",
+      "en_original": "Emo Cut",
+      "en": "Emo Cut"
+    },
+    {
+      "index": 922,
+      "id": 922,
+      "jp": "ゆるふわパッツン",
+      "en_original": "Loose Crop",
+      "en": "Loose Crop"
+    },
+    {
+      "index": 923,
+      "id": 923,
+      "jp": "カリアゲヘア",
+      "en_original": "Short Cut",
+      "en": "Short Cut"
+    },
+    {
+      "index": 924,
+      "id": 924,
+      "jp": "飛鳥のヘア",
+      "en_original": "Asuka's Hairstyle",
+      "en": "Asuka's Hairstyle"
+    },
+    {
+      "index": 925,
+      "id": 925,
+      "jp": "斑鳩のヘア",
+      "en_original": "Ikaruga's Hairstyle",
+      "en": "Ikaruga's Hairstyle"
+    },
+    {
+      "index": 926,
+      "id": 926,
+      "jp": "葛城のヘア",
+      "en_original": "Katsuragi's Hairstyle",
+      "en": "Katsuragi's Hairstyle"
+    },
+    {
+      "index": 927,
+      "id": 927,
+      "jp": "柳生のヘア",
+      "en_original": "Yagyū's Hairstyle",
+      "en": "Yagyū's Hairstyle"
+    },
+    {
+      "index": 928,
+      "id": 928,
+      "jp": "雲雀のヘア",
+      "en_original": "Hibari's Hairstyle",
+      "en": "Hibari's Hairstyle"
+    },
+    {
+      "index": 929,
+      "id": 929,
+      "jp": "焔のヘア",
+      "en_original": "Homura's Hairstyle",
+      "en": "Homura's Hairstyle"
+    },
+    {
+      "index": 930,
+      "id": 930,
+      "jp": "詠のヘア",
+      "en_original": "Yomi's Hairstyle",
+      "en": "Yomi's Hairstyle"
+    },
+    {
+      "index": 931,
+      "id": 931,
+      "jp": "日影のヘア",
+      "en_original": "Hikage's Hairstyle",
+      "en": "Hikage's Hairstyle"
+    },
+    {
+      "index": 932,
+      "id": 932,
+      "jp": "未来のヘア",
+      "en_original": "Mirai's Hairstyle",
+      "en": "Mirai's Hairstyle"
+    },
+    {
+      "index": 933,
+      "id": 933,
+      "jp": "春花のヘア",
+      "en_original": "Haruka's Hairstyle",
+      "en": "Haruka's Hairstyle"
+    },
+    {
+      "index": 934,
+      "id": 934,
+      "jp": "雪泉のヘア",
+      "en_original": "Yumi's Hairstyle",
+      "en": "Yumi's Hairstyle"
+    },
+    {
+      "index": 935,
+      "id": 935,
+      "jp": "叢のヘア",
+      "en_original": "Murakumo's Hairstyle",
+      "en": "Murakumo's Hairstyle"
+    },
+    {
+      "index": 936,
+      "id": 936,
+      "jp": "夜桜のヘア",
+      "en_original": "Yozakura's Hairstyle",
+      "en": "Yozakura's Hairstyle"
+    },
+    {
+      "index": 937,
+      "id": 937,
+      "jp": "四季のヘア",
+      "en_original": "Shiki's Hairstyle",
+      "en": "Shiki's Hairstyle"
+    },
+    {
+      "index": 938,
+      "id": 938,
+      "jp": "美野里のヘア",
+      "en_original": "Minori's Hairstyle",
+      "en": "Minori's Hairstyle"
+    },
+    {
+      "index": 939,
+      "id": 939,
+      "jp": "雅緋のヘア",
+      "en_original": "Miyabi's Hairstyle",
+      "en": "Miyabi's Hairstyle"
+    },
+    {
+      "index": 940,
+      "id": 940,
+      "jp": "紫のヘア",
+      "en_original": "Murasaki's Hairstyle",
+      "en": "Murasaki's Hairstyle"
+    },
+    {
+      "index": 941,
+      "id": 941,
+      "jp": "忌夢のヘア",
+      "en_original": "Imu's Hairstyle",
+      "en": "Imu's Hairstyle"
+    },
+    {
+      "index": 942,
+      "id": 942,
+      "jp": "両備のヘア",
+      "en_original": "Ryōbi's Hairstyle",
+      "en": "Ryōbi's Hairstyle"
+    },
+    {
+      "index": 943,
+      "id": 943,
+      "jp": "両奈のヘア",
+      "en_original": "Ryōna's Hairstyle",
+      "en": "Ryōna's Hairstyle"
+    },
+    {
+      "index": 944,
+      "id": 944,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 945,
+      "id": 945,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 946,
+      "id": 946,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 947,
+      "id": 947,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 948,
+      "id": 948,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 949,
+      "id": 949,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 950,
+      "id": 950,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 951,
+      "id": 951,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 952,
+      "id": 952,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 953,
+      "id": 953,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 954,
+      "id": 954,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 955,
+      "id": 955,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 956,
+      "id": 956,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 957,
+      "id": 957,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 958,
+      "id": 958,
+      "jp": "体操服",
+      "en_original": "Gym Clothes",
+      "en": "Gym Clothes"
+    },
+    {
+      "index": 959,
+      "id": 959,
+      "jp": "スクール水着",
+      "en_original": "School Swimsuit",
+      "en": "School Swimsuit"
+    },
+    {
+      "index": 960,
+      "id": 960,
+      "jp": "セーラー＆スク水",
+      "en_original": "Uniform ＆ Swimsuit",
+      "en": "Uniform ＆ Swimsuit"
+    },
+    {
+      "index": 961,
+      "id": 961,
+      "jp": "セーラー＆ニーソ",
+      "en_original": "Uniform ＆ Thigh Highs",
+      "en": "Uniform ＆ Thigh Highs"
+    },
+    {
+      "index": 962,
+      "id": 962,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 963,
+      "id": 963,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 964,
+      "id": 964,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 965,
+      "id": 965,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 966,
+      "id": 966,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 967,
+      "id": 967,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 968,
+      "id": 968,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 969,
+      "id": 969,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 970,
+      "id": 970,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 971,
+      "id": 971,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 972,
+      "id": 972,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 973,
+      "id": 973,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 974,
+      "id": 974,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 975,
+      "id": 975,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 976,
+      "id": 976,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 977,
+      "id": 977,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 978,
+      "id": 978,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 979,
+      "id": 979,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 980,
+      "id": 980,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 981,
+      "id": 981,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 982,
+      "id": 982,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 983,
+      "id": 983,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 984,
+      "id": 984,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 985,
+      "id": 985,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 986,
+      "id": 986,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 987,
+      "id": 987,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 988,
+      "id": 988,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 989,
+      "id": 989,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 990,
+      "id": 990,
+      "jp": "和服",
+      "en_original": "Japanese Dress",
+      "en": "Japanese Dress"
+    },
+    {
+      "index": 991,
+      "id": 991,
+      "jp": "ワンピース",
+      "en_original": "Girl's One-Piece",
+      "en": "Girl's One-Piece"
+    },
+    {
+      "index": 992,
+      "id": 992,
+      "jp": "セクシーメイド",
+      "en_original": "Sexy Maid",
+      "en": "Sexy Maid"
+    },
+    {
+      "index": 993,
+      "id": 993,
+      "jp": "ナース",
+      "en_original": "Nurse",
+      "en": "Nurse"
+    },
+    {
+      "index": 994,
+      "id": 994,
+      "jp": "OLスーツ",
+      "en_original": "Business Suit",
+      "en": "Business Suit"
+    },
+    {
+      "index": 995,
+      "id": 995,
+      "jp": "ライダースーツ",
+      "en_original": "Racing Outfit",
+      "en": "Racing Outfit"
+    },
+    {
+      "index": 996,
+      "id": 996,
+      "jp": "お祭りはっぴ",
+      "en_original": "Festival Happi",
+      "en": "Festival Happi"
+    },
+    {
+      "index": 997,
+      "id": 997,
+      "jp": "忍者服",
+      "en_original": "Traditional Shinobi",
+      "en": "Traditional Shinobi"
+    },
+    {
+      "index": 998,
+      "id": 998,
+      "jp": "道着",
+      "en_original": "Gi",
+      "en": "Gi"
+    },
+    {
+      "index": 999,
+      "id": 999,
+      "jp": "セクシーデビルスーツ",
+      "en_original": "Sexy Devil Outfit",
+      "en": "Sexy Devil Outfit"
+    },
+    {
+      "index": 1000,
+      "id": 1000,
+      "jp": "バスタイム",
+      "en_original": "Bath Time",
+      "en": "Bath Time"
+    },
+    {
+      "index": 1001,
+      "id": 1001,
+      "jp": "ミニスカサンタ",
+      "en_original": "Sexy Santa",
+      "en": "Sexy Santa"
+    },
+    {
+      "index": 1002,
+      "id": 1002,
+      "jp": "キャミソール",
+      "en_original": "Camisole",
+      "en": "Camisole"
+    },
+    {
+      "index": 1003,
+      "id": 1003,
+      "jp": "シスター",
+      "en_original": "Nun",
+      "en": "Nun"
+    },
+    {
+      "index": 1004,
+      "id": 1004,
+      "jp": "忠臣蔵",
+      "en_original": "47 Ronin",
+      "en": "47 Ronin"
+    },
+    {
+      "index": 1005,
+      "id": 1005,
+      "jp": "ラッピング",
+      "en_original": "Wrapping",
+      "en": "Wrapping"
+    },
+    {
+      "index": 1006,
+      "id": 1006,
+      "jp": "セクシーウェディング",
+      "en_original": "Sexy Wedding Dress",
+      "en": "Sexy Wedding Dress"
+    },
+    {
+      "index": 1007,
+      "id": 1007,
+      "jp": "婦警",
+      "en_original": "Policewoman",
+      "en": "Policewoman"
+    },
+    {
+      "index": 1008,
+      "id": 1008,
+      "jp": "くのいち装束",
+      "en_original": "Kunoichi Uniform",
+      "en": "Kunoichi Uniform"
+    },
+    {
+      "index": 1009,
+      "id": 1009,
+      "jp": "チョコ＆フルーツ",
+      "en_original": "Fruits ＆ Chocolate",
+      "en": "Fruits ＆ Chocolate"
+    },
+    {
+      "index": 1010,
+      "id": 1010,
+      "jp": "飛鳥のサンタ色装束",
+      "en_original": "Asuka's Santa Outfit",
+      "en": "Asuka's Santa Outfit"
+    },
+    {
+      "index": 1011,
+      "id": 1011,
+      "jp": "斑鳩のサンタ色装束",
+      "en_original": "Ikaruga's Santa Outfit",
+      "en": "Ikaruga's Santa Outfit"
+    },
+    {
+      "index": 1012,
+      "id": 1012,
+      "jp": "葛城のサンタ色装束",
+      "en_original": "Katsuragi's Santa Outfit",
+      "en": "Katsuragi's Santa Outfit"
+    },
+    {
+      "index": 1013,
+      "id": 1013,
+      "jp": "柳生のサンタ色装束",
+      "en_original": "Yagyū's Santa Outfit",
+      "en": "Yagyū's Santa Outfit"
+    },
+    {
+      "index": 1014,
+      "id": 1014,
+      "jp": "雲雀のサンタ色装束",
+      "en_original": "Hibari's Santa Outfit",
+      "en": "Hibari's Santa Outfit"
+    },
+    {
+      "index": 1015,
+      "id": 1015,
+      "jp": "焔のサンタ色装束",
+      "en_original": "Homura's Santa Outfit",
+      "en": "Homura's Santa Outfit"
+    },
+    {
+      "index": 1016,
+      "id": 1016,
+      "jp": "詠のサンタ色装束",
+      "en_original": "Yomi's Santa Outfit",
+      "en": "Yomi's Santa Outfit"
+    },
+    {
+      "index": 1017,
+      "id": 1017,
+      "jp": "日影のサンタ色装束",
+      "en_original": "Hikage's Santa Outfit",
+      "en": "Hikage's Santa Outfit"
+    },
+    {
+      "index": 1018,
+      "id": 1018,
+      "jp": "未来のサンタ色装束",
+      "en_original": "Mirai's Santa Outfit",
+      "en": "Mirai's Santa Outfit"
+    },
+    {
+      "index": 1019,
+      "id": 1019,
+      "jp": "春花のサンタ色装束",
+      "en_original": "Haruka's Santa Outfit",
+      "en": "Haruka's Santa Outfit"
+    },
+    {
+      "index": 1020,
+      "id": 1020,
+      "jp": "雪泉のサンタ色装束",
+      "en_original": "Yumi's Santa Outfit",
+      "en": "Yumi's Santa Outfit"
+    },
+    {
+      "index": 1021,
+      "id": 1021,
+      "jp": "叢のサンタ色装束",
+      "en_original": "Murakumo's Santa Outfit",
+      "en": "Murakumo's Santa Outfit"
+    },
+    {
+      "index": 1022,
+      "id": 1022,
+      "jp": "夜桜のサンタ色装束",
+      "en_original": "Yozakura's Santa Outfit",
+      "en": "Yozakura's Santa Outfit"
+    },
+    {
+      "index": 1023,
+      "id": 1023,
+      "jp": "四季のサンタ色装束",
+      "en_original": "Shiki's Santa Outfit",
+      "en": "Shiki's Santa Outfit"
+    },
+    {
+      "index": 1024,
+      "id": 1024,
+      "jp": "美野里のサンタ色装束",
+      "en_original": "Minori's Santa Outfit",
+      "en": "Minori's Santa Outfit"
+    },
+    {
+      "index": 1025,
+      "id": 1025,
+      "jp": "雅緋のサンタ色装束",
+      "en_original": "Miyabi's Santa Outfit",
+      "en": "Miyabi's Santa Outfit"
+    },
+    {
+      "index": 1026,
+      "id": 1026,
+      "jp": "紫のサンタ色装束",
+      "en_original": "Murasaki's Santa Outfit",
+      "en": "Murasaki's Santa Outfit"
+    },
+    {
+      "index": 1027,
+      "id": 1027,
+      "jp": "忌夢のサンタ色装束",
+      "en_original": "Imu's Santa Outfit",
+      "en": "Imu's Santa Outfit"
+    },
+    {
+      "index": 1028,
+      "id": 1028,
+      "jp": "両備のサンタ色装束",
+      "en_original": "Ryōbi's Santa Outfit",
+      "en": "Ryōbi's Santa Outfit"
+    },
+    {
+      "index": 1029,
+      "id": 1029,
+      "jp": "両奈のサンタ色装束",
+      "en_original": "Ryōna's Santa Outfit",
+      "en": "Ryōna's Santa Outfit"
+    },
+    {
+      "index": 1030,
+      "id": 1030,
+      "jp": "先輩のサンタ色装束",
+      "en_original": "Daidōji's Santa Outfit",
+      "en": "Daidōji's Santa Outfit"
+    },
+    {
+      "index": 1031,
+      "id": 1031,
+      "jp": "凛のサンタ色装束",
+      "en_original": "Rin's Santa Outfit",
+      "en": "Rin's Santa Outfit"
+    },
+    {
+      "index": 1032,
+      "id": 1032,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1033,
+      "id": 1033,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1034,
+      "id": 1034,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1035,
+      "id": 1035,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1036,
+      "id": 1036,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1037,
+      "id": 1037,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1038,
+      "id": 1038,
+      "jp": "春花のリボン",
+      "en_original": "Haruka's Ribbon",
+      "en": "Haruka's Ribbon"
+    },
+    {
+      "index": 1039,
+      "id": 1039,
+      "jp": "ワンピース帽子",
+      "en_original": "One-Piece Hat",
+      "en": "One-Piece Hat"
+    },
+    {
+      "index": 1040,
+      "id": 1040,
+      "jp": "ナース帽",
+      "en_original": "Nurse's Cap",
+      "en": "Nurse's Cap"
+    },
+    {
+      "index": 1041,
+      "id": 1041,
+      "jp": "デビルホーン",
+      "en_original": "Devil Horns",
+      "en": "Devil Horns"
+    },
+    {
+      "index": 1042,
+      "id": 1042,
+      "jp": "シングルなアホゲ",
+      "en_original": "Stubborn Strand",
+      "en": "Stubborn Strand"
+    },
+    {
+      "index": 1043,
+      "id": 1043,
+      "jp": "ダブルなアホゲ",
+      "en_original": "Antennae Strands",
+      "en": "Antennae Strands"
+    },
+    {
+      "index": 1044,
+      "id": 1044,
+      "jp": "ハートなアホゲ",
+      "en_original": "Heart Strand",
+      "en": "Heart Strand"
+    },
+    {
+      "index": 1045,
+      "id": 1045,
+      "jp": "マーベラスなアホ毛",
+      "en_original": "Marvelous Strand",
+      "en": "Marvelous Strand"
+    },
+    {
+      "index": 1046,
+      "id": 1046,
+      "jp": "紅兜",
+      "en_original": "Red War Helmet",
+      "en": "Red War Helmet"
+    },
+    {
+      "index": 1047,
+      "id": 1047,
+      "jp": "蒼兜",
+      "en_original": "Blue War Helmet",
+      "en": "Blue War Helmet"
+    },
+    {
+      "index": 1048,
+      "id": 1048,
+      "jp": "七面鳥",
+      "en_original": "Turkey",
+      "en": "Turkey"
+    },
+    {
+      "index": 1049,
+      "id": 1049,
+      "jp": "クリスマスキャンドル",
+      "en_original": "Christmas Candle",
+      "en": "Christmas Candle"
+    },
+    {
+      "index": 1050,
+      "id": 1050,
+      "jp": "サンタ帽子",
+      "en_original": "Santa Bunny Hat",
+      "en": "Santa Bunny Hat"
+    },
+    {
+      "index": 1051,
+      "id": 1051,
+      "jp": "トナカイの角",
+      "en_original": "Reindeer Horns",
+      "en": "Reindeer Horns"
+    },
+    {
+      "index": 1052,
+      "id": 1052,
+      "jp": "クリスマスツリー",
+      "en_original": "Christmas Tree",
+      "en": "Christmas Tree"
+    },
+    {
+      "index": 1053,
+      "id": 1053,
+      "jp": "立派な松茸",
+      "en_original": "Magnificent Matsutake",
+      "en": "Magnificent Matsutake"
+    },
+    {
+      "index": 1054,
+      "id": 1054,
+      "jp": "金のティアラ",
+      "en_original": "Golden Tiara",
+      "en": "Golden Tiara"
+    },
+    {
+      "index": 1055,
+      "id": 1055,
+      "jp": "銀のティアラ",
+      "en_original": "Silver Tiara",
+      "en": "Silver Tiara"
+    },
+    {
+      "index": 1056,
+      "id": 1056,
+      "jp": "ハートチョコ（カード）",
+      "en_original": "Heart Chocolate w. Card",
+      "en": "Heart Chocolate w. Card"
+    },
+    {
+      "index": 1057,
+      "id": 1057,
+      "jp": "ハートチョコ（バラ）",
+      "en_original": "Heart Chocolate w. Rose",
+      "en": "Heart Chocolate w. Rose"
+    },
+    {
+      "index": 1058,
+      "id": 1058,
+      "jp": "ハートチョコ（ＬＯＶＥ）",
+      "en_original": "Heart Chocolate w. Love",
+      "en": "Heart Chocolate w. Love"
+    },
+    {
+      "index": 1059,
+      "id": 1059,
+      "jp": "プレゼントボックス",
+      "en_original": "Present",
+      "en": "Present"
+    },
+    {
+      "index": 1060,
+      "id": 1060,
+      "jp": "クリスマスリボン",
+      "en_original": "Christmas Ribbon",
+      "en": "Christmas Ribbon"
+    },
+    {
+      "index": 1061,
+      "id": 1061,
+      "jp": "クリスマススター",
+      "en_original": "Christmas Star",
+      "en": "Christmas Star"
+    },
+    {
+      "index": 1062,
+      "id": 1062,
+      "jp": "サンタステッキ",
+      "en_original": "Candy Cane",
+      "en": "Candy Cane"
+    },
+    {
+      "index": 1063,
+      "id": 1063,
+      "jp": "クリスマスリース",
+      "en_original": "Christmas Wreath",
+      "en": "Christmas Wreath"
+    },
+    {
+      "index": 1064,
+      "id": 1064,
+      "jp": "シスター帽子",
+      "en_original": "Nun's Veil",
+      "en": "Nun's Veil"
+    },
+    {
+      "index": 1065,
+      "id": 1065,
+      "jp": "鉢金",
+      "en_original": "Hachigane",
+      "en": "Hachigane"
+    },
+    {
+      "index": 1066,
+      "id": 1066,
+      "jp": "婦警帽子",
+      "en_original": "Officer's Hat",
+      "en": "Officer's Hat"
+    },
+    {
+      "index": 1067,
+      "id": 1067,
+      "jp": "キューピッドの輪",
+      "en_original": "Cupid's Halo",
+      "en": "Cupid's Halo"
+    },
+    {
+      "index": 1068,
+      "id": 1068,
+      "jp": "イチゴ",
+      "en_original": "Strawberry",
+      "en": "Strawberry"
+    },
+    {
+      "index": 1069,
+      "id": 1069,
+      "jp": "みかん",
+      "en_original": "Sliced Tangerines",
+      "en": "Sliced Tangerines"
+    },
+    {
+      "index": 1070,
+      "id": 1070,
+      "jp": "バナナ",
+      "en_original": "Banana",
+      "en": "Banana"
+    },
+    {
+      "index": 1071,
+      "id": 1071,
+      "jp": "バナナの皮",
+      "en_original": "Banana Peel",
+      "en": "Banana Peel"
+    },
+    {
+      "index": 1072,
+      "id": 1072,
+      "jp": "さくらんぼ",
+      "en_original": "Cherries",
+      "en": "Cherries"
+    },
+    {
+      "index": 1073,
+      "id": 1073,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1074,
+      "id": 1074,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1075,
+      "id": 1075,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1076,
+      "id": 1076,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1077,
+      "id": 1077,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1078,
+      "id": 1078,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1079,
+      "id": 1079,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1080,
+      "id": 1080,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1081,
+      "id": 1081,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1082,
+      "id": 1082,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1083,
+      "id": 1083,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1084,
+      "id": 1084,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1085,
+      "id": 1085,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1086,
+      "id": 1086,
+      "jp": "太巻き",
+      "en_original": "Futomaki",
+      "en": "Futomaki"
+    },
+    {
+      "index": 1087,
+      "id": 1087,
+      "jp": "付けぼくろ",
+      "en_original": "Mole",
+      "en": "Mole"
+    },
+    {
+      "index": 1088,
+      "id": 1088,
+      "jp": "黒目線",
+      "en_original": "Censored",
+      "en": "Censored"
+    },
+    {
+      "index": 1089,
+      "id": 1089,
+      "jp": "うずまき",
+      "en_original": "Confused",
+      "en": "Confused"
+    },
+    {
+      "index": 1090,
+      "id": 1090,
+      "jp": "モジャモジャ",
+      "en_original": "Bummed Out",
+      "en": "Bummed Out"
+    },
+    {
+      "index": 1091,
+      "id": 1091,
+      "jp": "ムラクモの面",
+      "en_original": "Murakumo's Mask",
+      "en": "Murakumo's Mask"
+    },
+    {
+      "index": 1092,
+      "id": 1092,
+      "jp": "狐の面",
+      "en_original": "Fox Mask",
+      "en": "Fox Mask"
+    },
+    {
+      "index": 1093,
+      "id": 1093,
+      "jp": "カラータイル（ベージュ）",
+      "en_original": "Colored Tile (Beige)",
+      "en": "Colored Tile (Beige)"
+    },
+    {
+      "index": 1094,
+      "id": 1094,
+      "jp": "カラータイル（黒）",
+      "en_original": "Colored Tile (Black)",
+      "en": "Colored Tile (Black)"
+    },
+    {
+      "index": 1095,
+      "id": 1095,
+      "jp": "カラータイル（桃）",
+      "en_original": "Colored Tile (Pink)",
+      "en": "Colored Tile (Pink)"
+    },
+    {
+      "index": 1096,
+      "id": 1096,
+      "jp": "カラータイル（茶）",
+      "en_original": "Colored Tile (Brown)",
+      "en": "Colored Tile (Brown)"
+    },
+    {
+      "index": 1097,
+      "id": 1097,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1098,
+      "id": 1098,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1099,
+      "id": 1099,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1100,
+      "id": 1100,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1101,
+      "id": 1101,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1102,
+      "id": 1102,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1103,
+      "id": 1103,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1104,
+      "id": 1104,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1105,
+      "id": 1105,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1106,
+      "id": 1106,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1107,
+      "id": 1107,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1108,
+      "id": 1108,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1109,
+      "id": 1109,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1110,
+      "id": 1110,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1111,
+      "id": 1111,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1112,
+      "id": 1112,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1113,
+      "id": 1113,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1114,
+      "id": 1114,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1115,
+      "id": 1115,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1116,
+      "id": 1116,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1117,
+      "id": 1117,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1118,
+      "id": 1118,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1119,
+      "id": 1119,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1120,
+      "id": 1120,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1121,
+      "id": 1121,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1122,
+      "id": 1122,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1123,
+      "id": 1123,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1124,
+      "id": 1124,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1125,
+      "id": 1125,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1126,
+      "id": 1126,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1127,
+      "id": 1127,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1128,
+      "id": 1128,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1129,
+      "id": 1129,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1130,
+      "id": 1130,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1131,
+      "id": 1131,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1132,
+      "id": 1132,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1133,
+      "id": 1133,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1134,
+      "id": 1134,
+      "jp": "デビルテイル",
+      "en_original": "Devil Tail",
+      "en": "Devil Tail"
+    },
+    {
+      "index": 1135,
+      "id": 1135,
+      "jp": "貝殻",
+      "en_original": "Sea Shell",
+      "en": "Sea Shell"
+    },
+    {
+      "index": 1136,
+      "id": 1136,
+      "jp": "学生カバン",
+      "en_original": "Student Bag",
+      "en": "Student Bag"
+    },
+    {
+      "index": 1137,
+      "id": 1137,
+      "jp": "風船（ベージュ）",
+      "en_original": "Balloon (Beige)",
+      "en": "Balloon (Beige)"
+    },
+    {
+      "index": 1138,
+      "id": 1138,
+      "jp": "風船（桃）",
+      "en_original": "Balloon (Pink)",
+      "en": "Balloon (Pink)"
+    },
+    {
+      "index": 1139,
+      "id": 1139,
+      "jp": "クリスマスベル",
+      "en_original": "Christmas Bell",
+      "en": "Christmas Bell"
+    },
+    {
+      "index": 1140,
+      "id": 1140,
+      "jp": "キューピッドの羽",
+      "en_original": "Cupid's Wings",
+      "en": "Cupid's Wings"
+    },
+    {
+      "index": 1141,
+      "id": 1141,
+      "jp": "お蔵入りの斧",
+      "en_original": "Second-Rate Axe",
+      "en": "Second-Rate Axe"
+    },
+    {
+      "index": 1142,
+      "id": 1142,
+      "jp": "べべたんぬいぐるみ",
+      "en_original": "Bebeby Plush",
+      "en": "Bebeby Plush"
+    },
+    {
+      "index": 1143,
+      "id": 1143,
+      "jp": "忍兎ぬいぐるみ",
+      "en_original": "Ninto Plushie",
+      "en": "Ninto Plushie"
+    },
+    {
+      "index": 1144,
+      "id": 1144,
+      "jp": "脇差",
+      "en_original": "Wakizashi",
+      "en": "Wakizashi"
+    },
+    {
+      "index": 1145,
+      "id": 1145,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1146,
+      "id": 1146,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1147,
+      "id": 1147,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1148,
+      "id": 1148,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1149,
+      "id": 1149,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1150,
+      "id": 1150,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1151,
+      "id": 1151,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1152,
+      "id": 1152,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1153,
+      "id": 1153,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1154,
+      "id": 1154,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1155,
+      "id": 1155,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1156,
+      "id": 1156,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1157,
+      "id": 1157,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1158,
+      "id": 1158,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1159,
+      "id": 1159,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1160,
+      "id": 1160,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1161,
+      "id": 1161,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1162,
+      "id": 1162,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1163,
+      "id": 1163,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1164,
+      "id": 1164,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1165,
+      "id": 1165,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1166,
+      "id": 1166,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1167,
+      "id": 1167,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1168,
+      "id": 1168,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1169,
+      "id": 1169,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1170,
+      "id": 1170,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1171,
+      "id": 1171,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1172,
+      "id": 1172,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1173,
+      "id": 1173,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1174,
+      "id": 1174,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1175,
+      "id": 1175,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1176,
+      "id": 1176,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1177,
+      "id": 1177,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1178,
+      "id": 1178,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1179,
+      "id": 1179,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1180,
+      "id": 1180,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1181,
+      "id": 1181,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1182,
+      "id": 1182,
+      "jp": "ウェディングブーケ",
+      "en_original": "Wedding Bouquet",
+      "en": "Wedding Bouquet"
+    },
+    {
+      "index": 1183,
+      "id": 1183,
+      "jp": "キューピッドの弓",
+      "en_original": "Cupid's Bow",
+      "en": "Cupid's Bow"
+    },
+    {
+      "index": 1184,
+      "id": 1184,
+      "jp": "キューピッドの矢",
+      "en_original": "Cupid's Arrow",
+      "en": "Cupid's Arrow"
+    },
+    {
+      "index": 1185,
+      "id": 1185,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1186,
+      "id": 1186,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1187,
+      "id": 1187,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1188,
+      "id": 1188,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1189,
+      "id": 1189,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1190,
+      "id": 1190,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1191,
+      "id": 1191,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1192,
+      "id": 1192,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1193,
+      "id": 1193,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1194,
+      "id": 1194,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1195,
+      "id": 1195,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1196,
+      "id": 1196,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1197,
+      "id": 1197,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1198,
+      "id": 1198,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1199,
+      "id": 1199,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1200,
+      "id": 1200,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1201,
+      "id": 1201,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1202,
+      "id": 1202,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1203,
+      "id": 1203,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1204,
+      "id": 1204,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1205,
+      "id": 1205,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1206,
+      "id": 1206,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1207,
+      "id": 1207,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1208,
+      "id": 1208,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1209,
+      "id": 1209,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1210,
+      "id": 1210,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1211,
+      "id": 1211,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1212,
+      "id": 1212,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1213,
+      "id": 1213,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1214,
+      "id": 1214,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1215,
+      "id": 1215,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1216,
+      "id": 1216,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1217,
+      "id": 1217,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1218,
+      "id": 1218,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1219,
+      "id": 1219,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1220,
+      "id": 1220,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1221,
+      "id": 1221,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1222,
+      "id": 1222,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1223,
+      "id": 1223,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1224,
+      "id": 1224,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1225,
+      "id": 1225,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1226,
+      "id": 1226,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1227,
+      "id": 1227,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1228,
+      "id": 1228,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1229,
+      "id": 1229,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1230,
+      "id": 1230,
+      "jp": "サンタの靴下",
+      "en_original": "Santa's Socks",
+      "en": "Santa's Socks"
+    },
+    {
+      "index": 1231,
+      "id": 1231,
+      "jp": "ルーズソックス",
+      "en_original": "Loose Socks",
+      "en": "Loose Socks"
+    },
+    {
+      "index": 1232,
+      "id": 1232,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1233,
+      "id": 1233,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1234,
+      "id": 1234,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1235,
+      "id": 1235,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1236,
+      "id": 1236,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1237,
+      "id": 1237,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1238,
+      "id": 1238,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1239,
+      "id": 1239,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1240,
+      "id": 1240,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1241,
+      "id": 1241,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1242,
+      "id": 1242,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1243,
+      "id": 1243,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1244,
+      "id": 1244,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1245,
+      "id": 1245,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1246,
+      "id": 1246,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1247,
+      "id": 1247,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1248,
+      "id": 1248,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1249,
+      "id": 1249,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1250,
+      "id": 1250,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1251,
+      "id": 1251,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1252,
+      "id": 1252,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1253,
+      "id": 1253,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1254,
+      "id": 1254,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1255,
+      "id": 1255,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1256,
+      "id": 1256,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1257,
+      "id": 1257,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1258,
+      "id": 1258,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1259,
+      "id": 1259,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1260,
+      "id": 1260,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1261,
+      "id": 1261,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1262,
+      "id": 1262,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1263,
+      "id": 1263,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1264,
+      "id": 1264,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1265,
+      "id": 1265,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1266,
+      "id": 1266,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1267,
+      "id": 1267,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1268,
+      "id": 1268,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1269,
+      "id": 1269,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1270,
+      "id": 1270,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1271,
+      "id": 1271,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1272,
+      "id": 1272,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1273,
+      "id": 1273,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1274,
+      "id": 1274,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1275,
+      "id": 1275,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1276,
+      "id": 1276,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1277,
+      "id": 1277,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1278,
+      "id": 1278,
+      "jp": "大道寺先輩",
+      "en_original": "Daidōji",
+      "en": "Daidōji"
+    },
+    {
+      "index": 1279,
+      "id": 1279,
+      "jp": "凛",
+      "en_original": "Rin",
+      "en": "Rin"
+    },
+    {
+      "index": 1280,
+      "id": 1280,
+      "jp": "対戦チケット（購入特典）",
+      "en_original": "Battle Ticket (Bonus)",
+      "en": "Battle Ticket (Bonus)"
+    },
+    {
+      "index": 1281,
+      "id": 1281,
+      "jp": "対戦チケット",
+      "en_original": "Battle Ticket",
+      "en": "Battle Ticket"
+    },
+    {
+      "index": 1282,
+      "id": 1282,
+      "jp": "レインボーパンツ",
+      "en_original": "Rainbow Panties",
+      "en": "Rainbow Panties"
+    },
+    {
+      "index": 1283,
+      "id": 1283,
+      "jp": "あすかちゃんパンツ",
+      "en_original": "Asuka Custom Panties",
+      "en": "Asuka Custom Panties"
+    },
+    {
+      "index": 1284,
+      "id": 1284,
+      "jp": "ほむらちゃんパンツ",
+      "en_original": "Homura Custom Panties",
+      "en": "Homura Custom Panties"
+    },
+    {
+      "index": 1285,
+      "id": 1285,
+      "jp": "雪泉さんパンツ",
+      "en_original": "Yumi Custom Panties",
+      "en": "Yumi Custom Panties"
+    },
+    {
+      "index": 1286,
+      "id": 1286,
+      "jp": "週刊ファミ通特典下着",
+      "en_original": "Famitsu Special",
+      "en": "Famitsu Special"
+    },
+    {
+      "index": 1287,
+      "id": 1287,
+      "jp": "パーフェクトバイブル下着",
+      "en_original": "Perfect Bible",
+      "en": "Perfect Bible"
+    },
+    {
+      "index": 1288,
+      "id": 1288,
+      "jp": "ピュアホワイト",
+      "en_original": "Pure White",
+      "en": "Pure White"
+    },
+    {
+      "index": 1289,
+      "id": 1289,
+      "jp": "ピュアブラック",
+      "en_original": "Pure Black",
+      "en": "Pure Black"
+    },
+    {
+      "index": 1290,
+      "id": 1290,
+      "jp": "ピュアピンク",
+      "en_original": "Pure Pink",
+      "en": "Pure Pink"
+    },
+    {
+      "index": 1291,
+      "id": 1291,
+      "jp": "ハッピーハロウィン",
+      "en_original": "Happy Halloween",
+      "en": "Happy Halloween"
+    },
+    {
+      "index": 1292,
+      "id": 1292,
+      "jp": "メリークリスマス",
+      "en_original": "Merry Christmas",
+      "en": "Merry Christmas"
+    },
+    {
+      "index": 1293,
+      "id": 1293,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1294,
+      "id": 1294,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1295,
+      "id": 1295,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1296,
+      "id": 1296,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1297,
+      "id": 1297,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1298,
+      "id": 1298,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1299,
+      "id": 1299,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1300,
+      "id": 1300,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1301,
+      "id": 1301,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1302,
+      "id": 1302,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1303,
+      "id": 1303,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1304,
+      "id": 1304,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1305,
+      "id": 1305,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1306,
+      "id": 1306,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1307,
+      "id": 1307,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1308,
+      "id": 1308,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1309,
+      "id": 1309,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1310,
+      "id": 1310,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1311,
+      "id": 1311,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1312,
+      "id": 1312,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    },
+    {
+      "index": 1313,
+      "id": 1313,
+      "jp": "-",
+      "en_original": "-",
+      "en": "-"
+    }
+  ]
+}

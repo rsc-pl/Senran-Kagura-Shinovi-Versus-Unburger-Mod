@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0023_In03C02No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0023_In03C02No07.bin/payload.json",
+    "en_sha256": "61d1828b1ccb8e6a495eed5c70e576ed008fd8c1bf4ddb11997d727b8a1670b8",
+    "jp_sha256": "04cdc99f530a8afc934fc7beb183a58711ce9cbd73b8c63682cf5c4d3274a819",
+    "archive": "script_inter_03.cat",
+    "entry": "0023_In03C02No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "……………………。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "……なんや、起こさんといてよ。\nわし、冬は眠うてかなわんのや。",
+      "en_original": "...What? Don't wake me up. It's winter. I get sleepy in\nwinter...",
+      "en": "...What? Don't wake me up. It's winter. I get sleepy in\nwinter..."
+    }
+  ]
+}

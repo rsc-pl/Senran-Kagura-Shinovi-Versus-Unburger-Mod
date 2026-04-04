@@ -1,0 +1,232 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_sample.cat.d/entries/0008_script_sample_00_before.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_sample.cat.d/entries/0008_script_sample_00_before.bin/payload.json",
+    "en_sha256": "c6b61e8790f462e6dcdc6868b85f002782ce24630eb33c270ba0e8b43387200f",
+    "jp_sha256": "c6b61e8790f462e6dcdc6868b85f002782ce24630eb33c270ba0e8b43387200f",
+    "archive": "script_sample.cat",
+    "entry": "0008_script_sample_00_before.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……\u0007cff00ffn02これって、絶体絶命って感じ？",
+      "en_original": "……\u0007cff00ffn02これって、絶体絶命って感じ？",
+      "en": "……\u0007cff00ffn02これって、絶体絶命って感じ？"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 24,
+        "speaker_key": null,
+        "speaker": null,
+        "speaker_jp": null,
+        "source": "tams_command_opcode_3",
+        "confidence": "metadata_only"
+      },
+      "dialogue_segments": [],
+      "speakers": [],
+      "jp": "\u0007y000n06国立半蔵学院と\u0007y001n07秘立蛇女子学園の学生\nどうやらこれまでのようね。\r\nあなたはここで死ぬのよ。",
+      "en_original": "\u0007y000n06国立半蔵学院と\u0007y001n07秘立蛇女子学園の学生\nどうやらこれまでのようね。\r\nあなたはここで死ぬのよ。",
+      "en": "\u0007y000n06国立半蔵学院と\u0007y001n07秘立蛇女子学園の学生\nどうやらこれまでのようね。\r\nあなたはここで死ぬのよ。"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "死ぬ？　冗談でしょ。",
+      "en_original": "死ぬ？　冗談でしょ。",
+      "en": "死ぬ？　冗談でしょ。"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私は死なない！\r\n絶対に死なない！\r\n忍の道を極めるまでは！",
+      "en_original": "私は死なない！\r\n絶対に死なない！\r\n忍の道を極めるまでは！",
+      "en": "私は死なない！\r\n絶対に死なない！\r\n忍の道を極めるまでは！"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 24,
+        "speaker_key": null,
+        "speaker": null,
+        "speaker_jp": null,
+        "source": "tams_command_opcode_3",
+        "confidence": "metadata_only"
+      },
+      "dialogue_segments": [],
+      "speakers": [],
+      "jp": "だったらどうする？",
+      "en_original": "だったらどうする？",
+      "en": "だったらどうする？"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そんなの決まってるでしょ。",
+      "en_original": "そんなの決まってるでしょ。",
+      "en": "そんなの決まってるでしょ。"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "飛鳥、正義のために舞い忍びます！",
+      "en_original": "飛鳥、正義のために舞い忍びます！",
+      "en": "飛鳥、正義のために舞い忍びます！"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……うーん。むにゃむにゃ。",
+      "en_original": "……うーん。むにゃむにゃ。",
+      "en": "……うーん。むにゃむにゃ。"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "…夢かぁ。",
+      "en_original": "…夢かぁ。",
+      "en": "…夢かぁ。"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "続きます!!",
+      "en_original": "続きます!!",
+      "en": "続きます!!"
+    }
+  ]
+}

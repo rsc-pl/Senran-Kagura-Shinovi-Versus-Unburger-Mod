@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0026_In01C03No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0026_In01C03No02.bin/payload.json",
+    "en_sha256": "cd07be5f539f48f11bb66c73cf839c1b73d48b2e9ab838c02bf949193c2e779a",
+    "jp_sha256": "79f65ed153d4396f17c15cc058b53312669c153fb073028ae4bdfee0ae4789fc",
+    "archive": "script_inter_01.cat",
+    "entry": "0026_In01C03No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "柳生ちんの隠鬼の眼……。",
+      "en_original": "Yaggie's Devil's Eye...",
+      "en": "Yaggie's Devil's Eye..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "はじめは可愛い眼帯の方に興味があったけど、\nあの力の謎もちょっと気になってきた～！",
+      "en_original": "At first, I just thought her eyepatch was cute, but I really\nwanna know about her power now!",
+      "en": "At first, I just thought her eyepatch was cute, but I really\nwanna know about her power now!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "隠鬼の眼の謎、絶対に解き明かしてやる～！",
+      "en_original": "Her Devil's Eye is a mystery, and I'm gonna solve it!",
+      "en": "Her Devil's Eye is a mystery, and I'm gonna solve it!"
+    }
+  ]
+}

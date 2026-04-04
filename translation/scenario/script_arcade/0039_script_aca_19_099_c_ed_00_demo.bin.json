@@ -1,0 +1,268 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0039_script_aca_19_099_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0039_script_aca_19_099_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "c460cb78d6869db75c1ceabc773421348d3e3d6bd78d2c5ebae826b52fc82227",
+    "jp_sha256": "4a4fa95f4625321cb15705d629f1ff83fe3f018f8071a5ae2f0710b1689f466e",
+    "archive": "script_arcade.cat",
+    "entry": "0039_script_aca_19_099_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031698",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031953",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryouna",
+        "Yumi"
+      ],
+      "jp": "\u0007v2031698両奈「すごい、雪泉ちゃんってやっぱりすごい！　氷の舞いに\n　　　\r凍てつく視線！　もう両奈ちゃんはあなたの虜です！\n　　　奴隷です！」\r▽\n\n\u0007v2031953雪泉「は、はあ……」\r□",
+      "en_original": "\u0007v2031698\"Yumi, you're amazing! I can see the snow dancing behind your\neyes! I...I can't look away. You're my master in love\nforevermore!▽\n\n\u0007v2031953\"...Oh. Okay, then...\"□",
+      "en": "\u0007v2031698\"Yumi, you're amazing! I can see the snow dancing behind your\neyes! I...I can't look away. You're my master in love\nforevermore!▽\n\n\u0007v2031953\"...Oh. Okay, then...\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031699",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031954",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryouna",
+        "Yumi"
+      ],
+      "jp": "この人だ！\r\n両奈ちゃんのご主人様はこの人だったんだ！\r▽\n\n\u0007v2031699両奈「ご主人様！　両奈ちゃんと一緒に踊ってください！」\r▽\n\n\u0007v2031954雪泉「な、何を言い出すの？」\r□",
+      "en_original": "She must be the one! She's the master I've been dreaming of!▽\n\n\u0007v2031699\"Master, please dance with me!\"▽\n\n\u0007v2031954\"Wh-what are you saying?!\"□",
+      "en": "She must be the one! She's the master I've been dreaming of!▽\n\n\u0007v2031699\"Master, please dance with me!\"▽\n\n\u0007v2031954\"Wh-what are you saying?!\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031955",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "両奈ちゃんはご主人様の手をしっかりと掴んだ。\r▽\n\n\u0007v2031955雪泉「ちょ、ちょっとやめてください」\r▽\n\n\u0007s3670031雪泉ちゃんは両奈ちゃんの手を振り払うと、青い顔をして\n逃げ\r出しました。\r▽\n\n逃がしません。\r\n逃がさないです。\r\nご主人様はもう両奈ちゃんのご主人様なんですから！\r□",
+      "en_original": "I hold my master's hand tightly.▽\n\n\u0007v2031955\"H-hey, let go, would you?\"▽\n\n\u0007s3670031Yumi shakes off my hand and runs away from me.▽\n\nI won't let her go. I will never let her go. Once a master, always\na master!□",
+      "en": "I hold my master's hand tightly.▽\n\n\u0007v2031955\"H-hey, let go, would you?\"▽\n\n\u0007s3670031Yumi shakes off my hand and runs away from me.▽\n\nI won't let her go. I will never let her go. Once a master, always\na master!□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031700",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031956",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031701",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "2031957",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryouna",
+        "Yumi"
+      ],
+      "jp": "必死に逃げるご主人様を全力ダッシュで追いかけます。\r▽\n\n\u0007v2031700両奈「逃げないでください！　逃げるくらいなら踏んで\n　　　ください！　踏むのが嫌なら罵倒でもけっこうです！」\r▽\n\n\u0007v2031956雪泉「や、やめて！」\r▽\n\n\u0007v2031701両奈「やめます！　やめるからぶってください！　\n　　　絶対、絶対、\r痛くしてください！」\r▽\n\n\n\u0007v2031957雪泉「いい加減にして！　こっちにこないでください！」□",
+      "en_original": "The more desperately she runs, the faster I follow.▽\n\n\u0007v2031700\"Please don't run away! Or if you must run, run over me! Or\nscold me, if you'd prefer! I'm yours!\"▽\n\n\u0007v2031956\"P-please, stop!\"▽\n\n\u0007v2031701\"Oh, I'll stop! But you have to hurt me! Hurt me bad!! Please!\"▽\n\n\u0007v2031957\"That's enough! Stay away from me!\"□",
+      "en": "The more desperately she runs, the faster I follow.▽\n\n\u0007v2031700\"Please don't run away! Or if you must run, run over me! Or\nscold me, if you'd prefer! I'm yours!\"▽\n\n\u0007v2031956\"P-please, stop!\"▽\n\n\u0007v2031701\"Oh, I'll stop! But you have to hurt me! Hurt me bad!! Please!\"▽\n\n\u0007v2031957\"That's enough! Stay away from me!\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ぴきーん！▽\r\n\r\nこっちにこないで……。\r▽\n\n\nこれは……。\r▽\nこれはこれは……。\r▽\n\n放置プレイの始まりですね！\r□",
+      "en_original": "Ah!▽\n\nShe tells me to stay away...▽\n\nOh, my, my...▽\nI know what this is...▽\n\nShe's playing hardcore hard-to-get, isn't she? I've been bad,\nand she's going to fix my wagon but good!□",
+      "en": "Ah!▽\n\nShe tells me to stay away...▽\n\nOh, my, my...▽\nI know what this is...▽\n\nShe's playing hardcore hard-to-get, isn't she? I've been bad,\nand she's going to fix my wagon but good!□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "わかりました。ご主人様。\r\nでは、両奈ちゃんは遠くからご主人様を眺めさせて\nいただき\rます。\r▽\n\n一緒に踊りたいけど踊れない。\r\nこのおあずけ状態だけで、ご飯３杯はいけますわ！\r▽\n\n\nふふ。\r▽\nふふふふふふ。□",
+      "en_original": "I see. All right. I'll look at her from a distance.▽\n\nI want to dance with her, but I can't. That alone satisfies me\nmore than words can say!▽\n\nHee hee.▽\nHee-hee-hee-hee!□",
+      "en": "I see. All right. I'll look at her from a distance.▽\n\nI want to dance with her, but I can't. That alone satisfies me\nmore than words can say!▽\n\nHee hee.▽\nHee-hee-hee-hee!□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031702",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "\n\n\n\n\n\n\u0007m\u0007v2031702両奈「あ～ん。幸せ」\r□",
+      "en_original": "\u0007m\u0007v2031702\"Oh, I'm sooo happy...\"□",
+      "en": "\u0007m\u0007v2031702\"Oh, I'm sooo happy...\"□"
+    }
+  ]
+}

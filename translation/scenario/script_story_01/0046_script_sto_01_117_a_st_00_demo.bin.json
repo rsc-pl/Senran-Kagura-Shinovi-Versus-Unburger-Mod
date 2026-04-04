@@ -1,0 +1,412 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0046_script_sto_01_117_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0046_script_sto_01_117_a_st_00_demo.bin/payload.json",
+    "en_sha256": "a20c787a47cc615f942ccdba27feeeb1b2501975ec473cd57e638669d91d365f",
+    "jp_sha256": "8762db516cea4ae1871320ba9757080e2d7c5dd22e10cf5f872950a96b98bfcf",
+    "archive": "script_story_01.cat",
+    "entry": "0046_script_sto_01_117_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "着物っていいわよねえ。\r\n艶っぽくて、色香が溢れてて……。",
+      "en_original": "My dear, that kimono of yours is absolutely ravishing!",
+      "en": "My dear, that kimono of yours is absolutely ravishing!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "なんだか見ているだけでゾクゾクしちゃうわ。",
+      "en_original": "Just the sight of it gets my blood running hot.",
+      "en": "Just the sight of it gets my blood running hot."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "そんな目で人を見るんじゃありません！",
+      "en_original": "Eww! Don't look at me like that!",
+      "en": "Eww! Don't look at me like that!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "だいたいあなた！\r\nそんな格好でちゃんと戦えるの！？",
+      "en_original": "What about that getup YOU got? Can you even fight in\nthat?",
+      "en": "What about that getup YOU got? Can you even fight in\nthat?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "この格好ってとっても動きやすくて便利なのよ？\r\nそっちこそ大丈夫なの？",
+      "en_original": "Oh, it's surprisingly comfortable. Fits in all the right\nplaces. I'd be more concerned with fighting in THAT\noutfit, dear.",
+      "en": "Oh, it's surprisingly comfortable. Fits in all the right\nplaces. I'd be more concerned with fighting in THAT\noutfit, dear."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "わしの格好はなんの問題もないはずですが？",
+      "en_original": "I ain't got a problem with fightin' in this!",
+      "en": "I ain't got a problem with fightin' in this!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "だって……履いてないんでしょ？\r\n着物って確かそういうものよね？",
+      "en_original": "Well, correct me if I'm wrong, but a traditional\nlady...wouldn't wear anything underneath it, would she?",
+      "en": "Well, correct me if I'm wrong, but a traditional\nlady...wouldn't wear anything underneath it, would she?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……な、なんたるセクハラ！\r\nそんな質問に答える気はありません！",
+      "en_original": "Oh, you perv! I ain't gonna answer that!",
+      "en": "Oh, you perv! I ain't gonna answer that!"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "真面目ねえ……。\r\nなんだかやりにくいわ。",
+      "en_original": "My, so hostile! You're making this much harder than it has\nto be, you know.",
+      "en": "My, so hostile! You're making this much harder than it has\nto be, you know."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "そっちが不真面目すぎるんです！",
+      "en_original": "Not my fault you're so damned filthy in the head!",
+      "en": "Not my fault you're so damned filthy in the head!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "あら、あたしたち気が合うかも。",
+      "en_original": "Oh-ho! I think you and I make a rather nice pair.",
+      "en": "Oh-ho! I think you and I make a rather nice pair."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "どこがですか！？",
+      "en_original": "Yeah? How's that?!",
+      "en": "Yeah? How's that?!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "正反対な性格な人同士って逆に惹かれあうのよ。\r\n磁石みたいにね。",
+      "en_original": "Well, it's like they say: Opposites attract. We're like two\nends of a magnet!",
+      "en": "Well, it's like they say: Opposites attract. We're like two\nends of a magnet!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "……で、質問。\r\nその着物の下って履いているの？",
+      "en_original": "So please indulge me with just one question... ARE you\nwearing anything under that?",
+      "en": "So please indulge me with just one question... ARE you\nwearing anything under that?"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "し、しつこい！\r\n答える気がないって言ったはずです！",
+      "en_original": "Shut it! I said I'm not gonna answer that!",
+      "en": "Shut it! I said I'm not gonna answer that!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "う～ん。仕方がないわねえ。",
+      "en_original": "Well, then you leave me no choice.",
+      "en": "Well, then you leave me no choice."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "だったら、その着物をビリビリにしちゃって\n確かめようかしら。",
+      "en_original": "I'll just have to rip that dainty little silk away myself.",
+      "en": "I'll just have to rip that dainty little silk away myself."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "面白い！\r\nやれるものならやってみなさい！",
+      "en_original": "Oh, you come here and try it! C'mere!!",
+      "en": "Oh, you come here and try it! C'mere!!"
+    }
+  ]
+}

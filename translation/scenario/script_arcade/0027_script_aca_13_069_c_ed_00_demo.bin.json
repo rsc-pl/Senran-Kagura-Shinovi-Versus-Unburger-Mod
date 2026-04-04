@@ -1,0 +1,185 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0027_script_aca_13_069_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0027_script_aca_13_069_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "906879e1f412588657facbffcefe0ad413d08f981fcfffa4eae765797c33dcc5",
+    "jp_sha256": "d26d5aefc612eaf33ce3faf0375382b234364c5dce8186ac0cc540370de60cc0",
+    "archive": "script_arcade.cat",
+    "entry": "0027_script_aca_13_069_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031652",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031653",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "\u0007v2031652四季「うっひゃっひゃっひゃっ！　アクセスランキングが\n　　　マジ\rでうなぎ登りなんですけどー！」\r▽\n\n作戦的中ってね。\r\nみんなのちょっとエッチな写真をアップしたら\nすぐにこれだも\rん。▽\r\n\nやっぱみんな好きなんだねー。\r\nってか、バイオレンスとエロに勝るもんってなくない？\r▽\n\n\u0007v2031653四季「ほうほう。コメントを見ると、未来ちんの画像が\n　　　一番人\r気みたいだね」\r□",
+      "en_original": "\u0007v2031652\"Mwahahahaha! My pageviews are going through the roof!\"▽\n\nI was right! A few pervy photos, just the right captions, and\nbang! Instant celebrity.▽\n\nEverybody loves this kind of stuff. Lewd, cheap violence —\nwhat's more exciting?▽\n\n\u0007v2031653\"Hmm, seems like people love Mirairai's photo the most.\"□",
+      "en": "\u0007v2031652\"Mwahahahaha! My pageviews are going through the roof!\"▽\n\nI was right! A few pervy photos, just the right captions, and\nbang! Instant celebrity.▽\n\nEverybody loves this kind of stuff. Lewd, cheap violence —\nwhat's more exciting?▽\n\n\u0007v2031653\"Hmm, seems like people love Mirairai's photo the most.\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031654",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "まあでも、みんなに黙ってアップしちゃったのは悪いと思う\nけどさ……。\r▽\n\n\u0007v2031654四季「でも、まあ、そんな変な写真じゃないし！　\n　　　きっとみ\rんなも喜んでくれるっしょ！」\r▽\n\n気分が落ちそうなこと考えちゃダメダメ。\r\n今はただこの喜びを味わうんだから\r▽\n\nあたしは再びパソコンのモニターに目を移した。\r□",
+      "en_original": "Of course, I do feel kind of bad for my friends, since I posted\ntheir pictures without asking...▽\n\n\u0007v2031654\"But these aren't so bad. They'll be happy they helped me!\"▽\n\nI refuse to think about anything unhappy. For now, I'm just\ngoing to ride the wave.▽\n\nI look up at the monitor again.□",
+      "en": "Of course, I do feel kind of bad for my friends, since I posted\ntheir pictures without asking...▽\n\n\u0007v2031654\"But these aren't so bad. They'll be happy they helped me!\"▽\n\nI refuse to think about anything unhappy. For now, I'm just\ngoing to ride the wave.▽\n\nI look up at the monitor again.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031655",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "\u0007v2031655四季「え？」\r▽\n\n\nモニターにはなぜだかあたしの画像が映っていた。\r▽\nそれも入浴中のヌード画像だ。\r□",
+      "en_original": "\u0007v2031655\"What the...?\"▽\n\nFor some reason, I see myself on the screen. Taking a bath.\nNaked.□",
+      "en": "\u0007v2031655\"What the...?\"▽\n\nFor some reason, I see myself on the screen. Taking a bath.\nNaked.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031656",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "\u0007v2031656四季「な、何これ！？　なんで写真が入れ替わってるの！？」\r▽\n\nブログにアップした全ての写真が、あたしの恥ずかしい写真と\r\n入れ替えられている。\r▽\n\n\nま、まさか。\r▽\nこれって、クラッキング？\r▽\n\n誰の仕業かはわからないけど、あたしは喜びの絶頂から、\n一気\rに奈落の底へと落ちていった。\r□",
+      "en_original": "\u0007v2031656\"Wh-what the...?! Who put that there?!\"▽\n\nAll of the photos I uploaded have been swapped out for photos\nof me. Embarrassing photos of me.▽\n\nN-no way.▽\n\nIs someone hacking my blog now?▽\n\nI don't know who did this, but that wave I was riding just came\ncrashing right down on the rocks.□",
+      "en": "\u0007v2031656\"Wh-what the...?! Who put that there?!\"▽\n\nAll of the photos I uploaded have been swapped out for photos\nof me. Embarrassing photos of me.▽\n\nN-no way.▽\n\nIs someone hacking my blog now?▽\n\nI don't know who did this, but that wave I was riding just came\ncrashing right down on the rocks.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031657",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "\n\n\n\n\n\n\n\n\u0007v2031657\u0007o01.00四季「い、いやあああ！　\u0007w075見ないでええええ！」\r□",
+      "en_original": "\u0007v2031657\u0007o01.00\"N-nooo! Please don't looook!\"□",
+      "en": "\u0007v2031657\u0007o01.00\"N-nooo! Please don't looook!\"□"
+    }
+  ]
+}

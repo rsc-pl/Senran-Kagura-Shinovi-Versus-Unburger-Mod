@@ -1,0 +1,237 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0020_script_aca_10_050_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0020_script_aca_10_050_a_st_00_demo.bin/payload.json",
+    "en_sha256": "b2a8f374bcb3bd62992049dfd617af1226ef7fbfa39e708173dabb5546851ffa",
+    "jp_sha256": "07d566a84eecdf2b4ba8268ff23ed06430a5d04de70e2189944e65e7d35fcdb0",
+    "archive": "script_arcade.cat",
+    "entry": "0020_script_aca_10_050_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031631",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031935",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki",
+        "Yumi"
+      ],
+      "jp": "\u0007v2031631四季「雪泉ちんさー、結局、正義って、なんなの？」\r▽\n\n\u0007v2031935雪泉「えっ？」\r▽\n\n\n私は四季さんの突然の質問に戸惑ってしまった。\r□",
+      "en_original": "\u0007v2031631\"Hey, so Yu-and-mi? We're supposed to be all righteous and\nstuff, but, like, what's that mean, exactly?\"▽\n\n\u0007v2031935\"Hmm?\"▽\n\nShiki's sudden question startles me.□",
+      "en": "\u0007v2031631\"Hey, so Yu-and-mi? We're supposed to be all righteous and\nstuff, but, like, what's that mean, exactly?\"▽\n\n\u0007v2031935\"Hmm?\"▽\n\nShiki's sudden question startles me.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……正義。\r\n改めて聞かれると少し困る。\r▽\n\n私の中には明確な定義があるが、四季さんに理解してもらう\nためには、言い方を工夫しなければならない。\r▽\n\n優しく噛み砕いてわかりやすく……\nどう正義を伝えればいいの\rか。\r□",
+      "en_original": "What is righteousness? It is not an easy question.▽\n\nI clearly understand it in my head, but I have to explain it very\ncarefully to help Shiki understand it the way I do.▽\n\nAnd, with no disrespect to her, the explanation has to be\nsimple. So how should I say it?□",
+      "en": "What is righteousness? It is not an easy question.▽\n\nI clearly understand it in my head, but I have to explain it very\ncarefully to help Shiki understand it the way I do.▽\n\nAnd, with no disrespect to her, the explanation has to be\nsimple. So how should I say it?□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031936",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031632",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031937",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi",
+        "Shiki"
+      ],
+      "jp": "\u0007v2031936雪泉「正義……正義……正義とはですね」\r▽\n\n\u0007v2031632四季「なんかさー、勝った方が正義とか、\n　　　人の数だけ正義はあ\rる！　とかよく聞くけど、\n　　　どれもピンとこないんだよねえ」\r▽\n\n\u0007v2031937雪泉「……えっ？」\r□",
+      "en_original": "\u0007v2031936\"Righteousness... Well, it's...it's... Righteousness is...\"▽\n\n\u0007v2031632\"Like, some people are all, 'Might makes right,' and other\npeople are all, like, 'Just do whatever,' but I don't know.\nThere's like, so many different answers. I figured you'd know\nif anybody would, right?\"▽\n\n\u0007v2031937\"...Well, ah...\"□",
+      "en": "\u0007v2031936\"Righteousness... Well, it's...it's... Righteousness is...\"▽\n\n\u0007v2031632\"Like, some people are all, 'Might makes right,' and other\npeople are all, like, 'Just do whatever,' but I don't know.\nThere's like, so many different answers. I figured you'd know\nif anybody would, right?\"▽\n\n\u0007v2031937\"...Well, ah...\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031633",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031938",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki",
+        "Yumi"
+      ],
+      "jp": "これは生半可な答えでは四季さんは満足しないのでは……。\r▽\n\n\u0007s3670048私が言いよどんでいると、四季さんは溜め息をついて、\n行って\rしまった。▽\n\r\n\u0007v2031633四季「あーあ。雪泉ちんでもわかんないかー」\r▽\n\n\u0007v2031938雪泉「ちょっと待っていてください！\n　　　少し時間をもらえればお答えできます！」\r▽\n\n私は去り行く四季さんの背中に向かって叫んだ。\r□",
+      "en_original": "She needs clarity, and I don't know if I can give it to her.▽\n\n\u0007s3670048When she sees me hesitating, she sighs and walks away.▽\n\n\u0007v2031633\"Wow, like, even Yu-and-mi doesn't even know.\"▽\n\n\u0007v2031938\"Hold on a minute! Please give me some time and I can find a\ndefinite answer for you!\"▽\n\nI shout that out as she goes on walking.□",
+      "en": "She needs clarity, and I don't know if I can give it to her.▽\n\n\u0007s3670048When she sees me hesitating, she sighs and walks away.▽\n\n\u0007v2031633\"Wow, like, even Yu-and-mi doesn't even know.\"▽\n\n\u0007v2031938\"Hold on a minute! Please give me some time and I can find a\ndefinite answer for you!\"▽\n\nI shout that out as she goes on walking.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031939",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "四季さんの言う通り、正義にはいろいろな形がある。\r\nもしかしたら、私の考える正義では、四季さんは納得できない\r\nかもしれない。\r▽\n\n\u0007v2031939雪泉「……私はもっと様々な正義に触れる必要が\n　　　あるのでしょ\rう」\r□",
+      "en_original": "As Shiki says, there are many ideas of righteousness. I can only\nhope that she'll agree to mine, once I gain a firm grasp of it.▽\n\n\u0007v2031939\"...I need field research.\"□",
+      "en": "As Shiki says, there are many ideas of righteousness. I can only\nhope that she'll agree to mine, once I gain a firm grasp of it.▽\n\n\u0007v2031939\"...I need field research.\"□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031940",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "幸いにも私の周りには、それぞれの正義に基づいて戦っている\r\n人たちが大勢います。\r▽\n\n\u0007v2031940雪泉「さっそく正義について学ばせてもらいましょう」□",
+      "en_original": "Fortunately, we know many people who fight for their own\nideals.▽\n\n\u0007v2031940\"Let us find the true meaning of righteousness.\"□",
+      "en": "Fortunately, we know many people who fight for their own\nideals.▽\n\n\u0007v2031940\"Let us find the true meaning of righteousness.\"□"
+    }
+  ]
+}

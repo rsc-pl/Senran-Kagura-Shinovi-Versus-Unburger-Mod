@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0000_In03C00No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0000_In03C00No00.bin/payload.json",
+    "en_sha256": "33e258a4fe2f411a28c2970832f91e2f4f14ce2faf3f5336aac80beb635348b2",
+    "jp_sha256": "170302a75a276376c223f80111539037ba91e57bee1b8a2b6d1950d7639bac71",
+    "archive": "script_inter_03.cat",
+    "entry": "0000_In03C00No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ようやく、ここでの生活に\nみんな慣れてきたようだな。",
+      "en_original": "Seems everyone's finally gotten used to life here.",
+      "en": "Seems everyone's finally gotten used to life here."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "しかし……少々慣れ過ぎというか、\nダレ過ぎというか……。\nうーむ……。",
+      "en_original": "Maybe a little too used to it. Everybody's so relaxed...\nHmm...",
+      "en": "Maybe a little too used to it. Everybody's so relaxed...\nHmm..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……と、いかん！\n考えてる間にバイトの時間か！",
+      "en_original": "...Crap! I have to get to my part-time job!",
+      "en": "...Crap! I have to get to my part-time job!"
+    }
+  ]
+}

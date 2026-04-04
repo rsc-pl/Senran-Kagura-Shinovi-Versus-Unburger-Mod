@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0014_In02C01No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0014_In02C01No06.bin/payload.json",
+    "en_sha256": "fd05a0b42c23fdab011b5633380538722fb7b1e2982f805b5a1d7c6e3832ed60",
+    "jp_sha256": "c2b8dcf0d0d1a24b0fdd72c6559ba470a9a9373b01d436925c9c430124c459b6",
+    "archive": "script_inter_02.cat",
+    "entry": "0014_In02C01No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……うぅ……もう死にたい……。",
+      "en_original": "...Aww... I just wanna die...",
+      "en": "...Aww... I just wanna die..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "学校に来る途中……\n男の子と目……合った……怖い\n……男は二次元で十分なのに。",
+      "en_original": "On the way to school, a boy looked at me. I'm scared...\nBoys should only exist in cartoons.",
+      "en": "On the way to school, a boy looked at me. I'm scared...\nBoys should only exist in cartoons."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "あうぅ……\n絶滅して……くれないかな。",
+      "en_original": "...I wish they'd just...go extinct or something.",
+      "en": "...I wish they'd just...go extinct or something."
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0031_script_aca_15_079_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0031_script_aca_15_079_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "28f43c0b64f68d354b40c28f2adfcb55721a082ee651f03b8479154e7c53b735",
+    "jp_sha256": "349881082e921bc658e0020b7f0c23b1e79b74dd44b6379c5a8830396921ddcc",
+    "archive": "script_arcade.cat",
+    "entry": "0031_script_aca_15_079_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031912",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v2031912忌夢「男子みたいでいいじゃないか！　少年漫画の主人公\n　　　大好\r物だよ！　殿方でイケメンなんて鼻血もんさ！\n　　　とにかくボクはそんな雅緋が好きだ！\n　　　男っぽい雅緋が大好きなんだ！」\r▽\n\n\n忌夢の熱烈な告白に私は軽いめまいを覚えた。\r▽\n\n大好きと言われるのは嫌ではない。\r▽\nしかし……しかし……。□",
+      "en_original": "\u0007v2031912\"You look like a manga action hero, all strong and tough and\nhandsome...so much so that you're going to make me swoon! It's\nthe perfect look on you. I just love it when you dress all\nmanly!\"▽\n\nI can feel the passion radiating from her skin. It's enough to\nmake me dizzy.▽\n\nI shouldn't feel bad when people say they like me.▽\n\nBut... But...□",
+      "en": "\u0007v2031912\"You look like a manga action hero, all strong and tough and\nhandsome...so much so that you're going to make me swoon! It's\nthe perfect look on you. I just love it when you dress all\nmanly!\"▽\n\nI can feel the passion radiating from her skin. It's enough to\nmake me dizzy.▽\n\nI shouldn't feel bad when people say they like me.▽\n\nBut... But...□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031806",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007v2031806雅緋「私は\u0007w015…\u0007w015…\u0007w015私\u0007exs030は男じゃないー！」▽\n\n\u0007s3670031私は大声で叫びつつ、忌夢の元から逃げた。□",
+      "en_original": "\u0007v2031806\"I...\u0007w015 am...\u0007w015 not...\u0007w015 I repeat, NOT...\u0007exs030 A MAN!\"▽\n\n\u0007s3670031After yelling this for all to hear, I run away.□",
+      "en": "\u0007v2031806\"I...\u0007w015 am...\u0007w015 not...\u0007w015 I repeat, NOT...\u0007exs030 A MAN!\"▽\n\n\u0007s3670031After yelling this for all to hear, I run away.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031626",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v2031626葛城「なんだ、なんだ。どうしたんだ」\r▽\n\n私が街中を走っていると、\u0007y000n04半蔵学院の葛城に呼び止められた。\r\n葛城はセクハラ好きでおやじみたいな女だ。\r▽\n\n意外と私の悩みを相談するには適任かもしれない。\r□",
+      "en_original": "\u0007v2031626\"Whoa, whoa, what's going on?\"▽\n\nAs I run through the streets, Katsuragi from \u0007y000n14Hanzō National\n\u0007y000n07Academy stops me. She's basically just a pervert who can't\nkeep her hands to herself. I know that.▽\n\nBut she might be the best person to ask for advice.□",
+      "en": "\u0007v2031626\"Whoa, whoa, what's going on?\"▽\n\nAs I run through the streets, Katsuragi from \u0007y000n14Hanzō National\n\u0007y000n07Academy stops me. She's basically just a pervert who can't\nkeep her hands to herself. I know that.▽\n\nBut she might be the best person to ask for advice.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031807",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031627",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Katsuragi"
+      ],
+      "jp": "\u0007v2031807雅緋「葛城。話を聞いてくれ」\r▽\n\n私が事情を話すと、葛城は大笑いした。\r▽\n\n\u0007v2031627葛城「そんなの解決は簡単だ。\n　　　あんたが女の子っぽい格好をす\rればいいのさ」\r□",
+      "en_original": "\u0007v2031807\"Katsuragi, will you hear me out?\"▽\n\nWhen I explain the problem, she laughs out loud.▽\n\n\u0007v2031627\"Oh, that's easy to fix. Just dress like a girl.\"□",
+      "en": "\u0007v2031807\"Katsuragi, will you hear me out?\"▽\n\nWhen I explain the problem, she laughs out loud.▽\n\n\u0007v2031627\"Oh, that's easy to fix. Just dress like a girl.\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031628",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "なるほど。\r\n女の格好をすればイケメン扱いされなくなるという算段か。\r▽\n\n\u0007v2031628葛城「試しにアタイの服でも着てみるか？　\n　　　今ちょうどバーゲ\rンで買ってきたんだ」\r□",
+      "en_original": "That makes sense. If I looked like a girl, nobody would treat\nme as a man anymore.▽\n\n\u0007v2031628\"You wanna try on my clothes? I just bought these on sale.\"□",
+      "en": "That makes sense. If I looked like a girl, nobody would treat\nme as a man anymore.▽\n\n\u0007v2031628\"You wanna try on my clothes? I just bought these on sale.\"□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031808",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031629",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031809",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Katsuragi"
+      ],
+      "jp": "葛城は手提げ袋の中から服を取り出した。▽\n\n\u0007v2031808雅緋「って、ここで着替えるのか？」\r▽\n\n\u0007v2031629葛城「忍転身の要領で早着替えしちゃえばいいんだよ」\r▽\n\n神聖な忍の技を着替えに使うなんて……。\r\nそうは思ったが、他に方法もない。\r▽\n\n\n\u0007v2031809雅緋「ええい。仕方ない。忍転身！」\r□",
+      "en_original": "Katsuragi pulls an outfit from a shopping bag.▽\n\n\u0007v2031808\"Are you suggesting I change in the street?\"▽\n\n\u0007v2031629\"Sure! Do it like a Shinobi Transformation.\"▽\n\nI consider it disgraceful to use a divine Ninja Art just to\nchange clothes, but there's no other way.▽\n\n\u0007v2031809\"Very well, if I must. Shinobi Transformation!\"□",
+      "en": "Katsuragi pulls an outfit from a shopping bag.▽\n\n\u0007v2031808\"Are you suggesting I change in the street?\"▽\n\n\u0007v2031629\"Sure! Do it like a Shinobi Transformation.\"▽\n\nI consider it disgraceful to use a divine Ninja Art just to\nchange clothes, but there's no other way.▽\n\n\u0007v2031809\"Very well, if I must. Shinobi Transformation!\"□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031913",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "私は高速で葛城の服に着替えた。\r\n女の子っぽい可愛らしい服で、なんとも居心地が悪かった。\r▽\n\nしかし、男っぽく見られなくなるのなら、これぐらい我慢\nしな\rければならない。\r▽\n\n\u0007v2031913\u0007s3670031忌夢「雅緋！　愛しの雅緋！」\r▽\n\n私を追いかけて忌夢がやってきた。\r▽\n\nちょうどいい。\r\n私は忌夢の前に立ちはだかり、女になった自分を披露した。\r□",
+      "en_original": "I instantly slip into Katsuragi's clothes. They are indeed quite\nfeminine — enough to make me a bit uncomfortable.▽\n\nBut if it puts an end to the squeaking, I could learn to adapt.▽\n\n\u0007v2031913\u0007s3670031\"Miyabi! My dear Miyabi!\"▽\n\nImu comes trotting toward me.▽\n\nIt's a perfect opportunity. I strike my girliest pose in front of\nher.□",
+      "en": "I instantly slip into Katsuragi's clothes. They are indeed quite\nfeminine — enough to make me a bit uncomfortable.▽\n\nBut if it puts an end to the squeaking, I could learn to adapt.▽\n\n\u0007v2031913\u0007s3670031\"Miyabi! My dear Miyabi!\"▽\n\nImu comes trotting toward me.▽\n\nIt's a perfect opportunity. I strike my girliest pose in front of\nher.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031810",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031914",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Imu"
+      ],
+      "jp": "\u0007v2031810雅緋「忌夢、どうだ。私はこれからこういう路線で行く」\r▽\n\n\u0007v2031914忌夢「えっ？」\r▽\n\n忌夢は面くらったらしく、目を剥いたまま硬直した。\r▽\n\n\n効果あり。\r▽\nこれでつまらないイライラからは解消される。\r□",
+      "en_original": "\"Imu, what do you think? Should I dress like this from now on?\"▽\n\n\"W-what?\"▽\n\nHer body stiffens. Her eyes go wide.▽\n\nThe outfit seems to have worked.▽\n\nFinally, I'll be free from that constant irritation...□",
+      "en": "\"Imu, what do you think? Should I dress like this from now on?\"▽\n\n\"W-what?\"▽\n\nHer body stiffens. Her eyes go wide.▽\n\nThe outfit seems to have worked.▽\n\nFinally, I'll be free from that constant irritation...□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "と思った、次の瞬間……。\r▽\n\n\u0007s0065547忌夢は鼻血を噴いてその場にへたり込んだ。□",
+      "en_original": "But in the next moment...▽\n\n\u0007s0065547...Imu collapses with blood jetting out of her nose.□",
+      "en": "But in the next moment...▽\n\n\u0007s0065547...Imu collapses with blood jetting out of her nose.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031915",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007m\u0007v2031915忌夢「その姿も……素晴らしすぎる……大好きだ……」□",
+      "en_original": "\u0007m\u0007v2031915\"I love it...just as much... It's...breathtaking...\"□",
+      "en": "\u0007m\u0007v2031915\"I love it...just as much... It's...breathtaking...\"□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007m私の苦悩は、今後も続くらしい。□",
+      "en_original": "\u0007mAnd so my ordeal continues...□",
+      "en": "\u0007mAnd so my ordeal continues...□"
+    }
+  ]
+}

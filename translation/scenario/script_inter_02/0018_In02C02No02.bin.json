@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0018_In02C02No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0018_In02C02No02.bin/payload.json",
+    "en_sha256": "fe0d915634dfc7ca1206a279a68665b0182b814f571fcba2470b9f8be4ec80da",
+    "jp_sha256": "9a8034542d9d43705439408819598b99cb7192200458d57513143e9232c83ed4",
+    "archive": "script_inter_02.cat",
+    "entry": "0018_In02C02No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "まったく、学炎祭とは……とんだ無駄骨だな。",
+      "en_original": "Hmph. This Shinobi Battle Royale business is a waste of\ntime, isn't it?",
+      "en": "Hmph. This Shinobi Battle Royale business is a waste of\ntime, isn't it?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "カグラを決めるための勝負などしなくとも、\n最強の忍の座は雅緋や\nボクたちのものと決まっている。",
+      "en_original": "So, what, they want to be Kagura? Who cares about that?\nMiyabi and the rest of us here are the strongest shinobi in\nthe world.",
+      "en": "So, what, they want to be Kagura? Who cares about that?\nMiyabi and the rest of us here are the strongest shinobi in\nthe world."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ふん、まあいい。\n思い上がった善忍なんて、さっさと潰してしまおう。",
+      "en_original": "But hey, I'm fine with handing them their pretty little\nasses if that's what they want.",
+      "en": "But hey, I'm fine with handing them their pretty little\nasses if that's what they want."
+    }
+  ]
+}

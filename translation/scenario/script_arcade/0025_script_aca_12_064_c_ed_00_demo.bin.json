@@ -1,0 +1,269 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0025_script_aca_12_064_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0025_script_aca_12_064_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "b4c5f34f08e68e148da2e5ed50c98daf512aa0eb815750d3afe1ad289a61153a",
+    "jp_sha256": "6b7bb974feca743ddd836c6e1218f382351ccf3e75bf6fb55592fb585ee63042",
+    "archive": "script_arcade.cat",
+    "entry": "0025_script_aca_12_064_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031799",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031847",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031800",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura",
+        "Homura"
+      ],
+      "jp": "\u0007v2031799夜桜「\u0007w010は\u0007w010あ\u0007w010、\u0007w010は\u0007w010あ\u0007w010。\u0007w030勝ちました。\n　　　これで雪泉もわしの武\r器を認めてくれるでしょうか」\r▽\n\nわしにやられた焔さんが立ち上がった。\r▽\n\n\u0007v2031847焔「雪泉はお前を挑発してやる気を引き出したんだな」\r▽\n\n\u0007v2031800夜桜「えっ？」\r□",
+      "en_original": "\u0007v2031799\"*pant* *pant* I won. Heh. What's Yumi going to think of my\nweapons now?\"▽\n\nEven though I just pummeled her, Homura stands up like it's\nnothing.▽\n\n\u0007v2031847\"Ah, I see. She provoked you into getting better, huh?\"▽\n\n\u0007v2031800\"She what?\"□",
+      "en": "\u0007v2031799\"*pant* *pant* I won. Heh. What's Yumi going to think of my\nweapons now?\"▽\n\nEven though I just pummeled her, Homura stands up like it's\nnothing.▽\n\n\u0007v2031847\"Ah, I see. She provoked you into getting better, huh?\"▽\n\n\u0007v2031800\"She what?\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "言われてみればそうだ。\r▽\n\nたとえ嫌われたとしても、仲間のためを思って、\n厳しく接する\r……それが雪泉である。\r▽\nだとしたらわしはさらなる努力を積まねばならない。\r□",
+      "en_original": "Why didn't I think of that?▽\n\nYumi can be harsh and cold, and sometimes we all hate her for\nit, but I guess it really is for our own good.▽\n\nIf so, I need to make even more of an effort.□",
+      "en": "Why didn't I think of that?▽\n\nYumi can be harsh and cold, and sometimes we all hate her for\nit, but I guess it really is for our own good.▽\n\nIf so, I need to make even more of an effort.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031801",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031848",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura",
+        "Homura"
+      ],
+      "jp": "\u0007v2031801夜桜「焔さん、お怪我の具合はいかがですか？」\r▽\n\n\u0007v2031848焔「バカを言うな。さっき程度の戦いで怪我など\n　　するわけがな\rいだろう」\r\r□",
+      "en_original": "\u0007v2031801\"Are you okay, by the way? Did I hurt you?\"▽\n\n\u0007v2031848\"Pfft. Who do you think you're talking to? A couple of love\ntaps like that aren't gonna slow me down.\"□",
+      "en": "\u0007v2031801\"Are you okay, by the way? Did I hurt you?\"▽\n\n\u0007v2031848\"Pfft. Who do you think you're talking to? A couple of love\ntaps like that aren't gonna slow me down.\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031802",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031849",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura",
+        "Homura"
+      ],
+      "jp": "焔さんは不敵な笑みを浮かべる。\nわしも嬉しくなってつい笑ってしまいました。▽\n\n\u0007v2031802夜桜「焔さん、もう一戦、お願いできませんか」\r▽\n\n\u0007v2031849焔「いいだろう。私は強くなりたい奴とはとことんまで\n　　やり合\rうたちだ」\r□",
+      "en_original": "Homura smiles confidently. For some reason, I feel so happy\nthat I smile too.▽\n\n\u0007v2031802\"Hey, uh, are you up for one more round?\"▽\n\n\u0007v2031849\"You need another workout? Fine with me.\"□",
+      "en": "Homura smiles confidently. For some reason, I feel so happy\nthat I smile too.▽\n\n\u0007v2031802\"Hey, uh, are you up for one more round?\"▽\n\n\u0007v2031849\"You need another workout? Fine with me.\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031803",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031850",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura",
+        "Homura"
+      ],
+      "jp": "\u0007s0065556\u0007s3670046わしたちは向かい合うと、それぞれの武器を構えた。\r▽\n\n\n\u0007v2031803夜桜「では、行きます！」\r▽\n\n\u0007v2031850焔「いつでもこい！」▽\n\nわしは深く腰を落とすと、焔さんに躍りかかった。□",
+      "en_original": "\u0007s0065556\u0007s3670046We face each other and hold our weapons.▽\n\n\u0007v2031803\"Are you ready?!\"▽\n\n\u0007v2031850\"Anytime!\"▽\n\nI stoop down deeply. Then I leap into action.□",
+      "en": "\u0007s0065556\u0007s3670046We face each other and hold our weapons.▽\n\n\u0007v2031803\"Are you ready?!\"▽\n\n\u0007v2031850\"Anytime!\"▽\n\nI stoop down deeply. Then I leap into action.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "火花が散る激しい戦いを演じながら、わしは自分の武器の\n長所と短所をしっかりと実感した。\r▽\n\nこれなら雪泉と戦っても、前とは同じ結果にはならない\nだろう。\r□",
+      "en_original": "Through battle, I've learned everything there is to know about\nmy weapons.▽\n\nYumi won't beat me so easily next time. □",
+      "en": "Through battle, I've learned everything there is to know about\nmy weapons.▽\n\nYumi won't beat me so easily next time. □"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031804",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "\n\n\n\n\n\n\n\n\n\n\u0007m\u0007v2031804夜桜「焔さん、今回はありがとう。\nわしは必ず雪泉から一\r本取ってみせます」□",
+      "en_original": "\u0007m\u0007v2031804\"Thanks for the help, Homura. I'm ready for Yumi now.\"□",
+      "en": "\u0007m\u0007v2031804\"Thanks for the help, Homura. I'm ready for Yumi now.\"□"
+    }
+  ]
+}

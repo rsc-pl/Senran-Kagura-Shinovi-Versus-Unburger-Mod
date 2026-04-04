@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0039_In00C04No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0039_In00C04No07.bin/payload.json",
+    "en_sha256": "c4ff30bb1d1ca2a7364e12d0cacd594ed4e859777ed5fc03faea645669349047",
+    "jp_sha256": "eb237a84771c3a052b5ebf52286f6f75908f72b4c9944f3f5b022fd0ffa4754e",
+    "archive": "script_inter_00.cat",
+    "entry": "0039_In00C04No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "うえ～ん！\nひばり、最近太っちゃったみたい……。",
+      "en_original": "Waaahhh! Look at me. I've gotten all fluffy...",
+      "en": "Waaahhh! Look at me. I've gotten all fluffy..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "おなかぽっこりだし、\nブルマの上にお肉のっちゃうし、\nほっぺたもぷくぷくだし……。",
+      "en_original": "I've got this roll on my tummy, and my sweat pants are all\nbulgy, and my cheeks are pudgy now...",
+      "en": "I've got this roll on my tummy, and my sweat pants are all\nbulgy, and my cheeks are pudgy now..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "春花さんは、\nそれがひばりの魅力だってそう言うんだけど……。",
+      "en_original": "Haruka says that's \"part of my charm,\" but...",
+      "en": "Haruka says that's \"part of my charm,\" but..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "う～ん……。",
+      "en_original": "Ummmm....",
+      "en": "Ummmm...."
+    }
+  ]
+}

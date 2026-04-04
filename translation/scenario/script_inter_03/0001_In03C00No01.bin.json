@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0001_In03C00No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0001_In03C00No01.bin/payload.json",
+    "en_sha256": "5b972e73d38e27bc45a0a05833fc5056250a7e3c1d920695a262b3905d83aadc",
+    "jp_sha256": "0e328a1c46167b83bca75b3b1318a5aa0ffe21924c20f04325dd1f40960a5bbe",
+    "archive": "script_inter_03.cat",
+    "entry": "0001_In03C00No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "抜忍への制裁……。\nついに来たか。",
+      "en_original": "So they laid down a sanction against us renegades...",
+      "en": "So they laid down a sanction against us renegades..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "本当は私が処分されるだけで済んだものを……。",
+      "en_original": "I didn't think they'd target anyone but me...",
+      "en": "I didn't think they'd target anyone but me..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "みんなも巻き込んでしまってすまない……。",
+      "en_original": "I'm sorry I involved you guys...",
+      "en": "I'm sorry I involved you guys..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "しかし、どんなことがあっても、\n私は仲間を守ってみせる！",
+      "en_original": "But whatever happens, I've got your backs!",
+      "en": "But whatever happens, I've got your backs!"
+    }
+  ]
+}

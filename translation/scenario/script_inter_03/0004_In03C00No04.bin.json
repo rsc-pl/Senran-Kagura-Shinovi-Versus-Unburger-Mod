@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0004_In03C00No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0004_In03C00No04.bin/payload.json",
+    "en_sha256": "0812a8db9dfaf8f14133a74f303e979f4039b25b9ec952d8d83e506d1faa2e17",
+    "jp_sha256": "f61602dc46f47d97dc73b7bfa000caa819f229f72b3c7533c6f647a50349b949",
+    "archive": "script_inter_03.cat",
+    "entry": "0004_In03C00No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "抜忍として生きた先に\n目指すべき道はあるのかとずっと考えていた……。",
+      "en_original": "Renegades or not, I've been thinking we need something\nto work toward, you know? Some kind of goal we can\nfocus on.",
+      "en": "Renegades or not, I've been thinking we need something\nto work toward, you know? Some kind of goal we can\nfocus on."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……カグラ、か。\nようやく私たちは進むべき進路を\n見つけ出せたようだ。",
+      "en_original": "So there it is. Let's all become Kagura together.",
+      "en": "So there it is. Let's all become Kagura together."
+    }
+  ]
+}

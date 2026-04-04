@@ -1,0 +1,324 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0006_script_sto_03_302_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0006_script_sto_03_302_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "82e8b7c934a19e3da33615785e5418aa724f24cf3738e19c9aa0569c023b64ed",
+    "jp_sha256": "544014c4d24fa610bc0c498bbf451b08886978a897855337b0904b1ee0be209e",
+    "archive": "script_story_03.cat",
+    "entry": "0006_script_sto_03_302_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "やった！\r\n春花様からカメラを奪い取った！",
+      "en_original": "I did it! I got Mistress Haruka's camera!",
+      "en": "I did it! I got Mistress Haruka's camera!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "よし、データカードを取り出して……。",
+      "en_original": "Okay, let's get that memory card out of there, and...",
+      "en": "Okay, let's get that memory card out of there, and..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "破壊！　破壊よ！　デストロイ！\r\nこんなもの、この世からなくなっちゃえ！",
+      "en_original": "Delete! Erase! DESTROY! These should never have existed\nin the first place!",
+      "en": "Delete! Erase! DESTROY! These should never have existed\nin the first place!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "あらあら。もったいないわね。\r\nせっかく可愛く撮れたのに。",
+      "en_original": "Oh, my, what a waste. And they were such cute shots, too!",
+      "en": "Oh, my, what a waste. And they were such cute shots, too!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "ふー、これで一安心。",
+      "en_original": "*phew* And that's that.",
+      "en": "*phew* And that's that."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "仕方ないから他のを見て我慢しましょう。",
+      "en_original": "Guess I have no choice but to admire the other ones\ninstead.",
+      "en": "Guess I have no choice but to admire the other ones\ninstead."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "……他の？",
+      "en_original": "...Other...ones...?",
+      "en": "...Other...ones...?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "ほら。\r\n未来ちゃんのお宝写真アルバムよ。",
+      "en_original": "In here. It's an album chronicling all the treasured shots\nI've taken of you during your time with us.",
+      "en": "In here. It's an album chronicling all the treasured shots\nI've taken of you during your time with us."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "な、な、なななななな！？",
+      "en_original": "Wha... Wha wha wha wha wha wha?!",
+      "en": "Wha... Wha wha wha wha wha wha?!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "あらあら、そんなに喜んじゃって。\r\nじゃあ特別に見せてあげるわ。",
+      "en_original": "My, my, no need to look so surprised! Tell you what. I'll let\nyou have an exclusive look inside.",
+      "en": "My, my, no need to look so surprised! Tell you what. I'll let\nyou have an exclusive look inside."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "ほら、これはお腹を出して寝てるとこよ。\r\nよだれまでたらしちゃって可愛いわね。",
+      "en_original": "See here? That's when you had your tummy showing while\nyou were sleeping. It was so adorable! You were drooling,\ntoo.",
+      "en": "See here? That's when you had your tummy showing while\nyou were sleeping. It was so adorable! You were drooling,\ntoo."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "こっちはサインの練習をしているところね。\r\nふふふ、未来ちゃんは有名人になりたいのかな？",
+      "en_original": "And here's you practicing your signature. Hee hee! Hoping\nyou'll be famous some day, I suppose?",
+      "en": "And here's you practicing your signature. Hee hee! Hoping\nyou'll be famous some day, I suppose?"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "あ……あ……あ……。",
+      "en_original": "N...n...n...",
+      "en": "N...n...n..."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "いやあああああああああ！！",
+      "en_original": "NOOOOOOOOOOOOOOO!!",
+      "en": "NOOOOOOOOOOOOOOO!!"
+    }
+  ]
+}

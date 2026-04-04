@@ -1,0 +1,595 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0040_script_sto_03_316_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0040_script_sto_03_316_d_no_00_demo.bin/payload.json",
+    "en_sha256": "8a13995b8c1370aa6ccc908ac76f7ad43fe1a7645b4eada58849ddac7c152d97",
+    "jp_sha256": "07c26cacc2e6bf466551dc32fbcda2acefca88c920e1aa1febfb5300598e91dd",
+    "archive": "script_story_03.cat",
+    "entry": "0040_script_sto_03_316_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967533",
+          "speaker_key": "tsumuji",
+          "speaker": "Tsumuji",
+          "speaker_jp": "旋風",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967534",
+          "speaker_key": "tsumuji",
+          "speaker": "Tsumuji",
+          "speaker_jp": "旋風",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Tsumuji"
+      ],
+      "jp": "焔さんが半蔵の連中と楽しそうに話している。\r\nわしはその様子を遠目からぼんやりと見ていた。\r\n旋風という蛇女の忍と一緒に。▽\r\n\r\n\u0007v1967533旋風「日影、あんただけだ。骨のあるやつは」\r▽\n\n旋風が歯軋りしながら言った。▽\n\n\u0007v1967534旋風「だって、見ろ。\n　　　なんで焔たちは半蔵なんかと仲良くするのだ。\n　　　\u0007y010n02悪忍の\u0007y005n03忍学生として、信じられない光景だ」\r□",
+      "en_original": "Homura is happily chatting with the Hanzō students, as if\nthey're old friends catching up at a class reunion. I watch them\nlazily from a distance, with a fellow Hebijo shinobi named\nTsumuji at my side.▽\n\n\u0007v1967533\"Hikage, you're the only one I understand.\"▽\n\nTsumuji grits her teeth.▽\n\n\u0007v1967534\"I mean, just look at them! Homura and the others are talking\nand laughing with those Hanzō girls. I mean, what kind of self-\nrespecting \u0007y010n12evil shinobi does that?!\"□",
+      "en": "Homura is happily chatting with the Hanzō students, as if\nthey're old friends catching up at a class reunion. I watch them\nlazily from a distance, with a fellow Hebijo shinobi named\nTsumuji at my side.▽\n\n\u0007v1967533\"Hikage, you're the only one I understand.\"▽\n\nTsumuji grits her teeth.▽\n\n\u0007v1967534\"I mean, just look at them! Homura and the others are talking\nand laughing with those Hanzō girls. I mean, what kind of self-\nrespecting \u0007y010n12evil shinobi does that?!\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "この女がわしたちにつきまとうようになってから、\nどれくらい\rの日が過ぎたやろうか。\r▽\n\nあるときは焔さんの寝込みを襲い、\nあるときは毒入りの食い物\rを食わせようとし、\nまたあるときは爆弾を仕掛けて洞窟ごと爆\r破しようと\nしたこともあった。\r□",
+      "en_original": "How many days has it been since she started following us\neverywhere?▽\n\nShe's already tried to kill Homura in her sleep. And poison her\nfood. And the other day, she actually tried to blow up the\nentire cave with a bomb.□",
+      "en": "How many days has it been since she started following us\neverywhere?▽\n\nShe's already tried to kill Homura in her sleep. And poison her\nfood. And the other day, she actually tried to blow up the\nentire cave with a bomb.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも、毎回焔さんに先読みされ、未遂のうちにこてんぱんに\nさ\rれることの繰り返しや。\r▽\n\nそれでも懲りずに焔さんの後をついて回っとる。\r□",
+      "en_original": "Yet every time Tsumuji makes an attempt on her life, Homura\nmanages to stay one step ahead of her. Every new scheme ends\nin complete failure.▽\n\nShe's a persistent one, though, and continues to stalk Homura\nconstantly with unbridled hatred.□",
+      "en": "Yet every time Tsumuji makes an attempt on her life, Homura\nmanages to stay one step ahead of her. Every new scheme ends\nin complete failure.▽\n\nShe's a persistent one, though, and continues to stalk Homura\nconstantly with unbridled hatred.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "最近なんか「頼むから殺させてくれ」などと、\n焔さんに涙目で\r訴えていたほどや。\r▽\n\n何の因縁で焔さんに執着するのか知らんが、\nこっちもいい迷惑\rや。\r▽\n\nまあ、焔さんも人が悪い。\nさっさと返り討ちにしてしまえばええものを、\nトドメをささず\rに遊ばせとるみたいや。\r□",
+      "en_original": "It got so bad that Tsumuji even straight-up complained to\nHomura, asking her why she wouldn't \"just die already.\"▽\n\nI'm not sure what Homura did to deserve any of this, but it's\ngetting to be a real nuisance.▽\n\nOf course, Tsumuji isn't solely to blame. Homura really should\njust end the poor girl's misery and be done with it. Yet instead,\nshe lets her live, almost as if taunting her.□",
+      "en": "It got so bad that Tsumuji even straight-up complained to\nHomura, asking her why she wouldn't \"just die already.\"▽\n\nI'm not sure what Homura did to deserve any of this, but it's\ngetting to be a real nuisance.▽\n\nOf course, Tsumuji isn't solely to blame. Homura really should\njust end the poor girl's misery and be done with it. Yet instead,\nshe lets her live, almost as if taunting her.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967413",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967535",
+          "speaker_key": "tsumuji",
+          "speaker": "Tsumuji",
+          "speaker_jp": "旋風",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1967536",
+          "speaker_key": "tsumuji",
+          "speaker": "Tsumuji",
+          "speaker_jp": "旋風",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "1967788",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hikage",
+        "Tsumuji",
+        "Homura"
+      ],
+      "jp": "\u0007v1967413日影「わしが半蔵の連中と仲良くしないのは、仲良くって\n　　　いう\rのがどういうものかよくわからんからや……」\r▽\n\n\u0007v1967535旋風「……日影、お前まで……もういい！」▽\r\n\n\u0007s3670048旋風は怒って声を荒げると、焔さんの方へと歩いていった。\r▽\n\n\u0007v1967536旋風「おい、焔！」\r▽\n\n\u0007v1967788焔「なんだ？　闇討ちはもうやめたのか？」\r▽\n\n焔の言葉に旋風はギリギリと歯軋りをする。\r□",
+      "en_original": "\u0007v1967413\"Only reason I'm not friendly with the Hanzō crew is because I\ndon't really know what 'friendly' is.\"▽\n\n\u0007v1967535\"...Hikage... Not you, too... Well, that does it!\"▽\n\n\u0007s3670048Her entire demeanor suddenly shifts and there's a renewed\nlook of determination in her eyes as she walks toward Homura.▽\n\n\u0007v1967536\"Hey! Homura!\"▽\n\n\u0007v1967788\"Well, no longer skulking around, I see. That's new.\"▽\n\nTsumuji's face clenches in pain and resentment at Homura's\nwords.□",
+      "en": "\u0007v1967413\"Only reason I'm not friendly with the Hanzō crew is because I\ndon't really know what 'friendly' is.\"▽\n\n\u0007v1967535\"...Hikage... Not you, too... Well, that does it!\"▽\n\n\u0007s3670048Her entire demeanor suddenly shifts and there's a renewed\nlook of determination in her eyes as she walks toward Homura.▽\n\n\u0007v1967536\"Hey! Homura!\"▽\n\n\u0007v1967788\"Well, no longer skulking around, I see. That's new.\"▽\n\nTsumuji's face clenches in pain and resentment at Homura's\nwords.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967537",
+          "speaker_key": "tsumuji",
+          "speaker": "Tsumuji",
+          "speaker_jp": "旋風",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967789",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1967538",
+          "speaker_key": "tsumuji",
+          "speaker": "Tsumuji",
+          "speaker_jp": "旋風",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "1967790",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Tsumuji",
+        "Homura"
+      ],
+      "jp": "\u0007v1967537旋風「やめだ……今のままではお前は殺せない」\r▽\n\n\u0007v1967789焔「なんだ。もう諦めるのか？」\r▽\n\n\u0007v1967538旋風「諦めるわけではない！\n　　　鍛えなおしてから、もう一度、\rお前に挑む！」\r▽\n\n\u0007v1967790焔「ああ。望むところだ」\r□",
+      "en_original": "\u0007v1967537\"I quit. I just don't have it in me to kill you right now.\"▽\n\n\u0007v1967789\"What? Giving up already?\"▽\n\n\u0007v1967538\"I'm not giving up! I'm going to train harder and challenge you\nagain when I'm ready!\"▽\n\n\u0007v1967790\"All right, then. I'll be looking forward to it.\"□",
+      "en": "\u0007v1967537\"I quit. I just don't have it in me to kill you right now.\"▽\n\n\u0007v1967789\"What? Giving up already?\"▽\n\n\u0007v1967538\"I'm not giving up! I'm going to train harder and challenge you\nagain when I'm ready!\"▽\n\n\u0007v1967790\"All right, then. I'll be looking forward to it.\"□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "焔さんが即答すると、旋風は照れくさそうな顔をした。\r\nその顔を見て、わしはピンときたんや。\r▽\n\n未来に聞いたことがある。□",
+      "en_original": "Immediately upon hearing Homura's quick answer, a slight bit\nof redness begins spreading across Tsumuji's face. And that's\nwhen it hits me.▽\n\nThis is what Mirai was talking about.□",
+      "en": "Immediately upon hearing Homura's quick answer, a slight bit\nof redness begins spreading across Tsumuji's face. And that's\nwhen it hits me.▽\n\nThis is what Mirai was talking about.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "これはツンデレってやつや。\r□",
+      "en_original": "She's just too embarrassed to show how much she likes\nHomura.□",
+      "en": "She's just too embarrassed to show how much she likes\nHomura.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "きっと、旋風は焔さんのことを好きになったんやな。\r\nまあ、それもわからんでもない。\r▽\n\n戦っているうちに相手のことが気になり出すっていうのは、\nわ\rしも葛城で味わったからようわかる。\r□",
+      "en_original": "White-hot anger one minute, total mush the next. Almost a\nsense of a denial. This is textbook behavior out of a girl like\nher, or so I've been told. Through all the hatred and loathing,\nshe's grown to admire or even adore Homura. It makes sense,\nwhen you think about it.▽\n\nWhen you fight someone enough, you become rather fond of\nthat person. I know this feeling first-hand from my bouts with\nKatsuragi.□",
+      "en": "White-hot anger one minute, total mush the next. Almost a\nsense of a denial. This is textbook behavior out of a girl like\nher, or so I've been told. Through all the hatred and loathing,\nshe's grown to admire or even adore Homura. It makes sense,\nwhen you think about it.▽\n\nWhen you fight someone enough, you become rather fond of\nthat person. I know this feeling first-hand from my bouts with\nKatsuragi.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967539",
+          "speaker_key": "tsumuji",
+          "speaker": "Tsumuji",
+          "speaker_jp": "旋風",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Tsumuji"
+      ],
+      "jp": "\u0007v1967539旋風「焔、私に殺されるまで、誰にもやられるなよ」\r▽\n\n\u0007s3670048旋風はそう言うと背中を向けて歩き出した。\r\nその姿を焔さんはどこか嬉しそうに見送っていた。\r□",
+      "en_original": "\u0007v1967539\"You'd better not get killed by anybody else, though, because\nthat's my job!\"▽\n\n\u0007s3670048With that, she turns around in an exaggerated fashion and\nwalks away earnestly. Homura sends her off with a smile.□",
+      "en": "\u0007v1967539\"You'd better not get killed by anybody else, though, because\nthat's my job!\"▽\n\n\u0007s3670048With that, she turns around in an exaggerated fashion and\nwalks away earnestly. Homura sends her off with a smile.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "命を狙っているもんが去ったから、嬉しそうな顔を\nしてるんや\rろうか。\nしかし、ホッとしているという表情ではないような気がする。\r▽\n\nなんというんやろ。\r▽\n\n温かく見守るって感じの眼差しにも見える。\r\nどうして焔さんは旋風をそんな風な目で見送るんや？\r□",
+      "en_original": "Maybe Homura's happy expression is because the person who\nwas trying to kill her finally left. But something tells me that's\nnot it.▽\n\nHow do you explain this...?▽\n\nShe looks almost motherly — like a mama bird watching her\nbaby fly for the first time. But why would Homura look at\nTsumuji with such a kind, caring smile?□",
+      "en": "Maybe Homura's happy expression is because the person who\nwas trying to kill her finally left. But something tells me that's\nnot it.▽\n\nHow do you explain this...?▽\n\nShe looks almost motherly — like a mama bird watching her\nbaby fly for the first time. But why would Homura look at\nTsumuji with such a kind, caring smile?□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そうか。\r▽\n\n焔さんもツンデレなんやね。\r□",
+      "en_original": "Oh, I get it.▽\n\nHomura's the same exact way.□",
+      "en": "Oh, I get it.▽\n\nHomura's the same exact way.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、わからんなあ。\r\n旋風も焔さんが好きならこのまま一緒におればいいのに。\r\nなんで去るんやろうか。\r▽\n\n気持ちと行動があべこべや。\r\nほんまにようわからん。\r▽\n相変わらず、わしは人の気持ちというものがわからんままや。\r□",
+      "en_original": "But if Tsumuji likes Homura, and Homura likes Tsumuji, then\nthe two of them should just stay together. Why would one of\nthem leaving make the other happy?▽\n\nTheir actions and reactions stand in direct contrast to their\nfeelings. I seriously don't understand at all.▽\n\nOnce again, emotions leave me stumped.□",
+      "en": "But if Tsumuji likes Homura, and Homura likes Tsumuji, then\nthe two of them should just stay together. Why would one of\nthem leaving make the other happy?▽\n\nTheir actions and reactions stand in direct contrast to their\nfeelings. I seriously don't understand at all.▽\n\nOnce again, emotions leave me stumped.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967975",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967414",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1967976",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka",
+        "Hikage"
+      ],
+      "jp": "\u0007v1967975春花「どうしたの？」\r▽\n\n\u0007v1967414日影「えっ？」\r▽\n\n気が付くと春花さんが側にいた。\r▽\n\n\u0007v1967976春花「なんか暗い顔をしてるわよ」\r□",
+      "en_original": "\u0007v1967975\"What's wrong?\"▽\n\n\u0007v1967414\"Hmm?\"▽\n\nHaruka is suddenly standing right next to me.▽\n\n\u0007v1967976\"What's with the gloomy face?\"□",
+      "en": "\u0007v1967975\"What's wrong?\"▽\n\n\u0007v1967414\"Hmm?\"▽\n\nHaruka is suddenly standing right next to me.▽\n\n\u0007v1967976\"What's with the gloomy face?\"□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……\n暗い顔をしてるということは、わしは落ち込んでいるわけ\rか。\r\nつまり、人の感情がわからないのを、わしは気にして\nいるんや\rな。\r▽\n\nそっか。\nわしも何かを気に病んだりするんやな。\r▽\n落ち込んだ状態を自覚したことがなかったから、\nなんかモヤモ\rヤした気分を持て余してしまう。\r□",
+      "en_original": "...Gloomy face, huh? That's her way of saying I seem depressed.\nWhich means this whole thing must be bothering me a lot more\nthan I realize.▽\n\nBut that, in itself, is an emotion. Despite my best efforts, I do\nworry about things. I do feel.▽\n\nI've never actually identified anything in my experience as\ndepression, but I guess that's as good a description as any for\nthat murky feeling inside me.□",
+      "en": "...Gloomy face, huh? That's her way of saying I seem depressed.\nWhich means this whole thing must be bothering me a lot more\nthan I realize.▽\n\nBut that, in itself, is an emotion. Despite my best efforts, I do\nworry about things. I do feel.▽\n\nI've never actually identified anything in my experience as\ndepression, but I guess that's as good a description as any for\nthat murky feeling inside me.□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967415",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967977",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1967416",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "1967978",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hikage",
+        "Haruka"
+      ],
+      "jp": "\u0007v1967415日影「……人ともっと上手く話すことができたら、\n　　　色々違って\rくるのかもしれんなあ」\r▽\n\n\u0007v1967977春花「あら、日影ちゃんはお喋りが上手になりたいの？　\r\n　　　そんなことなら簡単よ。わたしにまかせてちょうだい」\r▽\n\n春花さんはそう言ってわしに小さな試験管をくれた。\n中には虹色に光る液体が入っている。\r▽\n\n\u0007v1967416日影「これは？」\r▽\n\n\u0007v1967978春花「日影ちゃんでもパーッと明るくなれる薬よ。\n　　　ぜひ１回試\rして。体に害は無いし依存症も無し！」\r□",
+      "en_original": "\u0007v1967415\"I bet things would be different if I could hold a real\nconversation with people...\"▽\n\n\u0007v1967977\"Oh, so you want to be better at talking to others? That seems\nlike an easy enough goal to achieve. Just leave it to me!\"▽\n\nAlmost as if she'd been planning this all along, Haruka instantly\nproduces a small vial filled with a rainbow-colored fluid. She\nholds it out for me to take.▽\n\n\u0007v1967416\"What's this?\"▽\n\n\u0007v1967978\"Something that'll clear away all the clouds in your head and\nreally make you shine. Just try it out. There are no side\neffects, and it's not addictive.\"□",
+      "en": "\u0007v1967415\"I bet things would be different if I could hold a real\nconversation with people...\"▽\n\n\u0007v1967977\"Oh, so you want to be better at talking to others? That seems\nlike an easy enough goal to achieve. Just leave it to me!\"▽\n\nAlmost as if she'd been planning this all along, Haruka instantly\nproduces a small vial filled with a rainbow-colored fluid. She\nholds it out for me to take.▽\n\n\u0007v1967416\"What's this?\"▽\n\n\u0007v1967978\"Something that'll clear away all the clouds in your head and\nreally make you shine. Just try it out. There are no side\neffects, and it's not addictive.\"□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "こんなもんで落ち込んだ気持ちがなくなるのならええか。\r\nわしはよく考えずに薬を一気飲みした。□",
+      "en_original": "If it can really do what she's suggesting, I'm all for it. Without\neven thinking twice, I grab the vial and drink it down.□",
+      "en": "If it can really do what she's suggesting, I'm all for it. Without\neven thinking twice, I grab the vial and drink it down.□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967417",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "するとすぐに頭と体が、ピンクに染まるような感じがした。\r▽\n\n\n\u0007v1967417日影「……なんか……これ……やばいんとちゃう？」□",
+      "en_original": "It takes only moments for the effects to kick in. My head and\nbody alike both seem to become lighter, and it feels as though\nevery part of me is being covered in a warm, pink shroud.▽\n\n\u0007v1967417\"What...? This... This could be bad...\"□",
+      "en": "It takes only moments for the effects to kick in. My head and\nbody alike both seem to become lighter, and it feels as though\nevery part of me is being covered in a warm, pink shroud.▽\n\n\u0007v1967417\"What...? This... This could be bad...\"□"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0023_In00C02No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0023_In00C02No07.bin/payload.json",
+    "en_sha256": "19dccc5f03ce460128872c6f9973fe28b4facb94cccd8731a2e13af1431853c3",
+    "jp_sha256": "a0aa07a4e709221b4b1aa1decc493b01259446e9f437db4319e2d0b682150853",
+    "archive": "script_inter_00.cat",
+    "entry": "0023_In00C02No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "太巻きの丸かぶりも魅力的だけど\nシコシコのラーメンも漢のロマン！",
+      "en_original": "I love taking a big bite out of a sushi roll, but I also love\nhot, delicious ramen!",
+      "en": "I love taking a big bite out of a sushi roll, but I also love\nhot, delicious ramen!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "白く立ち昇る湯気にむせ返りながら\nすする太くちぢれた極太麺……。\nああん、汁まで飲み干したいよな！",
+      "en_original": "Blowing and slurping curly, thick noodles in choking white\nsteam... Oh my gosh, you wanna sip the whole soup, don't\nyou?!",
+      "en": "Blowing and slurping curly, thick noodles in choking white\nsteam... Oh my gosh, you wanna sip the whole soup, don't\nyou?!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "ラーメンのために命を懸けるのは必然！",
+      "en_original": "We live for ramen! We die for ramen!",
+      "en": "We live for ramen! We die for ramen!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "いやむしろ宿命だ！\n積んだ丼の数は忍の勲章だな！",
+      "en_original": "Our destiny — besides panties — is ramen! Pile up those\nbowls like trophies of glory!",
+      "en": "Our destiny — besides panties — is ramen! Pile up those\nbowls like trophies of glory!"
+    }
+  ]
+}

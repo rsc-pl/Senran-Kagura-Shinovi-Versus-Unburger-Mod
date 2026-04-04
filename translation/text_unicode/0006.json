@@ -1,0 +1,365 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "text_unicode",
+  "source": {
+    "en_json": "archives/text/text_unicode.cat.d/entries/0006.json",
+    "jp_json": "archives/text/text_unicode_jp.cat.d/entries/0006.json",
+    "en_sha256": "10658ec21133115a7037c1db334cc107d49156e80c913ed02ab74c2ab4ca94ea",
+    "jp_sha256": "68807cac381ac03a520929877c6b7d1458a684128b99fd365a95ab0419e1ead5",
+    "section": "0006.json"
+  },
+  "records": [
+    {
+      "index": 0,
+      "id": 0,
+      "jp": "ゴールに到達",
+      "en_original": "ゴールに到達",
+      "en": "ゴールに到達"
+    },
+    {
+      "index": 1,
+      "id": 1,
+      "jp": "アイテム取得",
+      "en_original": "アイテム取得",
+      "en": "アイテム取得"
+    },
+    {
+      "index": 2,
+      "id": 2,
+      "jp": "敵全滅",
+      "en_original": "Destroy all enemies!",
+      "en": "Destroy all enemies!"
+    },
+    {
+      "index": 3,
+      "id": 3,
+      "jp": "ボス討伐",
+      "en_original": "Defeat the boss!",
+      "en": "Defeat the boss!"
+    },
+    {
+      "index": 4,
+      "id": 4,
+      "jp": "一定数討伐",
+      "en_original": "一定数討伐",
+      "en": "一定数討伐"
+    },
+    {
+      "index": 5,
+      "id": 5,
+      "jp": "一定時間生存",
+      "en_original": "一定時間生存",
+      "en": "一定時間生存"
+    },
+    {
+      "index": 6,
+      "id": 6,
+      "jp": "障害物破壊",
+      "en_original": "障害物破壊",
+      "en": "障害物破壊"
+    },
+    {
+      "index": 7,
+      "id": 7,
+      "jp": "指定オブジェクト防衛",
+      "en_original": "指定オブジェクト防衛",
+      "en": "指定オブジェクト防衛"
+    },
+    {
+      "index": 8,
+      "id": 8,
+      "jp": "達成条件８",
+      "en_original": "達成条件８",
+      "en": "達成条件８"
+    },
+    {
+      "index": 9,
+      "id": 9,
+      "jp": "達成条件９",
+      "en_original": "達成条件９",
+      "en": "達成条件９"
+    },
+    {
+      "index": 10,
+      "id": 10,
+      "jp": "ザコ集団を全滅させろ！",
+      "en_original": "Defeat all enemies!",
+      "en": "Defeat all enemies!"
+    },
+    {
+      "index": 11,
+      "id": 11,
+      "jp": "飛鳥を倒せ！",
+      "en_original": "Defeat Asuka!",
+      "en": "Defeat Asuka!"
+    },
+    {
+      "index": 12,
+      "id": 12,
+      "jp": "斑鳩を倒せ！",
+      "en_original": "Defeat Ikaruga!",
+      "en": "Defeat Ikaruga!"
+    },
+    {
+      "index": 13,
+      "id": 13,
+      "jp": "葛城を倒せ！",
+      "en_original": "Defeat Katsuragi!",
+      "en": "Defeat Katsuragi!"
+    },
+    {
+      "index": 14,
+      "id": 14,
+      "jp": "柳生を倒せ！",
+      "en_original": "Defeat Yagyū!",
+      "en": "Defeat Yagyū!"
+    },
+    {
+      "index": 15,
+      "id": 15,
+      "jp": "雲雀を倒せ！",
+      "en_original": "Defeat Hibari!",
+      "en": "Defeat Hibari!"
+    },
+    {
+      "index": 16,
+      "id": 16,
+      "jp": "焔を倒せ！",
+      "en_original": "Defeat Homura!",
+      "en": "Defeat Homura!"
+    },
+    {
+      "index": 17,
+      "id": 17,
+      "jp": "詠を倒せ！",
+      "en_original": "Defeat Yomi!",
+      "en": "Defeat Yomi!"
+    },
+    {
+      "index": 18,
+      "id": 18,
+      "jp": "日影を倒せ！",
+      "en_original": "Defeat Hikage!",
+      "en": "Defeat Hikage!"
+    },
+    {
+      "index": 19,
+      "id": 19,
+      "jp": "未来を倒せ！",
+      "en_original": "Defeat Mirai!",
+      "en": "Defeat Mirai!"
+    },
+    {
+      "index": 20,
+      "id": 20,
+      "jp": "春花を倒せ！",
+      "en_original": "Defeat Haruka!",
+      "en": "Defeat Haruka!"
+    },
+    {
+      "index": 21,
+      "id": 21,
+      "jp": "雪泉を倒せ！",
+      "en_original": "Defeat Yumi!",
+      "en": "Defeat Yumi!"
+    },
+    {
+      "index": 22,
+      "id": 22,
+      "jp": "叢を倒せ！",
+      "en_original": "Defeat Murakumo!",
+      "en": "Defeat Murakumo!"
+    },
+    {
+      "index": 23,
+      "id": 23,
+      "jp": "夜桜を倒せ！",
+      "en_original": "Defeat Yozakura!",
+      "en": "Defeat Yozakura!"
+    },
+    {
+      "index": 24,
+      "id": 24,
+      "jp": "四季を倒せ！",
+      "en_original": "Defeat Shiki!",
+      "en": "Defeat Shiki!"
+    },
+    {
+      "index": 25,
+      "id": 25,
+      "jp": "美野里を倒せ！",
+      "en_original": "Defeat Minori!",
+      "en": "Defeat Minori!"
+    },
+    {
+      "index": 26,
+      "id": 26,
+      "jp": "雅緋を倒せ！",
+      "en_original": "Defeat Miyabi!",
+      "en": "Defeat Miyabi!"
+    },
+    {
+      "index": 27,
+      "id": 27,
+      "jp": "紫を倒せ！",
+      "en_original": "Defeat Murasaki!",
+      "en": "Defeat Murasaki!"
+    },
+    {
+      "index": 28,
+      "id": 28,
+      "jp": "忌夢を倒せ！",
+      "en_original": "Defeat Imu!",
+      "en": "Defeat Imu!"
+    },
+    {
+      "index": 29,
+      "id": 29,
+      "jp": "両備を倒せ！",
+      "en_original": "Defeat Ryōbi!",
+      "en": "Defeat Ryōbi!"
+    },
+    {
+      "index": 30,
+      "id": 30,
+      "jp": "両奈を倒せ！",
+      "en_original": "Defeat Ryōna!",
+      "en": "Defeat Ryōna!"
+    },
+    {
+      "index": 31,
+      "id": 31,
+      "jp": "大道寺を倒せ！",
+      "en_original": "大道寺を倒せ！",
+      "en": "大道寺を倒せ！"
+    },
+    {
+      "index": 32,
+      "id": 32,
+      "jp": "凛を倒せ！",
+      "en_original": "凛を倒せ！",
+      "en": "凛を倒せ！"
+    },
+    {
+      "index": 33,
+      "id": 33,
+      "jp": "蛇女３人組を倒せ！",
+      "en_original": "Defeat the 3 Hebijo girls!",
+      "en": "Defeat the 3 Hebijo girls!"
+    },
+    {
+      "index": 34,
+      "id": 34,
+      "jp": "両備・両奈姉妹を倒せ！",
+      "en_original": "Defeat Ryōbi and Ryōna!",
+      "en": "Defeat Ryōbi and Ryōna!"
+    },
+    {
+      "index": 35,
+      "id": 35,
+      "jp": "柳生・雲雀を倒せ！",
+      "en_original": "Defeat Yagyū and Hibari!",
+      "en": "Defeat Yagyū and Hibari!"
+    },
+    {
+      "index": 36,
+      "id": 36,
+      "jp": "自らの幻影を倒せ！",
+      "en_original": "Defeat your phantom!",
+      "en": "Defeat your phantom!"
+    },
+    {
+      "index": 37,
+      "id": 37,
+      "jp": "斑鳩・葛城を倒せ！",
+      "en_original": "Defeat Ikaruga and Katsuragi!",
+      "en": "Defeat Ikaruga and Katsuragi!"
+    },
+    {
+      "index": 38,
+      "id": 38,
+      "jp": "日影・春花を倒せ！",
+      "en_original": "Defeat Hikage and Haruka!",
+      "en": "Defeat Hikage and Haruka!"
+    },
+    {
+      "index": 39,
+      "id": 39,
+      "jp": "約束を果たせ！",
+      "en_original": "Fulfill the promise!",
+      "en": "Fulfill the promise!"
+    },
+    {
+      "index": 40,
+      "id": 40,
+      "jp": "飛鳥・柳生を倒せ！",
+      "en_original": "Defeat Asuka and Yagyū!",
+      "en": "Defeat Asuka and Yagyū!"
+    },
+    {
+      "index": 41,
+      "id": 41,
+      "jp": "制限時間以内に敵を全滅させろ！",
+      "en_original": "Defeat all enemies in time!",
+      "en": "Defeat all enemies in time!"
+    },
+    {
+      "index": 42,
+      "id": 42,
+      "jp": "大岩を破壊しろ！",
+      "en_original": "Destroy the boulders!",
+      "en": "Destroy the boulders!"
+    },
+    {
+      "index": 43,
+      "id": 43,
+      "jp": "ザコを100体倒せ！",
+      "en_original": "Defeat 100 enemies!",
+      "en": "Defeat 100 enemies!"
+    },
+    {
+      "index": 44,
+      "id": 44,
+      "jp": "３分間生き延びろ！",
+      "en_original": "Survive for 3 minutes!",
+      "en": "Survive for 3 minutes!"
+    },
+    {
+      "index": 45,
+      "id": 45,
+      "jp": "しょうもくひょー000",
+      "en_original": "しょうもくひょー000",
+      "en": "しょうもくひょー000"
+    },
+    {
+      "index": 46,
+      "id": 46,
+      "jp": "しょうもくひょー001",
+      "en_original": "しょうもくひょー001",
+      "en": "しょうもくひょー001"
+    },
+    {
+      "index": 47,
+      "id": 47,
+      "jp": "しょうもくひょー002",
+      "en_original": "しょうもくひょー002",
+      "en": "しょうもくひょー002"
+    },
+    {
+      "index": 48,
+      "id": 48,
+      "jp": "しょうもくひょー003",
+      "en_original": "しょうもくひょー003",
+      "en": "しょうもくひょー003"
+    },
+    {
+      "index": 49,
+      "id": 49,
+      "jp": "しょうもくひょー004",
+      "en_original": "しょうもくひょー004",
+      "en": "しょうもくひょー004"
+    }
+  ]
+}

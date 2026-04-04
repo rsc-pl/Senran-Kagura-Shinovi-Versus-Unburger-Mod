@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0022_In00C02No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0022_In00C02No06.bin/payload.json",
+    "en_sha256": "f022449d6e708526e8b81c81570bdb0dcbec7537765ed55a0b014b4fd60ba0c2",
+    "jp_sha256": "084b8965b2b9258c8116344db694d77b4b132304e4aadb73c7a205faa012e290",
+    "archive": "script_inter_00.cat",
+    "entry": "0022_In00C02No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "柔らかなおっぱいも魅力的だけど\nぷりっぷりのおしりも漢のロマン！",
+      "en_original": "Now, you know how much I love boobs, but don't\ndisregard the importance of the butt!",
+      "en": "Now, you know how much I love boobs, but don't\ndisregard the importance of the butt!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "そしてそのおしりを24時間包み続けるパンツ……。\nいいよなあ、嗅ぎたいよなあ。",
+      "en_original": "And panties cover butts almost 24/7. Makes you want to\nsniff 'em, doesn't it?",
+      "en": "And panties cover butts almost 24/7. Makes you want to\nsniff 'em, doesn't it?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "パンツのために命を懸けるのは必然！",
+      "en_original": "Yes, panties are a cause worth fighting for.",
+      "en": "Yes, panties are a cause worth fighting for."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "いやむしろ宿命だ！\n集めた数は忍の勲章だな！",
+      "en_original": "Not just a cause — they're our destiny! Hang those panties\nyou collect on your wall, like badges of honor!",
+      "en": "Not just a cause — they're our destiny! Hang those panties\nyou collect on your wall, like badges of honor!"
+    }
+  ]
+}

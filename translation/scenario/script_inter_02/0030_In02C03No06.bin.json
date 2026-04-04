@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0030_In02C03No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0030_In02C03No06.bin/payload.json",
+    "en_sha256": "57ca7e00ae0f8d31a0cab36cc51b17c74ebfc620d4be80800b22b0255085fae9",
+    "jp_sha256": "21b695a8f0ad978a05b89a62df6553351f7890cc29337144202f23500b15594f",
+    "archive": "script_inter_02.cat",
+    "entry": "0030_In02C03No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "一度、布団に入ったのに\n部屋の電気を消すために\n立ち上がるのは面倒じゃない？",
+      "en_original": "Don't you hate when you climb into bed, then realize you\nforgot to turn the light off, so you have to get back up?",
+      "en": "Don't you hate when you climb into bed, then realize you\nforgot to turn the light off, so you have to get back up?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "だから両備、いいこと思いついたの。\nスイッチを狙い撃てばいい！　ってね！",
+      "en_original": "Yeah, I came up with a fix for that. I shot the switch.",
+      "en": "Yeah, I came up with a fix for that. I shot the switch."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "両備って天才じゃない？",
+      "en_original": "Genius, right?",
+      "en": "Genius, right?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "……まあ、寮の電気壊して大目玉だったけどね。\nで、でもアイディアは悪くないわ！",
+      "en_original": "I mean, aside from the part about the power outage. I got\nyelled at for that. But it was still a good idea!",
+      "en": "I mean, aside from the part about the power outage. I got\nyelled at for that. But it was still a good idea!"
+    }
+  ]
+}

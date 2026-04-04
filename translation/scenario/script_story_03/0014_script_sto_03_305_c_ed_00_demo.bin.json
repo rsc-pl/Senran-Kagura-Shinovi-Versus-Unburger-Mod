@@ -1,0 +1,390 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0014_script_sto_03_305_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0014_script_sto_03_305_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "17a038d615cbf5f63d6fe79ff48984ca37b618c918ea3eb538a21ce30b1bb424",
+    "jp_sha256": "5bdc1958a1cd8b14807f4cfa49ee437d66636146cad6cf52d24758b30578de4e",
+    "archive": "script_story_03.cat",
+    "entry": "0014_script_sto_03_305_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "あたしの勝ちね！\r\nさ、あなたはここから消えなさい！",
+      "en_original": "I win! Now get out of my sight!",
+      "en": "I win! Now get out of my sight!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "ううう……。\r\n勇気を出してせっかく外に出たっていうのに。",
+      "en_original": "Oooogh...And it's so rare...for me to have...the\ncourage...to step outside...",
+      "en": "Oooogh...And it's so rare...for me to have...the\ncourage...to step outside..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "大事な約束が……大事な約束が……。",
+      "en_original": "I made a promise...and I don't want...to break it...",
+      "en": "I made a promise...and I don't want...to break it..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "え？\r\nあたしを襲いにきたんじゃないの？",
+      "en_original": "Wait, are you saying you didn't come to attack me?",
+      "en": "Wait, are you saying you didn't come to attack me?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "初めからそう言ってます……。",
+      "en_original": "That's what I've been trying to tell you all along...",
+      "en": "That's what I've been trying to tell you all along..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "ご、ごめんなさい。\r\nあたし、なんだか緊張しちゃってて……。",
+      "en_original": "I... I'm sorry. I was just kind of nervous, and...",
+      "en": "I... I'm sorry. I was just kind of nervous, and..."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "もういいです……帰ります。\r\nこんなボロボロの格好じゃ約束の人に会えません。",
+      "en_original": "It doesn't matter anymore. I'm going home. I can't meet\nsomeone...looking like this...",
+      "en": "It doesn't matter anymore. I'm going home. I can't meet\nsomeone...looking like this..."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "くんくん……それになんだかあなた……臭いです。",
+      "en_original": "*sniff* *sniff*...Besides, you...smell.",
+      "en": "*sniff* *sniff*...Besides, you...smell."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "臭い？　あたしが？\r\n春花様にもらった香水がいけなかったの！？",
+      "en_original": "I smell?! What, you mean Mistress Haruka's perfume?",
+      "en": "I smell?! What, you mean Mistress Haruka's perfume?"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……違う。生活臭。\r\nなんか貧乏臭い。ゴミ箱の臭い。",
+      "en_original": "...No, it's...your living habits. You smell poor. Like...a\ngarbage can.",
+      "en": "...No, it's...your living habits. You smell poor. Like...a\ngarbage can."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "抜忍の生活って大変なんですね。",
+      "en_original": "Living as a renegade must be...pretty tough.",
+      "en": "Living as a renegade must be...pretty tough."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "ひ、ひどい！\r\nあたしがそんな臭いするわけないでしょ！",
+      "en_original": "What?! How dare you say something like that to me!",
+      "en": "What?! How dare you say something like that to me!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "ううう……どっちにしても、次に会うときは容赦しま\r\nせんから。",
+      "en_original": "Rrrg... Next time we meet...I won't go so easy on you.",
+      "en": "Rrrg... Next time we meet...I won't go so easy on you."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……この……オタンコナス。",
+      "en_original": "...You...ignorant oaf.",
+      "en": "...You...ignorant oaf."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "オ、オタンコナス！？\r\nあたしのどこがオタンコナスだって言うのよ！",
+      "en_original": "Ignorant oaf?! Just what part of me is an ignorant oaf?!",
+      "en": "Ignorant oaf?! Just what part of me is an ignorant oaf?!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "……あたしも帰ろう。\r\n臭いままファンの子に会ったらきっと嫌われちゃう。",
+      "en_original": "...I should just go home. If I smell that bad, I'm sure my fan\nwould be disgusted with me.",
+      "en": "...I should just go home. If I smell that bad, I'm sure my fan\nwould be disgusted with me."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "はぁ……。\r\nファンの子に会いたかったな。",
+      "en_original": "*sigh*...I really did want to meet cute_shutin in person,\nthough...",
+      "en": "*sigh*...I really did want to meet cute_shutin in person,\nthough..."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0029_In03C03No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0029_In03C03No05.bin/payload.json",
+    "en_sha256": "525c89bf81184891a337e384acc90b7437f6ce20d6a3381afac6e52e05e707ed",
+    "jp_sha256": "7934d6e5124ddde84a96a5f86bfe811e779f7b452ff17bb6e0b98f875200147c",
+    "archive": "script_inter_03.cat",
+    "entry": "0029_In03C03No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "買っちゃった……みんなに内緒で\nついに香水、買っちゃった……。\n……１００円ショップのだけど。",
+      "en_original": "I finally did it... I secretly bought my first perfume... From\na 100-yen store, but still.",
+      "en": "I finally did it... I secretly bought my first perfume... From\na 100-yen store, but still."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "これであたしも大人の女になれるかな……？",
+      "en_original": "Is this going to make me seem more grown-up?",
+      "en": "Is this going to make me seem more grown-up?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "へへ……。\nうへへへへへ……。\nうぷっ！",
+      "en_original": "Heh heh... Heh heh heh heh... Ew!",
+      "en": "Heh heh... Heh heh heh heh... Ew!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "なんか変な臭い……？\nううん、これが大人の匂いってもんよね……\nへへへ。",
+      "en_original": "It smells kind of weird... No, but this is what a mature\nwoman ought to smell like, right? Hee hee hee...",
+      "en": "It smells kind of weird... No, but this is what a mature\nwoman ought to smell like, right? Hee hee hee..."
+    }
+  ]
+}

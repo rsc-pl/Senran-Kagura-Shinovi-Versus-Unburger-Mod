@@ -1,0 +1,136 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0012_script_aca_06_030_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0012_script_aca_06_030_a_st_00_demo.bin/payload.json",
+    "en_sha256": "313d92cbffd145a09b1f8de15e699667d31c1e62f56b0e6ad75ae74906aa263c",
+    "jp_sha256": "15288bb3adda2a23fd0430674b1c03961c0a90c56f73cf96a60780d35f9376e8",
+    "archive": "script_arcade.cat",
+    "entry": "0012_script_aca_06_030_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "くんくん、くんくん。\r▽\n匂う、匂います。\r▽\n\nあちこちから贅沢の悪臭がぷんぷんします。\r□",
+      "en_original": "*sniff sniff*▽\n\nIt stinks around here.▽\n\nI can smell the stench of luxury all around me.□",
+      "en": "*sniff sniff*▽\n\nIt stinks around here.▽\n\nI can smell the stench of luxury all around me.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031768",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "\u0007v2031768詠「これは許せませんわ」▽\n\n忍ともあろう人たちが、贅沢三昧とは許せません。\r▽\n\n１人１人性根を叩きのめし、倹約の素晴らしさを教える必要が\r\nあるようです。\r□",
+      "en_original": "\u0007v2031768\"This is unconscionable.\"▽\n\nComfort should be a shinobi's last priority.▽\n\nNo one knows how to live a simple life anymore. So it's time\nfor me to teach them all a lesson.□",
+      "en": "\u0007v2031768\"This is unconscionable.\"▽\n\nComfort should be a shinobi's last priority.▽\n\nNo one knows how to live a simple life anymore. So it's time\nfor me to teach them all a lesson.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "わたくしのお腹が鳴りました。\r▽\n\n\nいえ、お腹が空いていることなんてどうでもいいのです。\r▽\n\n空腹だから苛立っているというわけでは決してありません。\r□",
+      "en_original": "My stomach growls.▽\n\nBut I don't care if I'm hungry right now.▽\n\nI don't care at all. Really, my anger has nothing to do with\nbeing hungry.□",
+      "en": "My stomach growls.▽\n\nBut I don't care if I'm hungry right now.▽\n\nI don't care at all. Really, my anger has nothing to do with\nbeing hungry.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そもそも忍であろうとなかろうと、今の時代において贅沢は\n敵\rなのです。\r▽\n\nさて、そろそろまいりましょう。\r▽\n贅沢三昧のゆがんだ心に活を入れる、世直しの始まりです。\r□",
+      "en_original": "Luxury has no place in an era where billions are struggling\nthrough terrible poverty.▽\n\nI know what I have to do. The time is now.▽\n\nI'll show them all how spoiled they are and set the world\nstraight.□",
+      "en": "Luxury has no place in an era where billions are struggling\nthrough terrible poverty.▽\n\nI know what I have to do. The time is now.▽\n\nI'll show them all how spoiled they are and set the world\nstraight.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "まず根性をたたき直してやる相手は……。\r▽\n\n\nそうですね。あの子にしましょう。□",
+      "en_original": "Who should I start with...?▽\n\nHer. Yes, I'll start with her...□",
+      "en": "Who should I start with...?▽\n\nHer. Yes, I'll start with her...□"
+    }
+  ]
+}

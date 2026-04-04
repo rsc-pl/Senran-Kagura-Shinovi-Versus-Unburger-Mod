@@ -1,0 +1,698 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0059_script_sto_00_021_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0059_script_sto_00_021_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "05a2eb75dea12f21a9a1050287bbf51f83d483cecca7ff963679f7a3c40e1152",
+    "jp_sha256": "d333af09bcf053bfd2beb7e49706b1753b394d86a9ee5a28f3aad66594204733",
+    "archive": "script_story_00.cat",
+    "entry": "0059_script_sto_00_021_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "アタイの勝ちだな。",
+      "en_original": "Looks like I'm the winner.",
+      "en": "Looks like I'm the winner."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……何度言ったらわかるのですか。\r\n勝ち名乗りはわしの息の根を止めてからに\nしてください。",
+      "en_original": "...How many times do I have to tell you? This isn't over till\nyou finish me off!",
+      "en": "...How many times do I have to tell you? This isn't over till\nyou finish me off!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "だから、アタイは殺さないって。\r\n殺さなくたって勝ちは勝ちだ。",
+      "en_original": "I said I wouldn't kill anyone. Besides, I won either way.",
+      "en": "I said I wouldn't kill anyone. Besides, I won either way."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……あくまで手を汚さないなんて。",
+      "en_original": "Still tryin' to keep your hands clean, huh?",
+      "en": "Still tryin' to keep your hands clean, huh?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "お前は卑怯者じゃ。\r\nそんなことで大切なものを守れるというのですか？",
+      "en_original": "You're too naive. You think you can protect what's near\nand dear to you that way?",
+      "en": "You're too naive. You think you can protect what's near\nand dear to you that way?"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "……思ってるさ。",
+      "en_original": "...Yes, I do.",
+      "en": "...Yes, I do."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……きれいごとを。\rわしに勝たなければ\nあなたの両親は始末されるのですよ？",
+      "en_original": "All right, let me break it down for you. You kill me, or\nthey execute your parents. Simple, right?",
+      "en": "All right, let me break it down for you. You kill me, or\nthey execute your parents. Simple, right?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "お前、そのこと知ってたのか？",
+      "en_original": "You know about that?",
+      "en": "You know about that?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "ええ。\r\n敵の情報は全て調べ上げましたので。",
+      "en_original": "Yeah. I always run background checks on my enemies.",
+      "en": "Yeah. I always run background checks on my enemies."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "そうか。",
+      "en_original": "Hmm.",
+      "en": "Hmm."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "さあ、両親を助けたいのなら、わしを殺せー！\r\nわしを殺して勝利を掴むんじゃ。",
+      "en_original": "Now, kill me and save your parents! Kill me and take that\nvictory.",
+      "en": "Now, kill me and save your parents! Kill me and take that\nvictory."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "いやだね。",
+      "en_original": "Sorry, but no.",
+      "en": "Sorry, but no."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "何をバカな……両親を見捨てるのですか？",
+      "en_original": "What the...? You're turnin' your back on your parents?",
+      "en": "What the...? You're turnin' your back on your parents?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "……ああ。そうだな……。\r\nそういうことになるかもな。",
+      "en_original": "...Yeah. If that's what it takes.",
+      "en": "...Yeah. If that's what it takes."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……ど、どうして？",
+      "en_original": "...Wh-why?",
+      "en": "...Wh-why?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "お前を殺してしまったら、それで命が助かったとしても、\nアタイのお父さんとお母さんは絶対に喜ばない。",
+      "en_original": "Because even if I kill you and save their lives, it'd still\nbreak their hearts!",
+      "en": "Because even if I kill you and save their lives, it'd still\nbreak their hearts!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "だって、お父さんが守ったお前たちの命を……\nアタイが奪ってどうするんだよ。",
+      "en_original": "They became renegades to save your life, Yozakura, and I\nknow they'd do it again.",
+      "en": "They became renegades to save your life, Yozakura, and I\nknow they'd do it again."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……はっ？\r\n……ま、まさか……。",
+      "en_original": "...What?! ...N-no way...",
+      "en": "...What?! ...N-no way..."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……あのときの暗殺者が……あなたの……。",
+      "en_original": "...The two assassins... They were your...?",
+      "en": "...The two assassins... They were your...?"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "ああ、そうさ。",
+      "en_original": "Yeah, that's right.",
+      "en": "Yeah, that's right."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……だから、わしを殺さないというのですね。",
+      "en_original": "...And that's why you're not gonna kill me.",
+      "en": "...And that's why you're not gonna kill me."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "そうだ。\r\n殺さない。",
+      "en_original": "Yeah. I'm not gonna kill you.",
+      "en": "Yeah. I'm not gonna kill you."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "お父さんとお母さんのためにも……お前を殺さない。",
+      "en_original": "For my parents' sake... I won't kill you.",
+      "en": "For my parents' sake... I won't kill you."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……。\r\n……お見事です。",
+      "en_original": "...Well done.",
+      "en": "...Well done."
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……わしの負けじゃ。",
+      "en_original": "...I concede.",
+      "en": "...I concede."
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "えっ？",
+      "en_original": "What?",
+      "en": "What?"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "あなたの両親への想いに負けました。",
+      "en_original": "What you said, about breaking their hearts...",
+      "en": "What you said, about breaking their hearts..."
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "わしは自分が死んだあとの\u0007y014n02黒影様の気持ちまでは\n考えていなかった。",
+      "en_original": "I never thought about how Master \u0007y014n08Kurokage would feel\nafter I die.",
+      "en": "I never thought about how Master \u0007y014n08Kurokage would feel\nafter I die."
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……葛城さん、お前に教えられました。",
+      "en_original": "...You have taught me something, Katsuragi.",
+      "en": "...You have taught me something, Katsuragi."
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "……夜桜。\r\nありがとう、わかってくれて。",
+      "en_original": "...Yozakura. Thank you for understanding.",
+      "en": "...Yozakura. Thank you for understanding."
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "……これで残るは斑鳩と飛鳥か。",
+      "en_original": "Guess the rest is up to Ikaruga and Asuka, huh?",
+      "en": "Guess the rest is up to Ikaruga and Asuka, huh?"
+    }
+  ]
+}

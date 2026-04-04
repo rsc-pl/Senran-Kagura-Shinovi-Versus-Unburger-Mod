@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0000_In02C00No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0000_In02C00No00.bin/payload.json",
+    "en_sha256": "19f0608e1a31dfda615b9d403d9dd99ac305ed1f0d8ef1045db070572d0815c0",
+    "jp_sha256": "3ecb795ff5b8e30d2665b55d53120479506bf20f61b40e8b46180831341da937",
+    "archive": "script_inter_02.cat",
+    "entry": "0000_In02C00No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "校舎の復興はようやく終わった。\nだが、これで終わりだと思うな……。",
+      "en_original": "Finally, our school is rebuilt. But this is only the\nbeginning...",
+      "en": "Finally, our school is rebuilt. But this is only the\nbeginning..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "瓦礫と共に積み上げられた\n仲間たちの無念……この数か月、\nしかと目に焼き付けてきた。",
+      "en_original": "For months, that rubble stood as a monument to our\nfailure and as a headstone for our comrades. And I have\nnot forgotten.",
+      "en": "For months, that rubble stood as a monument to our\nfailure and as a headstone for our comrades. And I have\nnot forgotten."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私たちが取り戻さねばならぬものは、\nまだまだある。",
+      "en_original": "There is still much to restore, much to reclaim.",
+      "en": "There is still much to restore, much to reclaim."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……全て奪い返してやるぞ。\n必ずこの手で！",
+      "en_original": "And all of it will be ours again. I swear it!",
+      "en": "And all of it will be ours again. I swear it!"
+    }
+  ]
+}

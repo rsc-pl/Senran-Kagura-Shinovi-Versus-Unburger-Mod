@@ -1,0 +1,7 @@
+# Versions matched to the user's verified working Qwen3-ASR environment.
+qwen-asr==0.0.6
+transformers==4.57.6
+accelerate==1.12.0
+huggingface-hub==0.36.2
+soundfile==0.14.0
+librosa==0.11.0

@@ -1,0 +1,258 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0024_script_aca_12_060_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0024_script_aca_12_060_a_st_00_demo.bin/payload.json",
+    "en_sha256": "257baa2e578badadb69c626e6d76c09e09e4df9410e9d6f695ebcd6b9e5b0dc0",
+    "jp_sha256": "78e7bbc748554d1d74b5ed7ecddad9b676c3730ae6feedcf715db4ae4db1a0db",
+    "archive": "script_arcade.cat",
+    "entry": "0024_script_aca_12_060_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031948",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v2031948雪泉「夜桜さん、そんな動きでは私の剣に\n　　　真っ二つにされます\rよ」▽\r\n\n氷の剣を振りかぶって雪泉が言った。\r\r□",
+      "en_original": "\u0007v2031948\"Yozakura, pay attention. If you move like that, I can easily cut\nyou in half.\"▽\n\nHer ice sword dances in her hand as she keeps on giving me\nlessons.□",
+      "en": "\u0007v2031948\"Yozakura, pay attention. If you move like that, I can easily cut\nyou in half.\"▽\n\nHer ice sword dances in her hand as she keeps on giving me\nlessons.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031795",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031949",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura",
+        "Yumi"
+      ],
+      "jp": "\u0007v2031795夜桜「くっ……！」\r▽\n\nわしは体勢を崩して後ろに飛び退いた。\r▽\n雪泉の氷の剣はわしの体のすれすれのところを通って\u0007s0065563地面に\n食\rい込んだ。\r▽\n\n尻餅をついたわしに雪泉が言った。▽\n\n\u0007v2031949雪泉「これが実戦だったら命がいくつあっても足りません。\n　　　あなたにはもっと訓練が必要です」□",
+      "en_original": "\u0007v2031795\"Ugh...!\"▽\n\nI jump back and lose my balance. Her sword whistles past my\near, \u0007s0065563then cuts the ground.▽\n\nI fall on my butt. Yumi steps up over me.▽\n\n\u0007v2031949\"If this were an actual fight, you would now be dead. You need\nto train harder.\"□",
+      "en": "\u0007v2031795\"Ugh...!\"▽\n\nI jump back and lose my balance. Her sword whistles past my\near, \u0007s0065563then cuts the ground.▽\n\nI fall on my butt. Yumi steps up over me.▽\n\n\u0007v2031949\"If this were an actual fight, you would now be dead. You need\nto train harder.\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031796",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031950",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031797",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura",
+        "Yumi"
+      ],
+      "jp": "\u0007v2031796夜桜「ふ、不公平です！」\r▽\n\n\u0007v2031950雪泉「不公平？」\r▽\n\n\u0007v2031797夜桜「わしの武器の基本は近接攻撃です。\n　　　飛び道具を持った相\r手と戦う場合、苦戦するのは\n　　　仕方がないと思うのです」\r□",
+      "en_original": "\u0007v2031796\"Hang on. This isn't fair!\"▽\n\n\u0007v2031950\"What do you mean?\"▽\n\n\u0007v2031797\"I'm a fist fighter! You've got swords and everything! Of\ncourse I'm gonna have trouble getting close enough to you.\"□",
+      "en": "\u0007v2031796\"Hang on. This isn't fair!\"▽\n\n\u0007v2031950\"What do you mean?\"▽\n\n\u0007v2031797\"I'm a fist fighter! You've got swords and everything! Of\ncourse I'm gonna have trouble getting close enough to you.\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031951",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031952",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "わしが言い訳をすると、雪泉は鼻で笑った。\r▽\n\n\u0007v2031951雪泉「私たちの戦いはスポーツではないのです。\n　　　命のやりとり\rに不公平なんて言葉は通じません」\r▽\n\nそう言われてしまうと反論できない。\r▽\n\n\u0007v2031952雪泉「自分の武器に不満があるのなら、薙刀にでも\n　　　持ち替える\rんですね」\r▽\n\n\n\u0007s3670048去っていく雪泉の背中を、わしは唇を噛んで見送った。\r□",
+      "en_original": "Yumi snorts at my excuse.▽\n\n\u0007v2031951\"This is life-and-death combat, not an after-school kendo club.\nAll is fair.\"▽\n\nThat's true. Nothing I can say to that.▽\n\n\u0007v2031952\"If you are not content with those gauntlets of yours, then\nswitch them out for a naginata or something else with reach.\"▽\n\n\u0007s3670048Yumi leaves. I stare at her back, biting my lip.□",
+      "en": "Yumi snorts at my excuse.▽\n\n\u0007v2031951\"This is life-and-death combat, not an after-school kendo club.\nAll is fair.\"▽\n\nThat's true. Nothing I can say to that.▽\n\n\u0007v2031952\"If you are not content with those gauntlets of yours, then\nswitch them out for a naginata or something else with reach.\"▽\n\n\u0007s3670048Yumi leaves. I stare at her back, biting my lip.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "わしだって自分の武器に誇りがある。\r▽\n\nおいそれと他の武器に変えたくはない。□\r",
+      "en_original": "I have a lot of pride in my gauntlets.▽\n\nI don't want to toss them so easily.□",
+      "en": "I have a lot of pride in my gauntlets.▽\n\nI don't want to toss them so easily.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "だとしたら、わしにできるのは、もっと強くなることだけだ。\r\n射程の短さなど言い訳にせず、武器の使い方に磨きをかける\nし\rかない。\r▽\n\nそうすれば雪泉だって認めてくれるはずだ。\r□",
+      "en_original": "So all I can do is get better with them. I can't use their range as\nan excuse. I have to learn all their advantages and\ndisadvantages, and then learn the same things for all the other\nweapons I'll go up against.▽\n\nThen Yumi will call me a worthy opponent.□",
+      "en": "So all I can do is get better with them. I can't use their range as\nan excuse. I have to learn all their advantages and\ndisadvantages, and then learn the same things for all the other\nweapons I'll go up against.▽\n\nThen Yumi will call me a worthy opponent.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031798",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "修行の相手ならいくらでもいる。\r▽\nざっと数え上げただけでも、一瞬で片手が埋まったほどだ。\r▽\n\n\n\u0007v2031798夜桜「ではまいりましょう。\n　　　わしは射程の差を克服してみせる」□",
+      "en_original": "There are plenty of people I can train with. Offhand, I know at\nleast five.▽\n\n\u0007v2031798\"All right. Time to learn how to take on anybody!\"□",
+      "en": "There are plenty of people I can train with. Offhand, I know at\nleast five.▽\n\n\u0007v2031798\"All right. Time to learn how to take on anybody!\"□"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0026_In02C03No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0026_In02C03No02.bin/payload.json",
+    "en_sha256": "3064cfc955d172cafb63e1e113ffb764a68d8286433aed47f24038af44e4825d",
+    "jp_sha256": "d1d7d7ffdd9afa00089882bb868c50807e7d7f46201f0412e15df0f4a3ba49c4",
+    "archive": "script_inter_02.cat",
+    "entry": "0026_In02C03No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "元仲間だろうと何であろうと、関係のないことよ。",
+      "en_original": "I don't care who I used to know at Gessen.",
+      "en": "I don't care who I used to know at Gessen."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "両備たちはね、目的のためだったら\nなんでもするもの。",
+      "en_original": "I'll do anything to get the job done.",
+      "en": "I'll do anything to get the job done."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "……そう、なんでもね。",
+      "en_original": "...You heard me. Anything.",
+      "en": "...You heard me. Anything."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "それって善忍でも悪忍でも、\n仮に抜忍でも、みんな同じでしょ？",
+      "en_original": "That's the mark of a real shinobi. Good, evil, renegade,\nwhatever; we each have our own mission.",
+      "en": "That's the mark of a real shinobi. Good, evil, renegade,\nwhatever; we each have our own mission."
+    }
+  ]
+}

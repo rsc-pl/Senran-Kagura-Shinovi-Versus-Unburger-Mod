@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0032_In01C04No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0032_In01C04No00.bin/payload.json",
+    "en_sha256": "05b419109f27a619319fcfcbecfc903fbec14d151a8fb38239cfe4cf1b75857d",
+    "jp_sha256": "239dca83743fd4a3770987a2c92e864c3741a5e9fe8b298836a2fd4a2527602d",
+    "archive": "script_inter_01.cat",
+    "entry": "0032_In01C04No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ぶ～！\nもうぷんぷんだよ～！",
+      "en_original": "Boooo! I'm sooo mad!!",
+      "en": "Boooo! I'm sooo mad!!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "また昔みたいに\nくろかげおじいちゃんと遊べると思ったのにぃ～！",
+      "en_original": "We were all gonna say hi to Grandpa!",
+      "en": "We were all gonna say hi to Grandpa!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "悪いおじいちゃんなんか、\nみのりがコテンパンにやっつけてやるんだから！",
+      "en_original": "I'm gonna find that mean old man and kick his butt!",
+      "en": "I'm gonna find that mean old man and kick his butt!"
+    }
+  ]
+}

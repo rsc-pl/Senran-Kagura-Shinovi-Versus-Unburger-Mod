@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0001_In00C00No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0001_In00C00No01.bin/payload.json",
+    "en_sha256": "24302578dd474aad4337b16f76362b39d1f38f82d1b2afdf77da8a76cbb44030",
+    "jp_sha256": "b5a6c3b689c66df8a684d787c32a3e516d8b57d6ad964ae2c510bddf90e29c2a",
+    "archive": "script_inter_00.cat",
+    "entry": "0001_In00C00No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "善忍同士で潰しあうなんて、\nなんだか変な話だけど……。",
+      "en_original": "It feels weird having to fight against other good shinobi...",
+      "en": "It feels weird having to fight against other good shinobi..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも全力でぶつかりあえば、\nきっと気持ちは通じ合えるよね！",
+      "en_original": "But if we fight them at full force, we might be able to\nmake friends with them!",
+      "en": "But if we fight them at full force, we might be able to\nmake friends with them!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "きっと、そうだよね……。\nじっちゃん……。",
+      "en_original": "I really hope so... Grandpa... ",
+      "en": "I really hope so... Grandpa... "
+    }
+  ]
+}

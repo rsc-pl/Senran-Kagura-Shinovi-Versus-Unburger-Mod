@@ -1,0 +1,38 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0024_In02C03No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0024_In02C03No00.bin/payload.json",
+    "en_sha256": "bc03f4d1c592ead0857440fe1cf3bcbad9f263a58376af1889a0d7d3fa347076",
+    "jp_sha256": "c6cac5e8abe27cd23060c9b80ee5929730f18096a3580d06d5d28f546fa27c93",
+    "archive": "script_inter_02.cat",
+    "entry": "0024_In02C03No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "両備は本来いないはずです。",
+      "en_original": "*Ryobi hasn't joined Hebijo yet*",
+      "en": "*Ryobi hasn't joined Hebijo yet*"
+    }
+  ]
+}

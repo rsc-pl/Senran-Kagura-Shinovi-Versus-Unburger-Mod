@@ -1,0 +1,368 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0058_script_sto_03_323_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0058_script_sto_03_323_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "48223a61b90907a218d49ce5a6010c9441b66f1b73cad5a2bfd6e7ec584e948a",
+    "jp_sha256": "d8eecf8319cca6c8b02a643fd82c8163d9a0bc5766eb41285cf8b4c762ee2ffe",
+    "archive": "script_story_03.cat",
+    "entry": "0058_script_sto_03_323_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "あうう……。\r\n両奈ちゃん、いっぱいいっぱいやられちゃった。",
+      "en_original": "Oooooh... What a beating... Again, and again....",
+      "en": "Oooooh... What a beating... Again, and again...."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "楽しかったなぁ……。\r\nもう、絶対悔いはないよ……。",
+      "en_original": "That was...exquisite. I have no regrets. I want for nothing.",
+      "en": "That was...exquisite. I have no regrets. I want for nothing."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "この程度で満足なの？\r\nまだまだこれからよ。",
+      "en_original": "You're already satisfied? But I was just getting started!",
+      "en": "You're already satisfied? But I was just getting started!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "えへへ。\r\n春花ちゃんはすごいね。",
+      "en_original": "Eheh heh heh. You're so strong, Haruka.",
+      "en": "Eheh heh heh. You're so strong, Haruka."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "両奈ちゃんの趣味ってさ、割とみんな理解してくれな\r\nくって……ちょっとさみしかったんだよね。",
+      "en_original": "Not many people understand my fetish, so I was...starting\nto feel kind of lonely.",
+      "en": "Not many people understand my fetish, so I was...starting\nto feel kind of lonely."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "かなり特殊な趣味だもの。\r\nそう思うのは仕方ないかもしれないわね。",
+      "en_original": "It's a rather special fetish. I'd be more surprised if you\ndidn't feel that way.",
+      "en": "It's a rather special fetish. I'd be more surprised if you\ndidn't feel that way."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "うん。だから春花ちゃんの存在が嬉しかったの。\r\nこんな両奈ちゃんを受け入れてくれる人がいるんだっ\r\nて。",
+      "en_original": "True. That's why I was so happy to meet you. And happy\nthat you accepted me for who I am.",
+      "en": "True. That's why I was so happy to meet you. And happy\nthat you accepted me for who I am."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "当たり前じゃない。\r\nでも１つだけ間違ってるわ。",
+      "en_original": "There's no reason I wouldn't have! But there's one thing\nyou don't seem to realize.",
+      "en": "There's no reason I wouldn't have! But there's one thing\nyou don't seem to realize."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "え？",
+      "en_original": "Hmm?",
+      "en": "Hmm?"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "両奈ちゃんを受け入れてくれるのは、あたしだけじゃな\r\nい。他にもいっぱいいるはずよ。",
+      "en_original": "I'm not alone. There are lots of others out there who will\naccept you just as readily.",
+      "en": "I'm not alone. There are lots of others out there who will\naccept you just as readily."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "本当？\r\n絶対、本当？",
+      "en_original": "Really? You really, really promise?",
+      "en": "Really? You really, really promise?"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "世界は広いのよ。\r\n特殊なあなたを必要としている人が必ずいるわ。",
+      "en_original": "The world's a big place. There is absolutely a place for you\nin it. Someone...who needs you.",
+      "en": "The world's a big place. There is absolutely a place for you\nin it. Someone...who needs you."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "……そっか。\r\n春花ちゃん、ありがとう。",
+      "en_original": "...You think so? Thank you, Haruka.",
+      "en": "...You think so? Thank you, Haruka."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "ふふふ。\r\nでも、わたしでよかったら、また遊んであげるからね。",
+      "en_original": "Hee hee. But if you ever want to play again, don't let that\nstop you from telling me.",
+      "en": "Hee hee. But if you ever want to play again, don't let that\nstop you from telling me."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "きゃいん！\r\nお願いします、ワン！",
+      "en_original": "Oooh! Please! Woof, woof!",
+      "en": "Oooh! Please! Woof, woof!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "こっちはうまくいったわ。\r\n焔ちゃん、最後は頼んだわよ。",
+      "en_original": "Everything seems to have gone smoothly here. The rest is\nup to you, Homura...",
+      "en": "Everything seems to have gone smoothly here. The rest is\nup to you, Homura..."
+    }
+  ]
+}

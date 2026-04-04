@@ -1,0 +1,777 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0027_script_sto_01_109_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0027_script_sto_01_109_d_no_00_demo.bin/payload.json",
+    "en_sha256": "15288568e288ff9ef20f8f8d266becdeeca44730dc0e027bfd94878cda70b019",
+    "jp_sha256": "aec8d6ca1d1c7340aff724ac0c436c04c6be52859eb99cab92b37cb1a1007373",
+    "archive": "script_story_01.cat",
+    "entry": "0027_script_sto_01_109_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "年のせいだろうか。\r\n最近は昔のことばかり思い出す。\r▽\n\n\u0007y006n03忍学校を卒業し、\u0007y009n02善忍を辞め、抜忍となったあの頃を……。\r□",
+      "en_original": "These days, all I can do is think back.▽\n\nBack to those years after my graduation...when I became a\nrenegade...□",
+      "en": "These days, all I can do is think back.▽\n\nBack to those years after my graduation...when I became a\nrenegade...□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "悪が憎い。\r\n善を蝕む悪が憎い。\r▽\n\nオレは悪のない世界……善だけの世界を作ってみせる。▽\n\r\nいつもそんなことばかり考えていた。\r□",
+      "en_original": "I hated evil. I hated the way it consumes good.▽\n\nI would make a world where evil was forbidden... No. Not just\nforbidden. Gone, forever.▽\n\nI thought about that all the time.□",
+      "en": "I hated evil. I hated the way it consumes good.▽\n\nI would make a world where evil was forbidden... No. Not just\nforbidden. Gone, forever.▽\n\nI thought about that all the time.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "オレは若く、純粋だった。\r▽\n\nいや、純粋すぎたのかもしれない。\r\nその純粋さを\u0007y009n02善忍の世界を受け止めてはくれなかった。□",
+      "en_original": "I was young. I wasn't innocent, but I did all I could to stay pure.▽\n\nMaybe too pure for some people. The other \u0007y009n12good shinobi didn't\nappreciate my way of doing things.□",
+      "en": "I was young. I wasn't innocent, but I did all I could to stay pure.▽\n\nMaybe too pure for some people. The other \u0007y009n12good shinobi didn't\nappreciate my way of doing things.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836317",
+          "speaker_key": "shinobi",
+          "speaker": "Shinobi",
+          "speaker_jp": "忍",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shinobi"
+      ],
+      "jp": "抜忍となったオレは、たった１人で\u0007y010n02悪忍狩りを続けた。\r\nそれは忍の掟に反する行為だった。\r▽\n\n\u0007v1836317忍「殺せ！　\u0007y014n02黒影を殺せ！」\r▽\n\nオレの命を狙うべく、悪忍と\u0007y009n02善忍の両陣営から忍が\n送り込まれた。□",
+      "en_original": "After I became a renegade, I kept hunting \u0007y010n12evil shinobi alone,\nwhich was against the laws of shinobi.▽\n\n\"Kill \u0007y014n08Kurokage! We need to erase him!\"▽\n\nEvil shinobi and \u0007y009n12good shinobi both kept trying to assassinate\nme.□",
+      "en": "After I became a renegade, I kept hunting \u0007y010n12evil shinobi alone,\nwhich was against the laws of shinobi.▽\n\n\"Kill \u0007y014n08Kurokage! We need to erase him!\"▽\n\nEvil shinobi and \u0007y009n12good shinobi both kept trying to assassinate\nme.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "抜忍狩りとの連中との戦いは熾烈を極め、ときに一般人が\n巻き添えを食うこともあった。\r▽\n\n悪を倒すためとは言え、罪のない者が傷つくのは\n本意ではな\rい。▽\n\nオレは\u0007y010n02悪忍狩りを諦め、地下に潜伏するようになった。\r□",
+      "en_original": "The battles against the assassins were so fierce that they\nsometimes caught civilians in the crossfire.▽\n\nI was fighting to destroy evil, but it wasn't my intention to\nhurt blameless people.▽\n\nSo I gave up hunting \u0007y010n12evil shinobi and hid underground.□",
+      "en": "The battles against the assassins were so fierce that they\nsometimes caught civilians in the crossfire.▽\n\nI was fighting to destroy evil, but it wasn't my intention to\nhurt blameless people.▽\n\nSo I gave up hunting \u0007y010n12evil shinobi and hid underground.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そして、１０年ほど前のことだ。\r\n実の娘と義理の息子が死んだことを知った。\r□",
+      "en_original": "Then, about ten years ago, I heard my daughter and son-in-law\nwere killed.□",
+      "en": "Then, about ten years ago, I heard my daughter and son-in-law\nwere killed.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "どちらも\u0007y009n02善忍だった娘夫婦は、\u0007y010n02悪忍との戦いに\n敗れたのだという。▽\n\r\nオレの心を絶望と怒りが支配した。\r▽\n\nもう一般人が巻き込まれようと関係ない。\r\nオレはどす黒い復讐心を胸に秘めて斎場へと向かった。\r▽\n\n娘夫婦の亡骸に悪忍狩りの再開を報告しようと思ったのだ。\r□",
+      "en_original": "Both were \u0007y009n12good shinobi and lost their lives in a battle against\n\u0007y010n12evil shinobi.▽\n\nMy heart flew into a storm of despair and rage.▽\n\nI stopped caring if civilians got involved. I swore to slaughter\nevery evil shinobi in the world. With that vindictive urge in\nmy heart, I went to my child's funeral.▽\n\nI wanted to tell her, and her husband, that I was back on the\nhunt.□",
+      "en": "Both were \u0007y009n12good shinobi and lost their lives in a battle against\n\u0007y010n12evil shinobi.▽\n\nMy heart flew into a storm of despair and rage.▽\n\nI stopped caring if civilians got involved. I swore to slaughter\nevery evil shinobi in the world. With that vindictive urge in\nmy heart, I went to my child's funeral.▽\n\nI wanted to tell her, and her husband, that I was back on the\nhunt.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "すると斎場の前に１人の少女が立っていた。\r▽\n\nオレは我が目を疑った。\r\nその少女は、オレの娘の子供時代とそっくりだったのだ。\r▽\n\nすぐにわかった。\r\nこの子はオレの孫に違いない。□",
+      "en_original": "But I found a girl out in front of the funeral hall.▽\n\nAt first, I couldn't believe my eyes. She looked exactly like my\ndaughter when she was young.▽\n\nI realized immediately who she had to be. She was my\ngranddaughter.□",
+      "en": "But I found a girl out in front of the funeral hall.▽\n\nAt first, I couldn't believe my eyes. She looked exactly like my\ndaughter when she was young.▽\n\nI realized immediately who she had to be. She was my\ngranddaughter.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "少女はぼんやりとしていたが、オレには感じられた。\r▽\n\nこの子もまた絶望と怒りに心を奪われている。\r▽\n\nきっと、このまま復讐の道を進めば、この子の可愛らしい\n顔立ちに笑顔が戻ることはないだろう。▽\r\n\r\nそう。\r\nオレと同じ修羅の道を歩むことになる。\r□",
+      "en_original": "She looked unfocused, but not unaware.▽\n\nI could feel her anger and sorrow resonate with mine.▽\n\nShe looked like she would surely never smile again.▽\n\nShe would walk through hell in search of vengeance, just as I\ndid.□",
+      "en": "She looked unfocused, but not unaware.▽\n\nI could feel her anger and sorrow resonate with mine.▽\n\nShe looked like she would surely never smile again.▽\n\nShe would walk through hell in search of vengeance, just as I\ndid.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、大事な人を失った者に言葉だけの慰めは意味がない。\r▽\n\nどうしたらいい？\r\nどうすればこの子を救うことができる？\r□",
+      "en_original": "What could I do? No words would comfort such a shattered\nheart.▽\n\nSo how could I save her?□",
+      "en": "What could I do? No words would comfort such a shattered\nheart.▽\n\nSo how could I save her?□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836296",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836297",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "\u0007v1836296黒影「両親の死んだ理由を知りたいか？」\r▽\n\nオレはいつの間にか少女に声をかけていた。\r▽\n\n見知らぬ人に声をかけられたというのに、\n少女は怯えることもなくしっかりと頷いていた。▽\n\r\n\u0007v1836297黒影「知りたければオレについてこい。お前を忍にしてやる」\r□",
+      "en_original": "\u0007v1836296\"Do you want to know why your parents died?\"▽\n\nI found myself talking to the girl.▽\n\nI could see she didn't know who I was, but she wasn't afraid,\nand she gave me a nod.▽\n\n\u0007v1836297\"If you really want to know, then come with me. I'll make you a\nshinobi.\"□",
+      "en": "\u0007v1836296\"Do you want to know why your parents died?\"▽\n\nI found myself talking to the girl.▽\n\nI could see she didn't know who I was, but she wasn't afraid,\nand she gave me a nod.▽\n\n\u0007v1836297\"If you really want to know, then come with me. I'll make you a\nshinobi.\"□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "オレの側に置いてしっかりと鍛える。\r\n忍を目指すことが雪泉の生きる理由になるだろう。▽\n\r\nそして、オレと一緒に生活することで、\nきっと雪泉は気付くはずだ。▽\n\r\n復讐にその身を焦がし、恨みだけで生きて行けば、\n空しさだけしか残らないということを……。□",
+      "en_original": "I would stay with Yumi and train her well. To be a shinobi\nwould be her reason to live.▽\n\nAnd as she lived with me, I'm sure she would no doubt also\nlearn...▽\n\n...that if she lived with only vengeance in her heart, her heart\nwould empty itself of all its undue misery...□",
+      "en": "I would stay with Yumi and train her well. To be a shinobi\nwould be her reason to live.▽\n\nAnd as she lived with me, I'm sure she would no doubt also\nlearn...▽\n\n...that if she lived with only vengeance in her heart, her heart\nwould empty itself of all its undue misery...□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "初めての孫との日々は楽しくて仕方なかった。\r▽\n\n訓練をつけてやることはもちろん、川遊びの仕方、\n野菜や果物の育て方、山の遊び方、知っている限りのことを\n経験させてやった。▽\n\r\nその都度、見せてくれる雪泉の目の輝きが、\nオレのすさんでいた心をどれだけ癒してくれただろうか。□",
+      "en_original": "Taking care of my granddaughter for the first time... I hadn't\nthought it would be so much...fun.▽\n\nWhile I trained her, I also taught her everything I knew; how\nto swim, how to grow vegetables and fruits, games they played\nin our mountain village...▽\n\nEvery time I showed her something new, her eyes shone\nbrightly. That warmed my heart more than I can say.□",
+      "en": "Taking care of my granddaughter for the first time... I hadn't\nthought it would be so much...fun.▽\n\nWhile I trained her, I also taught her everything I knew; how\nto swim, how to grow vegetables and fruits, games they played\nin our mountain village...▽\n\nEvery time I showed her something new, her eyes shone\nbrightly. That warmed my heart more than I can say.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "いつの間にかオレの中から復讐心は消え、\n\u0007y010n02悪忍狩りをしようという気持ちもなくなっていた。\r▽\n\n代わりに始めたのが、雪泉のように忍同士の抗争で\n親を失った子を引き取ることだった。□",
+      "en_original": "Eventually, I realized my wrath had faded. I no longer wanted\nto hunt any \u0007y010n12evil shinobi.▽\n\nInstead of that, I started adopting children like Yumi, who'd\nlost their parents in the conflicts between good and evil.□",
+      "en": "Eventually, I realized my wrath had faded. I no longer wanted\nto hunt any \u0007y010n12evil shinobi.▽\n\nInstead of that, I started adopting children like Yumi, who'd\nlost their parents in the conflicts between good and evil.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "叢、夜桜、四季、美野里……あの子たちにも雪泉と同じように\r\n愛情を持って接した。▽\n\n驚くべきことに、雪泉たち５人は、全員、忍としての才能に\n恵まれていた。▽\n\nオレが修行をつけてやったことで、\u0007y009n02善忍の名門校である\n\u0007y002n07死塾月閃女学館の入試を簡単にパスするほどの力を\n身に付けた。\r□",
+      "en_original": "I adopted Murakumo, Yozakura, Shiki and Minori. I treated\nthem with just as much love as I did Yumi.▽\n\nTo my astonishment, all of them turned out to be capable\nshinobi.▽\n\nAnd with my training, they all passed the \u0007y002n13Gessen Girls'\n\u0007y002n07Academy entrance exam with flying colors.□",
+      "en": "I adopted Murakumo, Yozakura, Shiki and Minori. I treated\nthem with just as much love as I did Yumi.▽\n\nTo my astonishment, all of them turned out to be capable\nshinobi.▽\n\nAnd with my training, they all passed the \u0007y002n13Gessen Girls'\n\u0007y002n07Academy entrance exam with flying colors.□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "月閃に入学してからの成長も目を見張るものがあった。\r▽\n\n５人が揃って月閃の選抜メンバーになるとは、\nオレでさえ夢にも思わなかった。\r□",
+      "en_original": "After they enrolled, they started learning even faster.▽\n\nI wouldn't have dared to dream that they would all become\nElite members.□",
+      "en": "After they enrolled, they started learning even faster.▽\n\nI wouldn't have dared to dream that they would all become\nElite members.□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "オレの孫たちが\u0007y009n02善忍の世界で輝き始めている。▽\n\n本当に嬉しかった。\n心の底から嬉しかった。□",
+      "en_original": "My granddaughters were all shining in the world of \u0007y009n04good\n\u0007y009n07shinobi.▽\n\nI was so happy. Nothing could have made me happier.□",
+      "en": "My granddaughters were all shining in the world of \u0007y009n04good\n\u0007y009n07shinobi.▽\n\nI was so happy. Nothing could have made me happier.□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、人生とはうまくいかないものだ。\r▽\n\n歓喜の渦中にいるオレを病魔が襲った。\r\n不治の病だった。\r▽\n\n急激に命を奪われることはないが、\n１日でも長く生きるためにはベッドで安静にしていることが\n必須だった。□",
+      "en_original": "But life has its ups and downs.▽\n\nJust as I found that happiness, an incurable disease struck me.▽\n\nOnly one treatment could stave it off: Bed rest.□",
+      "en": "But life has its ups and downs.▽\n\nJust as I found that happiness, an incurable disease struck me.▽\n\nOnly one treatment could stave it off: Bed rest.□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "自分に残された時間がないことを知り、頭の中に浮かぶのは、\r\n雪泉たちの先行きだった。\r▽\n\nオレなどいなくなってもあの子たちは生きていけるはずだ。\r\nそのための教育をちゃんとしてきたと思っている。\r▽\n\nしかし、それなのにあの子たちのことが心配で仕方がない。\r□",
+      "en_original": "When a man knows his time is ticking down, he thinks about\nwhat's most important. And for me, that's the future which\nawaits Yumi and the others.▽\n\nI believe that they could live without me, and I can confidently\nsay I trained them properly.▽\n\nBut I still can't help worrying about them.□",
+      "en": "When a man knows his time is ticking down, he thinks about\nwhat's most important. And for me, that's the future which\nawaits Yumi and the others.▽\n\nI believe that they could live without me, and I can confidently\nsay I trained them properly.▽\n\nBut I still can't help worrying about them.□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836298",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "\u0007v1836298黒影「……叢」\r▽\n\nあの子にはもっと自信を持ってもらいたい。\r□",
+      "en_original": "\u0007v1836298\"...Murakumo.\"▽\n\nI want her to learn self-confidence.□",
+      "en": "\u0007v1836298\"...Murakumo.\"▽\n\nI want her to learn self-confidence.□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "仮面の着脱ごときで性格が変わるというのは、\n突き詰めて考えれば思い込みにすぎない。▽\n\n素顔のままでも生きていけるという事実を知ってほしい。▽\n\n自信を持つきっかけとして、自分を主人公にした漫画を\n描くことはうってつけかもしれない。▽\n\n自分を客観視するには、いい手段だと思っている。□",
+      "en_original": "Her personality switches when she wears that mask, just\nbecause she believes it does.▽\n\nI want her to realize she can live without a mask.▽\n\nI suggested she draw a comic, based on herself, as a way of\nimproving her self-image.▽\n\nThat's a good way to look at oneself from a different angle.□",
+      "en": "Her personality switches when she wears that mask, just\nbecause she believes it does.▽\n\nI want her to realize she can live without a mask.▽\n\nI suggested she draw a comic, based on herself, as a way of\nimproving her self-image.▽\n\nThat's a good way to look at oneself from a different angle.□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836299",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "\u0007v1836299黒影「……夜桜」\r▽\n\nあの子には生き急がないでもらいたい。\r□",
+      "en_original": "\u0007v1836299\"...Yozakura.\"▽\n\nI want her to learn to take her time.□",
+      "en": "\u0007v1836299\"...Yozakura.\"▽\n\nI want her to learn to take her time.□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "自分が立派な忍になって、また家族一緒に暮らしたいと\n強く願っているようだが、そのために無理をして身を\n危険にさらさないだろうか。▽\n\nいずれ時が経てば、弟も妹もみんな大人として独り立ちする。\nそのときにそれぞれが大人として再会すればいい。▽\n\nそれくらいの余裕を心に持ってほしいのだ。□",
+      "en_original": "She strongly wishes to be a great shinobi and live with her\nfamily again, but I'm worried that she might risk too much in\ndoing that.▽\n\nIn time, her brothers and sisters will grow up and stand on\ntheir own two feet. Then, once they've matured into\nadulthood and have become capable of fending for\nthemselves, she can see them with far less worry.▽\n\nI hope she can learn to accept that.□",
+      "en": "She strongly wishes to be a great shinobi and live with her\nfamily again, but I'm worried that she might risk too much in\ndoing that.▽\n\nIn time, her brothers and sisters will grow up and stand on\ntheir own two feet. Then, once they've matured into\nadulthood and have become capable of fending for\nthemselves, she can see them with far less worry.▽\n\nI hope she can learn to accept that.□"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836300",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "\u0007v1836300黒影「……四季」\r▽\n\nあの子には英語を学んでもらいたい。\r□",
+      "en_original": "\u0007v1836300\"...Shiki.\"▽\n\nI want her to study languages from around the world.□",
+      "en": "\u0007v1836300\"...Shiki.\"▽\n\nI want her to study languages from around the world.□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "一人前の忍となった暁には、仏教の心髄を体現しつつ、\n世界に羽ばたく忍になってほしい。▽\n\nあの奇抜なファッションで「ＪＡＰＡＮＥＳＥ　ＮＩＮＪＡ」\nと名乗れば、世界中にセンセーショナルを巻き起こすことに\nなるだろう。▽\n\nそれは忍として初の快挙になるはずだ。□",
+      "en_original": "After she becomes a full-fledged shinobi, I hope her missions\ntake her all across the globe and let her spread the spirit of\nBuddhism everywhere.▽\n\nIf she makes herself known as a Japanese ninja, and in that\neccentric outfit of hers to boot, I'm sure everyone in the\nworld will go crazy for her.▽\n\nNo shinobi has ever done something quite like that before.□",
+      "en": "After she becomes a full-fledged shinobi, I hope her missions\ntake her all across the globe and let her spread the spirit of\nBuddhism everywhere.▽\n\nIf she makes herself known as a Japanese ninja, and in that\neccentric outfit of hers to boot, I'm sure everyone in the\nworld will go crazy for her.▽\n\nNo shinobi has ever done something quite like that before.□"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836301",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "\u0007v1836301黒影「……美野里」\r▽\n\nあの子には今のままでいてもらいたい。\r□",
+      "en_original": "\u0007v1836301\"...Minori.\"▽\n\nI want her to stay as she is forever.□",
+      "en": "\u0007v1836301\"...Minori.\"▽\n\nI want her to stay as she is forever.□"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "つまらない大人になって、遊び心を忘れてほしくはない。▽\n\nピリピリした忍の世界だからこそ、あの子のような存在が\n必要なのだ。\n\n今のままならきっといいムードメーカーになれるに違いない。▽\n\nだから、いつまでもマイペースで自分を\n見失わないようにしてほしい。□",
+      "en_original": "I don't want her to be some boring adult, or forget that spirit\nthat she has now.▽\n\nThe world of shinobi is always strained, and intense, and so\ndamned serious. We all need someone like her in our lives.▽\n\nI believe she can inspire people, in a good way.▽\n\nSo I want her to stay the same and not to lose herself.□",
+      "en": "I don't want her to be some boring adult, or forget that spirit\nthat she has now.▽\n\nThe world of shinobi is always strained, and intense, and so\ndamned serious. We all need someone like her in our lives.▽\n\nI believe she can inspire people, in a good way.▽\n\nSo I want her to stay the same and not to lose herself.□"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836302",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "\u0007v1836302黒影「……雪泉」\r▽\n\nどうしたら雪泉に笑ってもらえるのだろう。\r\nそれがオレの最大の悩みだ。\r□",
+      "en_original": "\u0007v1836302\"...Yumi.\"▽\n\nHow can I make her smile? That is the question.□",
+      "en": "\u0007v1836302\"...Yumi.\"▽\n\nHow can I make her smile? That is the question.□"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉には笑顔が似合う。▽\n\nいや、実際に見たことはないのだが、\nきっと似合うはずだと思っている。▽\n\nあの子が笑顔を見せてくれれば、\nオレはもうこの世に未練はない。▽\n\n満足してあの世に行くことができる。□",
+      "en_original": "Her smile is brilliant.▽\n\nAt least, I'm sure it would be, if she ever showed it to me.▽\n\nIf I could see that smile, I could leave this world without any\nregrets.▽\n\nI could finally rest in peace, satisfied.□",
+      "en": "Her smile is brilliant.▽\n\nAt least, I'm sure it would be, if she ever showed it to me.▽\n\nIf I could see that smile, I could leave this world without any\nregrets.▽\n\nI could finally rest in peace, satisfied.□"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、不思議なものである。\r\n今のオレが望むものは、あの子たちの幸せだけだ。▽\n\r\nあれほどこだわった\u0007y010n02悪忍の殲滅など、\nもうどうでもいいものになっていた。▽\r\n\nオレは自分が堕落したとは思わない。\r\nむしろ、これが本当に望んでいたことだったのだろう。□",
+      "en_original": "It's funny. For all my lifelong goals, all my obsessions, all I want\nnow is their happiness.▽\n\nI don't care at all about wiping out \u0007y010n12evil shinobi, and that used\nto be my one true desire.▽\n\nAnd I don't think it's because I lost my edge or became\ncorrupted. I think this was what I really wanted from the\nbottom of my heart all along.□",
+      "en": "It's funny. For all my lifelong goals, all my obsessions, all I want\nnow is their happiness.▽\n\nI don't care at all about wiping out \u0007y010n12evil shinobi, and that used\nto be my one true desire.▽\n\nAnd I don't think it's because I lost my edge or became\ncorrupted. I think this was what I really wanted from the\nbottom of my heart all along.□"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "オレは光を得た。\r\n雪泉、叢、夜桜、四季、美野里という光を得た。\r\n\nその光がオレの闇を払ってくれたのだ。\r▽\n\nありがとう。\r▽\n\nオレの愛しい孫たちよ。\r\nオレは少しでも長くお前たちを見守っていたい。□",
+      "en_original": "My world has five beautiful lights in it: Yumi, Murakumo,\nYozakura, Shiki and Minori.▽\n\nThey've driven the darkness from my heart.▽\n\nThank you.▽\n\nMy dear grandchildren, I want to watch you live and grow for\nas long as I can...□",
+      "en": "My world has five beautiful lights in it: Yumi, Murakumo,\nYozakura, Shiki and Minori.▽\n\nThey've driven the darkness from my heart.▽\n\nThank you.▽\n\nMy dear grandchildren, I want to watch you live and grow for\nas long as I can...□"
+    }
+  ]
+}

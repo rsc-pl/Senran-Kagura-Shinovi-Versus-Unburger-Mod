@@ -1,0 +1,170 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0028_script_sto_02_211_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0028_script_sto_02_211_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "274bc69c8b71c2a3c9c28ead6333a4cccb1ad946701e54c6d0986b72275fdba7",
+    "jp_sha256": "1c02de219fe280ec389778bc4b2d257671e410e9071ebe461dd77e597108ce8b",
+    "archive": "script_story_02.cat",
+    "entry": "0028_script_sto_02_211_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "どうだ、わかったか！\r\nこれが蛇女の力だ！",
+      "en_original": "Do you understand now?! This is Hebijo's power!",
+      "en": "Do you understand now?! This is Hebijo's power!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ううう……。\r\n話と全然違うよ……。",
+      "en_original": "Ugh... This is, like, way different from what I heard...",
+      "en": "Ugh... This is, like, way different from what I heard..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "忌夢ちん……超強いし……。",
+      "en_original": "You must be, like, the strongest one there by a million or\nsomething...",
+      "en": "You must be, like, the strongest one there by a million or\nsomething..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "くそっ！　くそっ！\r\nこれも全て焔たちが悪いんだ！",
+      "en_original": "Damn it. DAMN Homura's stupid, worthless team! This is all\nher fault!",
+      "en": "Damn it. DAMN Homura's stupid, worthless team! This is all\nher fault!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "あいつらが半蔵に負けたりしなければ、\n蛇女が弱いと思われることもなかったのに！",
+      "en_original": "If they hadn't lost to Hanzō, no one would've thought\nwe'd be this weak!",
+      "en": "If they hadn't lost to Hanzō, no one would've thought\nwe'd be this weak!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "焔たちは絶対に許さない。\r\n必ず報いを受けさせてやる。",
+      "en_original": "Unforgivable. Unforgivable! I'll make them pay, all of\nthem!",
+      "en": "Unforgivable. Unforgivable! I'll make them pay, all of\nthem!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "そして、雅緋とボクで蛇女の誇りを取り戻すんだ。",
+      "en_original": "They've stolen our pride, and Miyabi and I WILL take it\nback!",
+      "en": "They've stolen our pride, and Miyabi and I WILL take it\nback!"
+    }
+  ]
+}

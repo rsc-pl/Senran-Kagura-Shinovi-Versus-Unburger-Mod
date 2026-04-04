@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0034_In01C04No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0034_In01C04No02.bin/payload.json",
+    "en_sha256": "12d3f5e2cca4d3c183dc8c57cc6b1b112f668541861aec838006afdbc877922a",
+    "jp_sha256": "760242e6bf96b49e4b53492996084283d2f476fa276b57d77989db623bfeb581",
+    "archive": "script_inter_01.cat",
+    "entry": "0034_In01C04No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "みのりのバケツは魔法のバケツ！",
+      "en_original": "Did you know my bucket is magic?",
+      "en": "Did you know my bucket is magic?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ハムちゃんリュックから材料を\n取り出してバケツに入れると、\nもももももももももももっ……！",
+      "en_original": "See, first, I take an ingredient out of my hamster\nbackpack and put it in the bucket and then, mmm...!",
+      "en": "See, first, I take an ingredient out of my hamster\nbackpack and put it in the bucket and then, mmm...!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "いろんなお菓子を作れるんだよ！\nすごいでしょ～！",
+      "en_original": "Ta-da! I can make all kinds of candy that way! Neat, huh?",
+      "en": "Ta-da! I can make all kinds of candy that way! Neat, huh?"
+    }
+  ]
+}

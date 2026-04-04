@@ -1,0 +1,324 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0046_script_sto_02_217_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0046_script_sto_02_217_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "1a0681d7bf8621dba8999fc76bbda7b0e5f53d49756908a79fb998a4b358da6f",
+    "jp_sha256": "6478b07f83853ffeef945db4546f1ae412b20f154bdc7b5e5d4468fd66e83749",
+    "archive": "script_story_02.cat",
+    "entry": "0046_script_sto_02_217_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "うう……。\r\n強い……強すぎる……。",
+      "en_original": "Ugh... Too...strong...",
+      "en": "Ugh... Too...strong..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "ほら。\nやっぱり……わたしの勝ち……うふふふ。",
+      "en_original": "...See? I still won. Hee hee hee!",
+      "en": "...See? I still won. Hee hee hee!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "斑鳩さん……ごめんなさい……。\r\nあなたの気持ちに応えられなくて……。",
+      "en_original": "My apologies...Ikaruga... I couldn't live up to your\nexpectations...",
+      "en": "My apologies...Ikaruga... I couldn't live up to your\nexpectations..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……。\r\n…………。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……でも。\r\n絆はあるのかもしれない……。",
+      "en_original": "...Hmm. Maybe she was right about something...",
+      "en": "...Hmm. Maybe she was right about something..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "だって、お金持ちと貧乏な人でも、\n気持ちが通じ合えるんだから……。",
+      "en_original": "If she was that poor, and that rich girl made friends with\nher...",
+      "en": "If she was that poor, and that rich girl made friends with\nher..."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "わたしもこの戦いが終わったら……。\r\n……お姉ちゃんと仲良くなれるかな？",
+      "en_original": "Maybe...I can get close to Sis again when this is over...",
+      "en": "Maybe...I can get close to Sis again when this is over..."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……一生懸命に戦ったら……。\r\n……お姉ちゃんはわたしのことを見てくれるかな……。",
+      "en_original": "Maybe she'll finally see me...after...how well I fought...",
+      "en": "Maybe she'll finally see me...after...how well I fought..."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……それはわからない……。\r\n……わからないけど……。",
+      "en_original": "...I don't know... I don't know, but...",
+      "en": "...I don't know... I don't know, but..."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "戦わなければ……何も変わらない。\r\n部屋に引きこもっていたら……ずっと今のままなんだ。",
+      "en_original": "If I don't fight...nothing will change. If I stay in my\nroom...everything will always be the same.",
+      "en": "If I don't fight...nothing will change. If I stay in my\nroom...everything will always be the same."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "わたし、やる。",
+      "en_original": "I'll do it.",
+      "en": "I'll do it."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "わたしはお姉ちゃんのために戦う。\r\nお姉ちゃんが雅緋さんの方を向いていても構わない。",
+      "en_original": "I'll fight for Sis. Even if she'll always put Miyabi first, I\ndon't care.",
+      "en": "I'll fight for Sis. Even if she'll always put Miyabi first, I\ndon't care."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……。\r\n……そっか……そうだったんだ。",
+      "en_original": "...Yeah. It makes sense now...",
+      "en": "...Yeah. It makes sense now..."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "わたしの禍魂は……きっと……そのためにあったんだ。\r\n……お姉ちゃんのために戦うために……。",
+      "en_original": "That's why I have my power... That's why I was chosen. I\nhave it...so I can fight for her...",
+      "en": "That's why I have my power... That's why I was chosen. I\nhave it...so I can fight for her..."
+    }
+  ]
+}

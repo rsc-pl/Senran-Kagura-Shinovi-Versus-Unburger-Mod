@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0005_In03C00No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0005_In03C00No05.bin/payload.json",
+    "en_sha256": "709b95e2c8183a3e2d5bef5c72e6df2bac5ada8a40bc42ba9017c2fa50de58b2",
+    "jp_sha256": "3726890abb7a8fc453671ad0375ff69af0abf8b76ecc641e26f7719e710f2928",
+    "archive": "script_inter_03.cat",
+    "entry": "0005_In03C00No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "例えどの世界に身を置こうとも\n決して逃れられない秩序や理が\nこの世には存在する……。",
+      "en_original": "No matter what world you live in, there're rules and\norders you can't escape from...",
+      "en": "No matter what world you live in, there're rules and\norders you can't escape from..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "それに逆らって生きるのなら\n相応の罰も受けねばならん。",
+      "en_original": "If you decide to go against them, you have to pay the\nprice.",
+      "en": "If you decide to go against them, you have to pay the\nprice."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "だから、忘れるな……。",
+      "en_original": "So don't forget...",
+      "en": "So don't forget..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "月曜は可燃ゴミの日、\n木曜は不燃ゴミの日、\n土曜が紙ゴミ回収日！　いいな！？",
+      "en_original": "Monday is for regular garbage, Thursday is for recyclables\nand Saturday is for compost! Got it?!",
+      "en": "Monday is for regular garbage, Thursday is for recyclables\nand Saturday is for compost! Got it?!"
+    }
+  ]
+}

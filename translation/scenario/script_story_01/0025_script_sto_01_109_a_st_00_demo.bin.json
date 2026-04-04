@@ -1,0 +1,566 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0025_script_sto_01_109_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0025_script_sto_01_109_a_st_00_demo.bin/payload.json",
+    "en_sha256": "5911e94b3f68e6560b2287739d4b6a6689ee22b1933ca22efa778a5278057e30",
+    "jp_sha256": "a990d9e8093542ce2cc23a2a3437040c09347e6fb924c5f2179eb4d78baa4afa",
+    "archive": "script_story_01.cat",
+    "entry": "0025_script_sto_01_109_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ここが\u0007y001n07秘立蛇女子学園……。\r\n半蔵によって一度は潰された\u0007y010n02悪忍養成学校ですか。",
+      "en_original": "So this is \u0007y001n33Hebijo Clandestine Girls' Academy, hmm...?\nClearly, the Hanzō students didn't demolish it thoroughly\nenough.",
+      "en": "So this is \u0007y001n33Hebijo Clandestine Girls' Academy, hmm...?\nClearly, the Hanzō students didn't demolish it thoroughly\nenough."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "何用だ？",
+      "en_original": "What are you doing here?",
+      "en": "What are you doing here?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……あなたは？",
+      "en_original": "Who are you?",
+      "en": "Who are you?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007y001n05蛇女子学園３年、雅緋。\r\nどうやら迷い込んできたわけではなさそうだな。",
+      "en_original": "My name is Miyabi. \u0007y001n14Hebijo Academy, third year. And you\nseem to be here with a purpose.",
+      "en": "My name is Miyabi. \u0007y001n14Hebijo Academy, third year. And you\nseem to be here with a purpose."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "私は\u0007y002n05月閃女学館の雪泉。\r\n今日は\u0007y007n03学炎祭を申し込みにきました。",
+      "en_original": "I am Yumi, from \u0007y002n14Gessen Academy. And I have come to\nchallenge you all to a \u0007y007n21Shinobi Battle Royale.",
+      "en": "I am Yumi, from \u0007y002n14Gessen Academy. And I have come to\nchallenge you all to a \u0007y007n21Shinobi Battle Royale."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……面白い。\r\nその申し出、受けて立とう。",
+      "en_original": "...Amusing. We accept.",
+      "en": "...Amusing. We accept."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "新たに生まれ変わった蛇女の力を思い知るがいい。",
+      "en_original": "You will bear witness to the power of the newly reborn\nHebijo.",
+      "en": "You will bear witness to the power of the newly reborn\nHebijo."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "いいえ。思い知るのはあなたの方です。\r\n真の\u0007y009n02善忍の力というものをたっぷり教えて\nあげましょう。",
+      "en_original": "I am afraid you are the ones who will bear witness. Let us\nshow you the true power of the \u0007y009n12good shinobi.",
+      "en": "I am afraid you are the ones who will bear witness. Let us\nshow you the true power of the \u0007y009n12good shinobi."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "ふん。やれるものならやってみろ。\r\n両備、出番だ！",
+      "en_original": "Oh, I'm sure you'll give it your very best shot. Speaking of\nwhich, Ryōbi, prepare to open fire!",
+      "en": "Oh, I'm sure you'll give it your very best shot. Speaking of\nwhich, Ryōbi, prepare to open fire!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "了解。",
+      "en_original": "Roger!",
+      "en": "Roger!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "叢さん、お願いします！",
+      "en_original": "Murakumo, step forward.",
+      "en": "Murakumo, step forward."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……承知。",
+      "en_original": "...By your will.",
+      "en": "...By your will."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "げっ……。\r\n叢が両備の相手ですか。",
+      "en_original": "Oh, come on, I'm fighting YOU?",
+      "en": "Oh, come on, I'm fighting YOU?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "久しいな、両備。\r\nこの裏切り者め。",
+      "en_original": "Long time no see, Ryōbi. Damnable traitor.",
+      "en": "Long time no see, Ryōbi. Damnable traitor."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "相変わらず辛気臭いお面かぶっちゃって。\r\nちゃんと洗ってるんですか、それ？",
+      "en_original": "Still wearing that sad old mask, huh? I hope you wash it, at\nleast.",
+      "en": "Still wearing that sad old mask, huh? I hope you wash it, at\nleast."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "月閃を捨てただけではなく、\u0007y010n02悪忍にまで\n身を落とすとは……正気の沙汰とは思えん。",
+      "en_original": "You abandoned Gessen, and now you've fallen to the side\nof evil... Have you gone mad?",
+      "en": "You abandoned Gessen, and now you've fallen to the side\nof evil... Have you gone mad?"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "叢には関係ないじゃないですか。\r\n両備には両備の目的があるんです。",
+      "en_original": "None of your business. I've got my reasons.",
+      "en": "None of your business. I've got my reasons."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "どのような目的にせよ\u0007y010n02悪忍は滅するのみ。",
+      "en_original": "Your reasons don't matter. I destroy \u0007y010n12evil shinobi, and that\nincludes you.",
+      "en": "Your reasons don't matter. I destroy \u0007y010n12evil shinobi, and that\nincludes you."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "はぁー……。\r\nもういい加減うんざりなんですけど。",
+      "en_original": "*sigh*... People like you really make me sick.",
+      "en": "*sigh*... People like you really make me sick."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "\u0007y010n02悪忍は滅する、悪忍は滅する……って、\nあなたたちは口\rを開けばそればっか。",
+      "en_original": "\"Crush \u0007y010n12evil shinobi!\" \"Destroy \u0007y010n12evil shinobi!\" You sound like\na bunch of broken robots!",
+      "en": "\"Crush \u0007y010n12evil shinobi!\" \"Destroy \u0007y010n12evil shinobi!\" You sound like\na bunch of broken robots!"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "そもそもあなたたちは\u0007y010n02悪忍の何を知ってるの？",
+      "en_original": "What do you even know about \u0007y010n12evil shinobi, anyway?",
+      "en": "What do you even know about \u0007y010n12evil shinobi, anyway?"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "それがどうした。",
+      "en_original": "I fail to see how that's relevant.",
+      "en": "I fail to see how that's relevant."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "えっ？",
+      "en_original": "What?",
+      "en": "What?"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……悪は正しくない。悪は間違っている。\r\nそれ以上の理由など、必要なければ興味もない。",
+      "en_original": "...Evil can never be right. Evil is always wrong. That is all\nthe reason I need. All the reason I care to hear.",
+      "en": "...Evil can never be right. Evil is always wrong. That is all\nthe reason I need. All the reason I care to hear."
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……だから、悪は斬り捨てるのみ！",
+      "en_original": "And all the more reason to cut you down!",
+      "en": "And all the more reason to cut you down!"
+    }
+  ]
+}

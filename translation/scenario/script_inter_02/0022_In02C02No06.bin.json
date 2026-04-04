@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0022_In02C02No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0022_In02C02No06.bin/payload.json",
+    "en_sha256": "b749bb7de3e13ca4e0991cc9178de9e38e63e08962adbfbe6cc53fbc41977939",
+    "jp_sha256": "d9be2f2c11768a452fd4ff4d8bb4da3f24618cf015da95f37024c06c7732f8ff",
+    "archive": "script_inter_02.cat",
+    "entry": "0022_In02C02No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ひとつお願いがある……。\nその、ボクの前でボクシングの話をしないでくれ、\nトラウマなんだ……。",
+      "en_original": "I have a favor to ask... Um, please don't talk about boxing\nin front of me. I'm...a little traumatized...",
+      "en": "I have a favor to ask... Um, please don't talk about boxing\nin front of me. I'm...a little traumatized..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "あ！\nサングラスの話もするな！",
+      "en_original": "Ah! Don't talk about sunglasses either!",
+      "en": "Ah! Don't talk about sunglasses either!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "カマボコの話も、体操着の話も、\n三角定規の話もするな！",
+      "en_original": "And don't talk about fish sausages, gym clothes, or\nprotractors!",
+      "en": "And don't talk about fish sausages, gym clothes, or\nprotractors!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ああ！\nもう、とにかくボクの前では何も話をするな！",
+      "en_original": "Just...don't talk about anything in front of me right now!",
+      "en": "Just...don't talk about anything in front of me right now!"
+    }
+  ]
+}

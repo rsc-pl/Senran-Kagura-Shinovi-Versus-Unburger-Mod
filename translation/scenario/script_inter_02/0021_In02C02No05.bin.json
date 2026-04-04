@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0021_In02C02No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0021_In02C02No05.bin/payload.json",
+    "en_sha256": "6c6e81717aceaf50c38ba8049667073daebc684cfd023b9c66c0c334217826f1",
+    "jp_sha256": "bba07ae14cdc5a175a80bffef7cd639e413e55016a6fe2117d72d5cf5032813c",
+    "archive": "script_inter_02.cat",
+    "entry": "0021_In02C02No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "さ、修業が終わったなら、次はお風呂の時間だね！",
+      "en_original": "After training comes bath time!",
+      "en": "After training comes bath time!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ん？　いや、ボクのじゃないさ、\n雅緋のに決まってるじゃないか。",
+      "en_original": "Hmm? Oh, not my bath time. Miyabi goes first, of course.",
+      "en": "Hmm? Oh, not my bath time. Miyabi goes first, of course."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "雅緋はお風呂が大好きだろ？",
+      "en_original": "Nothing she likes more than relaxing in the tub.",
+      "en": "Nothing she likes more than relaxing in the tub."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "雅緋の背中を流すのはボクの役目と決まっている。\nふふ、ボクの一番幸せな時間だ……。",
+      "en_original": "And I always get to wash her back. Hee hee, nothing ever\nmakes me happier...",
+      "en": "And I always get to wash her back. Hee hee, nothing ever\nmakes me happier..."
+    }
+  ]
+}

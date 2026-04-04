@@ -1,0 +1,174 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0037_script_aca_18_094_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0037_script_aca_18_094_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "30892387980a106e9e7ef2f40aed099cdbffac400b04f35b54b12cdcecc2f5d4",
+    "jp_sha256": "512ebd2c83fd634ef744e1cff669e616862d7b51e41be17ff8589f0f0217bc5c",
+    "archive": "script_arcade.cat",
+    "entry": "0037_script_aca_18_094_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031665",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031666",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "\u0007v2031665両備「よし！　今こそ豊胸術の極意を試すとき！」\r▽\n\n両備は天に向かって拳を突き上げた。\r▽\n\nさらば貧乳。\r▽\nさらばあの空しき日々。\r▽\n\n\u0007v2031666両備「秘伝忍法！　乳乳転身！」\r□",
+      "en_original": "\u0007v2031665\"All right! It's time to harness the power of the Swelling Melon\nTechnique!\"▽\n\nI raise my fist high up toward the sky.▽\n\nGoodbye, flat chest.▽\nGoodbye, misery.▽\n\n\u0007v2031666\"Secret Ninja Art! Swelling Melon Technique!\"□",
+      "en": "\u0007v2031665\"All right! It's time to harness the power of the Swelling Melon\nTechnique!\"▽\n\nI raise my fist high up toward the sky.▽\n\nGoodbye, flat chest.▽\nGoodbye, misery.▽\n\n\u0007v2031666\"Secret Ninja Art! Swelling Melon Technique!\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "秘伝忍法を発動すると、とんでもないことが起きた。\r▽\n\n\u0007s0065561両備のＡカップがＢカップとなり、Ｃ、ＤＥＦＧＨＩＪＫ\nＬＭ\rＮＯＰＱＲＳＴＵ……！\r\nどこまで行けば成長を止めてくれるのか。\r▽\n\n\nだらんと地面に横たわるこれは、もはや爆乳どころの\n騒ぎでは\rない。\r▽\n奇乳としか言いようのない代物だったのだ。\r□",
+      "en_original": "It works. And then, to my horror, it keeps on working.▽\n\n\u0007s0065561My A-cup breasts become B cups. Then C cups. And then they\nkeep on growing, straight down the alphabet. How can I stop\nthem?!▽\n\nI feel them hit the floor. I can't even call them breasts\nanymore.▽\n\nThey're more like...whales that somehow got lodged in my\nribcage.□",
+      "en": "It works. And then, to my horror, it keeps on working.▽\n\n\u0007s0065561My A-cup breasts become B cups. Then C cups. And then they\nkeep on growing, straight down the alphabet. How can I stop\nthem?!▽\n\nI feel them hit the floor. I can't even call them breasts\nanymore.▽\n\nThey're more like...whales that somehow got lodged in my\nribcage.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031692",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031693",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031667",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryouna",
+        "Ryoubi"
+      ],
+      "jp": "\u0007v2031692両奈「……こ、これって」\r▽\n\n両奈がやってきて両備の奇乳を触ったり持ち上げたりする。\r▽\n\n\u0007v2031693両奈「これ、Ｚカップだね」\r▽\n\n\u0007v2031667両備「ぜ、ぜ、ぜ、ぜっとぉ！？」\r□",
+      "en_original": "\u0007v2031692\"W-whoa, these are...\"▽\n\nRyōna comes to me and starts exploring them. She tries to lift\none. She needs both arms.▽\n\n\u0007v2031693\"These are Z cups, aren't they?\"▽\n\n\u0007v2031667\"Wh-whaaa?!\"□",
+      "en": "\u0007v2031692\"W-whoa, these are...\"▽\n\nRyōna comes to me and starts exploring them. She tries to lift\none. She needs both arms.▽\n\n\u0007v2031693\"These are Z cups, aren't they?\"▽\n\n\u0007v2031667\"Wh-whaaa?!\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "胸は大きいほどいいと人は言う。\r▽\n\nしかし、大きすぎればいいというものでもない。□",
+      "en_original": "People say bigger is better.▽\n\nBut for the first time in my life, I think I've gone too far.□",
+      "en": "People say bigger is better.▽\n\nBut for the first time in my life, I think I've gone too far.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "両備は泣く泣く乳乳転身を解いた。□",
+      "en_original": "I undo the Swelling Melon technique in disappointment.□",
+      "en": "I undo the Swelling Melon technique in disappointment.□"
+    }
+  ]
+}

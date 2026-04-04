@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0031_In02C03No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0031_In02C03No07.bin/payload.json",
+    "en_sha256": "1a3ec2a186c33817bafa7a341b775577e45aa837f0a985e81eadd598ada0aece",
+    "jp_sha256": "798fd5618244f93a65fefd9fb07f0ea181db213593db640137759251cf792e14",
+    "archive": "script_inter_02.cat",
+    "entry": "0031_In02C03No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "ねえ、みんな……\n普段どんなことをしているわけ？\nどうやったらそんな……。",
+      "en_original": "Hey guys, I was wondering... How do you handle, you\nknow...those?",
+      "en": "Hey guys, I was wondering... How do you handle, you\nknow...those?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "べ、別にこれは胸を大きくする秘訣の\nリサーチじゃないのよ！\n断じて、絶対、神に誓って！",
+      "en_original": "No, I'm not trying to make my boobs bigger again!\nAbsolutely not! I swear!",
+      "en": "No, I'm not trying to make my boobs bigger again!\nAbsolutely not! I swear!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "そんな水風船みたいなのぶら下げて、\nさぞや生活しにくいだろうって、そう思っただけよ！",
+      "en_original": "I just wondered how you carry those around all day. How\ndo they feel? Are they sloshy? Are they squishy? I'm just\nasking!",
+      "en": "I just wondered how you carry those around all day. How\ndo they feel? Are they sloshy? Are they squishy? I'm just\nasking!"
+    }
+  ]
+}

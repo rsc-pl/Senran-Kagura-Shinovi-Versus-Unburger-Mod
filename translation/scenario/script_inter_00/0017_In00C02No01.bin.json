@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0017_In00C02No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0017_In00C02No01.bin/payload.json",
+    "en_sha256": "4813cbb4d4c5974485686cf98291ec66656eb7491a7d9cd1dfa2890667abc46d",
+    "jp_sha256": "4855de69077545b49a1e84e8ea54d2771f1792fb7c28b50eae261f948b197a17",
+    "archive": "script_inter_00.cat",
+    "entry": "0017_In00C02No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "売られた喧嘩は全力で買う！\nちょうどいい、卒業試験前の腕試しだぜ！",
+      "en_original": "When someone challenges me, I'll accept, no matter who it\nis. It's gonna be a rehearsal for the final exam!",
+      "en": "When someone challenges me, I'll accept, no matter who it\nis. It's gonna be a rehearsal for the final exam!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "学炎祭はアタイらが勝つ！",
+      "en_original": "And we will win this Shinobi Battle Royale!",
+      "en": "And we will win this Shinobi Battle Royale!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "絶対にな……。",
+      "en_original": "No matter what...",
+      "en": "No matter what..."
+    }
+  ]
+}

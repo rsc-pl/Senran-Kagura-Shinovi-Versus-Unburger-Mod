@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0017_In03C02No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0017_In03C02No01.bin/payload.json",
+    "en_sha256": "76514b3972a32291ceeb22d2fb87a4846fa49299994d029fd8a825a48612d649",
+    "jp_sha256": "26e0a16ae913befbaa2c31b741085800bf683c98c2f341bbd3c2b2bd5a63c4f3",
+    "archive": "script_inter_03.cat",
+    "entry": "0017_In03C02No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "10012……10013……10014……ん？\n何しとるかって？",
+      "en_original": "One thousand twelve... One thousand thirteen... One\nthousand fourteen... Hmm? You wanna know what I'm\ndoing?",
+      "en": "One thousand twelve... One thousand thirteen... One\nthousand fourteen... Hmm? You wanna know what I'm\ndoing?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "なんや暇やったんで、\nそこらへんに落ちとる石の数を\n数えとるんや、意味はないで。",
+      "en_original": "I'm counting rocks. What? I'm bored.",
+      "en": "I'm counting rocks. What? I'm bored."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "そういえば……。\n忌夢とかいうヤツとの勝負、いつやったかな……。",
+      "en_original": "By the way, when do I fight...what's her name? Imu? Eh, I\ncan't remember...",
+      "en": "By the way, when do I fight...what's her name? Imu? Eh, I\ncan't remember..."
+    }
+  ]
+}

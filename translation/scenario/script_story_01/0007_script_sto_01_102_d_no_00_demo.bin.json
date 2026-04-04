@@ -1,0 +1,716 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0007_script_sto_01_102_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0007_script_sto_01_102_d_no_00_demo.bin/payload.json",
+    "en_sha256": "61ef99b72749c216f346686f11e1834d10ecff579d3552b3a17cdb5b96d23df9",
+    "jp_sha256": "04d7d625ac59cc6ef75bbf27e9d2259b009a5515751190a3cf2b7113fabd3a93",
+    "archive": "script_story_01.cat",
+    "entry": "0007_script_sto_01_102_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "２６３６年。\r▽\n\n\n世界は残虐な極悪忍どもに支配されていた。\r□",
+      "en_original": "The year is 2636.▽\n\nEvil shinobi rule the world with an iron fist.□",
+      "en": "The year is 2636.▽\n\nEvil shinobi rule the world with an iron fist.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836308",
+          "speaker_key": "evil_shinobi",
+          "speaker": "Evil Shinobi",
+          "speaker_jp": "極悪忍",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Evil Shinobi"
+      ],
+      "jp": "\u0007v1836308極悪忍「ヒャウアー！！」\r▽\n\n武装したモヒカン頭の極悪忍たちが、廃墟のような街で\n略奪行為をしている。□",
+      "en_original": "\u0007v1836308\"Yee-ha!!\"▽\n\nThe evil shinobi pillage a ruined town, their Mohawks flaring\nin the wind..□",
+      "en": "\u0007v1836308\"Yee-ha!!\"▽\n\nThe evil shinobi pillage a ruined town, their Mohawks flaring\nin the wind..□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836312",
+          "speaker_key": "boy",
+          "speaker": "Boy",
+          "speaker_jp": "男の子",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Boy"
+      ],
+      "jp": "\u0007v1836312男の子「やめろ！」\r▽\n\nジョニーズ系のかわいい男の子が極悪忍にタックルした。\r▽\n\n勇敢にも強奪されたお餅を取り返そうとしたのだ。\r□",
+      "en_original": "\u0007v1836312\"Stop it!\"▽\n\nA handsome young boy tackles one of the shinobi.▽\n\nThey took his rice cake. He's taking it back.□",
+      "en": "\u0007v1836312\"Stop it!\"▽\n\nA handsome young boy tackles one of the shinobi.▽\n\nThey took his rice cake. He's taking it back.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836313",
+          "speaker_key": "boy",
+          "speaker": "Boy",
+          "speaker_jp": "男の子",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836309",
+          "speaker_key": "evil_shinobi",
+          "speaker": "Evil Shinobi",
+          "speaker_jp": "極悪忍",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Boy",
+        "Evil Shinobi"
+      ],
+      "jp": "\u0007v1836313男の子「それはうちの大事な餅なんだ！　最後の餅なんだ！」▽\n\n\u0007v1836309極悪忍「すっこんでろ、クソガキがぁ！！」□",
+      "en_original": "\u0007v1836313\"That's our only food! You can't have it!\"▽\n\n\u0007v1836309\"Piss off, ya little brat!\"□",
+      "en": "\u0007v1836313\"That's our only food! You can't have it!\"▽\n\n\u0007v1836309\"Piss off, ya little brat!\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "極悪忍が男の子に向かって脇差を振り下ろした。▽\n\nそのときだ。\r□",
+      "en_original": "The evil shinobi raises his wakizashi — when suddenly,\nsomething flies at him from out of nowhere.□",
+      "en": "The evil shinobi raises his wakizashi — when suddenly,\nsomething flies at him from out of nowhere.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836310",
+          "speaker_key": "evil_shinobi",
+          "speaker": "Evil Shinobi",
+          "speaker_jp": "極悪忍",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Evil Shinobi"
+      ],
+      "jp": "極悪忍の腕にクナイが刺さり、脇差が力なく地面に落ちた。\r▽\n\n\u0007v1836310極悪忍「だ、誰だ！？」\r□",
+      "en_original": "A kunai hits the shinobi in the arm. His wakizashi goes flying\naway.▽\n\n\u0007v1836310\"Wh-who's there?!\"□",
+      "en": "A kunai hits the shinobi in the arm. His wakizashi goes flying\naway.▽\n\n\u0007v1836310\"Wh-who's there?!\"□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836314",
+          "speaker_key": "nanto",
+          "speaker": "Nanto",
+          "speaker_jp": "南都",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Nanto"
+      ],
+      "jp": "極悪忍は顔を真っ赤にして辺りを見渡す。\r\nしかし、周りには誰もいない。\r▽\n\n\u0007v1836314南都「どこを見ている」\r▽\n\n極悪忍が声のした方を見上げると、廃ビルの屋上に、\n鬼の面をつけた少女が立っていた。\r□",
+      "en_original": "Furiously, the evil shinobi looks all around, but sees no one.▽\n\n\u0007v1836314\"Over here!\"▽\n\nThe evil shinobi turns toward the voice. There she is — a girl\nin an ogre mask.□",
+      "en": "Furiously, the evil shinobi looks all around, but sees no one.▽\n\n\u0007v1836314\"Over here!\"▽\n\nThe evil shinobi turns toward the voice. There she is — a girl\nin an ogre mask.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836315",
+          "speaker_key": "nanto",
+          "speaker": "Nanto",
+          "speaker_jp": "南都",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Nanto"
+      ],
+      "jp": "\u0007v1836315南都「月閃の掟は我が守る！」\r▽\n\n鬼の面をつけた少女は極悪忍をひと睨みした。\r□",
+      "en_original": "\u0007v1836315\"For the code of Gessen!\"▽\n\nThe ogre-masked girl appears to fixate on him.□",
+      "en": "\u0007v1836315\"For the code of Gessen!\"▽\n\nThe ogre-masked girl appears to fixate on him.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……。\r▽\n\n\n…………。\r▽\n\n\n\n………………。□\r\n",
+      "en_original": "...▽\n\n...▽\n\n...□",
+      "en": "...▽\n\n...▽\n\n...□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836481",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "\u0007v1836481叢「よし」▽\n\n忍部屋に小さな声が響いた。□",
+      "en_original": "\u0007v1836481\"All right.\"▽\n\nMy tiny voice echoes slightly through the Ninja Room.□",
+      "en": "\u0007v1836481\"All right.\"▽\n\nMy tiny voice echoes slightly through the Ninja Room.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836482",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "我は描いたばかりの大学ノートを手にとって眺めてみた。\r▽\n\nネームの段階としては、割とよく描けている。\r\nおおかた満足だ。\r▽\n\n\u0007v1836482叢「タイトルは南都の面。作者は叢……と」\r▽\n\n１ページ目にタイトルを書くと、\n我は椅子の背もたれに体重を預けた。\r□",
+      "en_original": "I take a look at the sketches I've just finished.▽\n\nFor a storyboard, I would say this is well drawn. It's good\nenough, at least.▽\n\n\u0007v1836482\"'Mask of the South,' by Murakumo...\"▽\n\nI write that on the first page, then lean back in my chair.□",
+      "en": "I take a look at the sketches I've just finished.▽\n\nFor a storyboard, I would say this is well drawn. It's good\nenough, at least.▽\n\n\u0007v1836482\"'Mask of the South,' by Murakumo...\"▽\n\nI write that on the first page, then lean back in my chair.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "我は昔から漫画が大好きで、全ての雑誌に目を通していた。\r▽\n\nいつしか読むだけでは物足りなくなり、\n自分で漫画を描くようになった。\r□",
+      "en_original": "I've liked reading comics since I was small. I still read all the\nweekly magazines.▽\n\nSomewhere along the line, I became less and less satisfied with\nonly reading them and started drawing my own.□",
+      "en": "I've liked reading comics since I was small. I still read all the\nweekly magazines.▽\n\nSomewhere along the line, I became less and less satisfied with\nonly reading them and started drawing my own.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836483",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "\u0007v1836483叢「いい調子だ。続けよう」▽\n\n次は南都と極悪忍の格闘シーンを描くことにする。▽\n\n我は再び鉛筆を取り、大学ノートに向き合った。□",
+      "en_original": "\u0007v1836483\"I'm on a roll right now. I should continue.\"▽\n\nI decide to draw the scene where the Mask of the South and\nthe cruel shinobi fight.▽\n\nI grab my pencil once again and start scribbling away in my\nnotepad.□",
+      "en": "\u0007v1836483\"I'm on a roll right now. I should continue.\"▽\n\nI decide to draw the scene where the Mask of the South and\nthe cruel shinobi fight.▽\n\nI grab my pencil once again and start scribbling away in my\nnotepad.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836316",
+          "speaker_key": "nanto",
+          "speaker": "Nanto",
+          "speaker_jp": "南都",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Nanto"
+      ],
+      "jp": "\u0007v1836316南都「ひよ～。ほあったたたたたたた！」\r▽\n\n南都の必殺技、南都撲殺剣だ。\r\nこの漫画、一番の見せ場である。□\r\n",
+      "en_original": "\u0007v1836316\"Hahhh. Wha-tah-tah-tah-tah!\"▽\n\nThe Mask of the South unleashes her patented Nanto\nMosatsuken attack.▽\n\nIt's the most exciting scene in the series.□",
+      "en": "\u0007v1836316\"Hahhh. Wha-tah-tah-tah-tah!\"▽\n\nThe Mask of the South unleashes her patented Nanto\nMosatsuken attack.▽\n\nIt's the most exciting scene in the series.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……。□",
+      "en_original": "...□",
+      "en": "...□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……。□",
+      "en_original": "...□",
+      "en": "...□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……。□",
+      "en_original": "...□",
+      "en": "...□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……。□",
+      "en_original": "...□",
+      "en": "...□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……描けない。▽\n\n\n一番の見せ場なのに、うまく描けない。▽\n\n我はどうしてもアクションシーンがうまく描けなかった。□",
+      "en_original": "...And I can't make it look right.▽\n\nIt's a big, important scene, and I just don't know how to draw\nit.▽\n\nReally, I can't draw action scenes at all.□",
+      "en": "...And I can't make it look right.▽\n\nIt's a big, important scene, and I just don't know how to draw\nit.▽\n\nReally, I can't draw action scenes at all.□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "リアリティがあり大胆……\nそして、オリジナリティにあふれた描写……。\r▽\n\n\n言うのは簡単だが描くのは難しい。\r\n何しろ参考になるものがないのだから。\r□",
+      "en_original": "Action scenes should be realistic and bold, and they have to be\ncreative...▽\n\nEasier said than done, though. I have trouble finding a point of\nreference when I draw them.□",
+      "en": "Action scenes should be realistic and bold, and they have to be\ncreative...▽\n\nEasier said than done, though. I have trouble finding a point of\nreference when I draw them.□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "とにかく今の我にはアクションの研究が必要だ。\r▽\n\nしかし、どうやって研究すればいいのか……。\r□",
+      "en_original": "What I need to do is study how to draw action scenes.▽\n\nBut I don't even know the right way to study that...□",
+      "en": "What I need to do is study how to draw action scenes.▽\n\nBut I don't even know the right way to study that...□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835243",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "\u0007v1835243四季「観自在菩薩行深般若波羅蜜多時、照見五蘊皆空、\n　　　度一切\r苦厄」\r□",
+      "en_original": "\u0007v1835243\"Avalokita bodhisattva practices deep prajnaparamita, then\nclearly sees five skandhas all empty of all suffering and\nhardship...\"□",
+      "en": "\u0007v1835243\"Avalokita bodhisattva practices deep prajnaparamita, then\nclearly sees five skandhas all empty of all suffering and\nhardship...\"□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "隣の部屋から小さな声が漏れてきた。▽\n\n四季の声だった。\n彼女はギャルのくせに、般若心経が大好きなのだ。□",
+      "en_original": "I hear a muffled voice coming from the next room.▽\n\nIt's Shiki's. She acts like a typical party girl, and essentially, she\nis, but she also likes reading the Heart Sutra.□",
+      "en": "I hear a muffled voice coming from the next room.▽\n\nIt's Shiki's. She acts like a typical party girl, and essentially, she\nis, but she also likes reading the Heart Sutra.□"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835244",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836484",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki",
+        "Murakumo"
+      ],
+      "jp": "\u0007v1835244四季「……舎利子。色不異空、空不異色、色即是空、\r\n　　　空即是色。受・想・行・識亦復如是。舎利子」\r▽\n\n\n四季の声を聞いているうちに、我に名案が閃いた。▽\n\n\u0007v1836484叢「……そうだ。その手があった」□",
+      "en_original": "\u0007v1835244\"Form is not different from emptiness, and emptiness is not\ndifferent from form, therefore form is emptiness, and\nemptiness is form. Totally.\"▽\n\nAs I listen to her voice, I come up with a brilliant idea.▽\n\n\u0007v1836484\"...Why didn't I think of that sooner?\"□",
+      "en": "\u0007v1835244\"Form is not different from emptiness, and emptiness is not\ndifferent from form, therefore form is emptiness, and\nemptiness is form. Totally.\"▽\n\nAs I listen to her voice, I come up with a brilliant idea.▽\n\n\u0007v1836484\"...Why didn't I think of that sooner?\"□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836485",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "四季は我の漫画の愛読者であり、\nいつも真剣に批評してくれている。▽\n\n\u0007v1836485叢「四季に協力してもらえばいいのだ」▽\n\n我はそう呟くと、鉛筆を置いて隣の部屋へと向かった。□",
+      "en_original": "Shiki likes reading my comics, and she always gives me honest\nfeedback.▽\n\n\u0007v1836485\"I should ask her for help.\"▽\n\nI stop muttering, put down my pencil and walk up to her door.□",
+      "en": "Shiki likes reading my comics, and she always gives me honest\nfeedback.▽\n\n\u0007v1836485\"I should ask her for help.\"▽\n\nI stop muttering, put down my pencil and walk up to her door.□"
+    }
+  ]
+}

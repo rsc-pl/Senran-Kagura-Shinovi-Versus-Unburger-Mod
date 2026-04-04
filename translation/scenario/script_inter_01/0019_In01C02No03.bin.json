@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0019_In01C02No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0019_In01C02No03.bin/payload.json",
+    "en_sha256": "ffa856f627a63b79a1c072ba16d2bb00cb26f7a65ccfe7c35213a8d20635d7fe",
+    "jp_sha256": "95c1ac8f3fbde065412c0347cfc5ebf319f266ce533b12d706ecc406fb9505db",
+    "archive": "script_inter_01.cat",
+    "entry": "0019_In01C02No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "両備さん、両奈さん……。",
+      "en_original": "So. Ryōbi and Ryōna.",
+      "en": "So. Ryōbi and Ryōna."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "なぜ悪忍なんかに……。\nなぜ蛇女子学園なんかに……。",
+      "en_original": "Why'd they turn evil, huh? What made them want to ditch\nus and run all the way over to Hebijo?",
+      "en": "Why'd they turn evil, huh? What made them want to ditch\nus and run all the way over to Hebijo?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "善は正しいはずなのに……。\n悪は正しくないはずなのに……。\n何で……。",
+      "en_original": "I mean, \"Good guys good, bad guys bad.\" That's how it\nworks, yeah?",
+      "en": "I mean, \"Good guys good, bad guys bad.\" That's how it\nworks, yeah?"
+    }
+  ]
+}

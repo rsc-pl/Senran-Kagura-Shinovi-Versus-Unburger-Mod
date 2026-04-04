@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0028_In00C03No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0028_In00C03No04.bin/payload.json",
+    "en_sha256": "f50ec56827ed3e4434809225dd9eda5f7acc7ac79f35616e641d14cf51be34fb",
+    "jp_sha256": "6b7efa975945a59dfb0f6923e9efcb86588284fa1c586539b1c92758679d1873",
+    "archive": "script_inter_00.cat",
+    "entry": "0028_In00C03No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "絶秘伝忍法……。\nこれでひばりたちを守ることができる。",
+      "en_original": "The Ultimate Secret Ninja Art... With this, I can protect\nHibari and the others.",
+      "en": "The Ultimate Secret Ninja Art... With this, I can protect\nHibari and the others."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "守りたい誰かがいること\nそれを思い出したオレにもう負けはない……。",
+      "en_original": "As long as I hold them all in my heart, I will never lose\nagain.",
+      "en": "As long as I hold them all in my heart, I will never lose\nagain."
+    }
+  ]
+}

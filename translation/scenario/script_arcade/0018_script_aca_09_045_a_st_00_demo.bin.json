@@ -1,0 +1,165 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0018_script_aca_09_045_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0018_script_aca_09_045_a_st_00_demo.bin/payload.json",
+    "en_sha256": "c5c9f4ea5d095561f8327031298ff572905d6b81ece4b4177e5f522a0d8c6dbe",
+    "jp_sha256": "5a9d0740ee2a10c42ea1afc1480c0886086001ea788ca320623f9cea7f5fcb77",
+    "archive": "script_arcade.cat",
+    "entry": "0018_script_aca_09_045_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031901",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031902",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "\u0007v2031901春花「ほらほらほらほらほら！」\r▽\n\n\u0007exs010\u0007s0065541地下室のお仕置き部屋で、わたしは下僕に蹴りを入れる。\r▽\n\n下僕はうっとりした声を上げて身を捩る。\r▽\n\u0007exs010\u0007s0065541そこでわたしはさらに蹴りをお見舞いする。▽\n\r\n\u0007v2031902春花「ほらほらほらほらほらほら！」\r□",
+      "en_original": "\u0007v2031901\"How about this?! Hmm? You like it?!\"▽\n\n\u0007exs010\u0007s0065541I kick my servant again. We're in the basement...or, as I call it,\nthe \"punishment room\".▽\n\nThe servant cries ecstatically and wrenches his body.▽\n\n\u0007exs010\u0007s0065541So I kick him over and over.▽\n\n\u0007v2031902\"You like that, huh?!\"□",
+      "en": "\u0007v2031901\"How about this?! Hmm? You like it?!\"▽\n\n\u0007exs010\u0007s0065541I kick my servant again. We're in the basement...or, as I call it,\nthe \"punishment room\".▽\n\nThe servant cries ecstatically and wrenches his body.▽\n\n\u0007exs010\u0007s0065541So I kick him over and over.▽\n\n\u0007v2031902\"You like that, huh?!\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031903",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "\n\u0007exs010\u0007s0065541躊躇なく蹴る。\r▽\n\u0007exs010\u0007s0065541ガンガン蹴る。\r▽\n\u0007exs010\u0007s0065541とことん蹴る。\r▽\n\n\u0007v2031903春花「ほらほらほらほらほらほらほらほらほらほらほら！」\r□",
+      "en_original": "\u0007exs010\u0007s0065541Mercilessly.▽\n\u0007exs010\u0007s0065541Fiercely.▽\n\u0007exs010\u0007s0065541I kick him until it hurts me.▽\n\n\u0007v2031903\"Yes! Oh, you like this, don't you? Then take it!\"□",
+      "en": "\u0007exs010\u0007s0065541Mercilessly.▽\n\u0007exs010\u0007s0065541Fiercely.▽\n\u0007exs010\u0007s0065541I kick him until it hurts me.▽\n\n\u0007v2031903\"Yes! Oh, you like this, don't you? Then take it!\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "もうかれこれ２時間くらい蹴ったかしら？\r▽\n\nそれでも下僕は満面の笑顔でわたしの足元に擦り寄ってくる。\r\nどうやら「従順な下僕になる薬」は完成したようね。\r□",
+      "en_original": "I suppose I've been kicking him for two hours now. It's hard to\nmeasure time down here.▽\n\nBut still my servant rubs against my leg with a smile. The\nmedicine I've given him has worked its magic. He's tamed.□",
+      "en": "I suppose I've been kicking him for two hours now. It's hard to\nmeasure time down here.▽\n\nBut still my servant rubs against my leg with a smile. The\nmedicine I've given him has worked its magic. He's tamed.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "調教していく過程だって本当は楽しいものだ。\n\nその楽しさを省くような薬を、どうしてわたしが作ろうと\n思っ\rたのか。\r▽\n\nそれは、わたしの知り合いに、絶対、従順になりそうもない\n人たちがいるからだ。\r□",
+      "en_original": "Don't get me wrong. I love taming people myself, with only my\ntongue and my body.\n\nBut there's a reason I've concocted a brew to speed up the\nprocess.▽\n\nBecause some people I know need a bit of...extra persuasion.□",
+      "en": "Don't get me wrong. I love taming people myself, with only my\ntongue and my body.\n\nBut there's a reason I've concocted a brew to speed up the\nprocess.▽\n\nBecause some people I know need a bit of...extra persuasion.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031904",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "\u0007v2031904春花「ふふふ。この薬があれば、あの子やこの子、みーんな、\r\n　　　わたしの虜ってことよ」\r▽\n\n彼女たちをわたしの前に跪かせたら、どんな素敵な気持ちに\nなるのかしら。▽\nきっと新たな快感が得られるに違いないわ。▽\r\n\r\nわたしは涎を拭きつつ、獲物たちの元へと向かった。□",
+      "en_original": "\u0007v2031904\"He he he. With this medicine, everyone will serve me!\nEven...certain young ladies.\"▽\n\nWhat will it feel like when they kneel before me in unison?▽\n\nIt'll feel like a whole new kind of ecstasy, I'm sure.▽\n\nI wipe the saliva from my lips and seek out my prey.□",
+      "en": "\u0007v2031904\"He he he. With this medicine, everyone will serve me!\nEven...certain young ladies.\"▽\n\nWhat will it feel like when they kneel before me in unison?▽\n\nIt'll feel like a whole new kind of ecstasy, I'm sure.▽\n\nI wipe the saliva from my lips and seek out my prey.□"
+    }
+  ]
+}

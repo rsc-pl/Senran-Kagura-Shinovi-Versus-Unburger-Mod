@@ -1,0 +1,1512 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0002_script_sto_01_100_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0002_script_sto_01_100_d_no_00_demo.bin/payload.json",
+    "en_sha256": "b9bb50d64f585874d1e7190ef17e8bedfe413cc2f4196c546bf72af0d18fcf11",
+    "jp_sha256": "c267ae9237384a0d8c4907759e2f5e8734b87312cbb6d95711e2d6b9b90024b7",
+    "archive": "script_story_01.cat",
+    "entry": "0002_script_sto_01_100_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "２月にしては風もなく暖かい日だった。\r▽\n\n枯れた芝に覆われた丘を登ると、\n眩しい夕陽が山間の向こうに沈みかけていた。\r▽\n\n私が振り返ると、後ろを歩いていた叢さん、夜桜さん、\n四季さん、美野里さんの顔がオレンジ色に染まっている。\r□",
+      "en_original": "It is a fair, calm February day.▽\n\nThe grassy hill has withered in the cold, but as I climb to the\ntop, I see the sun set behind the mountains.▽\n\nI look back at the others. Murakumo, Yozakura, Shiki and\nMinori, all walking behind me. The sun's golden glow warms\ntheir faces.□",
+      "en": "It is a fair, calm February day.▽\n\nThe grassy hill has withered in the cold, but as I climb to the\ntop, I see the sun set behind the mountains.▽\n\nI look back at the others. Murakumo, Yozakura, Shiki and\nMinori, all walking behind me. The sun's golden glow warms\ntheir faces.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835979",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1835807",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori",
+        "Yumi"
+      ],
+      "jp": "\u0007v1835979美野里「そうだ。ゆみちゃん、\n　　　　ちゃんと、いちご大福もってきた？」\r▽\n\n美野里さんが私の手提げ袋の中を覗き込む。\r▽\n\n\u0007v1835807雪泉「もちろん。\n　　　おじい様の好物を忘れるわけがありません」\r□",
+      "en_original": "\u0007v1835979\"Oh, Yumi. Did you bring the strawberry daifuku?\"▽\n\nMinori looks into my bag.▽\n\n\u0007v1835807\"Of course! I would never forget to bring Grandfather's\nfavorite.\"□",
+      "en": "\u0007v1835979\"Oh, Yumi. Did you bring the strawberry daifuku?\"▽\n\nMinori looks into my bag.▽\n\n\u0007v1835807\"Of course! I would never forget to bring Grandfather's\nfavorite.\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "手提げ袋の中にはたくさんのいちご大福が入っていた。▽\n\n大福の白い表皮の奥に大きないちごがうっすら透けて見える。▽\n\n体調を崩して寝たきりになってからも、\nおじい様はいちご大福だけは口にされた。▽\n\n今日も気に入ってくれるに違いない。□",
+      "en_original": "My bag is full to bursting with strawberry daifuku — rice paste\nformed into small cakes and filled with strawberries and\ncream.▽\n\nThe large, succulent fruits completely overwhelm their pale\nwhite coverings, ready to spill out at any moment.▽\n\nWhen Grandfather first took ill and fell bedridden, strawberry\ndaifuku became his main source of sustenance.▽\n\nBut he loves them, and I am certain he will be pleased to see\nhow many we've brought for him today.□",
+      "en": "My bag is full to bursting with strawberry daifuku — rice paste\nformed into small cakes and filled with strawberries and\ncream.▽\n\nThe large, succulent fruits completely overwhelm their pale\nwhite coverings, ready to spill out at any moment.▽\n\nWhen Grandfather first took ill and fell bedridden, strawberry\ndaifuku became his main source of sustenance.▽\n\nBut he loves them, and I am certain he will be pleased to see\nhow many we've brought for him today.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835980",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1835808",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori",
+        "Yumi"
+      ],
+      "jp": "\u0007v1835980美野里「くろかげおじいちゃんと会うのも久し振りだなー」\r▽\n\n満面の笑みを浮かべて美野里さんが言った。\r▽\n\n\u0007v1835808雪泉「ええ、そうですね」\r▽\n\n\u0007y014n02黒影とは私の祖父であり、悪を憎む伝説の\u0007y009n02善忍だ。□",
+      "en_original": "\u0007v1835980\"It's been a real long time since we came and saw Grandpa,\nhuh?\"▽\n\nMinori has a big smile on her face as she says this.▽\n\n\u0007v1835808\"Yes, it has.\"▽\n\nThe shinobi world calls my grandfather \u0007y014n08Kurokage, a legendary\n\u0007y009n12good shinobi devoted to the abolishment of evil.□",
+      "en": "\u0007v1835980\"It's been a real long time since we came and saw Grandpa,\nhuh?\"▽\n\nMinori has a big smile on her face as she says this.▽\n\n\u0007v1835808\"Yes, it has.\"▽\n\nThe shinobi world calls my grandfather \u0007y014n08Kurokage, a legendary\n\u0007y009n12good shinobi devoted to the abolishment of evil.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私たち５人はみんな\u0007y009n02善忍の家系で、\n\u0007y010n02悪忍との抗争の末に両親を亡くしている。▽\n\nおじい様は私たちを善忍として育て、\u0007y002n07死塾月閃女学館に\n入学させてくれた。▽\n\nその恩義に応えるために、厳しい忍の修行に励み、\n全員揃って選抜メンバーとなった。□",
+      "en_original": "The five of us come from \u0007y009n12good shinobi families. We all lost our\nparents to the conflicts between good shinobi and \u0007y010n12evil shinobi.▽\n\nGrandfather raised us as good shinobi and enrolled us in \u0007y002n06Gessen\n\u0007y002n14Girls' Academy.▽\n\nTo pay our debts to him, we all trained harder than anyone and\nbecame the school's Elite.□",
+      "en": "The five of us come from \u0007y009n12good shinobi families. We all lost our\nparents to the conflicts between good shinobi and \u0007y010n12evil shinobi.▽\n\nGrandfather raised us as good shinobi and enrolled us in \u0007y002n06Gessen\n\u0007y002n14Girls' Academy.▽\n\nTo pay our debts to him, we all trained harder than anyone and\nbecame the school's Elite.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835809",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v1835809雪泉「さあ、あともう少し。行きましょう」\r▽\n\n丘を少し降りたところにおじい様はいる。\r\n私たちは弾む心が抑えきれずに駆け出しそうになった。▽\r\n\r\n……そのときだ。\r□",
+      "en_original": "\u0007v1835809\"Almost there. Come along, now.\"▽\n\nGrandfather is waiting for us at the bottom of the hill. We're\nso excited to see him that we almost start running.▽\n\nBut at that very moment...□",
+      "en": "\u0007v1835809\"Almost there. Come along, now.\"▽\n\nGrandfather is waiting for us at the bottom of the hill. We're\nso excited to see him that we almost start running.▽\n\nBut at that very moment...□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836241",
+          "speaker_key": "unknown_speaker",
+          "speaker": "Unknown",
+          "speaker_jp": "？",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Unknown"
+      ],
+      "jp": "\u0007v1836241？「がーはっはっはっはっは！！」\r▽\n\nどこからともなく豪快な笑い声がした。\r▽\n\n気配を感じて振り返ると、\n背後に板前の格好をした老人が立っ\rていた。□",
+      "en_original": "\u0007v1836241\"Ga ha ha ha ha ha!!\"▽\n\nWe hear a wild laugh from somewhere.▽\n\nThere's a strong sense that someone's behind us, so we all turn\naround at once and see an old man in a sushi chef's outfit.□",
+      "en": "\u0007v1836241\"Ga ha ha ha ha ha!!\"▽\n\nWe hear a wild laugh from somewhere.▽\n\nThere's a strong sense that someone's behind us, so we all turn\naround at once and see an old man in a sushi chef's outfit.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私たちは一斉に身構えた。▽\n\nその老人が只者でないことがすぐにわかったからだ。\n小柄の体から尋常ではない量のオーラが滲み出ている。□",
+      "en_original": "As if on instinct, we quickly ready ourselves for battle.▽\n\nThis man is not what he appears to be.▽\n\nFor a small figure, he radiates an enormously powerful aura.□",
+      "en": "As if on instinct, we quickly ready ourselves for battle.▽\n\nThis man is not what he appears to be.▽\n\nFor a small figure, he radiates an enormously powerful aura.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835810",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836242",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi",
+        "Hanzou"
+      ],
+      "jp": "\u0007v1835810雪泉「……何者です？」▽\n\n\u0007v1836242半蔵「ワシか？　ワシは半蔵じゃ」□",
+      "en_original": "\u0007v1835810\"...Who are you?\"▽\n\n\u0007v1836242\"Me? I'm Hanzō.\"□",
+      "en": "\u0007v1835810\"...Who are you?\"▽\n\n\u0007v1836242\"Me? I'm Hanzō.\"□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835811",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v1835811雪泉「は、半蔵！？」\r▽\n\nその名前を聞いて、私の血が熱くなった。\r\n他の４人もきっと同じことだろう。\r□",
+      "en_original": "\u0007v1835811\"H-Hanzō?!\"▽\n\nAs soon as I hear the name, my blood starts boiling. I know\nwithout looking that the others all feel the same way.□",
+      "en": "\u0007v1835811\"H-Hanzō?!\"▽\n\nAs soon as I hear the name, my blood starts boiling. I know\nwithout looking that the others all feel the same way.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……伝説の\u0007y009n02善忍、\u0007y013n02半蔵。\r\n忍の道を志す者なら誰でも知っている名だ。▽\n\r\n普通の\u0007y005n03忍学生だったら、ここでひれ伏してもおかしくない。\r▽\n\nしかし、私たちにとって半蔵の存在は\nそんな単純なものではな\rかった。□",
+      "en_original": "\u0007y013n05Hanzō. Anyone who wants to be a shinobi knows his name.▽\n\nOrdinary \u0007y005n16shinobi students might kneel before him right here.▽\n\nBut for us, kneeling before this man is not an option.□",
+      "en": "\u0007y013n05Hanzō. Anyone who wants to be a shinobi knows his name.▽\n\nOrdinary \u0007y005n16shinobi students might kneel before him right here.▽\n\nBut for us, kneeling before this man is not an option.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "なぜなら、おじい様から何度も聞かされていたからだ。▽\n\n……半蔵は宿命のライバルだった、と。□",
+      "en_original": "Over and over, Grandfather told us about Hanzō. □\n\n...That he was considered Grandfather's destined rival.□",
+      "en": "Over and over, Grandfather told us about Hanzō. □\n\n...That he was considered Grandfather's destined rival.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835812",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836243",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi",
+        "Hanzou"
+      ],
+      "jp": "\u0007v1835812雪泉「私たちになんの用ですか？」\r▽\n\n\u0007v1836243半蔵「なーんか暇でのぅ。\n　　　退屈しのぎに、遊び相手を探して散歩しとったんじゃ」\r□",
+      "en_original": "\u0007v1835812\"What is your business with us?\"▽\n\n\u0007v1836243\"Eh, I was bored. Thought I'd go looking for someone to play\nwith.\"□",
+      "en": "\u0007v1835812\"What is your business with us?\"▽\n\n\u0007v1836243\"Eh, I was bored. Thought I'd go looking for someone to play\nwith.\"□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y013n02半蔵はにやりと笑うと、いきなり姿を消した。▽\n\nあっ、と思った次の瞬間、\n私の胸は背後から鷲掴みされていた。□",
+      "en_original": "He winks with a smile and disappears.▽\n\nThe moment after I lose sight of him, unseen hands grab my\nbreasts from behind.□",
+      "en": "He winks with a smile and disappears.▽\n\nThe moment after I lose sight of him, unseen hands grab my\nbreasts from behind.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836244",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1836244半蔵「ほお～。ほほお～。これはこれは」▽\n\nいつの間にか\u0007y013n02半蔵が私の背後に回りこんでいた。□",
+      "en_original": "\u0007v1836244\"Oh, wow, these are great!\"▽\n\nBefore I can even react, \u0007y013n05Hanzō slips around me again.□",
+      "en": "\u0007v1836244\"Oh, wow, these are great!\"▽\n\nBefore I can even react, \u0007y013n05Hanzō slips around me again.□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835813",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1835814",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1836245",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi",
+        "Hanzou"
+      ],
+      "jp": "\u0007v1835813雪泉「ぶ、無礼者！」\r▽\n\n私が肘打ちを放つなり、\u0007y013n02半蔵は素早く体から離れた。\r▽\n\n\u0007v1835814雪泉「月閃の選抜メンバーと知っての狼藉ですか！」\r▽\n\n\u0007v1836245半蔵「もちろん。月閃がどれほどの乳を選抜したのか、\n　　　この手\rで確かめたくてな。もみもみ」□",
+      "en_original": "\u0007v1835813\"Y-you insolent degenerate!\"▽\n\nI try to attack him with my elbow, but he quickly steps back.▽\n\n\u0007v1835814\"Do you know you've just insulted Gessen's Elite?!\"▽\n\n\u0007v1836245\"'Course I do! I just wanted to see what elite boobs felt like!\"□",
+      "en": "\u0007v1835813\"Y-you insolent degenerate!\"▽\n\nI try to attack him with my elbow, but he quickly steps back.▽\n\n\u0007v1835814\"Do you know you've just insulted Gessen's Elite?!\"▽\n\n\u0007v1836245\"'Course I do! I just wanted to see what elite boobs felt like!\"□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835815",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "両手をわしわしと動かすと、\u0007y013n02半蔵はまた姿を消した。▽\n\n\u0007v1835815雪泉「みなさん、注意して！」▽\n\n私たちは注意深く周囲を見渡した。□",
+      "en_original": "\u0007y013n05Hanzō opens and closes his hands repeatedly, then vanishes\nagain.▽\n\n\u0007v1835815\"Everyone, be on your guard!\"▽\n\nWe scan our surroundings for any sign of him.□",
+      "en": "\u0007y013n05Hanzō opens and closes his hands repeatedly, then vanishes\nagain.▽\n\n\u0007v1835815\"Everyone, be on your guard!\"▽\n\nWe scan our surroundings for any sign of him.□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836246",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1836246半蔵「ここじゃよ」\r▽\n\n声のするほうを見ると、\u0007y013n02半蔵は叢さんの背後にいた。\r□",
+      "en_original": "\u0007v1836246\"I'm here!\"▽\n\nWe turn toward the voice and see him behind Murakumo.□",
+      "en": "\u0007v1836246\"I'm here!\"▽\n\nWe turn toward the voice and see him behind Murakumo.□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836247",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836480",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Murakumo"
+      ],
+      "jp": "\u0007v1836247半蔵「もみもみ。もみもみ」▽\n\n\u0007v1836480叢「……」▽\n\n呆然と立ち尽くす叢さんの胸を揉んでいる。□",
+      "en_original": "\u0007v1836247\"Easy, squeezy, nice and pleasy!\"▽\n\n\u0007v1836480\"...\"▽\n\nHe kneads Murakumo's breasts as she stands there, stunned.□",
+      "en": "\u0007v1836247\"Easy, squeezy, nice and pleasy!\"▽\n\n\u0007v1836480\"...\"▽\n\nHe kneads Murakumo's breasts as she stands there, stunned.□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836248",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1835816",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Yumi"
+      ],
+      "jp": "\u0007v1836248半蔵「無抵抗の鬼仮面もまた一興」▽\n\n\u0007v1835816雪泉「やめなさい！」▽\n\n私が殴りかかろうとすると、\u0007y013n02半蔵はまたまた消えた。□",
+      "en_original": "\u0007v1836248\"I've always wanted to grope a mute pacifist in an ogre mask!\"▽\n\n\u0007v1835816\"That is enough!\"▽\n\nI try to hit him, but he disappears yet again.□",
+      "en": "\u0007v1836248\"I've always wanted to grope a mute pacifist in an ogre mask!\"▽\n\n\u0007v1835816\"That is enough!\"▽\n\nI try to hit him, but he disappears yet again.□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836249",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836250",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1836213",
+          "speaker_key": "yozakura",
+          "speaker": "Yozakura",
+          "speaker_jp": "夜桜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "1836251",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Yozakura"
+      ],
+      "jp": "\u0007v1836249半蔵「こちらの果実も味わおうかの」\r▽\n\n\u0007y013n02半蔵は今度は夜桜さんの背後に現れた。\r\nすかさず両方の掌で胸をまたもや鷲掴みにする。\r▽\n\n\u0007v1836250半蔵「もみもみ。もみもみ」\r▽\n\n\u0007v1836213夜桜「な、なにしとんじゃぁ！！」\r▽\n\n\u0007v1836251半蔵「カッとすると方言系女子になるというわけか\n　　　こりゃゾクゾクするわい」□",
+      "en_original": "\u0007v1836249\"Ooh, wouldn't want to leave YOU out! Either of ya!\"▽\n\n\u0007y013n05Hanzō appears behind Yozakura this time. He reaches out and\ngrabs her breasts.▽\n\n\u0007v1836250\"Squishy, squishy!\"▽\n\n\u0007v1836213\"Th-the hell you tryin' to pull?!\"▽\n\n\u0007v1836251\"Oh, you talk in your native dialect when you get mad, huh?\nWow, keep talking!\"□",
+      "en": "\u0007v1836249\"Ooh, wouldn't want to leave YOU out! Either of ya!\"▽\n\n\u0007y013n05Hanzō appears behind Yozakura this time. He reaches out and\ngrabs her breasts.▽\n\n\u0007v1836250\"Squishy, squishy!\"▽\n\n\u0007v1836213\"Th-the hell you tryin' to pull?!\"▽\n\n\u0007v1836251\"Oh, you talk in your native dialect when you get mad, huh?\nWow, keep talking!\"□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835817",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "さらには四季さん。\r▽\n\nおまけに美野里さんまで。\r▽\n\n\u0007y013n02半蔵は次々に胸を鷲掴んでいく。\r\n抵抗したくても半蔵の動きが速すぎて成す術がない。▽\n\r\n\u0007v1835817雪泉「この卑怯者！　薄汚れた\u0007y009n02善忍め！」\r□",
+      "en_original": "He does the same thing to Shiki.▽\n\nAnd to Minori.▽\n\nHe gropes us one after another. We try to fight back, but he\nmoves so fast that we can't even follow his movements with\nour eyes.▽\n\n\u0007v1835817\"You coward! You...disgusting, disgusting man! And you dare\ncall yourself a shinobi?!\"□",
+      "en": "He does the same thing to Shiki.▽\n\nAnd to Minori.▽\n\nHe gropes us one after another. We try to fight back, but he\nmoves so fast that we can't even follow his movements with\nour eyes.▽\n\n\u0007v1835817\"You coward! You...disgusting, disgusting man! And you dare\ncall yourself a shinobi?!\"□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836252",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "私が大声を出すと、\u0007y013n02半蔵はようやく動きを止めた。\r▽\n\n\u0007v1836252半蔵「薄汚れた\u0007y009n02善忍とはひどいのお」\r□",
+      "en_original": "When I yell that, he finally stops.▽\n\n\u0007v1836252\"Well, that was just uncalled for.\"□",
+      "en": "When I yell that, he finally stops.▽\n\n\u0007v1836252\"Well, that was just uncalled for.\"□"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835818",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v1835818雪泉「おじい様は言っていました。\n　　　半蔵は悪の存在を黙認する善忍だと。\n　　　まさにその言葉の通り。その品性下劣な所業、\n　　　私たち生粋の善忍とはまるで違う！」▽\n\n私の話を聞いているのかいないのか、\n半蔵はとぼけた顔で口をもごもごさせている。▽\n\n本当にこんな人がおじい様のライバルだったのか。□",
+      "en_original": "\u0007v1835818\"Grandfather warned us all about you. You call yourself a \u0007y009n04good\n\u0007y009n07shinobi, yet you are content to let evil flourish! You are\nnothing more than a despicable pervert! We were born and\nraised to slaughter men like you with the light of our purity!\"▽\n\nWhile I speak, he moves his mouth restlessly, like a cow\nchewing cud.▽\n\nIs he truly the rival my grandfather spoke of?□",
+      "en": "\u0007v1835818\"Grandfather warned us all about you. You call yourself a \u0007y009n04good\n\u0007y009n07shinobi, yet you are content to let evil flourish! You are\nnothing more than a despicable pervert! We were born and\nraised to slaughter men like you with the light of our purity!\"▽\n\nWhile I speak, he moves his mouth restlessly, like a cow\nchewing cud.▽\n\nIs he truly the rival my grandfather spoke of?□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836253",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1836253半蔵「しかしのお、その薄汚れた忍にもみもみされてる\n　　　ようじゃ、お前さんたちも立派な\u0007y009n02善忍とは\n　　　呼べんのではないか？」▽\r\n\n\u0007y013n02半蔵はまだ口をもごもごさせている。\r▽\n\nどうやら何かを食べているようだ。\r\nよく見ると口の周りが白くなっている。\r□",
+      "en_original": "\u0007v1836253\"Well, your 'light' hasn't stopped me yet, and I don't know how\n'pure' you can really call yourselves at this point.\"▽\n\nHe's still moving his mouth.▽\n\nIs he eating something? Now that I look closer, I see white\npowder around his mouth.□",
+      "en": "\u0007v1836253\"Well, your 'light' hasn't stopped me yet, and I don't know how\n'pure' you can really call yourselves at this point.\"▽\n\nHe's still moving his mouth.▽\n\nIs he eating something? Now that I look closer, I see white\npowder around his mouth.□"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835981",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "\u0007v1835981美野里「ゆ、ゆみちゃん……あの人が食べているの……\n　　　　もしかして……」\r▽\n\n美野里さんに言われて、私は恐る恐る手提げ袋の中を見た。\r□",
+      "en_original": "\u0007v1835981\"Y-Yumi... Is he eating what I think he's eating...?\"▽\n\nAt Minori's prompting, I slowly, hesitantly peer into my bag.□",
+      "en": "\u0007v1835981\"Y-Yumi... Is he eating what I think he's eating...?\"▽\n\nAt Minori's prompting, I slowly, hesitantly peer into my bag.□"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835819",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v1835819雪泉「……ない。１つもありません！」▽\n\n手提げ袋の中は空っぽだった。▽\n\n\u0007y013n02半蔵がもごもごと食べていたのは、\n私が持ってきたいちご大福だったのだ。□",
+      "en_original": "\u0007v1835819\"Wh—?! How did he—?!\"▽\n\nMy bag is empty.▽\n\n\u0007y013n05Hanzō has been munching on our grandfather's strawberry\ndaifuku.□",
+      "en": "\u0007v1835819\"Wh—?! How did he—?!\"▽\n\nMy bag is empty.▽\n\n\u0007y013n05Hanzō has been munching on our grandfather's strawberry\ndaifuku.□"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835820",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836254",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi",
+        "Hanzou"
+      ],
+      "jp": "\u0007v1835820雪泉「返して！　いちご大福を返してください！」\r▽\n\n\u0007v1836254半蔵「そりゃ無理じゃわい。全部食べてしまったからの」▽\n\r\n\u0007y013n02半蔵はけろりと言い放った。\r\n私は怒りで血が逆流しそうだった。□\r",
+      "en_original": "\u0007v1835820\"Give them back! ...Please, just give them back.\"▽\n\n\u0007v1836254\"Can't. I ate 'em.\"▽\n\nHe shrugs. I get so angry, my blood feels like it's flowing\nbackwards.□",
+      "en": "\u0007v1835820\"Give them back! ...Please, just give them back.\"▽\n\n\u0007v1836254\"Can't. I ate 'em.\"▽\n\nHe shrugs. I get so angry, my blood feels like it's flowing\nbackwards.□"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835821",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v1835821雪泉「もう絶対に許しません！　勝負しなさい！　半蔵！」▽\n\n私が叫びながら構えると、\u0007y013n02半蔵は退屈そうに耳をかいた。□",
+      "en_original": "\u0007v1835821\"You've gone too far! Hanzō, fight with me!\"▽\n\nI take on a dueling stance. He stands there and scratches his\near.□",
+      "en": "\u0007v1835821\"You've gone too far! Hanzō, fight with me!\"▽\n\nI take on a dueling stance. He stands there and scratches his\near.□"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836255",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1835822",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1836256",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Yumi"
+      ],
+      "jp": "\u0007v1836255半蔵「どんなに怒ったところでワシには勝てんぞ。\n　　　お前さんの相手なら、孫の飛鳥でちょうどいい\n　　　ぐらいじゃ」▽\n\n\u0007v1835822雪泉「孫？」\r▽\n\n\u0007v1836256半蔵「ああ。今は\u0007y000n04半蔵学院の２年生じゃ。\n　　　飛鳥に勝てたらちゃんと相手をしてやるわい」\r□",
+      "en_original": "\u0007v1836255\"Nah, wouldn't be fair. Pissed or not, you wouldn't stand a\nchance. My granddaughter, Asuka, she oughta be enough for\nyou.\"▽\n\n\u0007v1835822\"Your granddaughter?\"▽\n\n\u0007v1836256\"Yep. She's a second-year at Hanzō Academy. Tell you what: you\nbeat her, I'll go ahead and fight you.\"□",
+      "en": "\u0007v1836255\"Nah, wouldn't be fair. Pissed or not, you wouldn't stand a\nchance. My granddaughter, Asuka, she oughta be enough for\nyou.\"▽\n\n\u0007v1835822\"Your granddaughter?\"▽\n\n\u0007v1836256\"Yep. She's a second-year at Hanzō Academy. Tell you what: you\nbeat her, I'll go ahead and fight you.\"□"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835823",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "あくびをしながら言うと、\u0007y013n02半蔵はふいに姿を消した。▽\n\nあまりの屈辱に私は唇を強く噛んだ。\nこれではおじい様にあわせる顔がない。▽\n\n\u0007v1835823雪泉「……みなさん……今日は帰りましょう」▽\n\n私が振り絞るように言うと、みんなも小さく頷いた。□",
+      "en_original": "With a long, loud yawn, he disappears.▽\n\nI bite my lip, hard. Never before have I felt so humiliated. I'm\ntoo embarrassed to see my grandfather.▽\n\n\u0007v1835823\"Come, everyone. We should go home for the day.\"▽\n\nMy voice cracks as I say it. They all think it over, then give me\na small nod.□",
+      "en": "With a long, loud yawn, he disappears.▽\n\nI bite my lip, hard. Never before have I felt so humiliated. I'm\ntoo embarrassed to see my grandfather.▽\n\n\u0007v1835823\"Come, everyone. We should go home for the day.\"▽\n\nMy voice cracks as I say it. They all think it over, then give me\na small nod.□"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "学校の忍部屋に戻ると、担任教師の\u0007y015n02王牌（ワンパイ）が\n瞑想をしていた。\r▽\n\n王牌は立派なひげをはやした老人だ。\r\n老人と言っても筋骨隆々で、今でも現役顔負けの動きをし、\r\n私たちに厳しい訓練を与えてくれる。\r□",
+      "en_original": "When we return to the Ninja Room in our school, we find our\nmaster, \u0007y015n08Wang Pai, meditating there.▽\n\nWang Pai is an old man with a long beard. Despite his age, he is\nall muscle, and he can still move like a top-class shinobi. He\ntrains us as hard as he can to make us stronger.□",
+      "en": "When we return to the Ninja Room in our school, we find our\nmaster, \u0007y015n08Wang Pai, meditating there.▽\n\nWang Pai is an old man with a long beard. Despite his age, he is\nall muscle, and he can still move like a top-class shinobi. He\ntrains us as hard as he can to make us stronger.□"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836257",
+          "speaker_key": "wang_pai",
+          "speaker": "Wang Pai",
+          "speaker_jp": "王牌",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836258",
+          "speaker_key": "wang_pai",
+          "speaker": "Wang Pai",
+          "speaker_jp": "王牌",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Wang Pai"
+      ],
+      "jp": "\u0007v1836257王牌「おかえりネ」▽\n\n私たちの気配に気付いたようで、\n瞑想の姿勢のまま口を開いた。▽\n\n\u0007v1836258王牌「さっき、学校から指令が下ったネ。\n　　　\u0007y007n03学炎祭を仕掛けろとの話ネ」□",
+      "en_original": "\u0007v1836257\"Welcome back.\"▽\n\nHe doesn't move, and he keeps his eyes closed, but he goes on\ntalking in between deep breaths.▽\n\n\u0007v1836258\"Order came down from school. They want you wage \u0007y007n07Shinobi\n\u0007y007n13Battle Royale.\"□",
+      "en": "\u0007v1836257\"Welcome back.\"▽\n\nHe doesn't move, and he keeps his eyes closed, but he goes on\ntalking in between deep breaths.▽\n\n\u0007v1836258\"Order came down from school. They want you wage \u0007y007n07Shinobi\n\u0007y007n13Battle Royale.\"□"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y007n03学炎祭の詳細は授業で聞いたことがある。\r▽\n\n\u0007y006n03忍学校に代々伝わる決戦のことで、\n学校の存亡を懸けて\u0007y005n03忍学生の代表が戦うのだ。▽\n\r\n勝った学校は負けた学校の校舎に火を放つことができるという\r\nなかなか過激な祭なのである。\r□",
+      "en_original": "I know a bit about the \u0007y007n21Shinobi Battle Royale from class.▽\n\nIt is a classic challenge passed down in shinobi schools. Elite\n\u0007y005n16shinobi students challenge an equal number of Elite students\nfrom another school, then both sides fight for their schools'\nsurvival.▽\n\nThe winning school burns the losing school to the ground.\nHarsh, I suppose, but that is the tradition.□",
+      "en": "I know a bit about the \u0007y007n21Shinobi Battle Royale from class.▽\n\nIt is a classic challenge passed down in shinobi schools. Elite\n\u0007y005n16shinobi students challenge an equal number of Elite students\nfrom another school, then both sides fight for their schools'\nsurvival.▽\n\nThe winning school burns the losing school to the ground.\nHarsh, I suppose, but that is the tradition.□"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836259",
+          "speaker_key": "wang_pai",
+          "speaker": "Wang Pai",
+          "speaker_jp": "王牌",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1835824",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Wang Pai",
+        "Yumi"
+      ],
+      "jp": "\u0007v1836259王牌「まずは蛇女あたりを狙うのはどうネ？」▽\n\n\u0007v1835824雪泉「わかりました」▽\n\n\u0007y010n02悪忍の殲滅が私たちの悲願だ。\n\n\u0007y007n03学炎祭はもってこいの機会と言える。▽\n\nみんなも一様に頷いていた。□",
+      "en_original": "\u0007v1836259\"First things first, you need pick target. I'd say Hebijo.\"▽\n\n\u0007v1835824\"I understand.\"▽\n\n\u0007y001n33Hebijo Clandestine Girls' Academy is a breeding ground for\n\u0007y010n12evil shinobi, which we have sworn to destroy.▽\n\nIt seems we have a golden opportunity.▽\n\nEveryone quickly comes to agree.□",
+      "en": "\u0007v1836259\"First things first, you need pick target. I'd say Hebijo.\"▽\n\n\u0007v1835824\"I understand.\"▽\n\n\u0007y001n33Hebijo Clandestine Girls' Academy is a breeding ground for\n\u0007y010n12evil shinobi, which we have sworn to destroy.▽\n\nIt seems we have a golden opportunity.▽\n\nEveryone quickly comes to agree.□"
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "これで正々堂々と\u0007y010n02悪忍と戦える。\r▽\n\nそう思ったときにある考えが閃いた。□",
+      "en_original": "Finally, we have orders to battle \u0007y010n12evil shinobi...or do we?▽\n\nAn idea slips into my head.□",
+      "en": "Finally, we have orders to battle \u0007y010n12evil shinobi...or do we?▽\n\nAn idea slips into my head.□"
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y007n03学炎祭ならば\u0007y009n02善忍同士でも戦うことができるのではないか。□",
+      "en_original": "The order only says to declare a \u0007y007n21Shinobi Battle Royale. It\ndoesn't specify against which school...□",
+      "en": "The order only says to declare a \u0007y007n21Shinobi Battle Royale. It\ndoesn't specify against which school...□"
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835825",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v1835825雪泉「……先生、\u0007y000n04半蔵学院に\u0007y007n03学炎祭を仕掛けることは\n　　　可能ですか？」▽\n\n\u0007y015n02王牌は少し驚いた顔をすると、\n何やら考え始めたように目を閉じた。□",
+      "en_original": "\u0007v1835825\"...Master, is it possible to wage a \u0007y007n21Shinobi Battle Royale on\n\u0007y000n13Hanzō Academy?\"▽\n\n\u0007y015n08Wang Pai looks a bit surprised at that question. He nods back\nwith his eyes closed, lost in thought.□",
+      "en": "\u0007v1835825\"...Master, is it possible to wage a \u0007y007n21Shinobi Battle Royale on\n\u0007y000n13Hanzō Academy?\"▽\n\n\u0007y015n08Wang Pai looks a bit surprised at that question. He nods back\nwith his eyes closed, lost in thought.□"
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835826",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007v1835826雪泉「先生、お願いします！」\r▽\n\n私の声に反応するように、\u0007y015n02王牌はカッと目を見開いた。\r□",
+      "en_original": "\u0007v1835826\"Master, please!\"▽\n\n\u0007y015n08Wang Pai opens his eyes wide. Had I startled him?□",
+      "en": "\u0007v1835826\"Master, please!\"▽\n\n\u0007y015n08Wang Pai opens his eyes wide. Had I startled him?□"
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836260",
+          "speaker_key": "wang_pai",
+          "speaker": "Wang Pai",
+          "speaker_jp": "王牌",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1835827",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1836261",
+          "speaker_key": "wang_pai",
+          "speaker": "Wang Pai",
+          "speaker_jp": "王牌",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Wang Pai",
+        "Yumi"
+      ],
+      "jp": "\u0007v1836260王牌「生ぬるい関係だけでは忍の道は極められないネ！」▽\n\n\u0007v1835827雪泉「それでは！？」▽\n\n\u0007v1836261王牌「\u0007y009n02善忍同士で競い合うのも、\u0007y007n03学炎祭ならば問題ないネ！\n　　　思い切りやるといいネ！」□",
+      "en_original": "\u0007v1836260\"I suppose you won't master Path of the Shinobi by playing nice\nwith others all time.\"▽\n\n\u0007v1835827\"Does that mean...?\"▽\n\n\u0007v1836261\"Rules do allow fighting other \u0007y009n12good shinobi in \u0007y007n14Shinobi Battle\n\u0007y007n06Royale. So, go in with everything you got!\"□",
+      "en": "\u0007v1836260\"I suppose you won't master Path of the Shinobi by playing nice\nwith others all time.\"▽\n\n\u0007v1835827\"Does that mean...?\"▽\n\n\u0007v1836261\"Rules do allow fighting other \u0007y009n12good shinobi in \u0007y007n14Shinobi Battle\n\u0007y007n06Royale. So, go in with everything you got!\"□"
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835828",
+          "speaker_key": "yumi",
+          "speaker": "Yumi",
+          "speaker_jp": "雪泉",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "私は大きく頷いて答えた。▽\n\n\u0007v1835828雪泉「まずは\u0007y000n04半蔵学院から……みなさん、やりましょう！」□",
+      "en_original": "I give him a nod of appreciation.▽\n\n\u0007v1835828\"Well, then, we will go after \u0007y000n13Hanzō Academy, Elites, prepare\nyourselves!\"□",
+      "en": "I give him a nod of appreciation.▽\n\n\u0007v1835828\"Well, then, we will go after \u0007y000n13Hanzō Academy, Elites, prepare\nyourselves!\"□"
+    },
+    {
+      "index": 41,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1836553４",
+          "speaker_key": "people",
+          "speaker": "People",
+          "speaker_jp": "人",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "People"
+      ],
+      "jp": "\u0007v1836553４人「おーっ！」▽\n\n気合いの入った声でみんなの気持ちが１つになる。▽\n\n\u0007y013n02半蔵よ。\nお望み通りに孫の飛鳥は完膚なきまでに倒してやる。▽\n\nそして、その次はお前の首だ。\nいちご大福の恨みは海より深いと知れ。□",
+      "en_original": "\u0007v1836553\"Yeah!\"▽\n\nTheir determined voices bring us together.▽\n\n\u0007y013n05Hanzō, as you wish, I will crush your beloved granddaughter.▽\n\nAnd you will be next. Prepare to wash down those\nstrawberries with our infinite ocean of wrath.□",
+      "en": "\u0007v1836553\"Yeah!\"▽\n\nTheir determined voices bring us together.▽\n\n\u0007y013n05Hanzō, as you wish, I will crush your beloved granddaughter.▽\n\nAnd you will be next. Prepare to wash down those\nstrawberries with our infinite ocean of wrath.□"
+    },
+    {
+      "index": 42,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "光あるところに影があり。\r\n影あるところに光がある。▽\r\n\r\n陽と陰、善と悪、光と影……。\r\nその均衡こそがこの世を保つ絶対の理。\r▽\n\n忍として生きるのならば、その理から外れてはならない。\r□",
+      "en_original": "Every light casts a shadow. Yet within the depths of that\nshadow, there is light.▽\n\nYin and Yang, good and evil, light and dark... The balance of\nthose elements is what keeps the world in harmony.▽\n\nAnd those who live as shinobi must not disturb that balance.□",
+      "en": "Every light casts a shadow. Yet within the depths of that\nshadow, there is light.▽\n\nYin and Yang, good and evil, light and dark... The balance of\nthose elements is what keeps the world in harmony.▽\n\nAnd those who live as shinobi must not disturb that balance.□"
+    },
+    {
+      "index": 43,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、と私は思う。\r\n果たして本当にそうなのだろうか、と。▽\r\n\r\n悪は善を侵食し、善は簡単に悪に染まる。\r\n善と悪の均衡などという言葉は、とっくの昔にそれを都合良く\r\n思う者たちの戯言と化しているのではないか？□",
+      "en_original": "Or so they say.▽\n\nBut evil can easily consume good, and good can fall to evil. Our\nelders treat the principle of balance like a sacred\ncommandment, but I believe that balance was corrupted long\nago. Now, it is little more than a decorative, hollow concept; a\nflimsy shield against the obvious truth.□",
+      "en": "Or so they say.▽\n\nBut evil can easily consume good, and good can fall to evil. Our\nelders treat the principle of balance like a sacred\ncommandment, but I believe that balance was corrupted long\nago. Now, it is little more than a decorative, hollow concept; a\nflimsy shield against the obvious truth.□"
+    },
+    {
+      "index": 44,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "その証拠に、私は見たことがない。▽\n\n悪が善に変わる様も、闇の中に光を見たことも。□",
+      "en_original": "I have never seen evil turn to good. I have never seen 'light in\nthe darkness.' Not once in my entire life.□",
+      "en": "I have never seen evil turn to good. I have never seen 'light in\nthe darkness.' Not once in my entire life.□"
+    },
+    {
+      "index": 45,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "これより始まる物語は、私たちの証明の物語。\r\n光と善の世界を証明するために命を懸けて刃を振るう。▽\r\n\r\nそして、願いは１つ。\r▽\n\n戦いの果てにみんなが再び笑えるように……。□",
+      "en_original": "This story I weave is about our own fight to protect the good\nin the world. About a lifelong struggle against the darkness, in\nthe name of a better tomorrow.▽\n\nA world where everyone can always be happy and safe... That\nis our dream.□",
+      "en": "This story I weave is about our own fight to protect the good\nin the world. About a lifelong struggle against the darkness, in\nthe name of a better tomorrow.▽\n\nA world where everyone can always be happy and safe... That\nis our dream.□"
+    }
+  ]
+}

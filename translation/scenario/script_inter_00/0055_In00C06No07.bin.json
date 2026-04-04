@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0055_In00C06No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0055_In00C06No07.bin/payload.json",
+    "en_sha256": "e5001d143d3166abea48e116bb61e33e1e9e1b32efe686049e2cd7694f47501b",
+    "jp_sha256": "854aeb30cae51897bd6d0a5e013bcc7e93676b0eb4ed375ac6aae6cee3d97f50",
+    "archive": "script_inter_00.cat",
+    "entry": "0055_In00C06No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "優しく、白く、美しい形……。\nぷるぷると揺れる弾力……。",
+      "en_original": "That softness, the white, beautiful shape... That\nhypnotizing jiggle...",
+      "en": "That softness, the white, beautiful shape... That\nhypnotizing jiggle..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "滑らかな舌触りとほのかな甘み。\nこれこそ至高だ……。\n実にいい！",
+      "en_original": "That silky texture, the delicate sweetness filling your\nmouth... It is astounding!",
+      "en": "That silky texture, the delicate sweetness filling your\nmouth... It is astounding!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "おっと、豆腐について、\n少々熱く語りすぎてしまったな。\nすまん。",
+      "en_original": "..Tofu. I have a secret passion for tofu. ...Excuse me.",
+      "en": "..Tofu. I have a secret passion for tofu. ...Excuse me."
+    }
+  ]
+}

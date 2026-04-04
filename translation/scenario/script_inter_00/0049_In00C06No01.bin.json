@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0049_In00C06No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0049_In00C06No01.bin/payload.json",
+    "en_sha256": "65350ee2e663918bad55b2b24c2e09e1303c5cc3fcaa504f92b18fe847139912",
+    "jp_sha256": "24bf9d34293a9f8a82dc90c54bc7f33a575136c8f431fe69f6a8f00f487cef76",
+    "archive": "script_inter_00.cat",
+    "entry": "0049_In00C06No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "月閃女学館はここ数年、\n特に目立った活動はなかったんだが……。",
+      "en_original": "Gessen Girls' Academy hasn't done anything this drastic in\nyears...",
+      "en": "Gessen Girls' Academy hasn't done anything this drastic in\nyears..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "この時期に突然、\n学炎祭とはどうも裏に何か感じるな……。",
+      "en_original": "What made them declare a Shinobi Battle Royale out of\nthe blue? Something else must be happening behind the\nscenes.",
+      "en": "What made them declare a Shinobi Battle Royale out of\nthe blue? Something else must be happening behind the\nscenes."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "わかっているとは思うが、油断はするなよ。",
+      "en_original": "I don't have to remind you, but I will anyway: Stay alert.",
+      "en": "I don't have to remind you, but I will anyway: Stay alert."
+    }
+  ]
+}

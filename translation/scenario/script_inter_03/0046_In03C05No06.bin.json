@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0046_In03C05No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0046_In03C05No06.bin/payload.json",
+    "en_sha256": "b296b057162116265d3d86d9906476781cb33fe9d5e183cd98a3c6ccae3d529d",
+    "jp_sha256": "78dab86734963d335e446d8a036acbee9e94c6cba1118dae6da109edd6843cf7",
+    "archive": "script_inter_03.cat",
+    "entry": "0046_In03C05No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "……………………。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "霧夜先生……。\n今更、どんな顔をして会えばいいのか……。",
+      "en_original": "Master Kiriya... I don't even know what I'd say to him after\nall this time...",
+      "en": "Master Kiriya... I don't even know what I'd say to him after\nall this time..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "何て声をかければいいのか……。",
+      "en_original": "Should I even go see him at all...?",
+      "en": "Should I even go see him at all...?"
+    }
+  ]
+}

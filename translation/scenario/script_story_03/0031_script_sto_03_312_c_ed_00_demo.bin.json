@@ -1,0 +1,280 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0031_script_sto_03_312_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0031_script_sto_03_312_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "addc9fca3de1461fb52ce89e977825a35f541ed4c243f3d303d7b48db0c1e879",
+    "jp_sha256": "91a8e8fdf32d9f163d67362b6ed77ced9f53d355db0b180ef0c35a9e96e14872",
+    "archive": "script_story_03.cat",
+    "entry": "0031_script_sto_03_312_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "未来ちん鬼強いじゃん……。\r\n……さげぽよ～。",
+      "en_original": "Mirairai, you're like, totally strong... It's a real downer.",
+      "en": "Mirairai, you're like, totally strong... It's a real downer."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ってかこれじゃあレイにメール打てないし……。\r\n買い物行けないとかマジ最悪なんだけど。",
+      "en_original": "I can't text Rei...I can't even go shopping. This seriously\nsucks.",
+      "en": "I can't text Rei...I can't even go shopping. This seriously\nsucks."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "未来ちん……まじＫＹ。",
+      "en_original": "You've got...like...no...atmosense...",
+      "en": "You've got...like...no...atmosense..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "ＫＹ？\r\nＫＹって何よ？",
+      "en_original": "\"Atmosense\"? What does that even mean?",
+      "en": "\"Atmosense\"? What does that even mean?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "……。\r\n反応なしか。",
+      "en_original": "...No response, huh?",
+      "en": "...No response, huh?"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "なんとか勝てたけど、色々な意味で恐ろしい敵だったわ\r\nね。",
+      "en_original": "I beat her, but she was one freaky opponent.",
+      "en": "I beat her, but she was one freaky opponent."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "言ってることの半分はわかんなかったし。\r\nなんか宇宙人と戦った気分。",
+      "en_original": "I couldn't understand half of what she said. It's like I was\nfighting an alien.",
+      "en": "I couldn't understand half of what she said. It's like I was\nfighting an alien."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "……。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "あたしのファンの子もこんな感じだったらどうしよう。\r\nちゃんと交流できるのかな。",
+      "en_original": "What if that fan of mine is like her? I hope we can\nactually hold a real conversation...",
+      "en": "What if that fan of mine is like her? I hope we can\nactually hold a real conversation..."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "あっちもあたしをどんな子だと思ってるんだろ？\r\n……あたし、ネット上だとキャラ違うし。",
+      "en_original": "Then again, I don't even know what she'll think of the real\nme. My personality is pretty different online, after all.",
+      "en": "Then again, I don't even know what she'll think of the real\nme. My personality is pretty different online, after all."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "やっぱり幻滅しちゃうのかな？\r\nこんな人だとは思ってなかった、とか。",
+      "en_original": "Will she be disappointed? Will she think I'm...not the\nperson she was expecting?",
+      "en": "Will she be disappointed? Will she think I'm...not the\nperson she was expecting?"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "やばい、考えれば考えるほど会うの怖くなってきた。\r\nど、どうしよう……。",
+      "en_original": "Oh, no, thinking about it's just making it worse. Wh-what\nshould I do...?",
+      "en": "Oh, no, thinking about it's just making it worse. Wh-what\nshould I do...?"
+    }
+  ]
+}

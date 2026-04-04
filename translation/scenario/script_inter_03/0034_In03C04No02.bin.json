@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0034_In03C04No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0034_In03C04No02.bin/payload.json",
+    "en_sha256": "b6322b6c5a395c63643aa666c8207bfec8574696eeb6e2daf7b916e8abe3b59a",
+    "jp_sha256": "c10f6407dfb4ebacd937e105966ad6ea875948fc2ee06ae590794232a1bf6e62",
+    "archive": "script_inter_03.cat",
+    "entry": "0034_In03C04No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "わたしの可愛いひばりに\nちょっかい出すなんて……。",
+      "en_original": "Another girl seems to have troubled my lovely Hibari...",
+      "en": "Another girl seems to have troubled my lovely Hibari..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "そんな悪い子には、体に教え込んであげなくちゃ！",
+      "en_original": "How dare she? I simply must teach her some manners.",
+      "en": "How dare she? I simply must teach her some manners."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "オイタはダ・メ・よ♪　ってね♪",
+      "en_original": "Hibari is mine, and I'll carve that lesson deep into this\nmeddler's flesh! ♪",
+      "en": "Hibari is mine, and I'll carve that lesson deep into this\nmeddler's flesh! ♪"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0047_In00C05No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0047_In00C05No07.bin/payload.json",
+    "en_sha256": "e9a3847ae8fedf56659056a7f4828c4c462cd583224699217b023fddf5c2e509",
+    "jp_sha256": "32f8cc6758e6485bc4cd6f138f77535597346ec269a2a0b43e2af6207ed76ee6",
+    "archive": "script_inter_00.cat",
+    "entry": "0047_In00C05No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "忍道場にはもう行ったか？",
+      "en_original": "Have you visited the Shinobi Dōjō?",
+      "en": "Have you visited the Shinobi Dōjō?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "忍道場ではまだ見ぬ強豪たちとの\n手合わせが可能だ。",
+      "en_original": "You may fight with shinobi of impressive renown there. ",
+      "en": "You may fight with shinobi of impressive renown there. "
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "様々な条件での戦いを制し、\n番付表の上位を目指すのだ！",
+      "en_original": "Crush the fools who would dare challenge you, and aim for\nthe highest rankings!",
+      "en": "Crush the fools who would dare challenge you, and aim for\nthe highest rankings!"
+    }
+  ]
+}

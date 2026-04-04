@@ -1,0 +1,205 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_sample.cat.d/entries/0010_script_sample_aca_pl00_00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_sample.cat.d/entries/0010_script_sample_aca_pl00_00.bin/payload.json",
+    "en_sha256": "b169c082021a126017243aaea391caaf39423fd1073fc520c312e576cfa7d4a9",
+    "jp_sha256": "b169c082021a126017243aaea391caaf39423fd1073fc520c312e576cfa7d4a9",
+    "archive": "script_sample.cat",
+    "entry": "0010_script_sample_aca_pl00_00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031668",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031669",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007m\u0007h03.00\n\u0007v2031668飛鳥「私は\u0007y000n06太くて大きいのがいい！」▽\r\n\nその方が\u0007w060\u0007cf424ean05絶対にいい\u0007exs090に決まってる。\r\nだから、私は自信満々にもう一回叫んだ。\r▽\n\n\u0007v2031669飛鳥「だって大きくないと満足できないよ！」\r□",
+      "en_original": "\u0007m\u0007h03.00\n\u0007v2031668飛鳥「私は\u0007y000n06太くて大きいのがいい！」▽\r\n\nその方が\u0007w060\u0007cf424ean05絶対にいい\u0007exs090に決まってる。\r\nだから、私は自信満々にもう一回叫んだ。\r▽\n\n\u0007v2031669飛鳥「だって大きくないと満足できないよ！」\r□",
+      "en": "\u0007m\u0007h03.00\n\u0007v2031668飛鳥「私は\u0007y000n06太くて大きいのがいい！」▽\r\n\nその方が\u0007w060\u0007cf424ean05絶対にいい\u0007exs090に決まってる。\r\nだから、私は自信満々にもう一回叫んだ。\r▽\n\n\u0007v2031669飛鳥「だって大きくないと満足できないよ！」\r□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031815",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007h00.50\u0007v2031815半蔵「うむ。飛鳥、お前の言う通りじゃ。\n　　　\u0007w100太さこそ真理。\n　　　\u0007w030大き\rさこそ正義。\n　　　\u0007w030ワシもそう思う」\r▽\n\nじっちゃんも私の言葉に大きく頷いた。\r□",
+      "en_original": "\u0007h00.50\u0007v2031815半蔵「うむ。飛鳥、お前の言う通りじゃ。\n　　　\u0007w100太さこそ真理。\n　　　\u0007w030大き\rさこそ正義。\n　　　\u0007w030ワシもそう思う」\r▽\n\nじっちゃんも私の言葉に大きく頷いた。\r□",
+      "en": "\u0007h00.50\u0007v2031815半蔵「うむ。飛鳥、お前の言う通りじゃ。\n　　　\u0007w100太さこそ真理。\n　　　\u0007w030大き\rさこそ正義。\n　　　\u0007w030ワシもそう思う」\r▽\n\nじっちゃんも私の言葉に大きく頷いた。\r□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031816",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007m\n\u0007v2031816半蔵「とは言え、もうひとひねり欲しいところじゃ……\n　　　なんと\r言っても新作の太巻きだからのう」▽\r\n\r\n私はじっちゃんと一緒に、実家のお寿司屋で\n新商品のアイデア\rを出し合っていた。\r▽\n\nうちの名物である太巻きを更にパワーアップさせ、\n太巻き界に\rビッグウェイブを起こそうと知恵を絞って\nいるのである。\r□",
+      "en_original": "\u0007m\n\u0007v2031816半蔵「とは言え、もうひとひねり欲しいところじゃ……\n　　　なんと\r言っても新作の太巻きだからのう」▽\r\n\r\n私はじっちゃんと一緒に、実家のお寿司屋で\n新商品のアイデア\rを出し合っていた。\r▽\n\nうちの名物である太巻きを更にパワーアップさせ、\n太巻き界に\rビッグウェイブを起こそうと知恵を絞って\nいるのである。\r□",
+      "en": "\u0007m\n\u0007v2031816半蔵「とは言え、もうひとひねり欲しいところじゃ……\n　　　なんと\r言っても新作の太巻きだからのう」▽\r\n\r\n私はじっちゃんと一緒に、実家のお寿司屋で\n新商品のアイデア\rを出し合っていた。\r▽\n\nうちの名物である太巻きを更にパワーアップさせ、\n太巻き界に\rビッグウェイブを起こそうと知恵を絞って\nいるのである。\r□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031670",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031817",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Hanzou"
+      ],
+      "jp": "\u0007v2031670飛鳥「それじゃあ、今までにない食材を使うとかは？」\r▽\n\n\u0007v2031817半蔵「ふむ。それは面白そうじゃな」\r▽\n\nそれならいろんな人にアイデアを聞いた方がいいかもしれない。▽\n\nみんなの好きなものが入った太巻きなら、\n大ヒット商品になる\rのは間違いない。\r□",
+      "en_original": "\u0007v2031670飛鳥「それじゃあ、今までにない食材を使うとかは？」\r▽\n\n\u0007v2031817半蔵「ふむ。それは面白そうじゃな」\r▽\n\nそれならいろんな人にアイデアを聞いた方がいいかもしれない。▽\n\nみんなの好きなものが入った太巻きなら、\n大ヒット商品になる\rのは間違いない。\r□",
+      "en": "\u0007v2031670飛鳥「それじゃあ、今までにない食材を使うとかは？」\r▽\n\n\u0007v2031817半蔵「ふむ。それは面白そうじゃな」\r▽\n\nそれならいろんな人にアイデアを聞いた方がいいかもしれない。▽\n\nみんなの好きなものが入った太巻きなら、\n大ヒット商品になる\rのは間違いない。\r□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031818",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031671",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Asuka"
+      ],
+      "jp": "\u0007v2031818半蔵「なるほど。まーけてぃんぐってやつじゃな。\n　　　今までのワ\rシにはなかった発想じゃ」\r▽\n\nじっちゃんからオーケーをもらったので、\n私はみんなの意見を\r聞きに行くことにした。\r▽\n\n\u0007v2031671飛鳥「どんな太巻きのアイデアが出るかな。うー！楽しみ！」□",
+      "en_original": "\u0007v2031818半蔵「なるほど。まーけてぃんぐってやつじゃな。\n　　　今までのワ\rシにはなかった発想じゃ」\r▽\n\nじっちゃんからオーケーをもらったので、\n私はみんなの意見を\r聞きに行くことにした。\r▽\n\n\u0007v2031671飛鳥「どんな太巻きのアイデアが出るかな。うー！楽しみ！」□",
+      "en": "\u0007v2031818半蔵「なるほど。まーけてぃんぐってやつじゃな。\n　　　今までのワ\rシにはなかった発想じゃ」\r▽\n\nじっちゃんからオーケーをもらったので、\n私はみんなの意見を\r聞きに行くことにした。\r▽\n\n\u0007v2031671飛鳥「どんな太巻きのアイデアが出るかな。うー！楽しみ！」□"
+    }
+  ]
+}

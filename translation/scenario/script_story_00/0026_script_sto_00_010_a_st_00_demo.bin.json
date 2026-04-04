@@ -1,0 +1,654 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0026_script_sto_00_010_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0026_script_sto_00_010_a_st_00_demo.bin/payload.json",
+    "en_sha256": "3c5a5f198a9eb4bfcfa025beac9d623bf979d05a0722f5cba92340133e43ff37",
+    "jp_sha256": "9cff6d1521c69812433894c6e1ae9b1b152331032e502d0e336f09fcf91c78ab",
+    "archive": "script_story_00.cat",
+    "entry": "0026_script_sto_00_010_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "霧夜先生、みんなの具合はどうなんでしょうか……。",
+      "en_original": "Master Kiriya, is everyone okay?",
+      "en": "Master Kiriya, is everyone okay?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "思いのほか傷が深かった。\r\nまだしばらく安静が必要だ。",
+      "en_original": "Their injuries were worse than they looked. They'll need\nto rest for the time being.",
+      "en": "Their injuries were worse than they looked. They'll need\nto rest for the time being."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そうですか。",
+      "en_original": "I see.",
+      "en": "I see."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "……飛鳥、わかっているとは思うが……。",
+      "en_original": "...Asuka, you know what comes next.",
+      "en": "...Asuka, you know what comes next."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "はい。月閃の攻撃をしのいだから、\n今度は私たちが攻め\rる番ですね。",
+      "en_original": "...We protected our school. Now, it's our turn to attack.",
+      "en": "...We protected our school. Now, it's our turn to attack."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "みんなの分まで私が頑張ります。",
+      "en_original": "I'll do my best for all of them.",
+      "en": "I'll do my best for all of them."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "しかし、お前も手負いの状態だ。\r\n１人で月閃に乗り込めば、間違いなく返り討ちに……。",
+      "en_original": "You're injured as well. If you go against Gessen alone—",
+      "en": "You're injured as well. If you go against Gessen alone—"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも、私が行かなければ、\nまた月閃の子たちの攻める番\rになってしまいます。",
+      "en_original": "And what if I don't? They'll come back here.",
+      "en": "And what if I don't? They'll come back here."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "もし、今、月閃に攻めてこられたら、\nみんなは無理をしてでも戦おうとするはず……。",
+      "en_original": "And everyone here will stand up and fight again, no\nmatter what.",
+      "en": "And everyone here will stand up and fight again, no\nmatter what."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そんなことになったら……みんなの命が……。",
+      "en_original": "Master, if that happens...they could die.",
+      "en": "Master, if that happens...they could die."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "だから、私が戦います。",
+      "en_original": "So I'm going. ",
+      "en": "So I'm going. "
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "５人全員は倒せないとは思うけど、\nみんなの体が治るまでの時間稼ぎにはなるはずです。",
+      "en_original": "Maybe I can't defeat all five of them, but I can at least buy\neveryone time to recover.",
+      "en": "Maybe I can't defeat all five of them, but I can at least buy\neveryone time to recover."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "……そうか。",
+      "en_original": "...I see.",
+      "en": "...I see."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "わかった。\r\nならば、オレはもう止めない。",
+      "en_original": "All right. Then I won't stop you.",
+      "en": "All right. Then I won't stop you."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "ただ、ひとつ約束しろ。",
+      "en_original": "But promise me one thing.",
+      "en": "But promise me one thing."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "わかってます！",
+      "en_original": "I know what you're going to say.",
+      "en": "I know what you're going to say."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私は死なない。\r\n絶対に死にません。",
+      "en_original": "I won't die. I can't die now.",
+      "en": "I won't die. I can't die now."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "忍の道を極めるまでは……だな。",
+      "en_original": "Not until you master the Path of the Shinobi, right?",
+      "en": "Not until you master the Path of the Shinobi, right?"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "はい！",
+      "en_original": "Right.",
+      "en": "Right."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "よし、飛鳥！\r\n行ってこい！",
+      "en_original": "Then go! And give it everything you got!",
+      "en": "Then go! And give it everything you got!"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "はい！\r\n霧夜先生、みんなのことよろしくお願いします！",
+      "en_original": "Yes, Master Kiriya! Please take care of everyone!",
+      "en": "Yes, Master Kiriya! Please take care of everyone!"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "はぁ……はぁ……。\r\nここが\u0007y002n05月閃女学館……。",
+      "en_original": "*pant* *pant* So, this is \u0007y002n21Gessen Girls' Academy...",
+      "en": "*pant* *pant* So, this is \u0007y002n21Gessen Girls' Academy..."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あれれー？\r\n飛鳥ちん１人？",
+      "en_original": "Whoa, Asuka? You're, like, seriously here all by yourself?",
+      "en": "Whoa, Asuka? You're, like, seriously here all by yourself?"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "まあ、やっぱ、柳生ちんはあの怪我じゃムリかあー。",
+      "en_original": "Guess with Yaggie's injuries, it would have been\nimpossible, huh?",
+      "en": "Guess with Yaggie's injuries, it would have been\nimpossible, huh?"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ってか、飛鳥ちんもボロボロじゃーん。\r\nそんなんであたしに勝てる訳ないっしょ。",
+      "en_original": "You're looking pretty grody too, y'know! You don't think\nyou're gonna win, do you?",
+      "en": "You're looking pretty grody too, y'know! You don't think\nyou're gonna win, do you?"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……勝負はやってみなきゃわからないよ。",
+      "en_original": "Only one way to find out.",
+      "en": "Only one way to find out."
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あー、飛鳥ちんって１人で頑張っちゃうタイプだー。\r\nえらいなー。マジリスペクトだよー。",
+      "en_original": "Oh, you're all,  \"push it to the limit\" and junk, yeah? That's\nawesome! You get snaps for that.",
+      "en": "Oh, you're all,  \"push it to the limit\" and junk, yeah? That's\nawesome! You get snaps for that."
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "でも、なんもしないで帰すとかはありえないし。\r\nさくっと殺っちゃおっか。",
+      "en_original": "But you know what we gotta do here, right? Like, I'm\ntotally gonna have to kill ya.",
+      "en": "But you know what we gotta do here, right? Like, I'm\ntotally gonna have to kill ya."
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……私は負けない。\r\nみんなのためにも負けるもんか！",
+      "en_original": "...Do your worst. My friends need me here, and I WON'T\ngive in!",
+      "en": "...Do your worst. My friends need me here, and I WON'T\ngive in!"
+    }
+  ]
+}

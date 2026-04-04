@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0021_In01C02No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0021_In01C02No05.bin/payload.json",
+    "en_sha256": "23994f8bcba629b0c9b34ae7999b60882e7b1c4948da86c9d31078c49ae30971",
+    "jp_sha256": "0098b965eaa6aff4633dfe1c03ca4952b85c93a08b0735dbb694acd00c5652a5",
+    "archive": "script_inter_01.cat",
+    "entry": "0021_In01C02No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "わしの篭手は、\n黒影様と暮らしていた頃に授かった物です。",
+      "en_original": "Master Kurokage gave me my gauntlets back when he first\nadopted me.",
+      "en": "Master Kurokage gave me my gauntlets back when he first\nadopted me."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "詳しい出処は不明ですが、\nとある善忍の夫妻から譲り受けたそうです。",
+      "en_original": "I don't know where they were made exactly, but I think he\ngot them from a good shinobi couple.",
+      "en": "I don't know where they were made exactly, but I think he\ngot them from a good shinobi couple."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "なんでも、\n篭手と具足で一対になった装具の\n片割れだそうです。",
+      "en_original": "Supposedly, whoever made the gauntlets also made a pair\nof greaves to go with them as a set.",
+      "en": "Supposedly, whoever made the gauntlets also made a pair\nof greaves to go with them as a set."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "もう片方の具足はどこにあるのでしょうか？",
+      "en_original": "I wonder where those greaves are now...",
+      "en": "I wonder where those greaves are now..."
+    }
+  ]
+}

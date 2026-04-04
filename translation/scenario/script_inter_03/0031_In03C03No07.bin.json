@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0031_In03C03No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0031_In03C03No07.bin/payload.json",
+    "en_sha256": "9e3a7b3637e6a831b9a8fcfcb489ffd8ee11ede12cd99ec81b7a1e66f8d53a78",
+    "jp_sha256": "1beef1af1eb68d4d250cf6980295ddec57389c026124bce9626a544b23220412",
+    "archive": "script_inter_03.cat",
+    "entry": "0031_In03C03No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "ねえ、あ、あの……さ。\nキ、キ、キ、キ、キ、キ……。",
+      "en_original": "H-hey, erm...wh-what does a k-k-k-k-k-...",
+      "en": "H-hey, erm...wh-what does a k-k-k-k-k-..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "キスってどんな味なのかな！？",
+      "en_original": "What does a kiss taste like?!",
+      "en": "What does a kiss taste like?!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "あっ！　ち、違っ！　そのっ！\n小説のネタぁぁああああっ！\nじゃなくって！",
+      "en_original": "Ah! N-no! I mean, it's for my novel... I mean, no!!",
+      "en": "Ah! N-no! I mean, it's for my novel... I mean, no!!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "ば、バイトの面接で聞かれた時のために\n一応知っとかないとな～。\nなんて思ってサ！",
+      "en_original": "I just thought I, um, might have to know for a job\ninterview, you know?!",
+      "en": "I just thought I, um, might have to know for a job\ninterview, you know?!"
+    }
+  ]
+}

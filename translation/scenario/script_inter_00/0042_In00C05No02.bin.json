@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0042_In00C05No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0042_In00C05No02.bin/payload.json",
+    "en_sha256": "c52dc2285c675864794e1673bb1e8f57476810000b6bad0c36e9703d40e13789",
+    "jp_sha256": "745925567fa05c65675760cde2530cb13d32dcc7a4de86d9ae66314cdb1e6d74",
+    "archive": "script_inter_00.cat",
+    "entry": "0042_In00C05No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "勝負は相手との戦いに思えて\n実は己自身との対立でもある。",
+      "en_original": "In combat, it is most tempting to focus solely on the\nopponent. But remember, you fight yourself as well.",
+      "en": "In combat, it is most tempting to focus solely on the\nopponent. But remember, you fight yourself as well."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "ピンチはうぬの弱さが生み出していると思え。\nもっと自身と向き合うのだ。",
+      "en_original": "Your weaknesses will place you in danger if you neglect to\ncontrol them. Face yourself first.",
+      "en": "Your weaknesses will place you in danger if you neglect to\ncontrol them. Face yourself first."
+    }
+  ]
+}

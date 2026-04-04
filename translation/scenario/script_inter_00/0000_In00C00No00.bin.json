@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0000_In00C00No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0000_In00C00No00.bin/payload.json",
+    "en_sha256": "70e60e1efaa5aa46ac8b7f92f837f42e3fa2f656c14678c34dff117b314654a8",
+    "jp_sha256": "08dd21bf69a9d9bf1f4a44271c65ac618b9be10714ff2204c4e04b3c65e591d3",
+    "archive": "script_inter_00.cat",
+    "entry": "0000_In00C00No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "もう学年末かぁ……。\nそろそろ進級試験の勉強しなくちゃなぁ……。",
+      "en_original": "It's the end of the school year already... I have to start\nstudying for the finals...",
+      "en": "It's the end of the school year already... I have to start\nstudying for the finals..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "来年度はいよいよ３年生だし、\n最高学年としてみんなを守れるように\n頑張らなきゃね！",
+      "en_original": "Next year, I'll be a 3rd-Year student. I'll do my best to\nprotect my friends and all my juniors!",
+      "en": "Next year, I'll be a 3rd-Year student. I'll do my best to\nprotect my friends and all my juniors!"
+    }
+  ]
+}

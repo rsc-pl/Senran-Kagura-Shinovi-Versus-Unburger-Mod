@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0008_In03C01No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0008_In03C01No00.bin/payload.json",
+    "en_sha256": "f5e52f05f74ac4d6e6885fd639150a04f4f23bd151b55232039706ef814795cf",
+    "jp_sha256": "2aab425c172b5dc8f5ec1730fe572fe322ac6f12b4fb827f38a4499a2e620234",
+    "archive": "script_inter_03.cat",
+    "entry": "0008_In03C01No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "この洞窟、ちょうど良い感じに暗室なので\nもやし栽培を始めてみましたの。",
+      "en_original": "Since this cave is so nice and dark, I've started cultivating\nbean sprouts.",
+      "en": "Since this cave is so nice and dark, I've started cultivating\nbean sprouts."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "このもやしたちの芽……。\n可愛らしいったらありませんわ！\nつい名前をつけてしまいました。",
+      "en_original": "Look at their little shoots... Aren't they so cute?! I\ncouldn't help but name them.",
+      "en": "Look at their little shoots... Aren't they so cute?! I\ncouldn't help but name them."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "こちらが、もやし次郎で、\nこちらがもやし大吾朗、\nそしてこちらがもや子で……。",
+      "en_original": "This is Beanjamin, this is Sproutacus, this is Poddycake...",
+      "en": "This is Beanjamin, this is Sproutacus, this is Poddycake..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "あぁ、食べてしまいたいほど可愛いですわ……。",
+      "en_original": "Oh, I could just gobble them up...",
+      "en": "Oh, I could just gobble them up..."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0002_In01C00No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0002_In01C00No02.bin/payload.json",
+    "en_sha256": "12e15422def53793ae4d6645fe081b36ac3f905a4aa07ffaddc20e3f4b08191a",
+    "jp_sha256": "d236c9024bec1e46e0a5a180efead674a0bf943d91c856dfb1fc66bd4b53b9aa",
+    "archive": "script_inter_01.cat",
+    "entry": "0002_In01C00No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "前回は邪魔が入りましたが、\n半蔵学院との決着は日を改めて、\n付けさせていただきます。",
+      "en_original": "We will settle accounts with Hanzō another day, when\nthere are not quite so many...interruptions.",
+      "en": "We will settle accounts with Hanzō another day, when\nthere are not quite so many...interruptions."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "悪忍に庇われるなど、\n善忍として生き恥を晒すようなもの……。",
+      "en_original": "\"Good\" shinobi, rescued by evil shinobi... They should all be\nashamed.",
+      "en": "\"Good\" shinobi, rescued by evil shinobi... They should all be\nashamed."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "二度と善忍と名乗れないよう、\n次こそ息の根を止めてみせます！",
+      "en_original": "When I finish them off, they'll defile the name of good no\nlonger!",
+      "en": "When I finish them off, they'll defile the name of good no\nlonger!"
+    }
+  ]
+}

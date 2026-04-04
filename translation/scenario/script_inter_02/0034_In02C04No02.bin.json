@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0034_In02C04No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0034_In02C04No02.bin/payload.json",
+    "en_sha256": "c00b7140f724a8a38f5e3a4befd394d1fb3f70130e01e72edea73f95411304c1",
+    "jp_sha256": "6f20251067b5da469ec4661169e358687da0860214b464ab4d065a736b78670f",
+    "archive": "script_inter_02.cat",
+    "entry": "0034_In02C04No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "何で昔の仲間を撃てるのかって？\nそれって絶対、愚問だよ～。",
+      "en_original": "You want to know how I can shoot my ex-friends? Heh.\nSimple.",
+      "en": "You want to know how I can shoot my ex-friends? Heh.\nSimple."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "だって両奈ちゃん達は悪忍だし、\n悪忍が善忍の生徒を撃つのは、\n当たり前のことでしょ～？",
+      "en_original": "We're evil shinobi. Good shinobi are nothing but targets\nnow.",
+      "en": "We're evil shinobi. Good shinobi are nothing but targets\nnow."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "それに両奈ちゃんは、\n命令されたらなんでもこなす\n従順な下僕なんだワン！",
+      "en_original": "Besides, I'll do anything my master orders. Woof!",
+      "en": "Besides, I'll do anything my master orders. Woof!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "もっと命令してワン！",
+      "en_original": "Go ahead, tell me what to do! Woof, woof!",
+      "en": "Go ahead, tell me what to do! Woof, woof!"
+    }
+  ]
+}

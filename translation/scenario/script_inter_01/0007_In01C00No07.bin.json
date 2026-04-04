@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0007_In01C00No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0007_In01C00No07.bin/payload.json",
+    "en_sha256": "9da4a06d31783d1192720eed87b24b625713c548a3f7b34a3cc996372e68420b",
+    "jp_sha256": "3faace81f0330adb47a4148061588f565afebf9e90f509c37fe0dd9893bc11dd",
+    "archive": "script_inter_01.cat",
+    "entry": "0007_In01C00No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "私、趣味で日本舞踊のお稽古を\n受けているのですが……。",
+      "en_original": "I take classical Japanese dance lessons in my spare time.",
+      "en": "I take classical Japanese dance lessons in my spare time."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "流す曲はクラシック曲の方が好みなので\nリズムや動きが混ざり不思議な動きに……。",
+      "en_original": "But I prefer classical Western music to traditional\nJapanese music, and they tell me it shows in my\nmovements and rhythm.",
+      "en": "But I prefer classical Western music to traditional\nJapanese music, and they tell me it shows in my\nmovements and rhythm."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "荘厳でダイナミックな日本舞踊……。",
+      "en_original": "The solemnity of Japanese dance, coupled with Western\ndynamism...",
+      "en": "The solemnity of Japanese dance, coupled with Western\ndynamism..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "なかなか面白いですよ。",
+      "en_original": "It's quite a heavenly experience.",
+      "en": "It's quite a heavenly experience."
+    }
+  ]
+}

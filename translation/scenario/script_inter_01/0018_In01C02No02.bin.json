@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0018_In01C02No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0018_In01C02No02.bin/payload.json",
+    "en_sha256": "6c3068cdf73394c14c15c85ceeb4b0b274e6071299aba6ee6bb4c29993b6ae0b",
+    "jp_sha256": "0641bf991da3e5b71070c5a9ab5af2cdfb72e8faa64c5dddec62c678644bd311",
+    "archive": "script_inter_01.cat",
+    "entry": "0018_In01C02No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "わしの弟妹たちは今も元気じゃろうか……。",
+      "en_original": "I wonder if my brothers and sisters are doing all right...",
+      "en": "I wonder if my brothers and sisters are doing all right..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "引き取られた家が忍の一族である以上、\n恐らく忍として育てられているかも……。",
+      "en_original": "They all got adopted by shinobi — extended family of\nmine — so they might grow up to be shinobi too.",
+      "en": "They all got adopted by shinobi — extended family of\nmine — so they might grow up to be shinobi too."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "両親のこともありますし、\n弟、妹たちには忍の道を歩んで\n欲しくないですね……。",
+      "en_original": "I don't want that for them, though. It's dangerous work.\nThat's why we were all adopted in the first place.",
+      "en": "I don't want that for them, though. It's dangerous work.\nThat's why we were all adopted in the first place."
+    }
+  ]
+}

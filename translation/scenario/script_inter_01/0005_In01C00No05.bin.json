@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0005_In01C00No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0005_In01C00No05.bin/payload.json",
+    "en_sha256": "ebe87c9dce8f868578d68b9cf9a4f2e27d28ed25ac5bef649454e05e809b5dba",
+    "jp_sha256": "21627b073e609efd88d7689116353c6b08fda35299cce69cba1abdbce07e67a7",
+    "archive": "script_inter_01.cat",
+    "entry": "0005_In01C00No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "正義とは何か……。",
+      "en_original": "What is righteousness?",
+      "en": "What is righteousness?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "幼い頃から幾度となく\n自問自答してきた疑問ですが、\n未だに答えが出ていません。",
+      "en_original": "I've been asking myself that for years, but I have yet to\nfind a good enough answer.",
+      "en": "I've been asking myself that for years, but I have yet to\nfind a good enough answer."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "いつか答えがわかる時が来るのでしょうか……？",
+      "en_original": "Will I ever find what I'm looking for...?",
+      "en": "Will I ever find what I'm looking for...?"
+    }
+  ]
+}

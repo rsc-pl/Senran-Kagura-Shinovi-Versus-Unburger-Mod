@@ -1,0 +1,785 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0023_script_sto_02_209_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0023_script_sto_02_209_d_no_00_demo.bin/payload.json",
+    "en_sha256": "530ab196b14ca32edf2e1493f95afc853e140087c26b538f4b3f403263bc66a7",
+    "jp_sha256": "6f188da2b5743a0664f74dc31329a49c8efcf77085c054e60f87051926ca6f69",
+    "archive": "script_story_02.cat",
+    "entry": "0023_script_sto_02_209_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "この世界には\u0007y011n02妖魔というものがいる。▽\n\n妖魔とは忍同士の戦いから生まれる膿のような存在だ。▽\n\r\n忍が\u0007y008n03忍結界の中で流した血を養分として\nこの世に生を受ける。\r▽\n\nあの怨楼血も妖魔の一種なのだ。\r□",
+      "en_original": "In this world, there are beasts called \u0007y011n04yōma.▽\n\nYōma come from a special type of energy, which is born from\nthe sparks that fly between shinobi.▽\n\nThe blood drawn from a shinobi, while inside a \u0007y008n15shinobi barrier,\ncan bring a yōma into this world.▽\n\nOrochi, who destroyed our school, is one of them.□",
+      "en": "In this world, there are beasts called \u0007y011n04yōma.▽\n\nYōma come from a special type of energy, which is born from\nthe sparks that fly between shinobi.▽\n\nThe blood drawn from a shinobi, while inside a \u0007y008n15shinobi barrier,\ncan bring a yōma into this world.▽\n\nOrochi, who destroyed our school, is one of them.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901906",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "あれは私が小学生のときだった。\r▽\n\n幼なじみの忌夢と裏山で遊んでいると、\n妙に生臭い風が吹い\rた。▽\n\n\u0007v1901906雅緋「何これ？」□",
+      "en_original": "I learned all about them when I was a child.▽\n\nWhile Imu and I were playing on the far side of a mountain\nnear our homes, we caught a raw scent on the breeze.▽\n\n\u0007v1901906\"What is this?\"□",
+      "en": "I learned all about them when I was a child.▽\n\nWhile Imu and I were playing on the far side of a mountain\nnear our homes, we caught a raw scent on the breeze.▽\n\n\u0007v1901906\"What is this?\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私が辺りを見渡すと、いきなり黒い塊が、\n空から降ってきた。▽\r\n\r\n黒い塊にはいくつもの手足が生えて、\nもぞもぞと気持ち悪く蠢\rいていた。□",
+      "en_original": "As I took a cautious look around, a black clump fell from the\nsky.▽\n\nThe clump had many arms and legs all slithering about. □",
+      "en": "As I took a cautious look around, a black clump fell from the\nsky.▽\n\nThe clump had many arms and legs all slithering about. □"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "まるで悪い夢を見ているかのようだった。▽\n\n私が凍りついたように動けなくなると、\n黒い塊は奇声を上げて突っ込んできた。□",
+      "en_original": "It was like something out of a nightmare.▽\n\nI froze in terror. The black monster screeched a fearsome cry\nand lunged at me.□",
+      "en": "It was like something out of a nightmare.▽\n\nI froze in terror. The black monster screeched a fearsome cry\nand lunged at me.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901941",
+          "speaker_key": "miyabi_mother",
+          "speaker": "Miyabi's Mother",
+          "speaker_jp": "雅緋母",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi's Mother"
+      ],
+      "jp": "\u0007v1901941雅緋母「逃げて！」\r▽\n\n襲いかかってきた黒い塊に対し、\n私の母が身代わりとなって立ちはだかった。▽\n\r\n帰りが遅くなった私たちを心配して迎えにきたのだろう。\r□",
+      "en_original": "\u0007v1901941\"Run!!\"▽\n\nMy mother rushed in out of nowhere, throwing herself in the\npath of the monster.▽\n\nI'd played outside too late. She'd come to find me.□",
+      "en": "\u0007v1901941\"Run!!\"▽\n\nMy mother rushed in out of nowhere, throwing herself in the\npath of the monster.▽\n\nI'd played outside too late. She'd come to find me.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901907",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007v1901907雅緋「お母さん！」\r▽\n\nそう声にしたとき、血飛沫が上がった。\r▽\n\n母は私のすぐ目の前で、黒い塊に頭を握り潰された。\r□",
+      "en_original": "\u0007v1901907\"MOTHER!\"▽\n\nBefore I finished screaming, her blood sprayed everywhere.▽\n\nThe monster crushed my mother's head, right in front of my\neyes.□",
+      "en": "\u0007v1901907\"MOTHER!\"▽\n\nBefore I finished screaming, her blood sprayed everywhere.▽\n\nThe monster crushed my mother's head, right in front of my\neyes.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "頭のない母の体が地面に倒れると、\n黒い塊は私にも爪を向けて\rきた。▽\r\n\r\n死ぬ。\r\n私も死ぬ。\r▽\n\nそう観念したときだった。\r□",
+      "en_original": "Mother's headless corpse fell to the ground. The black demon\nbared its fangs at me.▽\n\nI'm going to die, I thought. I'm going to die.▽\n\nThat was all that played in my head, over and over. And then...□",
+      "en": "Mother's headless corpse fell to the ground. The black demon\nbared its fangs at me.▽\n\nI'm going to die, I thought. I'm going to die.▽\n\nThat was all that played in my head, over and over. And then...□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "黒い塊は瞬きする間に、バラバラに切り刻まれた。\r□",
+      "en_original": "In the blink of an eye, the black monster flew backwards in\npieces.□",
+      "en": "In the blink of an eye, the black monster flew backwards in\npieces.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901937",
+          "speaker_key": "miyabi_father",
+          "speaker": "Miyabi's Father",
+          "speaker_jp": "雅緋父",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901938",
+          "speaker_key": "miyabi_father",
+          "speaker": "Miyabi's Father",
+          "speaker_jp": "雅緋父",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi's Father"
+      ],
+      "jp": "\u0007v1901937雅緋父「……大丈夫か」\r▽\n\n私の父が血まみれの刀を鞘に収めた。\r▽\n\n\u0007v1901938雅緋父「……この山には入ってはならないと言ったはずだ」\r▽\n\n現役トップの\u0007y010n02悪忍であり、\n蛇女の学園長……それが私の父だ。▽\n\r\n父の手にかかれば、\u0007y011n02妖魔の命も一瞬だった。\r□",
+      "en_original": "\u0007v1901937\"...Are you all right?\"▽\n\nFather sheathed his bloodied sword.▽\n\n\u0007v1901938\"...I told you — never set foot on this mountain!\"▽\n\nBack then, my father was the highest-ranking \u0007y010n12evil shinobi and\nthe Hebijo principal.▽\n\nHe killed \u0007y011n04yōma on sight.□",
+      "en": "\u0007v1901937\"...Are you all right?\"▽\n\nFather sheathed his bloodied sword.▽\n\n\u0007v1901938\"...I told you — never set foot on this mountain!\"▽\n\nBack then, my father was the highest-ranking \u0007y010n12evil shinobi and\nthe Hebijo principal.▽\n\nHe killed \u0007y011n04yōma on sight.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "父は上着を脱ぐと母の亡骸にそっとかけた。\r\nその行為を見て、私は我に返った。▽\r\n\r\n母が死んだ。\r▽\n\n私をかばって死んだ。\r\n頭を潰されて無残に死んだ。\r□",
+      "en_original": "Father placed his coat over Mother's corpse. It hadn't\nregistered until then, but...▽\n\nMother was dead.▽\n\nShe'd died protecting me. That thing had killed her without\nmercy, had crushed her head like she was nothing.□",
+      "en": "Father placed his coat over Mother's corpse. It hadn't\nregistered until then, but...▽\n\nMother was dead.▽\n\nShe'd died protecting me. That thing had killed her without\nmercy, had crushed her head like she was nothing.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "悲しみと絶望が私の心から一気に噴き出そうとした。▽\n\nそのときだった。▽\n\n半狂乱になりそうな私を、\n父がきつく抱き締めてくれた。□",
+      "en_original": "My heart, my mind, everything inside me felt cold and hot and\nready to explode.▽\n\nAnd then, at that moment...▽\n\nJust as my mind was about to break, Father threw his arms\naround me.□",
+      "en": "My heart, my mind, everything inside me felt cold and hot and\nready to explode.▽\n\nAnd then, at that moment...▽\n\nJust as my mind was about to break, Father threw his arms\naround me.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901939",
+          "speaker_key": "miyabi_father",
+          "speaker": "Miyabi's Father",
+          "speaker_jp": "雅緋父",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901908",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi's Father",
+        "Miyabi"
+      ],
+      "jp": "\u0007v1901939雅緋父「\u0007y011n02妖魔との戦いは忍の宿命だ。\n　　　　仇を討ちたいと思うのな\rら、カグラとなって戦え」▽\r\n\r\n\u0007v1901908雅緋「カグラ？」▽\n\r\nカグラ……初めて聞く言葉によって、\n不思議と悲しみが治まっていった。\r□",
+      "en_original": "\u0007v1901939\"It is our destiny as shinobi to fight against \u0007y011n04yōma. If you wish\nfor vengeance, then become a Kagura and fight.\"▽\n\n\u0007v1901908\"Kagura?\"▽\n\nKagura... I'd never heard the word before, but somehow, just\nthe sound of it suppressed my sorrow.□",
+      "en": "\u0007v1901939\"It is our destiny as shinobi to fight against \u0007y011n04yōma. If you wish\nfor vengeance, then become a Kagura and fight.\"▽\n\n\u0007v1901908\"Kagura?\"▽\n\nKagura... I'd never heard the word before, but somehow, just\nthe sound of it suppressed my sorrow.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901909",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901940",
+          "speaker_key": "miyabi_father",
+          "speaker": "Miyabi's Father",
+          "speaker_jp": "雅緋父",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Miyabi's Father"
+      ],
+      "jp": "そのカグラになれば、妖魔と戦えるらしい。▽\n\n母の仇をとる手段があるのなら、\nメソメソと泣いている場合ではない。▽\n\n\u0007v1901909雅緋「やる。やるよ。私、カグラになる」▽\n\n\u0007v1901940雅緋父「カグラへの道のりは険しく、\n　　　　誰でも辿り着けるものではない。\n　　　　まず、最強の\u0007y006n03忍学校の選抜筆頭になってみせろ」□",
+      "en_original": "If I could become a Kagura, I could fight against yōma.▽\n\nIf I wanted revenge for Mother, I wouldn't have time to cry.▽\n\n\u0007v1901909\"I'll... I'll do it. I'll become a Kagura!\"▽\n\n\u0007v1901940\"The road of the Kagura is a harsh one. Not everyone can reach\nthe end of it. First, become the Elite class leader of the\nstrongest \u0007y006n14shinobi school.\" □",
+      "en": "If I could become a Kagura, I could fight against yōma.▽\n\nIf I wanted revenge for Mother, I wouldn't have time to cry.▽\n\n\u0007v1901909\"I'll... I'll do it. I'll become a Kagura!\"▽\n\n\u0007v1901940\"The road of the Kagura is a harsh one. Not everyone can reach\nthe end of it. First, become the Elite class leader of the\nstrongest \u0007y006n14shinobi school.\" □"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私は父の言葉に頷いた。▽\n\n一刻でも早く、最短距離で、私はカグラになる。▽\n\nそして、妖魔を一匹残らず殲滅してやるんだ。□",
+      "en_original": "I nodded at Father's words.▽\n\nI vowed to become a Kagura as quickly as possible.▽\n\nAnd to annihilate every last \u0007y011n04yōma.□",
+      "en": "I nodded at Father's words.▽\n\nI vowed to become a Kagura as quickly as possible.▽\n\nAnd to annihilate every last \u0007y011n04yōma.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "母が死んでからというもの、私は父の考えた\n修行のメニューを、１日も休むことなく続けた。▽\n\r\nその甲斐もあって、中学卒業後は蛇女に入学し、\n１年生にして選抜筆頭となった。\r▽\n\nはっきりとした目的の強さが、私をどんどん高みへと\n押し上げてくれた。□",
+      "en_original": "Every day after Mother's death, I followed Father's lessons\nwithout ever stopping to rest.▽\n\nAnd as a result, I earned admission into Hebijo and became its\nElite class' leader in my first year.▽\n\nThe strength of my purpose drove me ever upward.□",
+      "en": "Every day after Mother's death, I followed Father's lessons\nwithout ever stopping to rest.▽\n\nAnd as a result, I earned admission into Hebijo and became its\nElite class' leader in my first year.▽\n\nThe strength of my purpose drove me ever upward.□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、それでもまだ足りない。\r▽\n\n父ははっきりと教えてくれなかったが、\nカグラとは忍の最高位\rのことらしい。▽\n\r\nそこまで辿り着くには、もっと鍛えなければならないし、\n実績を積み上げて周囲に認められる必要もある。□",
+      "en_original": "But it wasn't enough.▽\n\nFather hadn't explained this to me, but Kagura is apparently\nthe highest rank of shinobi.▽\n\nTo reach that, I would need to train even more, gain more\nexperience, and earn more recognition from the people around\nme.□",
+      "en": "But it wasn't enough.▽\n\nFather hadn't explained this to me, but Kagura is apparently\nthe highest rank of shinobi.▽\n\nTo reach that, I would need to train even more, gain more\nexperience, and earn more recognition from the people around\nme.□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "コツコツと任務を重ねていたとき、\n\u0007y009n02善忍の\u0007y005n03忍学生たちと衝突することがあった。\r▽\n\n両陣営ともに激しく血を流す戦いになったのだが……。□",
+      "en_original": "As I embarked on more and more missions, I had a certain\nphysical encounter with a group of \u0007y009n21good shinobi students.▽\n\nBoth sides fought to the bitter end, but...□",
+      "en": "As I embarked on more and more missions, I had a certain\nphysical encounter with a group of \u0007y009n21good shinobi students.▽\n\nBoth sides fought to the bitter end, but...□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……その血に引かれて無数の\u0007y011n02妖魔が現れたのだ。□",
+      "en_original": "...Due to the amount of blood spilled, a \u0007y011n04yōma appeared.",
+      "en": "...Due to the amount of blood spilled, a \u0007y011n04yōma appeared."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私はすぐに母のことを思い出し、\n仇討ちのつもりで迎撃しようとした。\r▽\n\nしかし、\u0007y011n02妖魔の強さは圧倒的で、\n私の攻撃は何１つとして通じなかった。□",
+      "en_original": "Memories of Mother came flooding back. I threw myself at the\ncreature, hell-bent on revenge.▽\n\nBut the \u0007y011n04yōma was far too strong. Nothing I did could harm it.□",
+      "en": "Memories of Mother came flooding back. I threw myself at the\ncreature, hell-bent on revenge.▽\n\nBut the \u0007y011n04yōma was far too strong. Nothing I did could harm it.□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "追い詰められた私の脳裏に、\n\u0007y020n04深淵血塊という秘伝忍法が過ぎった。▽\n\n忍同士は常に\u0007y008n03忍結界という決闘空間で戦っている。▽\n\nそこで倒した敵の血量に応じて、\n忍は戦闘能力を上げることができる。□",
+      "en_original": "In the back of my panicked mind, I remembered the Secret\nNinja Art, \u0007y020n10Blood Riot.▽\n\nShinobi normally battle within a special dimension, an enclosed\nspace undetectable by normal people known as a \u0007y008n07shinobi\n\u0007y008n07barrier.▽\n\nWithin that barrier, the blood of a shinobi's enemy naturally\nbolsters his or her fighting ability.□",
+      "en": "In the back of my panicked mind, I remembered the Secret\nNinja Art, \u0007y020n10Blood Riot.▽\n\nShinobi normally battle within a special dimension, an enclosed\nspace undetectable by normal people known as a \u0007y008n07shinobi\n\u0007y008n07barrier.▽\n\nWithin that barrier, the blood of a shinobi's enemy naturally\nbolsters his or her fighting ability.□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y008n03忍結界内の血量が限界に達した時、\n忍結界は忍血塊となり完全な異空間となる。\r▽\n\nその際、忍血塊内に漂う血を急激に自分へ取り込み、\n戦闘能力を極限まで上げるのが\u0007y020n04深淵血塊だ。□",
+      "en_original": "After a \u0007y008n15shinobi barrier has taken on all the blood it can, it\nbecomes a 'shinobi blood barrier,' the drizzle of red\neffectively clumping together and further solidifying the\ndimension's existence.▽\n\nIf performed properly, \u0007y020n10Blood Riot will have the user absorb all\nexcess blood rapidly, gaining untold levels of fighting power.□",
+      "en": "After a \u0007y008n15shinobi barrier has taken on all the blood it can, it\nbecomes a 'shinobi blood barrier,' the drizzle of red\neffectively clumping together and further solidifying the\ndimension's existence.▽\n\nIf performed properly, \u0007y020n10Blood Riot will have the user absorb all\nexcess blood rapidly, gaining untold levels of fighting power.□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ただ、一度、\u0007y020n04深淵血塊を発動すると、\n精神が蝕まれ暴走し、\r力のコントロールができなくなる。\r▽\n\nさらに、下手をするとそのまま精神が崩壊し、\n廃人になってしまう可能性さえある。\n\r\n\u0007y020n04深淵血塊は非常に使用リスクの高い\u0007y019n04禁伝忍法だった。\r□",
+      "en_original": "But activating such an art also drains the user's self-control\nand self-awareness. It can drive a shinobi to madness and rage.▽\n\nIn the aftermath, the mind can break down for good, leaving\nthe body a hollow, breathing husk.\n\nWith all those risks and more, \u0007y020n10Blood Riot has earned the right\nto be called an \u0007y019n21Anathematic Ninja Art.□",
+      "en": "But activating such an art also drains the user's self-control\nand self-awareness. It can drive a shinobi to madness and rage.▽\n\nIn the aftermath, the mind can break down for good, leaving\nthe body a hollow, breathing husk.\n\nWith all those risks and more, \u0007y020n10Blood Riot has earned the right\nto be called an \u0007y019n21Anathematic Ninja Art.□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、もはや、リスクを心配している場合ではなかった。\r▽\n\n敵味方関係なく次々と\u0007y011n02妖魔に食われていき、\n一緒に任務に参加していた忌夢も、全身にダメージを受けて\n意識を失った。▽\n\r\n私に残された道は\u0007y020n04深淵血塊の発動しかなかった。\r□",
+      "en_original": "But I had no time to think about the risks.▽\n\nThe \u0007y011n04yōma feasted on my foes and allies alike. It severely\nwounded Imu, who had joined me for the mission, until she\npassed out from the pain.▽\n\n\u0007y020n10Blood Riot was my only option.□",
+      "en": "But I had no time to think about the risks.▽\n\nThe \u0007y011n04yōma feasted on my foes and allies alike. It severely\nwounded Imu, who had joined me for the mission, until she\npassed out from the pain.▽\n\n\u0007y020n10Blood Riot was my only option.□"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901910",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007v1901910雅緋「\u0007y019n04禁伝忍法！　\u0007y020n04深淵血塊！」\r□",
+      "en_original": "\u0007v1901910\"\u0007y019n21Anathematic Ninja Art! \u0007y020n10Blood Riot!\"□",
+      "en": "\u0007v1901910\"\u0007y019n21Anathematic Ninja Art! \u0007y020n10Blood Riot!\"□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……それからのことは全く覚えていない。\r▽\n\n精神が暴走した結果、私はまた何もできなかった。\r□",
+      "en_original": "...That's the last thing I remember.▽\n\nEven now, the rest is still a blur.□",
+      "en": "...That's the last thing I remember.▽\n\nEven now, the rest is still a blur.□"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "意識を取り戻してから聞いた話によると、\n現場で生き残っていたのは私と忌夢だけだったという。▽\n\r\n\u0007y011n02妖魔の死体はなかったようで、\n\u0007y020n04深淵血塊の力を持ってしても、\r\n今の私では退けるのがやっとだったのだろう。□",
+      "en_original": "When they found us on the field, Imu and I were the only\nsurvivors.▽\n\nNot a single trace of the \u0007y011n04yōma was found. Whatever I'd done in\nmy previous state had been just barely enough to keep us\nalive.□",
+      "en": "When they found us on the field, Imu and I were the only\nsurvivors.▽\n\nNot a single trace of the \u0007y011n04yōma was found. Whatever I'd done in\nmy previous state had been just barely enough to keep us\nalive.□"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "今もわからないままなのが、私が暴走を鎮めた理由だった。\r▽\n\nもし、力尽きるまで暴れていたら、私は精神だけではなく、\n肉\r体にも大きなダメージを負っていただろう。▽\n\nもしかしたら、死んでいたかもしれない。▽\n\nしかし、私はそうなる前に\u0007y020n04深淵血塊を解いていた。□",
+      "en_original": "I still don't know how I came out of that berserker rage.▽\n\nIf I hadn't calmed down somehow, I'd have wrecked my body as\nwell as my mind.▽\n\nI may even have died.▽\n\nBut before that could happen, I'd somehow, in some way,\nmanaged to end the \u0007y020n10Blood Riot.□",
+      "en": "I still don't know how I came out of that berserker rage.▽\n\nIf I hadn't calmed down somehow, I'd have wrecked my body as\nwell as my mind.▽\n\nI may even have died.▽\n\nBut before that could happen, I'd somehow, in some way,\nmanaged to end the \u0007y020n10Blood Riot.□"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ほとんどの記憶は蘇ったが、\n今もそのことだけは思い出せない。▽\n\n何か大切なこと……。\n大切なことが起こっていたような気は\nするのだが……。□",
+      "en_original": "Since then, I've pieced together most of my memories, but I\nstill have no idea what truly happened.▽\n\nI have a sense, this maddening sense, that I've forgotten\nsomething important...□",
+      "en": "Since then, I've pieced together most of my memories, but I\nstill have no idea what truly happened.▽\n\nI have a sense, this maddening sense, that I've forgotten\nsomething important...□"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、今の私にとって最も大切なのは、\n記憶の１ピースではなく、蛇女の誇りを取り戻すことだ。▽\n\r\n\u0007y020n04深淵血塊を使いこなせていれば、\n私はずっと選抜筆頭で半蔵の\r連中に負けることもなかった。▽\n\r\nだから、蛇女の名誉が傷ついたのも、\n全ては私の力不足が原因\rなのだ。□",
+      "en_original": "But what's most important now is to restore Hebijo's pride.▽\n\nIf I'd been better able to control \u0007y020n10Blood Riot, I would've\ncontinued on as leader of Hebijo's Elite, and the academy\nwould never have lost to Hanzō.▽\n\nThe stain on its name all stems from my own weakness.□",
+      "en": "But what's most important now is to restore Hebijo's pride.▽\n\nIf I'd been better able to control \u0007y020n10Blood Riot, I would've\ncontinued on as leader of Hebijo's Elite, and the academy\nwould never have lost to Hanzō.▽\n\nThe stain on its name all stems from my own weakness.□"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901911",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "だから、私は半蔵を潰さねばならない。\r\n抜忍たちも完膚なきまで潰す必要がある。\r▽\n\n蛇女を最強の\u0007y006n03忍学校として、選抜筆頭になるために、\n立ち止まっている暇などない。▽\r\n\r\n\u0007v1901911雅緋「そして、なる。私はカグラに。\n　　　\u0007y011n02妖魔を殲滅するカグラに」□",
+      "en_original": "That's why I must crush Hanzō.▽\n\nI will stop at nothing to return Hebijo to its former glory, to\nmake it the strongest \u0007y006n14shinobi school and become leader of its\nElite class once again.▽\n\n\u0007v1901911\"And I will become one. I'll become a Kagura and annihilate\nevery last \u0007y011n04yōma from this earth!\"□",
+      "en": "That's why I must crush Hanzō.▽\n\nI will stop at nothing to return Hebijo to its former glory, to\nmake it the strongest \u0007y006n14shinobi school and become leader of its\nElite class once again.▽\n\n\u0007v1901911\"And I will become one. I'll become a Kagura and annihilate\nevery last \u0007y011n04yōma from this earth!\"□"
+    }
+  ]
+}

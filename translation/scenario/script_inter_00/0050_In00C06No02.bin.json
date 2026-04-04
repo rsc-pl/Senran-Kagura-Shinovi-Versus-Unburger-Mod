@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0050_In00C06No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0050_In00C06No02.bin/payload.json",
+    "en_sha256": "1028737f263860506f243fe41efe1ac86381edddbf6d726407b264945917184c",
+    "jp_sha256": "6805ee37da0f5bca714680d5dbbde0d6a3f2e9f9a5dcccab1ca2a57168b03e38",
+    "archive": "script_inter_00.cat",
+    "entry": "0050_In00C06No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "死者がでなかったのがなによりだ\nただ５人ともかなりの深手だ……。",
+      "en_original": "Well, at least nobody died, but just look at the lot of\nyou...",
+      "en": "Well, at least nobody died, but just look at the lot of\nyou..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "学校関係者の俺がお前たちに\n棄権しろとは言えないが……。\nただこれだけは伝えておく。",
+      "en_original": "I know how much is at stake here for all of us, including\nmyself, but just let me say one thing...",
+      "en": "I know how much is at stake here for all of us, including\nmyself, but just let me say one thing..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "無茶をし過ぎるなよ。",
+      "en_original": "Don't push yourselves too hard.",
+      "en": "Don't push yourselves too hard."
+    }
+  ]
+}

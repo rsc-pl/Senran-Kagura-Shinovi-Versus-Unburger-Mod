@@ -1,0 +1,1050 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0012_script_sto_01_104_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0012_script_sto_01_104_a_st_00_demo.bin/payload.json",
+    "en_sha256": "cfccf6bbd59e0f3f40bedf4d68440e03b27df1dc3f355b4e44827ae27eb1ff25",
+    "jp_sha256": "3a7c24ebfb789536f3d274ae7ae2893d5183d1289c414bfe962d82fe13276511",
+    "archive": "script_story_01.cat",
+    "entry": "0012_script_sto_01_104_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ここが\u0007y000n04半蔵学院ですね。",
+      "en_original": "This is \u0007y000n13Hanzō Academy, is it?",
+      "en": "This is \u0007y000n13Hanzō Academy, is it?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "しかし、こうも簡単に侵入できるとは……。\r\n\u0007y009n02善忍の学校のくせにセキュリティーが甘いようですね。",
+      "en_original": "For a shinobi school of such repute, they certainly don't\ncare much for security.",
+      "en": "For a shinobi school of such repute, they certainly don't\ncare much for security."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "残念！\r\nそんなことありません！",
+      "en_original": "Ha! Wrong!",
+      "en": "Ha! Wrong!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あなたたちが侵入したのはちゃんと気づいたもんね。",
+      "en_original": "We've been watching you since you got here.",
+      "en": "We've been watching you since you got here."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "威張って言うほどのことではありません。\r\n別に気配を消していたわけではないので。",
+      "en_original": "Am I supposed to be impressed? It's not like we've been\nhiding our presence.",
+      "en": "Am I supposed to be impressed? It's not like we've been\nhiding our presence."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あなたは忍みたいだけど……。\r\n\u0007y000n04半蔵学院になんの用？",
+      "en_original": "You're a shinobi, right? What brings you to \u0007y000n05Hanzō\n\u0007y000n07Academy?",
+      "en": "You're a shinobi, right? What brings you to \u0007y000n05Hanzō\n\u0007y000n07Academy?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "私の名は雪泉。\r\n\u0007y002n07死塾月閃女学館を束ねております。",
+      "en_original": "My name is Yumi. I am the Elite team leader at \u0007y002n06Gessen\n\u0007y002n14Girls' Academy.",
+      "en": "My name is Yumi. I am the Elite team leader at \u0007y002n06Gessen\n\u0007y002n14Girls' Academy."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私は飛鳥。\r\n\u0007y000n04半蔵学院の選抜チームの一員だよ。",
+      "en_original": "I'm Asuka. I'm one of the Elite members around here.",
+      "en": "I'm Asuka. I'm one of the Elite members around here."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "飛鳥さん。\r\n今日は\u0007y000n04半蔵学院に\u0007y007n03学炎祭を申し込みにきました。",
+      "en_original": "Asuka. We've come to challenge \u0007y000n13Hanzō Academy to a\n\u0007y007n21Shinobi Battle Royale.",
+      "en": "Asuka. We've come to challenge \u0007y000n13Hanzō Academy to a\n\u0007y007n21Shinobi Battle Royale."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "えっ？\r\n\u0007y007n03学炎祭！？",
+      "en_original": "What? A \u0007y007n21Shinobi Battle Royale?!",
+      "en": "What? A \u0007y007n21Shinobi Battle Royale?!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ふっ。\r\nそんなに構えなくても結構ですよ。",
+      "en_original": "Heh. No need to look so nervous.",
+      "en": "Heh. No need to look so nervous."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "今日はあくまでご挨拶に伺ったまでですから。",
+      "en_original": "Today, we've simply come to issue the challenge. Nothing\nmore.",
+      "en": "Today, we've simply come to issue the challenge. Nothing\nmore."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 26,
+        "speaker_key": "hanzou",
+        "speaker": "Hanzou",
+        "speaker_jp": "半蔵",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "なんじゃつまらんのう！\r\n出し惜しみはいかんぞ、出し惜しみは！",
+      "en_original": "Aw, come on! No sense holdin' back! You've come an awful\nlong way, after all!",
+      "en": "Aw, come on! No sense holdin' back! You've come an awful\nlong way, after all!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "この声は！？",
+      "en_original": "That voice...!",
+      "en": "That voice...!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "じ、じっちゃん！？",
+      "en_original": "G-Grandpa!",
+      "en": "G-Grandpa!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 26,
+        "speaker_key": "hanzou",
+        "speaker": "Hanzou",
+        "speaker_jp": "半蔵",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "とうとう始まるんじゃな！\r\n史上初、同じ\u0007y009n02善忍同士の戦いが！",
+      "en_original": "Ha! Finally, here we go! The first official battle between\n\u0007y009n12good shinobi in history!",
+      "en": "Ha! Finally, here we go! The first official battle between\n\u0007y009n12good shinobi in history!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "姿を見せなさい！\r\nこの変態老人！",
+      "en_original": "Show yourself, you filthy old man!",
+      "en": "Show yourself, you filthy old man!"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……変態老人。\r\nひどい言い方だけど事実だから返す言葉がないよ。",
+      "en_original": "\"Filthy old...\" Well, yeah, I guess that is Grandpa for you.\nIt's mean, but...fair.",
+      "en": "\"Filthy old...\" Well, yeah, I guess that is Grandpa for you.\nIt's mean, but...fair."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 26,
+        "speaker_key": "hanzou",
+        "speaker": "Hanzou",
+        "speaker_jp": "半蔵",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "雪泉ちゃん、そんなにワシの姿が見たいか？\r\nどうやらワシの魅力にメロメロのようじゃの？",
+      "en_original": "You really want to see me, Yumi? You're attracted to my\nmusk, are you?",
+      "en": "You really want to see me, Yumi? You're attracted to my\nmusk, are you?"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ふ、ふざけないでください！",
+      "en_original": "S-stop toying with me!",
+      "en": "S-stop toying with me!"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そうだよ！\r\nじっちゃん、ふざけすぎだよ！",
+      "en_original": "Yeah, Grandpa, you're going too far here.",
+      "en": "Yeah, Grandpa, you're going too far here."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "むっ。\r\n飛鳥さん、私に同調しないでください。",
+      "en_original": "Asuka. Don't pretend we're on the same side.",
+      "en": "Asuka. Don't pretend we're on the same side."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "べ、別に同調したわけじゃなくて、思ったことを\n言ったまでだよ。",
+      "en_original": "I-It's not like I'm TRYING to agree with you! We're just\nboth in agreement here.",
+      "en": "I-It's not like I'm TRYING to agree with you! We're just\nboth in agreement here."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 26,
+        "speaker_key": "hanzou",
+        "speaker": "Hanzou",
+        "speaker_jp": "半蔵",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "ワシが雪泉ちゃんの前に姿を現すのは、\nこの間の決着をつけるときじゃ。",
+      "en_original": "I will reveal myself, Yumi, but only when we're ready to\nsettle things.",
+      "en": "I will reveal myself, Yumi, but only when we're ready to\nsettle things."
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 26,
+        "speaker_key": "hanzou",
+        "speaker": "Hanzou",
+        "speaker_jp": "半蔵",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "その方がドラマチックでいいじゃろ？",
+      "en_original": "That'll make things all nice and dramatic, you know?",
+      "en": "That'll make things all nice and dramatic, you know?"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "なるほど。\r\nそれならば、グズグズしている暇はありません。",
+      "en_original": "I see. Then we have no time to waste!",
+      "en": "I see. Then we have no time to waste!"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "みなさん！\r\n\u0007y000n04半蔵学院とは今ここで白黒つけることにします！",
+      "en_original": "Everyone! The decisive battle against \u0007y000n13Hanzō Academy\nbegins now!",
+      "en": "Everyone! The decisive battle against \u0007y000n13Hanzō Academy\nbegins now!"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "はーい！\r\nみのり、いっぱいいっぱい暴れちゃお！",
+      "en_original": "Ooh, I can take 'em! Me! Me! Me!",
+      "en": "Ooh, I can take 'em! Me! Me! Me!"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "えっ？　あんなちっちゃい子が忍なの？\r\nどう見ても子供みたいなのに……。",
+      "en_original": "Huh? That little kid's a shinobi? How old is she?",
+      "en": "Huh? That little kid's a shinobi? How old is she?"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "しつれいな！\r\nみのり子どもじゃないもん！",
+      "en_original": "You're a meanie! I'm not a kid!",
+      "en": "You're a meanie! I'm not a kid!"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "だってワサビとか少しなめられるし！",
+      "en_original": "I can even lick wasabi, a little!",
+      "en": "I can even lick wasabi, a little!"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ブラックコーヒーだって飲めるもん！",
+      "en_original": "And I can have my coffee black!",
+      "en": "And I can have my coffee black!"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ええ？\r\nブラックコーヒー飲めるの？",
+      "en_original": "You take your coffee black? Seriously?",
+      "en": "You take your coffee black? Seriously?"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "うん！\r\nお砂糖とミルクをいっぱい入れればね！",
+      "en_original": "Yup! With LOTS of sugar and milk!",
+      "en": "Yup! With LOTS of sugar and milk!"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "お砂糖とミルクを入れれば、ひばりだって飲めるよ！",
+      "en_original": "Ha! I can drink it too if I do that!",
+      "en": "Ha! I can drink it too if I do that!"
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "だいたいそんなのブラックコーヒーじゃないし。",
+      "en_original": "That's not even what black coffee means!",
+      "en": "That's not even what black coffee means!"
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……やっぱり子供みたい。",
+      "en_original": "...You really are pretty much just a kid.",
+      "en": "...You really are pretty much just a kid."
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ああ、また言った！\r\nみのりのこと、子どもみたいってまた言った！",
+      "en_original": "Oh, there you go again! You called me a kid again, you\nmeanie-pants!",
+      "en": "Oh, there you go again! You called me a kid again, you\nmeanie-pants!"
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……だって。",
+      "en_original": "What do you expect?",
+      "en": "What do you expect?"
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ひばりちゃんの方こそ子どもみたいなくせに！！",
+      "en_original": "You're more like a kid than me!",
+      "en": "You're more like a kid than me!"
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ひ、ひばりは子供じゃないもん！",
+      "en_original": "I-I'm not a kid!",
+      "en": "I-I'm not a kid!"
+    },
+    {
+      "index": 41,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "子どもだよ！",
+      "en_original": "Yes-huh!",
+      "en": "Yes-huh!"
+    },
+    {
+      "index": 42,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "子供じゃないもん！",
+      "en_original": "Nuh-uh!",
+      "en": "Nuh-uh!"
+    },
+    {
+      "index": 43,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "……ひばり、同じレベルになってるぞ。",
+      "en_original": "You both present very convincing arguments.",
+      "en": "You both present very convincing arguments."
+    },
+    {
+      "index": 44,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "だったらどっちが子供か戦って決めようよ！",
+      "en_original": "All right, only one way to settle this! A battle, to decide\nwhich of us is a kid!",
+      "en": "All right, only one way to settle this! A battle, to decide\nwhich of us is a kid!"
+    },
+    {
+      "index": 45,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "いいよ！\r\n望むところだよ！",
+      "en_original": "Yeah! Bring it on!",
+      "en": "Yeah! Bring it on!"
+    },
+    {
+      "index": 46,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ひばりちゃん、泣いても許さないんだから！",
+      "en_original": "And I'm not going to forgive you even if you cry, Hibari!",
+      "en": "And I'm not going to forgive you even if you cry, Hibari!"
+    }
+  ]
+}

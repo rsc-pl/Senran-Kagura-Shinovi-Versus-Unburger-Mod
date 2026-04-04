@@ -1,0 +1,170 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0037_script_sto_02_214_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0037_script_sto_02_214_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "37985e1c6fefc7c8fbf6013ffe5f4d29d9556423cdfda1b523d6e8c5bb3ab023",
+    "jp_sha256": "c1580e27d2f0e2004ab3f6b3d6bfac38208a0e99e4579f1d4b56e6e531df4f83",
+    "archive": "script_story_02.cat",
+    "entry": "0037_script_sto_02_214_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ううう……。\r\n強い……まさか……これほどとは……。",
+      "en_original": "Urgh... How can you be so...so powerful?",
+      "en": "Urgh... How can you be so...so powerful?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……これで月閃は終わりだ。\r\n\u0007y007n03学炎祭のルール通り、校舎を燃やさせてもらう。",
+      "en_original": "...And so falls the noble Gessen. By the rules of the\n\u0007y007n21Shinobi Battle Royale, we will now set your school ablaze.",
+      "en": "...And so falls the noble Gessen. By the rules of the\n\u0007y007n21Shinobi Battle Royale, we will now set your school ablaze."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……む、無念。",
+      "en_original": "...I've...failed everyone...",
+      "en": "...I've...failed everyone..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "半蔵と月閃は片付けた。\r\n蛇女の復権も近いな。",
+      "en_original": "Hanzō and Gessen are finished. Hebijo's vengeance is near.",
+      "en": "Hanzō and Gessen are finished. Hebijo's vengeance is near."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "雅緋、鈴音先生から連絡があった。\r\n抜忍たちの潜伏場所が判明したらしい。",
+      "en_original": "Miyabi, Master Suzune called. They've found the\nrenegades' hideout.",
+      "en": "Miyabi, Master Suzune called. They've found the\nrenegades' hideout."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "そうか。ついにきたか。\r\nいよいよ次は抜忍どもの始末だ。",
+      "en_original": "Is that so? The time has finally come. Let us bring the\nrenegades to justice!",
+      "en": "Is that so? The time has finally come. Let us bring the\nrenegades to justice!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "待っていろよ、焔。",
+      "en_original": "Just you wait, Homura...",
+      "en": "Just you wait, Homura..."
+    }
+  ]
+}

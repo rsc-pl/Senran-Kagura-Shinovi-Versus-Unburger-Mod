@@ -1,0 +1,1336 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0013_script_sto_00_004_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0013_script_sto_00_004_a_st_00_demo.bin/payload.json",
+    "en_sha256": "d5c6c7c82a0c47e8820269812b99ad234fd0746c71c0473821641cb028a74477",
+    "jp_sha256": "b82f3cd625c8a68f954d16d158036a911d961928e15229539c3f9981e0684084",
+    "archive": "script_story_00.cat",
+    "entry": "0013_script_sto_00_004_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "霧夜先生、\u0007y007n03学炎祭ってなんなんですか？",
+      "en_original": "Master Kiriya, what's the \u0007y007n21Shinobi Battle Royale?",
+      "en": "Master Kiriya, what's the \u0007y007n21Shinobi Battle Royale?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "\u0007y007n03学炎祭とは\u0007y006n03忍学校に伝わる、学校対抗の決戦のことだ。",
+      "en_original": "Ah, the \u0007y007n21Shinobi Battle Royale is an old \u0007y006n14shinobi school\ntradition, once known as the School Flame Festival.",
+      "en": "Ah, the \u0007y007n21Shinobi Battle Royale is an old \u0007y006n14shinobi school\ntradition, once known as the School Flame Festival."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "決戦？",
+      "en_original": "What kind of festival?",
+      "en": "What kind of festival?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "そう。\r\n\u0007y007n03学炎祭に参加するのは、\u0007y005n03忍学生の代表５人だ。",
+      "en_original": "Well, to begin with, five \u0007y005n16shinobi students from each\nschool are chosen to take part in a series of battles.",
+      "en": "Well, to begin with, five \u0007y005n16shinobi students from each\nschool are chosen to take part in a series of battles."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "\u0007y007n03学炎祭を申し込まれた学校は、\n自分の陣地に\u0007y008n03忍結界を張って、申し込んだ側を\n迎え撃つ。",
+      "en_original": "The challenged school creates a number of \u0007y008n07shinobi\n\u0007y008n08barriers on campus and defends those barriers from the\nchallengers.",
+      "en": "The challenged school creates a number of \u0007y008n07shinobi\n\u0007y008n08barriers on campus and defends those barriers from the\nchallengers."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "つまり、お前たちは\u0007y000n04半蔵学院に\u0007y008n03忍結界を張り、\n攻め込ん\rでくる月閃と戦うわけだ。",
+      "en_original": "So the five of you will build \u0007y008n16shinobi barriers on \u0007y000n05Hanzō\n\u0007y000n16National Academy grounds and fight against Gessen.",
+      "en": "So the five of you will build \u0007y008n16shinobi barriers on \u0007y000n05Hanzō\n\u0007y000n16National Academy grounds and fight against Gessen."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "最終的に全ての\u0007y008n03忍結界が破られれば、\n\u0007y000n04半蔵学院の校舎に\rは火が放たれ、廃校に追い込まれる\nことになる。",
+      "en_original": "If they manage to destroy all of our barriers, \u0007y000n05Hanzō\n\u0007y000n16National Academy will be burned to the ground.",
+      "en": "If they manage to destroy all of our barriers, \u0007y000n05Hanzō\n\u0007y000n16National Academy will be burned to the ground."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y000n04半蔵学院が廃校……。",
+      "en_original": "Burned to the... What?!",
+      "en": "Burned to the... What?!"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "もし、月閃の攻撃をしのいだ場合、\n今度はお前たちが攻め入る側となる。",
+      "en_original": "But if you ladies can fight Gessen off, it'll be your turn to\nattack them next, on their turf.",
+      "en": "But if you ladies can fight Gessen off, it'll be your turn to\nattack them next, on their turf."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "なんなの……そのお祭り。\r\nお祭りって言ったら、もっと楽しいもののはずなのに。",
+      "en_original": "Wait, so we destroy their school or they destroy ours?\nWhy would anybody want to do that? Aren't festivals\nsupposed to fun?",
+      "en": "Wait, so we destroy their school or they destroy ours?\nWhy would anybody want to do that? Aren't festivals\nsupposed to fun?"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "わたあめとかチョコバナナとか\nソースせんべいとか……。",
+      "en_original": "You know, with cotton candy, and chocolate bananas, and\nrice crackers with that one kind of sauce...",
+      "en": "You know, with cotton candy, and chocolate bananas, and\nrice crackers with that one kind of sauce..."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "イカ焼きとか。",
+      "en_original": "Don't forget the grilled squid.",
+      "en": "Don't forget the grilled squid."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "でも、\u0007y007n03学炎祭なんて初めて聞きました。",
+      "en_original": "So why have we never heard of this before?",
+      "en": "So why have we never heard of this before?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "前回、\u0007y007n03学炎祭が行われたのは５０年前のことだからな。\r\nお前たちが知らないのも無理はない。",
+      "en_original": "You wouldn't have. The last \u0007y007n21Shinobi Battle Royale was 50\nyears ago.",
+      "en": "You wouldn't have. The last \u0007y007n21Shinobi Battle Royale was 50\nyears ago."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも、なんでそんな決戦があるんですか？\r\n学校同士で潰し合う意味がわかりません。",
+      "en_original": "But what's the point of it? Schools destroying each other?\nFor what?",
+      "en": "But what's the point of it? Schools destroying each other?\nFor what?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "……飛鳥。\r\n忍のランクについては知っているな。",
+      "en_original": "...Asuka. You know the ranks of shinobi, yes?",
+      "en": "...Asuka. You know the ranks of shinobi, yes?"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "まず、下忍、中忍、上忍、隠密……それから、\r\nええと……特上忍、最上忍、天上忍、極上忍……\r\nですね。",
+      "en_original": "Yes. First of all, lesser shinobi, then acolyte shinobi,\ngreater shinobi, anointed shinobi, major shinobi, high\nshinobi, superior shinobi and elite shinobi...right?",
+      "en": "Yes. First of all, lesser shinobi, then acolyte shinobi,\ngreater shinobi, anointed shinobi, major shinobi, high\nshinobi, superior shinobi and elite shinobi...right?"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あとは一般的に知られていないランクとして……餓忍、\r\n絶忍、轟忍、虚忍、影忍、殱忍、卍忍、朧忍、\r\n秘忍……。",
+      "en_original": "Oh, and then the secret ranks...Ganin, Zetsunin, Gounin,\nKyonin, Kagenin, Sennin, Manjinin, Oboronin and Hinin...",
+      "en": "Oh, and then the secret ranks...Ganin, Zetsunin, Gounin,\nKyonin, Kagenin, Sennin, Manjinin, Oboronin and Hinin..."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "よく覚えたな。\r\n……では、秘忍の上は？",
+      "en_original": "You remember them well. ...What about the one above\nHinin?",
+      "en": "You remember them well. ...What about the one above\nHinin?"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "えっ？\r\nそんなのあるんですか。",
+      "en_original": "There's a rank above Hinin?",
+      "en": "There's a rank above Hinin?"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "それが忍の頂点と呼ばれる……。",
+      "en_original": "Yes, the very apex of shinobi mastery...",
+      "en": "Yes, the very apex of shinobi mastery..."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "カグラだ。",
+      "en_original": "It's called Kagura.",
+      "en": "It's called Kagura."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……カグラ。",
+      "en_original": "...Kagura.",
+      "en": "...Kagura."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "\u0007y007n03学炎祭はカグラを養成するために考案されたものだと\n言\rわれている。",
+      "en_original": "It's said that the \u0007y007n21Shinobi Battle Royale was created to find\nand elevate Kagura.",
+      "en": "It's said that the \u0007y007n21Shinobi Battle Royale was created to find\nand elevate Kagura."
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……でも、月閃の人たちはカグラになることが目的って\r\nわけじゃなさそうだったけど。",
+      "en_original": "...But do the Gessen students even want to be Kagura? I'm\nnot so sure that they do...",
+      "en": "...But do the Gessen students even want to be Kagura? I'm\nnot so sure that they do..."
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "そうだな。\r\nそもそも月閃は\u0007y009n02善忍を養成する学校だ。",
+      "en_original": "Good question. For one thing, Gessen Academy only trains\n\u0007y009n12good shinobi.",
+      "en": "Good question. For one thing, Gessen Academy only trains\n\u0007y009n12good shinobi."
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "同じ\u0007y009n02善忍を養成する\u0007y000n04半蔵学院に\u0007y007n03学炎祭を仕掛けてくる\n理\r由はない。",
+      "en_original": "They have no good reason to declare a \u0007y007n14Shinobi Battle\n\u0007y007n06Royale on \u0007y000n22Hanzō National Academy, which trains \u0007y009n04good\n\u0007y009n07shinobi as well.",
+      "en": "They have no good reason to declare a \u0007y007n14Shinobi Battle\n\u0007y007n06Royale on \u0007y000n22Hanzō National Academy, which trains \u0007y009n04good\n\u0007y009n07shinobi as well."
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "今回の\u0007y007n03学炎祭……何か裏がありそうですね。",
+      "en_original": "Then there must be some other reason. Something else\nbehind it...",
+      "en": "Then there must be some other reason. Something else\nbehind it..."
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "いずれにしてもだ。\u0007y007n03学炎祭を申し込まれた以上、\n学校を守るためには戦うしかない。",
+      "en_original": "Perhaps. But either way, now that we've been challenged,\nwe have to fight to protect our school.",
+      "en": "Perhaps. But either way, now that we've been challenged,\nwe have to fight to protect our school."
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "学校を燃やされた側の生徒は、永久に忍の資格習得が\n不\r可能になる。",
+      "en_original": "Incidentally, students of the losing school in this contest\ncan never train to become shinobi again in their lives.",
+      "en": "Incidentally, students of the losing school in this contest\ncan never train to become shinobi again in their lives."
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ええっ？　それってつまり、\u0007y007n03学炎祭に負けたら、\n忍になれなくなるってことですか？",
+      "en_original": "No way! So, what, if we lose, we just don't get to be\nshinobi after that? Is that how it works?",
+      "en": "No way! So, what, if we lose, we just don't get to be\nshinobi after that? Is that how it works?"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "そういうことだ。",
+      "en_original": "I'm afraid so.",
+      "en": "I'm afraid so."
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "斑鳩、葛城。今は最終試験のことは忘れて、\n月閃を迎え撃ってくれ。",
+      "en_original": "Ikaruga. Katsuragi. Forget about the final exam. Focus all\nyour efforts on preparing our defense against Gessen.",
+      "en": "Ikaruga. Katsuragi. Forget about the final exam. Focus all\nyour efforts on preparing our defense against Gessen."
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……わかりました。",
+      "en_original": "...Yes. I understand.",
+      "en": "...Yes. I understand."
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "……そうだな。忍になれなくなっちまうんじゃ、\n最終試験も何もないもんな。",
+      "en_original": "Well, no point in studying for a test we wouldn't even get\nto take, right?",
+      "en": "Well, no point in studying for a test we wouldn't even get\nto take, right?"
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "では、話は以上だ。",
+      "en_original": "That'll be all.",
+      "en": "That'll be all."
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……\u0007y007n03学炎祭か。\r\nまた戦いが始まるんだね。",
+      "en_original": "\u0007y007n21Shinobi Battle Royale, huh? Guess we have to fight again,\ndon't we?",
+      "en": "\u0007y007n21Shinobi Battle Royale, huh? Guess we have to fight again,\ndon't we?"
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "心配するな。ひばりはオレが守る。",
+      "en_original": "Don't worry. I'll protect you.",
+      "en": "Don't worry. I'll protect you."
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "う、うん。",
+      "en_original": "Th-thanks.",
+      "en": "Th-thanks."
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "大丈夫だよ！\r\nひばりちゃんだって強くなってるんだから！",
+      "en_original": "It'll be all right, Hibari! You're way stronger than before!",
+      "en": "It'll be all right, Hibari! You're way stronger than before!"
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "そうそう。\r\nどしーんとかまえてりゃいいんだって。",
+      "en_original": "She's right. You just need be calm and make yourself\nready.",
+      "en": "She's right. You just need be calm and make yourself\nready."
+    },
+    {
+      "index": 41,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……ううん。違うの。\r\nひばりが心配しているのは、\nみんなが傷つくことなんだよ。",
+      "en_original": "...No, that's not what I'm worried about. I'm worried about\nyou guys. I don't wanna see you get hurt.",
+      "en": "...No, that's not what I'm worried about. I'm worried about\nyou guys. I don't wanna see you get hurt."
+    },
+    {
+      "index": 42,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "だから、ひばりはみんなを守りたい。\r\n守られてばかりじゃなくて守りたいの。",
+      "en_original": "And I don't want you to have to protect me. Not this time.\nI wanna protect you for a change.",
+      "en": "And I don't want you to have to protect me. Not this time.\nI wanna protect you for a change."
+    },
+    {
+      "index": 43,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "でも、ひばりにはまだそんな力がなくて……。",
+      "en_original": "I just wish I were strong enough for that...",
+      "en": "I just wish I were strong enough for that..."
+    },
+    {
+      "index": 44,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……力がほしい。\r\nみんなを守れる力がほしいよ。",
+      "en_original": "...What I need is power. Enough to protect everyone.",
+      "en": "...What I need is power. Enough to protect everyone."
+    },
+    {
+      "index": 45,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あ、あれ？\r\n何、これ？",
+      "en_original": "Wh-what? What is going on?",
+      "en": "Wh-what? What is going on?"
+    },
+    {
+      "index": 46,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "急に体が……。",
+      "en_original": "My body... I can't...",
+      "en": "My body... I can't..."
+    },
+    {
+      "index": 47,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "体が勝手に動いてしまいます。",
+      "en_original": "My body is moving against my will...",
+      "en": "My body is moving against my will..."
+    },
+    {
+      "index": 48,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "ど、どうなってんだよ！\r\nこれ！？",
+      "en_original": "Wh-what am I doing to myself?!",
+      "en": "Wh-what am I doing to myself?!"
+    },
+    {
+      "index": 49,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "えっ？\r\nどうしたの、みんな？",
+      "en_original": "What? What's wrong with you guys?",
+      "en": "What? What's wrong with you guys?"
+    },
+    {
+      "index": 50,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あれ？\r\nひばりちゃんだけは無事なの？",
+      "en_original": "Hmm? You can still move?",
+      "en": "Hmm? You can still move?"
+    },
+    {
+      "index": 51,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……ま、まさか。\r\nこれって……。",
+      "en_original": "Wait a minute. Is this...?",
+      "en": "Wait a minute. Is this...?"
+    },
+    {
+      "index": 52,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ひばりがやったの？",
+      "en_original": "Am I doing this?",
+      "en": "Am I doing this?"
+    },
+    {
+      "index": 53,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "うわわわっ！",
+      "en_original": "Ow, ow, ow!",
+      "en": "Ow, ow, ow!"
+    },
+    {
+      "index": 54,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "おっと！\r\n何するんだよ、飛鳥！",
+      "en_original": "Hey! Asuka, what are you doing?!",
+      "en": "Hey! Asuka, what are you doing?!"
+    },
+    {
+      "index": 55,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "かつ姉、ごめん！\r\n体が誰かに操られてるみたいで！",
+      "en_original": "I'm sorry! I'm not in control here!",
+      "en": "I'm sorry! I'm not in control here!"
+    },
+    {
+      "index": 56,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "わ、わたくしもです！\r\nこのままでは飛燕でみなさんを攻撃して\nしまうかも……。",
+      "en_original": "Me neither! No, Hien, listen to me. Don't hurt them!",
+      "en": "Me neither! No, Hien, listen to me. Don't hurt them!"
+    },
+    {
+      "index": 57,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……ひばりが……ひばりがみんなを倒さないと。",
+      "en_original": "...I have to... I have to defeat everyone.",
+      "en": "...I have to... I have to defeat everyone."
+    },
+    {
+      "index": 58,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "そうしないとこの術は解けないんだ。",
+      "en_original": "It's the only way to break this Secret Ninja Art.",
+      "en": "It's the only way to break this Secret Ninja Art."
+    },
+    {
+      "index": 59,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "やるしかない。\r\nやるしかないんだ。",
+      "en_original": "I've got no choice. I have to do it!",
+      "en": "I've got no choice. I have to do it!"
+    }
+  ]
+}

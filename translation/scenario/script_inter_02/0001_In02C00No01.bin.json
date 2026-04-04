@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0001_In02C00No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0001_In02C00No01.bin/payload.json",
+    "en_sha256": "06f48965426927b8c399c4107e855c8034807b3de72d48fdcf518f91f6052483",
+    "jp_sha256": "d7fdc91ace3c14845c603978faf165dc3b08376c6af45a8091041a1cb930b486",
+    "archive": "script_inter_02.cat",
+    "entry": "0001_In02C00No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "役者はそろった……\nさあ、ここからが戦いの始まりだ！",
+      "en_original": "We have chosen new recruits... Now to start the war.",
+      "en": "We have chosen new recruits... Now to start the war."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "真の蛇女の誇りを、強さを、恐怖を、\n再び忍の世に轟かせてやるぞ！",
+      "en_original": "We will show them our pride and our power. The shinobi\nworld will tremble again when it hears the name Hebijo!",
+      "en": "We will show them our pride and our power. The shinobi\nworld will tremble again when it hears the name Hebijo!"
+    }
+  ]
+}

@@ -1,0 +1,982 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0008_script_sto_03_303_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0008_script_sto_03_303_a_st_00_demo.bin/payload.json",
+    "en_sha256": "367f5c28227ba2bda2b7581e7cc4d96ec8d9a69293ce345ff461b41aac37967c",
+    "jp_sha256": "4e2bb0c116ae584d3ef242e7c653006cfde66629bcb84722ba379e17240e6157",
+    "archive": "script_story_03.cat",
+    "entry": "0008_script_sto_03_303_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "ちょっとどうしたの？\r\nみんなそんなに慌てちゃって。",
+      "en_original": "Hey, what's going on? Why is everyone on edge?",
+      "en": "Hey, what's going on? Why is everyone on edge?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……\u0007y000n04半蔵学院が何者かに襲われているらしい。",
+      "en_original": "...It seems \u0007y000n22Hanzō National Academy is under attack by\nsome unknown force...",
+      "en": "...It seems \u0007y000n22Hanzō National Academy is under attack by\nsome unknown force..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "えっ、それは大変。\r\nじゃあ助けに行かないと。",
+      "en_original": "What? That's terrible! We have to go help them!",
+      "en": "What? That's terrible! We have to go help them!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ど、どうして私たちが助けねばならん！",
+      "en_original": "W-wait...why?!",
+      "en": "W-wait...why?!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "焔ちゃんは心配じゃないの？",
+      "en_original": "You mean to tell me you're not worried about them?",
+      "en": "You mean to tell me you're not worried about them?"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "心配などしていない。\r\nあいつらは簡単にやられるタマではないしな。",
+      "en_original": "Not at all. It's not like there's much likelihood of them\nlosing.",
+      "en": "Not at all. It's not like there's much likelihood of them\nlosing."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "大丈夫に……決まっているさ。",
+      "en_original": "They'll...be just fine on their own.",
+      "en": "They'll...be just fine on their own."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "そっか。",
+      "en_original": "I see.",
+      "en": "I see."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "じゃあ、わたしはみんなを誘って様子を見てくるわ。\r\n焔ちゃんはここで待ってて。",
+      "en_original": "Then I guess we'll just go scope out the situation. Homura,\nyou wait here.",
+      "en": "Then I guess we'll just go scope out the situation. Homura,\nyou wait here."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "な、何！？\r\nちょ、ちょっと待て！",
+      "en_original": "Wh-what?! Dammit, hold on!",
+      "en": "Wh-what?! Dammit, hold on!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "みんなが行くのなら……私もついていく。",
+      "en_original": "If everyone else is going, then...I guess I am too.",
+      "en": "If everyone else is going, then...I guess I am too."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "……。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "な、なんだ？",
+      "en_original": "Wh-what?",
+      "en": "Wh-what?"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "やっぱり飛鳥ちゃんたちが心配なんじゃない。",
+      "en_original": "You ARE worried. About Asuka and the others.",
+      "en": "You ARE worried. About Asuka and the others."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ち、違う！　そうではない！　み、みんなが行くのに私\r\nだけ行かないのも変ではないか……。",
+      "en_original": "N-no, I'm not! That's not it! It's...just weird for everybody\nelse to go and me to stay behind. We're a team!",
+      "en": "N-no, I'm not! That's not it! It's...just weird for everybody\nelse to go and me to stay behind. We're a team!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "はいはい。\r\nほんとに素直じゃないんだから。",
+      "en_original": "Yes, yes. You keep telling yourself that.",
+      "en": "Yes, yes. You keep telling yourself that."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "さあ、早くみんなで行きましょう。",
+      "en_original": "Come on, everyone. Let's move out.",
+      "en": "Come on, everyone. Let's move out."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "これは……。\r\n半蔵のみんなが……やられてる。",
+      "en_original": "It can't be...\nThe Hanzō are...beaten!",
+      "en": "It can't be...\nThe Hanzō are...beaten!"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "なんてことなの。",
+      "en_original": "What's going on?",
+      "en": "What's going on?"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "飛鳥！　飛鳥！\r\nしっかりしろ！",
+      "en_original": "Asuka! Asuka! Hang in there!",
+      "en": "Asuka! Asuka! Hang in there!"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ううう……焔、ちゃん？\r\nそれに蛇女のみんな……。",
+      "en_original": "Uuuuggghh... Ho...mura? And the rest of you, too...",
+      "en": "Uuuuggghh... Ho...mura? And the rest of you, too..."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "情けないぞ、飛鳥！\r\n私以外の人間にやられるなんて！",
+      "en_original": "What the hell, Asuka?! Losing to someone other than me...\nIt's pitiful!",
+      "en": "What the hell, Asuka?! Losing to someone other than me...\nIt's pitiful!"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……やられてなんかないよ。\r\n私は……まだやれる……。",
+      "en_original": "...I haven't lost yet. I can...still...fight...",
+      "en": "...I haven't lost yet. I can...still...fight..."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "バ、バカ！\r\nそんな体で動くな！　",
+      "en_original": "Y-you idiot! Don't even think about moving with those\nwounds!",
+      "en": "Y-you idiot! Don't even think about moving with those\nwounds!"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "情けないって言ったり動くなって言ったり……。\r\n焔ちゃんは忙しいわね。",
+      "en_original": "Good old Homura. Calling them out one minute, then\nconcerned for their safety the next.",
+      "en": "Good old Homura. Calling them out one minute, then\nconcerned for their safety the next."
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "う、うるさいぞ、春花！",
+      "en_original": "Sh-shut up!",
+      "en": "Sh-shut up!"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "それで飛鳥、誰にやられたんだ？",
+      "en_original": "So who did this to you, Asuka?",
+      "en": "So who did this to you, Asuka?"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 25,
+        "speaker_key": null,
+        "speaker": null,
+        "speaker_jp": null,
+        "source": "tams_command_opcode_3",
+        "confidence": "metadata_only"
+      },
+      "dialogue_segments": [],
+      "speakers": [],
+      "jp": "そいつをやったのは私だ。",
+      "en_original": "That would be me.",
+      "en": "That would be me."
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "あなたは！？",
+      "en_original": "You're...?!",
+      "en": "You're...?!"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007y001n07秘立蛇女子学園３年、雅緋。\r\n選抜チームの筆頭だ。",
+      "en_original": "\u0007y001n33Hebijo Clandestine Girls' Academy, third year. The name's\nMiyabi. I'm the head of the Elites.",
+      "en": "\u0007y001n33Hebijo Clandestine Girls' Academy, third year. The name's\nMiyabi. I'm the head of the Elites."
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……そうか。\r\nお前が私の後釜か。",
+      "en_original": "...I see. So you're my successor.",
+      "en": "...I see. So you're my successor."
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "まんまと誘き出しに乗ってきたな。\r\n愚かな抜忍め。",
+      "en_original": "Hard to believe you could be baited this easily... Foolish\nrenegades.",
+      "en": "Hard to believe you could be baited this easily... Foolish\nrenegades."
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "日影だ！　日影がいる！\r\n日影がとうとうボクの前に！　はははははー！",
+      "en_original": "It's Hikage! Hikage's right there! Hikage has finally\nappeared before me! Ha ha ha ha!",
+      "en": "It's Hikage! Hikage's right there! Hikage has finally\nappeared before me! Ha ha ha ha!"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "なんやあの人、わしの名前を連呼して笑い出したで。\r\nわしも笑おうかな。ははははははー。",
+      "en_original": "What's up with her, calling my name and laughing? Maybe I\nshould laugh too. Ha ha ha ha ha haaa.",
+      "en": "What's up with her, calling my name and laughing? Maybe I\nshould laugh too. Ha ha ha ha ha haaa."
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……帰りたい。\r\nわたしの相手の人……陰険そうだし……。",
+      "en_original": "...I just want...to go home. My opponent looks...unsavory.",
+      "en": "...I just want...to go home. My opponent looks...unsavory."
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "陰険！？　あ、あ、あ、あたしのこと！？\r\n何であんたにそんなこと言われなきゃならないのよ！",
+      "en_original": "Unsavory? A-a-are you talking about me?! Who the hell do\nyou think you are?!",
+      "en": "Unsavory? A-a-are you talking about me?! Who the hell do\nyou think you are?!"
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "両備の相手はおとなしそうなお嬢様ですか。\r\nイジメがいはありそうですね。",
+      "en_original": "The quiet princess is mine, then? Seems I have a new toy\nto play with.",
+      "en": "The quiet princess is mine, then? Seems I have a new toy\nto play with."
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "わたくしのことでしょうか？\r\nそんな風に油断されてると危険ですよ。",
+      "en_original": "I'd watch my tongue if I were you. That kind of careless\nunderestimation could easily spell your doom.",
+      "en": "I'd watch my tongue if I were you. That kind of careless\nunderestimation could easily spell your doom."
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "ねーねー。雅緋ちゃん。\r\nちょっとつまみ食いしてもいい？",
+      "en_original": "Hey, hey, Miyabi! Can I have some fun?",
+      "en": "Hey, hey, Miyabi! Can I have some fun?"
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "なにかあのピンクのリボンの人が気になるんだー。\r\n絶対、両奈ちゃんを痛くしてくれそう！",
+      "en_original": "I'm interested in the one with the pink ribbon! She looks\nlike she'll put me through all kinds of torture!",
+      "en": "I'm interested in the one with the pink ribbon! She looks\nlike she'll put me through all kinds of torture!"
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "あら、わたしをご指名？",
+      "en_original": "Well! Seems I've been requested.",
+      "en": "Well! Seems I've been requested."
+    },
+    {
+      "index": 41,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "仕方ないな。\r\n少しだけなら遊んでもいいぞ。",
+      "en_original": "All right. You're free to play for a little while.",
+      "en": "All right. You're free to play for a little while."
+    },
+    {
+      "index": 42,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "ありがとう、雅緋ちゃん。\r\nじゃあいっぱい痛くしてもらおっと！",
+      "en_original": "Thanks, Miyabi! I can't wait! Oh, this is going to be such\nlovely torment!",
+      "en": "Thanks, Miyabi! I can't wait! Oh, this is going to be such\nlovely torment!"
+    },
+    {
+      "index": 43,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "ふふふ。きなさい、お嬢ちゃん。\r\nお望み通り、痛くして……あ、げ、る。",
+      "en_original": "Tee hee hee. Come and get me, then! If you really want me\nto, I will hurt...you...so...much.",
+      "en": "Tee hee hee. Come and get me, then! If you really want me\nto, I will hurt...you...so...much."
+    }
+  ]
+}

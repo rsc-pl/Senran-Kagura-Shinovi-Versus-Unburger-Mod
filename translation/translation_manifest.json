@@ -1,0 +1,2927 @@
+{
+  "type": "sv_translation_project",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "workspace_hint": "workspace",
+  "units": [
+    {
+      "path": "scenario/script_arcade/0000_script_aca_00_000_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 5
+    },
+    {
+      "path": "scenario/script_arcade/0001_script_aca_00_004_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 7
+    },
+    {
+      "path": "scenario/script_arcade/0002_script_aca_01_005_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 5
+    },
+    {
+      "path": "scenario/script_arcade/0003_script_aca_01_009_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 8
+    },
+    {
+      "path": "scenario/script_arcade/0004_script_aca_02_010_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 6
+    },
+    {
+      "path": "scenario/script_arcade/0005_script_aca_02_014_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 9
+    },
+    {
+      "path": "scenario/script_arcade/0006_script_aca_03_015_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 6
+    },
+    {
+      "path": "scenario/script_arcade/0007_script_aca_03_019_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 13
+    },
+    {
+      "path": "scenario/script_arcade/0008_script_aca_04_020_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_arcade/0009_script_aca_04_024_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 7
+    },
+    {
+      "path": "scenario/script_arcade/0010_script_aca_05_025_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 8
+    },
+    {
+      "path": "scenario/script_arcade/0011_script_aca_05_029_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 8
+    },
+    {
+      "path": "scenario/script_arcade/0012_script_aca_06_030_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 5
+    },
+    {
+      "path": "scenario/script_arcade/0013_script_aca_06_034_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_arcade/0014_script_aca_07_035_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 5
+    },
+    {
+      "path": "scenario/script_arcade/0015_script_aca_07_039_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 13
+    },
+    {
+      "path": "scenario/script_arcade/0016_script_aca_08_040_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_arcade/0017_script_aca_08_044_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_arcade/0018_script_aca_09_045_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 5
+    },
+    {
+      "path": "scenario/script_arcade/0019_script_aca_09_049_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 11
+    },
+    {
+      "path": "scenario/script_arcade/0020_script_aca_10_050_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 6
+    },
+    {
+      "path": "scenario/script_arcade/0021_script_aca_10_054_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_arcade/0022_script_aca_11_055_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 8
+    },
+    {
+      "path": "scenario/script_arcade/0023_script_aca_11_059_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_arcade/0024_script_aca_12_060_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 7
+    },
+    {
+      "path": "scenario/script_arcade/0025_script_aca_12_064_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 7
+    },
+    {
+      "path": "scenario/script_arcade/0026_script_aca_13_065_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 6
+    },
+    {
+      "path": "scenario/script_arcade/0027_script_aca_13_069_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 5
+    },
+    {
+      "path": "scenario/script_arcade/0028_script_aca_14_070_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 6
+    },
+    {
+      "path": "scenario/script_arcade/0029_script_aca_14_074_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 8
+    },
+    {
+      "path": "scenario/script_arcade/0030_script_aca_15_075_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 6
+    },
+    {
+      "path": "scenario/script_arcade/0031_script_aca_15_079_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 11
+    },
+    {
+      "path": "scenario/script_arcade/0032_script_aca_16_080_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 11
+    },
+    {
+      "path": "scenario/script_arcade/0033_script_aca_16_084_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 11
+    },
+    {
+      "path": "scenario/script_arcade/0034_script_aca_17_085_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 6
+    },
+    {
+      "path": "scenario/script_arcade/0035_script_aca_17_089_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 11
+    },
+    {
+      "path": "scenario/script_arcade/0036_script_aca_18_090_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 9
+    },
+    {
+      "path": "scenario/script_arcade/0037_script_aca_18_094_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 5
+    },
+    {
+      "path": "scenario/script_arcade/0038_script_aca_19_095_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_arcade/0039_script_aca_19_099_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 7
+    },
+    {
+      "path": "scenario/script_arcade/0040_script_aca_20_100_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 7
+    },
+    {
+      "path": "scenario/script_arcade/0041_script_aca_20_104_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 6
+    },
+    {
+      "path": "scenario/script_arcade/0042_script_aca_21_105_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 6
+    },
+    {
+      "path": "scenario/script_arcade/0043_script_aca_21_109_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 12
+    },
+    {
+      "path": "scenario/script_inter_00/0000_In00C00No00.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_00/0001_In00C00No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0002_In00C00No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0003_In00C00No03.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0004_In00C00No04.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_00/0005_In00C00No05.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0006_In00C00No06.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0007_In00C00No07.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0008_In00C01No00.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0009_In00C01No01.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0010_In00C01No02.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0011_In00C01No03.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0012_In00C01No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0013_In00C01No05.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0014_In00C01No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0015_In00C01No07.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0016_In00C02No00.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0017_In00C02No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0018_In00C02No02.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0019_In00C02No03.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0020_In00C02No04.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0021_In00C02No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0022_In00C02No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0023_In00C02No07.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0024_In00C03No00.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_00/0025_In00C03No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0026_In00C03No02.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0027_In00C03No03.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_00/0028_In00C03No04.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_00/0029_In00C03No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0030_In00C03No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0031_In00C03No07.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0032_In00C04No00.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_00/0033_In00C04No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0034_In00C04No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0035_In00C04No03.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0036_In00C04No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0037_In00C04No05.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0038_In00C04No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0039_In00C04No07.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0040_In00C05No00.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_00/0041_In00C05No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0042_In00C05No02.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_00/0043_In00C05No03.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_00/0044_In00C05No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0045_In00C05No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0046_In00C05No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0047_In00C05No07.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0048_In00C06No00.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0049_In00C06No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0050_In00C06No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0051_In00C06No03.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0052_In00C06No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0053_In00C06No05.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_00/0054_In00C06No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_00/0055_In00C06No07.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0000_In01C00No00.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0001_In01C00No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0002_In01C00No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0003_In01C00No03.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0004_In01C00No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0005_In01C00No05.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0006_In01C00No06.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0007_In01C00No07.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_01/0008_In01C01No00.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0009_In01C01No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0010_In01C01No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0011_In01C01No03.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_01/0012_In01C01No04.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_01/0013_In01C01No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_01/0014_In01C01No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_01/0015_In01C01No07.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_01/0016_In01C02No00.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0017_In01C02No01.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_01/0018_In01C02No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0019_In01C02No03.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0020_In01C02No04.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_01/0021_In01C02No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_01/0022_In01C02No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_01/0023_In01C02No07.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0024_In01C03No00.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0025_In01C03No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0026_In01C03No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0027_In01C03No03.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0028_In01C03No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0029_In01C03No05.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0030_In01C03No06.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0031_In01C03No07.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_01/0032_In01C04No00.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0033_In01C04No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0034_In01C04No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0035_In01C04No03.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_01/0036_In01C04No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0037_In01C04No05.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_01/0038_In01C04No06.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_01/0039_In01C04No07.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0000_In02C00No00.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0001_In02C00No01.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_02/0002_In02C00No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0003_In02C00No03.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0004_In02C00No04.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0005_In02C00No05.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0006_In02C00No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0007_In02C00No07.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0008_In02C01No00.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0009_In02C01No01.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0010_In02C01No02.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0011_In02C01No03.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0012_In02C01No04.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0013_In02C01No05.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0014_In02C01No06.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0015_In02C01No07.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0016_In02C02No00.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0017_In02C02No01.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0018_In02C02No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0019_In02C02No03.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0020_In02C02No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0021_In02C02No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0022_In02C02No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0023_In02C02No07.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0024_In02C03No00.bin.json",
+      "category": "scenario",
+      "records": 1
+    },
+    {
+      "path": "scenario/script_inter_02/0025_In02C03No01.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_02/0026_In02C03No02.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0027_In02C03No03.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0028_In02C03No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0029_In02C03No05.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0030_In02C03No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0031_In02C03No07.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0032_In02C04No00.bin.json",
+      "category": "scenario",
+      "records": 1
+    },
+    {
+      "path": "scenario/script_inter_02/0033_In02C04No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0034_In02C04No02.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0035_In02C04No03.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0036_In02C04No04.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0037_In02C04No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0038_In02C04No06.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0039_In02C04No07.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0040_In02C05No00.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0041_In02C05No01.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0042_In02C05No02.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0043_In02C05No03.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0044_In02C05No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0045_In02C05No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_02/0046_In02C05No06.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_02/0047_In02C05No07.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0000_In03C00No00.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0001_In03C00No01.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0002_In03C00No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0003_In03C00No03.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0004_In03C00No04.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_03/0005_In03C00No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0006_In03C00No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0007_In03C00No07.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0008_In03C01No00.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0009_In03C01No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0010_In03C01No02.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_03/0011_In03C01No03.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0012_In03C01No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0013_In03C01No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0014_In03C01No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0015_In03C01No07.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0016_In03C02No00.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0017_In03C02No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0018_In03C02No02.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0019_In03C02No03.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0020_In03C02No04.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0021_In03C02No05.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0022_In03C02No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0023_In03C02No07.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_03/0024_In03C03No00.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0025_In03C03No01.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0026_In03C03No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0027_In03C03No03.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0028_In03C03No04.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_03/0029_In03C03No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0030_In03C03No06.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0031_In03C03No07.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0032_In03C04No00.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_inter_03/0033_In03C04No01.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0034_In03C04No02.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0035_In03C04No03.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0036_In03C04No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0037_In03C04No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0038_In03C04No06.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0039_In03C04No07.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0040_In03C05No00.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0041_In03C05No01.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0042_In03C05No02.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0043_In03C05No03.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0044_In03C05No04.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0045_In03C05No05.bin.json",
+      "category": "scenario",
+      "records": 4
+    },
+    {
+      "path": "scenario/script_inter_03/0046_In03C05No06.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_inter_03/0047_In03C05No07.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_sample/0000_script_sample_00_aaa.bin.json",
+      "category": "scenario",
+      "records": 21
+    },
+    {
+      "path": "scenario/script_sample/0001_script_sample_00_aaa_cmd.bin.json",
+      "category": "scenario",
+      "records": 1
+    },
+    {
+      "path": "scenario/script_sample/0002_script_sample_00_aaa_snd.bin.json",
+      "category": "scenario",
+      "records": 8
+    },
+    {
+      "path": "scenario/script_sample/0003_script_sample_00_aab.bin.json",
+      "category": "scenario",
+      "records": 11
+    },
+    {
+      "path": "scenario/script_sample/0004_script_sample_00_aac.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_sample/0005_script_sample_00_aad.bin.json",
+      "category": "scenario",
+      "records": 2
+    },
+    {
+      "path": "scenario/script_sample/0006_script_sample_00_aae.bin.json",
+      "category": "scenario",
+      "records": 3
+    },
+    {
+      "path": "scenario/script_sample/0007_script_sample_00_aaf.bin.json",
+      "category": "scenario",
+      "records": 6
+    },
+    {
+      "path": "scenario/script_sample/0008_script_sample_00_before.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_sample/0009_script_sample_00_boss.bin.json",
+      "category": "scenario",
+      "records": 12
+    },
+    {
+      "path": "scenario/script_sample/0010_script_sample_aca_pl00_00.bin.json",
+      "category": "scenario",
+      "records": 5
+    },
+    {
+      "path": "scenario/script_sample/0011_script_sample_adv0101.bin.json",
+      "category": "scenario",
+      "records": 26
+    },
+    {
+      "path": "scenario/script_sample/0012_script_sample_adv0201.bin.json",
+      "category": "scenario",
+      "records": 29
+    },
+    {
+      "path": "scenario/script_sample/0013_script_sample_adv1203_osn.bin.json",
+      "category": "scenario",
+      "records": 41
+    },
+    {
+      "path": "scenario/script_sample/0014_script_sample_chara00.bin.json",
+      "category": "scenario",
+      "records": 57
+    },
+    {
+      "path": "scenario/script_sample/0015_script_sample_guren_nov_2502.bin.json",
+      "category": "scenario",
+      "records": 8
+    },
+    {
+      "path": "scenario/script_sample/0016_script_sample_han_adv_04_02.bin.json",
+      "category": "scenario",
+      "records": 26
+    },
+    {
+      "path": "scenario/script_sample/0017_script_sample_hebi_adv_05_02.bin.json",
+      "category": "scenario",
+      "records": 34
+    },
+    {
+      "path": "scenario/script_sample/0018_script_sample_last_nov_00.bin.json",
+      "category": "scenario",
+      "records": 43
+    },
+    {
+      "path": "scenario/script_sample/0019_script_sample_nov0101.bin.json",
+      "category": "scenario",
+      "records": 6
+    },
+    {
+      "path": "scenario/script_sample/0020_script_sample_zac_prologue.bin.json",
+      "category": "scenario",
+      "records": 8
+    },
+    {
+      "path": "scenario/script_sample/0021_script_sample_zad_ending.bin.json",
+      "category": "scenario",
+      "records": 35
+    },
+    {
+      "path": "scenario/script_story_00/0000_script_sto_00_000_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 26
+    },
+    {
+      "path": "scenario/script_story_00/0001_script_sto_00_000_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 34
+    },
+    {
+      "path": "scenario/script_story_00/0002_script_sto_00_000_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_00/0003_script_sto_00_000_d_no_01_demo.bin.json",
+      "category": "scenario",
+      "records": 8
+    },
+    {
+      "path": "scenario/script_story_00/0004_script_sto_00_001_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 29
+    },
+    {
+      "path": "scenario/script_story_00/0005_script_sto_00_001_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_00/0006_script_sto_00_002_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_00/0007_script_sto_00_002_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_story_00/0008_script_sto_00_003_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 40
+    },
+    {
+      "path": "scenario/script_story_00/0009_script_sto_00_003_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 26
+    },
+    {
+      "path": "scenario/script_story_00/0010_script_sto_00_003_a_st_02_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_story_00/0011_script_sto_00_003_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 22
+    },
+    {
+      "path": "scenario/script_story_00/0012_script_sto_00_003_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 40
+    },
+    {
+      "path": "scenario/script_story_00/0013_script_sto_00_004_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 60
+    },
+    {
+      "path": "scenario/script_story_00/0014_script_sto_00_004_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_00/0015_script_sto_00_005_b_in_00_demo.bin.json",
+      "category": "scenario",
+      "records": 31
+    },
+    {
+      "path": "scenario/script_story_00/0016_script_sto_00_005_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 24
+    },
+    {
+      "path": "scenario/script_story_00/0017_script_sto_00_005_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 47
+    },
+    {
+      "path": "scenario/script_story_00/0018_script_sto_00_006_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 28
+    },
+    {
+      "path": "scenario/script_story_00/0019_script_sto_00_006_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_story_00/0020_script_sto_00_007_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 22
+    },
+    {
+      "path": "scenario/script_story_00/0021_script_sto_00_007_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_00/0022_script_sto_00_008_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 9
+    },
+    {
+      "path": "scenario/script_story_00/0023_script_sto_00_008_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 21
+    },
+    {
+      "path": "scenario/script_story_00/0024_script_sto_00_009_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 26
+    },
+    {
+      "path": "scenario/script_story_00/0025_script_sto_00_009_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_00/0026_script_sto_00_010_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 29
+    },
+    {
+      "path": "scenario/script_story_00/0027_script_sto_00_010_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_00/0028_script_sto_00_011_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_story_00/0029_script_sto_00_011_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 44
+    },
+    {
+      "path": "scenario/script_story_00/0030_script_sto_00_011_c_ed_01_demo.bin.json",
+      "category": "scenario",
+      "records": 41
+    },
+    {
+      "path": "scenario/script_story_00/0031_script_sto_00_011_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 34
+    },
+    {
+      "path": "scenario/script_story_00/0032_script_sto_00_012_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 38
+    },
+    {
+      "path": "scenario/script_story_00/0033_script_sto_00_012_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 22
+    },
+    {
+      "path": "scenario/script_story_00/0034_script_sto_00_013_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 22
+    },
+    {
+      "path": "scenario/script_story_00/0035_script_sto_00_013_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 49
+    },
+    {
+      "path": "scenario/script_story_00/0036_script_sto_00_014_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_00/0037_script_sto_00_014_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_00/0038_script_sto_00_014_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_00/0039_script_sto_00_014_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_00/0040_script_sto_00_015_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_00/0041_script_sto_00_015_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_00/0042_script_sto_00_016_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 22
+    },
+    {
+      "path": "scenario/script_story_00/0043_script_sto_00_016_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_00/0044_script_sto_00_017_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 17
+    },
+    {
+      "path": "scenario/script_story_00/0045_script_sto_00_017_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_00/0046_script_sto_00_017_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_00/0047_script_sto_00_017_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_00/0048_script_sto_00_018_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 35
+    },
+    {
+      "path": "scenario/script_story_00/0049_script_sto_00_018_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_00/0050_script_sto_00_019_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 11
+    },
+    {
+      "path": "scenario/script_story_00/0051_script_sto_00_019_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_00/0052_script_sto_00_019_a_st_02_demo.bin.json",
+      "category": "scenario",
+      "records": 24
+    },
+    {
+      "path": "scenario/script_story_00/0053_script_sto_00_019_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_00/0054_script_sto_00_019_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 32
+    },
+    {
+      "path": "scenario/script_story_00/0055_script_sto_00_019_d_no_01_demo.bin.json",
+      "category": "scenario",
+      "records": 34
+    },
+    {
+      "path": "scenario/script_story_00/0056_script_sto_00_020_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 26
+    },
+    {
+      "path": "scenario/script_story_00/0057_script_sto_00_020_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_00/0058_script_sto_00_021_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_00/0059_script_sto_00_021_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 31
+    },
+    {
+      "path": "scenario/script_story_00/0060_script_sto_00_022_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 26
+    },
+    {
+      "path": "scenario/script_story_00/0061_script_sto_00_022_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 13
+    },
+    {
+      "path": "scenario/script_story_00/0062_script_sto_00_023_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 31
+    },
+    {
+      "path": "scenario/script_story_00/0063_script_sto_00_023_b_in_00_demo.bin.json",
+      "category": "scenario",
+      "records": 46
+    },
+    {
+      "path": "scenario/script_story_00/0064_script_sto_00_023_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_story_00/0065_script_sto_00_023_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 42
+    },
+    {
+      "path": "scenario/script_story_01/0000_script_sto_01_100_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 44
+    },
+    {
+      "path": "scenario/script_story_01/0001_script_sto_01_100_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_01/0002_script_sto_01_100_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 46
+    },
+    {
+      "path": "scenario/script_story_01/0003_script_sto_01_101_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_01/0004_script_sto_01_101_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_01/0005_script_sto_01_102_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_01/0006_script_sto_01_102_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 17
+    },
+    {
+      "path": "scenario/script_story_01/0007_script_sto_01_102_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_01/0008_script_sto_01_103_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_story_01/0009_script_sto_01_103_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_01/0010_script_sto_01_103_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 17
+    },
+    {
+      "path": "scenario/script_story_01/0011_script_sto_01_103_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 6
+    },
+    {
+      "path": "scenario/script_story_01/0012_script_sto_01_104_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 47
+    },
+    {
+      "path": "scenario/script_story_01/0013_script_sto_01_104_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_01/0014_script_sto_01_105_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_01/0015_script_sto_01_105_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 22
+    },
+    {
+      "path": "scenario/script_story_01/0016_script_sto_01_105_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_01/0017_script_sto_01_106_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 28
+    },
+    {
+      "path": "scenario/script_story_01/0018_script_sto_01_106_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_01/0019_script_sto_01_107_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_01/0020_script_sto_01_107_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 12
+    },
+    {
+      "path": "scenario/script_story_01/0021_script_sto_01_107_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_01/0022_script_sto_01_108_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_01/0023_script_sto_01_108_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_01/0024_script_sto_01_108_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 31
+    },
+    {
+      "path": "scenario/script_story_01/0025_script_sto_01_109_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_01/0026_script_sto_01_109_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 13
+    },
+    {
+      "path": "scenario/script_story_01/0027_script_sto_01_109_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 31
+    },
+    {
+      "path": "scenario/script_story_01/0028_script_sto_01_110_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_01/0029_script_sto_01_110_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 11
+    },
+    {
+      "path": "scenario/script_story_01/0030_script_sto_01_111_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_01/0031_script_sto_01_111_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 11
+    },
+    {
+      "path": "scenario/script_story_01/0032_script_sto_01_112_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_01/0033_script_sto_01_112_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 13
+    },
+    {
+      "path": "scenario/script_story_01/0034_script_sto_01_112_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_01/0035_script_sto_01_113_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_story_01/0036_script_sto_01_113_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_01/0037_script_sto_01_113_c_ed_01_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_01/0038_script_sto_01_114_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 28
+    },
+    {
+      "path": "scenario/script_story_01/0039_script_sto_01_114_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 28
+    },
+    {
+      "path": "scenario/script_story_01/0040_script_sto_01_114_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_01/0041_script_sto_01_115_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 26
+    },
+    {
+      "path": "scenario/script_story_01/0042_script_sto_01_115_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_01/0043_script_sto_01_116_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_01/0044_script_sto_01_116_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 12
+    },
+    {
+      "path": "scenario/script_story_01/0045_script_sto_01_116_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_01/0046_script_sto_01_117_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_01/0047_script_sto_01_117_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_01/0048_script_sto_01_118_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_01/0049_script_sto_01_118_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_01/0050_script_sto_01_118_c_ed_01_demo.bin.json",
+      "category": "scenario",
+      "records": 33
+    },
+    {
+      "path": "scenario/script_story_01/0051_script_sto_01_119_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_01/0052_script_sto_01_119_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_01/0053_script_sto_01_120_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 28
+    },
+    {
+      "path": "scenario/script_story_01/0054_script_sto_01_120_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_01/0055_script_sto_01_121_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 21
+    },
+    {
+      "path": "scenario/script_story_01/0056_script_sto_01_121_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 11
+    },
+    {
+      "path": "scenario/script_story_01/0057_script_sto_01_122_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_01/0058_script_sto_01_122_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_01/0059_script_sto_01_123_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 21
+    },
+    {
+      "path": "scenario/script_story_01/0060_script_sto_01_123_b_in_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_01/0061_script_sto_01_123_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 17
+    },
+    {
+      "path": "scenario/script_story_01/0062_script_sto_01_123_c_ed_01_demo.bin.json",
+      "category": "scenario",
+      "records": 26
+    },
+    {
+      "path": "scenario/script_story_01/0063_script_sto_01_123_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 7
+    },
+    {
+      "path": "scenario/script_story_01/0064_script_sto_01_123_d_no_01_demo.bin.json",
+      "category": "scenario",
+      "records": 26
+    },
+    {
+      "path": "scenario/script_story_02/0000_script_sto_02_200_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 33
+    },
+    {
+      "path": "scenario/script_story_02/0001_script_sto_02_200_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 12
+    },
+    {
+      "path": "scenario/script_story_02/0002_script_sto_02_200_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 44
+    },
+    {
+      "path": "scenario/script_story_02/0003_script_sto_02_201_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 24
+    },
+    {
+      "path": "scenario/script_story_02/0004_script_sto_02_201_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_02/0005_script_sto_02_202_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_02/0006_script_sto_02_202_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_02/0007_script_sto_02_202_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 32
+    },
+    {
+      "path": "scenario/script_story_02/0008_script_sto_02_202_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 31
+    },
+    {
+      "path": "scenario/script_story_02/0009_script_sto_02_203_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 36
+    },
+    {
+      "path": "scenario/script_story_02/0010_script_sto_02_203_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 21
+    },
+    {
+      "path": "scenario/script_story_02/0011_script_sto_02_204_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_02/0012_script_sto_02_204_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 34
+    },
+    {
+      "path": "scenario/script_story_02/0013_script_sto_02_205_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 37
+    },
+    {
+      "path": "scenario/script_story_02/0014_script_sto_02_205_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_02/0015_script_sto_02_206_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_02/0016_script_sto_02_206_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_02/0017_script_sto_02_207_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 27
+    },
+    {
+      "path": "scenario/script_story_02/0018_script_sto_02_207_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_02/0019_script_sto_02_208_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 21
+    },
+    {
+      "path": "scenario/script_story_02/0020_script_sto_02_208_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 17
+    },
+    {
+      "path": "scenario/script_story_02/0021_script_sto_02_209_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_02/0022_script_sto_02_209_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 8
+    },
+    {
+      "path": "scenario/script_story_02/0023_script_sto_02_209_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 30
+    },
+    {
+      "path": "scenario/script_story_02/0024_script_sto_02_210_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 31
+    },
+    {
+      "path": "scenario/script_story_02/0025_script_sto_02_210_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_02/0026_script_sto_02_210_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_02/0027_script_sto_02_211_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_02/0028_script_sto_02_211_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 7
+    },
+    {
+      "path": "scenario/script_story_02/0029_script_sto_02_211_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 45
+    },
+    {
+      "path": "scenario/script_story_02/0030_script_sto_02_212_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_02/0031_script_sto_02_212_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_02/0032_script_sto_02_213_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_02/0033_script_sto_02_213_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 9
+    },
+    {
+      "path": "scenario/script_story_02/0034_script_sto_02_213_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 5
+    },
+    {
+      "path": "scenario/script_story_02/0035_script_sto_02_213_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 12
+    },
+    {
+      "path": "scenario/script_story_02/0036_script_sto_02_214_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_02/0037_script_sto_02_214_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 7
+    },
+    {
+      "path": "scenario/script_story_02/0038_script_sto_02_215_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 12
+    },
+    {
+      "path": "scenario/script_story_02/0039_script_sto_02_215_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 21
+    },
+    {
+      "path": "scenario/script_story_02/0040_script_sto_02_215_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 13
+    },
+    {
+      "path": "scenario/script_story_02/0041_script_sto_02_216_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_02/0042_script_sto_02_216_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_02/0043_script_sto_02_216_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_02/0044_script_sto_02_216_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_02/0045_script_sto_02_217_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 26
+    },
+    {
+      "path": "scenario/script_story_02/0046_script_sto_02_217_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_02/0047_script_sto_02_218_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_02/0048_script_sto_02_218_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 17
+    },
+    {
+      "path": "scenario/script_story_02/0049_script_sto_02_219_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_02/0050_script_sto_02_219_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_02/0051_script_sto_02_219_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 11
+    },
+    {
+      "path": "scenario/script_story_02/0052_script_sto_02_219_c_ed_01_demo.bin.json",
+      "category": "scenario",
+      "records": 22
+    },
+    {
+      "path": "scenario/script_story_02/0053_script_sto_02_219_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_02/0054_script_sto_02_220_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 55
+    },
+    {
+      "path": "scenario/script_story_02/0055_script_sto_02_220_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 9
+    },
+    {
+      "path": "scenario/script_story_02/0056_script_sto_02_221_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 28
+    },
+    {
+      "path": "scenario/script_story_02/0057_script_sto_02_221_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 8
+    },
+    {
+      "path": "scenario/script_story_02/0058_script_sto_02_221_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 17
+    },
+    {
+      "path": "scenario/script_story_02/0059_script_sto_02_222_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_02/0060_script_sto_02_222_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 11
+    },
+    {
+      "path": "scenario/script_story_02/0061_script_sto_02_223_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 28
+    },
+    {
+      "path": "scenario/script_story_02/0062_script_sto_02_223_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_02/0063_script_sto_02_223_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_03/0000_script_sto_03_300_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_03/0001_script_sto_03_300_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_03/0002_script_sto_03_300_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_03/0003_script_sto_03_301_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 27
+    },
+    {
+      "path": "scenario/script_story_03/0004_script_sto_03_301_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 13
+    },
+    {
+      "path": "scenario/script_story_03/0005_script_sto_03_302_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_03/0006_script_sto_03_302_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_03/0007_script_sto_03_302_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_story_03/0008_script_sto_03_303_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 44
+    },
+    {
+      "path": "scenario/script_story_03/0009_script_sto_03_303_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_03/0010_script_sto_03_303_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 12
+    },
+    {
+      "path": "scenario/script_story_03/0011_script_sto_03_304_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 39
+    },
+    {
+      "path": "scenario/script_story_03/0012_script_sto_03_304_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_03/0013_script_sto_03_305_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 17
+    },
+    {
+      "path": "scenario/script_story_03/0014_script_sto_03_305_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 17
+    },
+    {
+      "path": "scenario/script_story_03/0015_script_sto_03_305_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 31
+    },
+    {
+      "path": "scenario/script_story_03/0016_script_sto_03_306_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 24
+    },
+    {
+      "path": "scenario/script_story_03/0017_script_sto_03_306_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 13
+    },
+    {
+      "path": "scenario/script_story_03/0018_script_sto_03_307_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 17
+    },
+    {
+      "path": "scenario/script_story_03/0019_script_sto_03_307_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_03/0020_script_sto_03_308_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_03/0021_script_sto_03_308_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_03/0022_script_sto_03_309_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "scenario/script_story_03/0023_script_sto_03_309_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 14
+    },
+    {
+      "path": "scenario/script_story_03/0024_script_sto_03_309_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_03/0025_script_sto_03_310_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 37
+    },
+    {
+      "path": "scenario/script_story_03/0026_script_sto_03_310_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_03/0027_script_sto_03_310_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_03/0028_script_sto_03_311_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 34
+    },
+    {
+      "path": "scenario/script_story_03/0029_script_sto_03_311_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 13
+    },
+    {
+      "path": "scenario/script_story_03/0030_script_sto_03_312_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_03/0031_script_sto_03_312_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 12
+    },
+    {
+      "path": "scenario/script_story_03/0032_script_sto_03_313_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 17
+    },
+    {
+      "path": "scenario/script_story_03/0033_script_sto_03_313_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 12
+    },
+    {
+      "path": "scenario/script_story_03/0034_script_sto_03_314_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 29
+    },
+    {
+      "path": "scenario/script_story_03/0035_script_sto_03_314_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_03/0036_script_sto_03_315_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 34
+    },
+    {
+      "path": "scenario/script_story_03/0037_script_sto_03_315_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_03/0038_script_sto_03_316_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 21
+    },
+    {
+      "path": "scenario/script_story_03/0039_script_sto_03_316_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_03/0040_script_sto_03_316_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 18
+    },
+    {
+      "path": "scenario/script_story_03/0041_script_sto_03_317_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 22
+    },
+    {
+      "path": "scenario/script_story_03/0042_script_sto_03_317_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 29
+    },
+    {
+      "path": "scenario/script_story_03/0043_script_sto_03_318_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_03/0044_script_sto_03_318_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_03/0045_script_sto_03_319_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_03/0046_script_sto_03_319_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_03/0047_script_sto_03_319_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_03/0048_script_sto_03_319_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 28
+    },
+    {
+      "path": "scenario/script_story_03/0049_script_sto_03_320_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 15
+    },
+    {
+      "path": "scenario/script_story_03/0050_script_sto_03_320_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 47
+    },
+    {
+      "path": "scenario/script_story_03/0051_script_sto_03_320_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_03/0052_script_sto_03_320_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 32
+    },
+    {
+      "path": "scenario/script_story_03/0053_script_sto_03_321_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 24
+    },
+    {
+      "path": "scenario/script_story_03/0054_script_sto_03_321_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 20
+    },
+    {
+      "path": "scenario/script_story_03/0055_script_sto_03_322_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_03/0056_script_sto_03_322_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_03/0057_script_sto_03_323_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_03/0058_script_sto_03_323_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 16
+    },
+    {
+      "path": "scenario/script_story_03/0059_script_sto_03_324_a_st_01_demo.bin.json",
+      "category": "scenario",
+      "records": 21
+    },
+    {
+      "path": "scenario/script_story_03/0060_script_sto_03_324_c_ed_00_demo.bin.json",
+      "category": "scenario",
+      "records": 19
+    },
+    {
+      "path": "scenario/script_story_03/0061_script_sto_03_324_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 30
+    },
+    {
+      "path": "scenario/script_story_03/0062_script_sto_03_324_d_no_01_demo.bin.json",
+      "category": "scenario",
+      "records": 38
+    },
+    {
+      "path": "scenario/script_story_final/0000_script_sto_00_000_a_st_00_demo.bin.json",
+      "category": "scenario",
+      "records": 12
+    },
+    {
+      "path": "scenario/script_story_final/0001_script_sto_00_000_c_ed_10_demo.bin.json",
+      "category": "scenario",
+      "records": 23
+    },
+    {
+      "path": "scenario/script_story_final/0002_script_sto_00_000_c_ed_20_demo.bin.json",
+      "category": "scenario",
+      "records": 25
+    },
+    {
+      "path": "scenario/script_story_final/0003_script_sto_00_000_d_no_00_demo.bin.json",
+      "category": "scenario",
+      "records": 44
+    },
+    {
+      "path": "scenario/script_story_final/0004_script_sto_00_000_d_no_01_demo.bin.json",
+      "category": "scenario",
+      "records": 10
+    },
+    {
+      "path": "text_unicode/0000.json",
+      "category": "text_unicode",
+      "records": 1314
+    },
+    {
+      "path": "text_unicode/0001.json",
+      "category": "text_unicode",
+      "records": 1278
+    },
+    {
+      "path": "text_unicode/0002.json",
+      "category": "text_unicode",
+      "records": 3
+    },
+    {
+      "path": "text_unicode/0003.json",
+      "category": "text_unicode",
+      "records": 52
+    },
+    {
+      "path": "text_unicode/0004.json",
+      "category": "text_unicode",
+      "records": 538
+    },
+    {
+      "path": "text_unicode/0005.json",
+      "category": "text_unicode",
+      "records": 538
+    },
+    {
+      "path": "text_unicode/0006.json",
+      "category": "text_unicode",
+      "records": 50
+    },
+    {
+      "path": "text_unicode/0007.json",
+      "category": "text_unicode",
+      "records": 17
+    },
+    {
+      "path": "text_unicode/0008.json",
+      "category": "text_unicode",
+      "records": 23
+    },
+    {
+      "path": "arc_voice/arc_voice.json",
+      "category": "arc_voice",
+      "records": 1180
+    },
+    {
+      "path": "tutorial/titles.json",
+      "category": "tutorial_titles",
+      "records": 79
+    },
+    {
+      "path": "tutorial/body.json",
+      "category": "tutorial_body",
+      "records": 124
+    },
+    {
+      "path": "jimaku/0000.json",
+      "category": "jimaku",
+      "records": 96
+    },
+    {
+      "path": "jimaku/0001.json",
+      "category": "jimaku",
+      "records": 98
+    },
+    {
+      "path": "jimaku/0002.json",
+      "category": "jimaku",
+      "records": 93
+    },
+    {
+      "path": "jimaku/0003.json",
+      "category": "jimaku",
+      "records": 102
+    },
+    {
+      "path": "jimaku/0004.json",
+      "category": "jimaku",
+      "records": 90
+    },
+    {
+      "path": "jimaku/0005.json",
+      "category": "jimaku",
+      "records": 114
+    },
+    {
+      "path": "jimaku/0006.json",
+      "category": "jimaku",
+      "records": 111
+    },
+    {
+      "path": "jimaku/0007.json",
+      "category": "jimaku",
+      "records": 116
+    },
+    {
+      "path": "jimaku/0008.json",
+      "category": "jimaku",
+      "records": 109
+    },
+    {
+      "path": "jimaku/0009.json",
+      "category": "jimaku",
+      "records": 117
+    },
+    {
+      "path": "jimaku/0010.json",
+      "category": "jimaku",
+      "records": 100
+    },
+    {
+      "path": "jimaku/0011.json",
+      "category": "jimaku",
+      "records": 102
+    },
+    {
+      "path": "jimaku/0012.json",
+      "category": "jimaku",
+      "records": 99
+    },
+    {
+      "path": "jimaku/0013.json",
+      "category": "jimaku",
+      "records": 101
+    },
+    {
+      "path": "jimaku/0014.json",
+      "category": "jimaku",
+      "records": 96
+    },
+    {
+      "path": "jimaku/0015.json",
+      "category": "jimaku",
+      "records": 105
+    },
+    {
+      "path": "jimaku/0016.json",
+      "category": "jimaku",
+      "records": 102
+    },
+    {
+      "path": "jimaku/0017.json",
+      "category": "jimaku",
+      "records": 93
+    },
+    {
+      "path": "jimaku/0018.json",
+      "category": "jimaku",
+      "records": 109
+    },
+    {
+      "path": "jimaku/0019.json",
+      "category": "jimaku",
+      "records": 105
+    },
+    {
+      "path": "jimaku/0020.json",
+      "category": "jimaku",
+      "records": 111
+    },
+    {
+      "path": "jimaku/0021.json",
+      "category": "jimaku",
+      "records": 114
+    },
+    {
+      "path": "jimaku/0022.json",
+      "category": "jimaku",
+      "records": 122
+    },
+    {
+      "path": "jimaku/0023.json",
+      "category": "jimaku",
+      "records": 118
+    },
+    {
+      "path": "jimaku/0024.json",
+      "category": "jimaku",
+      "records": 119
+    },
+    {
+      "path": "jimaku/0025.json",
+      "category": "jimaku",
+      "records": 115
+    },
+    {
+      "path": "jimaku/0026.json",
+      "category": "jimaku",
+      "records": 117
+    },
+    {
+      "path": "jimaku/0027.json",
+      "category": "jimaku",
+      "records": 117
+    },
+    {
+      "path": "jimaku/0028.json",
+      "category": "jimaku",
+      "records": 118
+    },
+    {
+      "path": "jimaku/0029.json",
+      "category": "jimaku",
+      "records": 120
+    },
+    {
+      "path": "jimaku/0030.json",
+      "category": "jimaku",
+      "records": 117
+    },
+    {
+      "path": "jimaku/0031.json",
+      "category": "jimaku",
+      "records": 120
+    },
+    {
+      "path": "jimaku/0032.json",
+      "category": "jimaku",
+      "records": 119
+    },
+    {
+      "path": "jimaku/0033.json",
+      "category": "jimaku",
+      "records": 116
+    },
+    {
+      "path": "jimaku/0034.json",
+      "category": "jimaku",
+      "records": 115
+    },
+    {
+      "path": "jimaku/0035.json",
+      "category": "jimaku",
+      "records": 117
+    },
+    {
+      "path": "jimaku/0036.json",
+      "category": "jimaku",
+      "records": 117
+    },
+    {
+      "path": "jimaku/0037.json",
+      "category": "jimaku",
+      "records": 117
+    },
+    {
+      "path": "jimaku/0038.json",
+      "category": "jimaku",
+      "records": 116
+    },
+    {
+      "path": "jimaku/0039.json",
+      "category": "jimaku",
+      "records": 118
+    },
+    {
+      "path": "jimaku/0040.json",
+      "category": "jimaku",
+      "records": 118
+    },
+    {
+      "path": "jimaku/0041.json",
+      "category": "jimaku",
+      "records": 115
+    },
+    {
+      "path": "jimaku/0042.json",
+      "category": "jimaku",
+      "records": 154
+    },
+    {
+      "path": "jimaku/0043.json",
+      "category": "jimaku",
+      "records": 134
+    }
+  ],
+  "stats": {
+    "scenario": {
+      "payload_pairs": 524,
+      "exported_units": 521,
+      "no_text_pairs": 3,
+      "records": 7054,
+      "tams_speaker_records": 7054,
+      "inline_dialogue_segments": 1276
+    },
+    "text_unicode": {
+      "section_pairs": 9,
+      "records": 3813
+    },
+    "arc_voice": {
+      "records": 1180,
+      "units": 1,
+      "speaker_sections": 22
+    },
+    "tutorial": {
+      "units": 2,
+      "title_records": 79,
+      "body_records": 124,
+      "jp_logical_body_records": 153
+    },
+    "jimaku": {
+      "sections": 44,
+      "source_records": 7012,
+      "editable_records": 4922,
+      "empty_records_skipped": 2090,
+      "status": "included_pending_or_completed_asr"
+    },
+    "unit_files": 577,
+    "records": 17172
+  }
+}

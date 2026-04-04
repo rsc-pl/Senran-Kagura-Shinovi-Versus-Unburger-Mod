@@ -1,0 +1,248 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0001_script_aca_00_004_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0001_script_aca_00_004_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "369e1fb923ed19de213c3f36dffc8ff51ba2ad70ef96351a48a369c5c1ac93eb",
+    "jp_sha256": "52ea83175bd16b08a3d06b2a2b7a1341182cb2808e2649ba8951e5375771f12a",
+    "archive": "script_arcade.cat",
+    "entry": "0001_script_aca_00_004_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031819",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031820",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v2031819半蔵「できた！　できたぞ！」\r▽\n\n\u0007s3670030ついに完成した太巻きは、私たち\u0007y000n04半蔵学院の５人と、\n焔ちゃん\rたち\u0007y003n03紅蓮隊の５人で試食することになった。\r▽\n\n\u0007v2031820半蔵「さあ、とくと味わってくれ。\n　　　これぞ名付けて、ビッグウ\rェイブ太巻きじゃ！」\r▽\n\nじっちゃんが寿司桶に太巻きを入れて持ってきた。\r\n甘くて酸っぱい匂いにみんな顔を綻ばせる。\r□",
+      "en_original": "\u0007v2031819\"Yes! I did it!\"▽\n\n\u0007s3670030Grandpa finally presents his new futomaki roll. Five of us from\n\u0007y000n22Hanzō National Academy and five members from \u0007y003n08Homura's\n\u0007y003n13Crimson Squad sit down to try it out.▽\n\n\u0007v2031820\"Now get a good taste of this! It's called a big wave futomaki\nroll. Enjoy!\"▽\n\nGrandpa brings a sushi tub with the rolls. The smell of vinegar\nmakes us smile.□",
+      "en": "\u0007v2031819\"Yes! I did it!\"▽\n\n\u0007s3670030Grandpa finally presents his new futomaki roll. Five of us from\n\u0007y000n22Hanzō National Academy and five members from \u0007y003n08Homura's\n\u0007y003n13Crimson Squad sit down to try it out.▽\n\n\u0007v2031820\"Now get a good taste of this! It's called a big wave futomaki\nroll. Enjoy!\"▽\n\nGrandpa brings a sushi tub with the rolls. The smell of vinegar\nmakes us smile.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031672",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031673",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "203197110",
+          "speaker_key": "people",
+          "speaker": "People",
+          "speaker_jp": "人",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "People"
+      ],
+      "jp": "\u0007v2031672飛鳥「よし！　じゃあみんなで一斉にかぶりつこう！」\r▽\n\n私たちはビッグウェイブ太巻きを手にした。\r▽\n\n\u0007v2031673飛鳥「用意はいい？　……それじゃ、せーの」\r▽\n\n\n\u0007v203197110人「いっただっきまーす！」\r□",
+      "en_original": "\u0007v2031672\"All right! Let's all take a bite together!\"▽\n\nWe grab the big wave futomaki rolls.▽\n\n\u0007v2031673\"Ready? ...One, two three.\"▽\n\n\u0007v2031971\"Let's eat!\"□",
+      "en": "\u0007v2031672\"All right! Let's all take a bite together!\"▽\n\nWe grab the big wave futomaki rolls.▽\n\n\u0007v2031673\"Ready? ...One, two three.\"▽\n\n\u0007v2031971\"Let's eat!\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "みんながかぶりついた瞬間だった。\r□",
+      "en_original": "We all bite the rolls at the same time.□",
+      "en": "We all bite the rolls at the same time.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031674",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v2031674飛鳥「い、いやーん！」□",
+      "en_original": "\u0007v2031674\"A-ahhh!\"□",
+      "en": "\u0007v2031674\"A-ahhh!\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ビッグウェイブ太巻きから、生クリームが飛び出して、\n辺り一\r面に飛び散った。\r□",
+      "en_original": "The next moment, whipped cream shoots out of the rolls and\nsplatters all over the place.□",
+      "en": "The next moment, whipped cream shoots out of the rolls and\nsplatters all over the place.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031821",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v2031821半蔵「がっはっは！　大成功じゃ！　口に頬張ると飛び出す！\r\n　　　これぞ波動太巻き！　ビッグウェイブ太巻きじゃ！」\r▽\n\n生クリームまみれになった私たちは、じっちゃんの高笑いを\n呆\rれ顔で眺めた。\r□",
+      "en_original": "\u0007v2031821\"Ga ha ha! Yes! Perfect! The cream flies out with every bite!\nThis is the Hadō futomaki roll! This is what a big wave\nfutomaki roll should be!▽\n\nCovered with cream, we stare open-mouthed as he goes on\nbelly laughing.□",
+      "en": "\u0007v2031821\"Ga ha ha! Yes! Perfect! The cream flies out with every bite!\nThis is the Hadō futomaki roll! This is what a big wave\nfutomaki roll should be!▽\n\nCovered with cream, we stare open-mouthed as he goes on\nbelly laughing.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031675",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\n\u0007m\u0007v2031675飛鳥「……あっ。でも、この太巻き……すごくおいしい」\r□\n",
+      "en_original": "\u0007m\u0007v2031675\"...Wow, messy, but...very, very tasty.\"□",
+      "en": "\u0007m\u0007v2031675\"...Wow, messy, but...very, very tasty.\"□"
+    }
+  ]
+}

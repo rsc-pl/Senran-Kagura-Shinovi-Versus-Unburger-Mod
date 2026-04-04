@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0015_In00C01No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0015_In00C01No07.bin/payload.json",
+    "en_sha256": "a09aed20d23d79e9d85adcfacf55d58933dfc2c8b598d09184564c410a68c128",
+    "jp_sha256": "f6b88e1eb1c4cece8239de87c71f22fcb682daff4e085107b9ce00827e60dcf7",
+    "archive": "script_inter_00.cat",
+    "entry": "0015_In00C01No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "みなさんがおやつで喧嘩をしないように、\nまた新たに創作メニューを作ってみましたわ。",
+      "en_original": "I know we have some picky eaters here, so I went all out\nthis time.",
+      "en": "I know we have some picky eaters here, so I went all out\nthis time."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "名付けて、\n『とろり濃厚生クリーム入り太巻きラーメン\n～スルメ風味～』",
+      "en_original": "I call it 'Rich Whipped Cream and Sushi Roll Ramen with\nDried Cuttlefish Flavor.'",
+      "en": "I call it 'Rich Whipped Cream and Sushi Roll Ramen with\nDried Cuttlefish Flavor.'"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "わたくし渾身の自信作です。\nさ、遠慮なさらず、食べてみてください。",
+      "en_original": "This is my masterpiece! Feel free to have some!",
+      "en": "This is my masterpiece! Feel free to have some!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "さあ！",
+      "en_original": "Now!",
+      "en": "Now!"
+    }
+  ]
+}

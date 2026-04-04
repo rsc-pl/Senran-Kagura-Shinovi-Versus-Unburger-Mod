@@ -1,0 +1,208 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0030_script_aca_15_075_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0030_script_aca_15_075_a_st_00_demo.bin/payload.json",
+    "en_sha256": "4965c350f8d22cbc1c8a1dbedf59eabb515ae1b282217ea47d58e8a4239355b6",
+    "jp_sha256": "c5e47b7aa5fcef7fac69dbf12c457594ad96e83115b754741cd902c0985973d7",
+    "archive": "script_arcade.cat",
+    "entry": "0030_script_aca_15_075_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031829",
+          "speaker_key": "shinobi_student_1",
+          "speaker": "Shinobi Student 1",
+          "speaker_jp": "忍学生１",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031831",
+          "speaker_key": "shinobi_student_2",
+          "speaker": "Shinobi Student 2",
+          "speaker_jp": "忍学生２",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031833",
+          "speaker_key": "shinobi_student_3",
+          "speaker": "Shinobi Student 3",
+          "speaker_jp": "忍学生３",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shinobi Student 1",
+        "Shinobi Student 2",
+        "Shinobi Student 3"
+      ],
+      "jp": "\u0007v2031829忍学生１「キャー！　見て見て！　雅緋様よ！」\r▽\n\n\u0007v2031831忍学生２「雅緋様……今日も麗しいお姿……あぁ……」\r▽\n\n\u0007v2031833忍学生３「雅緋様になら抱かれてもいい！　キャー！」\r▽\n\n\nああ、イライラする。\n黄色い声がやかましくてかなわない。\r□",
+      "en_original": "\u0007v2031829\"Whoa, look! It's Miyabi!\"▽\n\n\u0007v2031831\"Oh, Miyabi... She's as gorgeous today as ever!\"▽\n\n\u0007v2031833\"Think she'd like some company tonight? *squeal*\"▽\n\nThey're all so incredibly irritating with their shrill, incessant\nsqueaking.□",
+      "en": "\u0007v2031829\"Whoa, look! It's Miyabi!\"▽\n\n\u0007v2031831\"Oh, Miyabi... She's as gorgeous today as ever!\"▽\n\n\u0007v2031833\"Think she'd like some company tonight? *squeal*\"▽\n\nThey're all so incredibly irritating with their shrill, incessant\nsqueaking.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031805",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031830",
+          "speaker_key": "shinobi_student_1",
+          "speaker": "Shinobi Student 1",
+          "speaker_jp": "忍学生１",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031832",
+          "speaker_key": "shinobi_student_2",
+          "speaker": "Shinobi Student 2",
+          "speaker_jp": "忍学生２",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Shinobi Student 1",
+        "Shinobi Student 2"
+      ],
+      "jp": "キャーキャーキャーキャー。\r\nキャーキャーキャーキャー。\r▽\n\n毎日毎日、一体、なんなんだ。\r\nこれでは選抜メンバーの訓練に支障をきたす。\r▽\n\n\u0007v2031805雅緋「お前たち、少し静かにしてもらえないか」\r▽\n\n\u0007v2031830忍学生１「キャー！　雅緋様に叱られたぁ！」\r▽\n\n\u0007v2031832忍学生２「もっと！　もっと叱ってぇ！」\r□",
+      "en_original": "They squeak and they squeak, day in and day out.▽\n\nWhat's wrong with them? Are they mad? It's grown so out of\ncontrol that it's disrupting our training.▽\n\n\u0007v2031805\"Will you please keep it down?!\"▽\n\n\u0007v2031830\"*squeal* Miyabi's yelling at us!\"▽\n\n\u0007v2031832\"Yell at us some more! Please!\"□",
+      "en": "They squeak and they squeak, day in and day out.▽\n\nWhat's wrong with them? Are they mad? It's grown so out of\ncontrol that it's disrupting our training.▽\n\n\u0007v2031805\"Will you please keep it down?!\"▽\n\n\u0007v2031830\"*squeal* Miyabi's yelling at us!\"▽\n\n\u0007v2031832\"Yell at us some more! Please!\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "やっぱりダメだった。\r\nいつもこんな調子で怒るだけムダなのだ。\r▽\n\nそもそもこの生徒たちは、私を日頃からストーキングしている。\r▽\n\nトイレの個室に入ったときに、中で待ち伏せされて、\nキャーキ\rャーされたこともある。\r□",
+      "en_original": "It's no use. Even if I'm short with them, they refuse to take me\nseriously.▽\n\nAnd they go on stalking me all day.▽\n\nI can't be alone anywhere. One of them even ambushed me\ninside a restroom stall.□",
+      "en": "It's no use. Even if I'm short with them, they refuse to take me\nseriously.▽\n\nAnd they go on stalking me all day.▽\n\nI can't be alone anywhere. One of them even ambushed me\ninside a restroom stall.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "一体、私なんかのどこがいいのだろう。\r▽\n\n他人にも自分にも厳しく、強くなることしか興味がない……\n私\rはそういう面白みのない人間だというのに。\r▽\n\nもっと言ってしまえば、そもそも私は女である。\r\n同じ女にキャーキャー言われる覚えはない。\r□",
+      "en_original": "What is it about me that has them so enthralled?▽\n\nI'm incredibly strict with everyone, I care for nothing but\ngrowing stronger...if anything, I'd say I'm rather boring.▽\n\nAnd, of course, I'm as much a girl as they are. I have nothing of\ninterest to them.□",
+      "en": "What is it about me that has them so enthralled?▽\n\nI'm incredibly strict with everyone, I care for nothing but\ngrowing stronger...if anything, I'd say I'm rather boring.▽\n\nAnd, of course, I'm as much a girl as they are. I have nothing of\ninterest to them.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "こんな生活が続いているとさすがにイライラも溜まる。\r▽\n\nこのままでは血の混濁を起こして暴走しかねない。\r□",
+      "en_original": "And yet every day, there they are, in greater and greater\nnumbers, squeaking louder and louder.▽\n\nHow much more of this can I stand before I...? I don't know\nwhat I might do.□",
+      "en": "And yet every day, there they are, in greater and greater\nnumbers, squeaking louder and louder.▽\n\nHow much more of this can I stand before I...? I don't know\nwhat I might do.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "こうなったら仕方がない。\n誰かに相談してみよう。\r▽\n\n\nまずは……そうだな。\r▽\n\u0007y000n04半蔵学院にでも行ってみるか。□",
+      "en_original": "So it's come to this. I, Miyabi, have no choice but to ask for\nadvice.▽\n\nBut whom should I ask first? Perhaps the girls of \u0007y000n05Hanzō\n\u0007y000n16National Academy might have some insight...□",
+      "en": "So it's come to this. I, Miyabi, have no choice but to ask for\nadvice.▽\n\nBut whom should I ask first? Perhaps the girls of \u0007y000n05Hanzō\n\u0007y000n16National Academy might have some insight...□"
+    }
+  ]
+}

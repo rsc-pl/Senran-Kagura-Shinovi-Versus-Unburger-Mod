@@ -1,0 +1,346 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0003_script_sto_01_101_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0003_script_sto_01_101_a_st_00_demo.bin/payload.json",
+    "en_sha256": "059705b5d627da2a1b246d0da2503d0dd6f29ec95fab6e9456ae285aa69169fe",
+    "jp_sha256": "81016622cfc88e5e1fdef3a54cf0f5b835ba51dfd8816ac3820d92c8d0f7a31c",
+    "archive": "script_story_01.cat",
+    "entry": "0003_script_sto_01_101_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "おひめさまがこんにちはー♪\r\n森でトラさんとこんにちはー♪",
+      "en_original": "A princess walks into the woods! ♪ She meets a tiger\nthere! ♪",
+      "en": "A princess walks into the woods! ♪ She meets a tiger\nthere! ♪"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "おひめさまいきなりハイキックー♪\r\nトラさんはお空にぶっとんだー♪",
+      "en_original": "The princess kicks the tiger, and— ♪ — he flies into the\nair! ♪",
+      "en": "The princess kicks the tiger, and— ♪ — he flies into the\nair! ♪"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "びょーん！",
+      "en_original": "Pounce!",
+      "en": "Pounce!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……いたいっ！",
+      "en_original": "...Oof!",
+      "en": "...Oof!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "美野里！\r\nわしの顔にぬいぐるみが飛んできましたよ！",
+      "en_original": "Minori! You just threw a stuffed tiger at me!",
+      "en": "Minori! You just threw a stuffed tiger at me!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "あははははははー！\r\nごめんね、よざくらちゃん！",
+      "en_original": "Hee hee! He just mauled you in the face! ...I mean, sorry.",
+      "en": "Hee hee! He just mauled you in the face! ...I mean, sorry."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "あはは、じゃありません。\r\n部屋中がぬいぐるみだらけでメチャクチャです。",
+      "en_original": "Ah ha ha, look, it ain't cute. There's stuffed toys all over\nthe place.",
+      "en": "Ah ha ha, look, it ain't cute. There's stuffed toys all over\nthe place."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "こんなに散らかして誰が片づけると\n思っているんですか？",
+      "en_original": "Who do you think has to clean up this mess, huh?",
+      "en": "Who do you think has to clean up this mess, huh?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ちらかしてないもん！\r\nまだ遊ぶからおいてあるだけだもん！",
+      "en_original": "It's not a mess! I just play with 'em whenever I want to!",
+      "en": "It's not a mess! I just play with 'em whenever I want to!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "なんて屁理屈を。\r\n言うこと聞かないとお尻ペンペンですよ。",
+      "en_original": "Yeah, great logic there. Tell you what. You clean this up,\nor I'll smack you in the butt. Capisce?",
+      "en": "Yeah, great logic there. Tell you what. You clean this up,\nor I'll smack you in the butt. Capisce?"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ううう……じゃあ、あとでやる。",
+      "en_original": "Ngh... Capisce! I'll do it right...later!",
+      "en": "Ngh... Capisce! I'll do it right...later!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "いつもそう言ってやらないくせに……\n片づけるのは結局\rわしなんだから。",
+      "en_original": "Yeah, you say that, and then you run off and I have to do\nit.",
+      "en": "Yeah, you say that, and then you run off and I have to do\nit."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "えへへへへ。\r\nよざくらちゃんは優しいからなー。",
+      "en_original": "Eheheh. That's because you're so nice!",
+      "en": "Eheheh. That's because you're so nice!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……これは少し厳しくしつけたほうが\nいいみたいですね。",
+      "en_original": "Looks like I'm gonna have to resort to stricter measures\nhere.",
+      "en": "Looks like I'm gonna have to resort to stricter measures\nhere."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "美野里！\r\n力づくでも片づけをしてもらいます！",
+      "en_original": "If you ain't gonna clean this up, then I'm gonna wipe the\nfloor with you!",
+      "en": "If you ain't gonna clean this up, then I'm gonna wipe the\nfloor with you!"
+    }
+  ]
+}

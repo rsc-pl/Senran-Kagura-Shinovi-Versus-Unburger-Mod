@@ -1,0 +1,231 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0011_script_aca_05_029_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0011_script_aca_05_029_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "f1e42989fc8cb0fe3baf33e1860fc02a110b027a53aef39127950435cb4860dc",
+    "jp_sha256": "7d9aff737d4c26fd7bfce8d4d9d544e102cc02a2a4083ed29355d15f01d744af",
+    "archive": "script_arcade.cat",
+    "entry": "0011_script_aca_05_029_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "それにしても有意義な体験だった。\r▽\n\n特に斑鳩には驚かされた。\r\n北極並みの寒さだというのにあんなに堂々として……。\r□",
+      "en_original": "Well, that was an experience.▽\n\nIkaruga actually impressed me the most. Her joke was outright\nhorrible, but her delivery was so damn confident...□",
+      "en": "Well, that was an experience.▽\n\nIkaruga actually impressed me the most. Her joke was outright\nhorrible, but her delivery was so damn confident...□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031836",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "つまり、大事なのは自分を信じることだ。\r▽\n\n自分が面白いと思ったことを堂々と披露すればいいだけだ。\r▽\n\n\u0007v2031836焔「よしやれる。今の私ならやれるぞ」▽\n\n\u0007s3670031自分なりの１発ギャグを考え、私は急いでアジトへと戻った。□",
+      "en_original": "So maybe the most important thing is to have a little faith in\nyourself.▽\n\nI should just do whatever I think is funny, right there in the\nmoment.▽\n\n\u0007v2031836\"I can do this. I can totally do this.\"▽\n\nI put together a quick routine, then hurry back to the hideout.□",
+      "en": "So maybe the most important thing is to have a little faith in\nyourself.▽\n\nI should just do whatever I think is funny, right there in the\nmoment.▽\n\n\u0007v2031836\"I can do this. I can totally do this.\"▽\n\nI put together a quick routine, then hurry back to the hideout.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031837",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031838",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\u0007v2031837焔「みんな、見てくれ」\r▽\n\n忍部屋にいた４人の前に、私は仁王立ちした。\r▽\n\n\u0007v2031838焔「これが私の一発ギャグだ！」\r□",
+      "en_original": "\u0007v2031837\"Everyone, take a look at this.\"▽\n\nI stand confidently in front of them in the Ninja Room.▽\n\n\u0007v2031838\"Witness my amazing comedic debut!\"□",
+      "en": "\u0007v2031837\"Everyone, take a look at this.\"▽\n\nI stand confidently in front of them in the Ninja Room.▽\n\n\u0007v2031838\"Witness my amazing comedic debut!\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "全員の視線が集まったところで、\n私はおもむろに掛け布団を引\rっ張り出した。▽\n\r\nそして、\u0007s0065609布団の中に潜り、\u0007s0065555六刀を外に出す。\r□",
+      "en_original": "When everyone looks at me, I pull out a thick blanket.▽\n\nThen I \u0007s0065609crawl under it and \u0007s0065555stick out all six of my swords.□",
+      "en": "When everyone looks at me, I pull out a thick blanket.▽\n\nThen I \u0007s0065609crawl under it and \u0007s0065555stick out all six of my swords.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031839",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007m\u0007v2031839\u0007o01.20焔「\u0007exs020ヤドカリ！」\r□",
+      "en_original": "\u0007m\u0007v2031839\u0007o01.20\"I'm a hermit crab!\"□",
+      "en": "\u0007m\u0007v2031839\u0007o01.20\"I'm a hermit crab!\"□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "完璧だ！\r▽\n\n爆笑だ！\r▽\n\nお笑い王に私はなった！\r□",
+      "en_original": "It's perfect!▽\n\nIt's hilarious!▽\n\nI'm the new queen of comedy!□",
+      "en": "It's perfect!▽\n\nIt's hilarious!▽\n\nI'm the new queen of comedy!□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私は布団の中でにやりと笑った。\r▽\n\n声１つ聞こえてこないが、私にはわかる。\r▽\n\nこの発想、着眼点、ヤドカリという生物の可愛らしさ……\n非の打ちどころのないギャグに、みんな圧倒されているのだ。\r□",
+      "en_original": "I grin inside the blanket.▽\n\nI don't hear a single voice but I know.▽\n\nThis concept, this perception, the cuteness of a hermit crab...\nEverybody's speechless at this completely original gag.□",
+      "en": "I grin inside the blanket.▽\n\nI don't hear a single voice but I know.▽\n\nThis concept, this perception, the cuteness of a hermit crab...\nEverybody's speechless at this completely original gag.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007m少し間を置いたところでいずれ爆笑の波がくるはずだ。\r▽\n私はそれまでヤドカリでいるとしよう。□",
+      "en_original": "\u0007mThey'll come to their senses and laugh soon enough. Till then, I\nmight as well keep the gag rolling and stay all covered up like\nthis...□",
+      "en": "\u0007mThey'll come to their senses and laugh soon enough. Till then, I\nmight as well keep the gag rolling and stay all covered up like\nthis...□"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0022_In03C02No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0022_In03C02No06.bin/payload.json",
+    "en_sha256": "4c88358ced6e91dce51bfd7b94b539a3897fdf0b57d45b46589d473da083c952",
+    "jp_sha256": "c839366da8ecfc9819ddcaf8676bdc64e85d9e724a6deaf35d5e752e915eb980",
+    "archive": "script_inter_03.cat",
+    "entry": "0022_In03C02No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "わし、本来なら３年やから\nこの冬越したら、もう卒業やろ？",
+      "en_original": "If I hadn't become a renegade, it'd be about time to\ngraduate after this winter, right?",
+      "en": "If I hadn't become a renegade, it'd be about time to\ngraduate after this winter, right?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "でも、今は抜忍になったんやから、\nそんなんもう関係あらへん。\nみんなとはずーっと一緒や。",
+      "en_original": "But I guess that doesn't matter anymore. Which means...I\ncan stay with you guys forever. ",
+      "en": "But I guess that doesn't matter anymore. Which means...I\ncan stay with you guys forever. "
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "それってすごくええことやね。\nわし、抜忍でよかったわ。",
+      "en_original": "That's... That's nice, isn't it? It's good to be a renegade.",
+      "en": "That's... That's nice, isn't it? It's good to be a renegade."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "焔さんには感謝しとるよ、\nほんま。",
+      "en_original": "Homura did us all a favor.",
+      "en": "Homura did us all a favor."
+    }
+  ]
+}

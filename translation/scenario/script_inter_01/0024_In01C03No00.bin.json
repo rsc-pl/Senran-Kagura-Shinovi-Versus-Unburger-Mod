@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0024_In01C03No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0024_In01C03No00.bin/payload.json",
+    "en_sha256": "1977e68afbfe4f0ecba7c170840a4ae34054bf31591024a15972db83bbe40ecd",
+    "jp_sha256": "09323d72d9a8c6f4a1bee965831fbb5a6e524e7b6bf538462c3cc1cc4e65df1f",
+    "archive": "script_inter_01.cat",
+    "entry": "0024_In01C03No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ぶっちゃけ、学炎祭ってちょっとダルそ～……。",
+      "en_original": "Honestly, this whole Shinobi Battle Royale business just\nseems like a lot of trouble, you know?",
+      "en": "Honestly, this whole Shinobi Battle Royale business just\nseems like a lot of trouble, you know?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "雪泉ちんもいちご大福ぐらいで\nムキになりすぎだよ～。",
+      "en_original": "I mean, they were just strawberry daifuku. Take a chill\npill, Yumi, seriously.",
+      "en": "I mean, they were just strawberry daifuku. Take a chill\npill, Yumi, seriously."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ま、黒影様の好物を横取りされたのは許せないから\n仕返しさせてもらうけどね～。",
+      "en_original": "Hrm, they were Master Kurokage's favorites, though. Plus,\nyou know, the groping... All right, I guess we can get some\npayback for that.",
+      "en": "Hrm, they were Master Kurokage's favorites, though. Plus,\nyou know, the groping... All right, I guess we can get some\npayback for that."
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0005_script_aca_02_014_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0005_script_aca_02_014_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "3fb6877b19ba692e2c32c7d32dfbf6709b27cb46cb42167e27e494af63c211b7",
+    "jp_sha256": "aed8889c5c343bc9e8ffb0fd12c12796e54230d33fb13d8e240f939c5d85c69d",
+    "archive": "script_arcade.cat",
+    "entry": "0005_script_aca_02_014_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031621",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007m\u0007v2031621葛城「喰らえ！　クロスハンドもみもみ！」□",
+      "en_original": "\u0007m\u0007v2031621\"Eat this! Cross-handed squeeze!\"□",
+      "en": "\u0007m\u0007v2031621\"Eat this! Cross-handed squeeze!\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031887",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007m\u0007v2031887春花「なんの！　ならばバックハンドもみもみよ！」\r\r□",
+      "en_original": "\u0007m\u0007v2031887\"Ha! Then how about this?! Back-handed squeeze!\"□",
+      "en": "\u0007m\u0007v2031887\"Ha! Then how about this?! Back-handed squeeze!\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "アタイと春花のセクハラ対決は苛烈を極めた。\r▽\n\nお互い一歩も譲らず、戦いは三日三晩続いた……。\r□",
+      "en_original": "The Battle of the Boobs rages on.▽\n\nNeither of us give in. We fight for three days...□",
+      "en": "The Battle of the Boobs rages on.▽\n\nNeither of us give in. We fight for three days...□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031622",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031888",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi",
+        "Haruka"
+      ],
+      "jp": "\u0007v2031622葛城「はあはあ……なかなかやるじゃないか」\r▽\n\n\u0007v2031888春花「あ、あなたもね……」\r▽\n\nとうとう決着はつかず、双方力尽きてその場に倒れこんだ。\r□",
+      "en_original": "\u0007v2031622\"*pant* ...You're pretty good.\"▽\n\n\u0007v2031888\"Y-you too...\"▽\n\nNeither of us can defeat the other. Both of us collapse, spent\nat the end of it all.□",
+      "en": "\u0007v2031622\"*pant* ...You're pretty good.\"▽\n\n\u0007v2031888\"Y-you too...\"▽\n\nNeither of us can defeat the other. Both of us collapse, spent\nat the end of it all.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "参ったね。\n世の中にアタイと互角、いや、それ以上のセクハラの達人が\nいたなんて……。▽\n\nでも……悪い気はしない。\r▽\n\nこんなにいい汗をかいたのはいつ以来だろう？\r\nやっぱりライバルの存在はアタイを燃えさせる。\r□",
+      "en_original": "I didn't think there'd be anyone else as good at this as me.\nNo...better than me.▽\n\nBut...I actually feel good about it.▽\n\nWhen's the last time I got this excited, or worked up this much\nof a sweat? Here I am with a great new rival!□",
+      "en": "I didn't think there'd be anyone else as good at this as me.\nNo...better than me.▽\n\nBut...I actually feel good about it.▽\n\nWhen's the last time I got this excited, or worked up this much\nof a sweat? Here I am with a great new rival!□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031623",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031624",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v2031623葛城「決めた！」\r▽\n\nアタイは雄雄しく立ち上がった。\r▽\n\n\u0007v2031624葛城「アタイはあんた以上のセクハラの使い手になる！\n　　　それまでは\u0007y000n04半蔵学院を卒業しない！」\r□",
+      "en_original": "\u0007v2031623\"I've made up my mind!\"▽\n\nI stand up heroically.▽\n\n\u0007v2031624\"I'll become a greater groper than you! Until then, I will not\ngraduate from \u0007y000n22Hanzō National Academy!\"□",
+      "en": "\u0007v2031623\"I've made up my mind!\"▽\n\nI stand up heroically.▽\n\n\u0007v2031624\"I'll become a greater groper than you! Until then, I will not\ngraduate from \u0007y000n22Hanzō National Academy!\"□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031889",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "アタイの言葉は春花の魂にも火をつけたようだ。\r▽\n\n\u0007v2031889春花「うふふ。わたしも負けないわよ！」\r□",
+      "en_original": "It seems my oath sets Haruka's soul on fire.▽\n\n\u0007v2031889\"He he he. I accept your challenge!\"□",
+      "en": "It seems my oath sets Haruka's soul on fire.▽\n\n\u0007v2031889\"He he he. I accept your challenge!\"□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そうと決まれば戦いの続きだ。\r▽\n\nセクハラ対決ならアタイはまだまだやれる。\r\n春花とだったらいくらでも揉み合える。\r▽\n\nそして、勝つ！\r▽\n\nセクハラ王にアタイはなる！\r□",
+      "en_original": "Our battle will continue.▽\n\nAgainst her, I can struggle and squeeze for as long as I please.▽\n\nAnd I'll win!▽\n\nI'm gonna be the queen of perverts!□",
+      "en": "Our battle will continue.▽\n\nAgainst her, I can struggle and squeeze for as long as I please.▽\n\nAnd I'll win!▽\n\nI'm gonna be the queen of perverts!□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031625",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\n\n\n\n\n\n\n\n\u0007m\u0007v2031625葛城「アタイは負けない！　絶対に負けない！\nセクハラの道を極めるまでは！」\r□",
+      "en_original": "\u0007m\u0007v2031625\"I will not lose! I will never be defeated by anyone until I\nmaster the Path of the Squeezed Booby!\"□",
+      "en": "\u0007m\u0007v2031625\"I will not lose! I will never be defeated by anyone until I\nmaster the Path of the Squeezed Booby!\"□"
+    }
+  ]
+}

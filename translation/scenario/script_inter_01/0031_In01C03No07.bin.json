@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0031_In01C03No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0031_In01C03No07.bin/payload.json",
+    "en_sha256": "846ee74d665f5575541fdcdf1cb693921864d9e3989f979a286d8e8dc1048527",
+    "jp_sha256": "84bc61534b57a30875360c4876d794b45dcd5c418b7fa268fa2610fd1ed68649",
+    "archive": "script_inter_01.cat",
+    "entry": "0031_In01C03No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あたしの携帯って普通の携帯とは\n結構、違うんだよね～♪",
+      "en_original": "My phone is special. Like, \"can't get it at the mall\" special.\n♪",
+      "en": "My phone is special. Like, \"can't get it at the mall\" special.\n♪"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "諜報活動用のアプリとか、\n他校の忍学生の情報が\nいっぱい詰まってるんだ～♪",
+      "en_original": "It's got an app just for espionage, and it's got all these\nfiles on other shinobi schools' students, and all kinds of\nway cool stuff like that. ♪ ",
+      "en": "It's got an app just for espionage, and it's got all these\nfiles on other shinobi schools' students, and all kinds of\nway cool stuff like that. ♪ "
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "こう見えてあたしって、\n情報戦も得意なんだよね～♪",
+      "en_original": "I'm, like, an information warfare super-agent with this\nthing. ♪",
+      "en": "I'm, like, an information warfare super-agent with this\nthing. ♪"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "……ってあれ？\n携帯どこやったっけ……？",
+      "en_original": "...This thing... Huh? Where did it go...?",
+      "en": "...This thing... Huh? Where did it go...?"
+    }
+  ]
+}

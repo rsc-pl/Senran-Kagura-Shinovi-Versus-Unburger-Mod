@@ -1,0 +1,280 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_sample.cat.d/entries/0009_script_sample_00_boss.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_sample.cat.d/entries/0009_script_sample_00_boss.bin/payload.json",
+    "en_sha256": "c0a4409981d66bb5a022815f210e03b67ca7c48cd039bf67da09128e1c8d8a7f",
+    "jp_sha256": "c0a4409981d66bb5a022815f210e03b67ca7c48cd039bf67da09128e1c8d8a7f",
+    "archive": "script_sample.cat",
+    "entry": "0009_script_sample_00_boss.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "焔ちゃん！\r\n超秘伝忍法書を返してもらいにきたよ！",
+      "en_original": "焔ちゃん！\r\n超秘伝忍法書を返してもらいにきたよ！",
+      "en": "焔ちゃん！\r\n超秘伝忍法書を返してもらいにきたよ！"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……よくここまできたな。",
+      "en_original": "……よくここまできたな。",
+      "en": "……よくここまできたな。"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私だけの力じゃないよ。\r\n仲間たちがいたからここまでこれたんだ。",
+      "en_original": "私だけの力じゃないよ。\r\n仲間たちがいたからここまでこれたんだ。",
+      "en": "私だけの力じゃないよ。\r\n仲間たちがいたからここまでこれたんだ。"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……その結果、私の仲間はみんな死んだ。",
+      "en_original": "……その結果、私の仲間はみんな死んだ。",
+      "en": "……その結果、私の仲間はみんな死んだ。"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "えっ？",
+      "en_original": "えっ？",
+      "en": "えっ？"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……不思議なもんだな。\r\nこんな気持ちになるとは思わなかった。",
+      "en_original": "……不思議なもんだな。\r\nこんな気持ちになるとは思わなかった。",
+      "en": "……不思議なもんだな。\r\nこんな気持ちになるとは思わなかった。"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "あいつらがもういないと思うと、\n胸が張り裂けそうにな\rる。",
+      "en_original": "あいつらがもういないと思うと、\n胸が張り裂けそうにな\rる。",
+      "en": "あいつらがもういないと思うと、\n胸が張り裂けそうにな\rる。"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "いつの間にか私は１人じゃなくなっていたんだな。",
+      "en_original": "いつの間にか私は１人じゃなくなっていたんだな。",
+      "en": "いつの間にか私は１人じゃなくなっていたんだな。"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……焔ちゃん。",
+      "en_original": "……焔ちゃん。",
+      "en": "……焔ちゃん。"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "飛鳥、私はお前には絶対に負けない！\r\n死んでいった仲間たちのためにも！",
+      "en_original": "飛鳥、私はお前には絶対に負けない！\r\n死んでいった仲間たちのためにも！",
+      "en": "飛鳥、私はお前には絶対に負けない！\r\n死んでいった仲間たちのためにも！"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……今までの焔ちゃんとは違う。\r\n仲間の死が焔ちゃんの何かを変えたんだ。",
+      "en_original": "……今までの焔ちゃんとは違う。\r\n仲間の死が焔ちゃんの何かを変えたんだ。",
+      "en": "……今までの焔ちゃんとは違う。\r\n仲間の死が焔ちゃんの何かを変えたんだ。"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも！\r\n私だって負けない！\r\n勝負だよ！　焔ちゃん！",
+      "en_original": "でも！\r\n私だって負けない！\r\n勝負だよ！　焔ちゃん！",
+      "en": "でも！\r\n私だって負けない！\r\n勝負だよ！　焔ちゃん！"
+    }
+  ]
+}

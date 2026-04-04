@@ -1,0 +1,258 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0056_script_sto_01_121_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0056_script_sto_01_121_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "3876c7d48412240058ad4daaf898f5b21d134c4663656422a4d635aeb8b5ab5c",
+    "jp_sha256": "36c3a48ef867c5e19dedcbb50b2dce139e90ef6f16637d1d7c727d521887e336",
+    "archive": "script_story_01.cat",
+    "entry": "0056_script_sto_01_121_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "はあ、はあ。\r\nわしの勝ちです。",
+      "en_original": "*pant* This battle is mine.",
+      "en": "*pant* This battle is mine."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "ああ、負けだ。負けだ。\r\nアタイの完敗だよ。",
+      "en_original": "Yeah, yeah, you kicked my ass. A toast to your success!",
+      "en": "Yeah, yeah, you kicked my ass. A toast to your success!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "でも、不思議です。\r\nわしはもっとあなたと戦いたい。",
+      "en_original": "...But it's kind of strange. I just...want to fight you more\nnow.",
+      "en": "...But it's kind of strange. I just...want to fight you more\nnow."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "へへ、奇遇だな。\r\nアタイもだよ。",
+      "en_original": "Heheh. You too? Yeah, I feel the same way.",
+      "en": "Heheh. You too? Yeah, I feel the same way."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "\u0007y007n03学炎祭を始めてから\nずっとこんな気持ちを味わってました。",
+      "en_original": "I've been like this since the \u0007y007n21Shinobi Battle Royale began.",
+      "en": "I've been like this since the \u0007y007n21Shinobi Battle Royale began."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "戦えば戦うほど通じ合うような気持ち……。\r\n戦いは憎しみを生むだけではないんですね。",
+      "en_original": "I thought fighting always made people hate each other,\nbut it seems like we understand each other better now.",
+      "en": "I thought fighting always made people hate each other,\nbut it seems like we understand each other better now."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "そういうこと。\r\n河原で殴り合った末に友情ってのは芽生えるもんさ。",
+      "en_original": "Well, we had a good fight. We both went all-out. There's\nno more intimate way to get to know one another.",
+      "en": "Well, we had a good fight. We both went all-out. There's\nno more intimate way to get to know one another."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……たとえがイマイチわかりませんが。\r\nただ、今の気持ち、わしは嫌いじゃありません。",
+      "en_original": "I don't know if I quite follow you, but...I don't hate this\nfeeling.",
+      "en": "I don't know if I quite follow you, but...I don't hate this\nfeeling."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "敵とも友達になれるのなら、\nこんなに素晴らしいことはないと思います。",
+      "en_original": "I never imagined being friends with one's enemies could\nfeel this...wonderful.",
+      "en": "I never imagined being friends with one's enemies could\nfeel this...wonderful."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "うん。そうだな。\r\nアタイもそう思うよ。",
+      "en_original": "Absolutely. I feel exactly the same way.",
+      "en": "Absolutely. I feel exactly the same way."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……\u0007y014n02黒影様はどう思われるでしょうか。\r\n……ただ、これがわしの出した結論です。",
+      "en_original": "...What would Master \u0007y014n08Kurokage say about this? This is my\nown conclusion. But would he accept it...?",
+      "en": "...What would Master \u0007y014n08Kurokage say about this? This is my\nown conclusion. But would he accept it...?"
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0007_script_aca_03_019_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0007_script_aca_03_019_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "bad5026f91d93207358bb558f475b9d8080c1cc1f6ee8045408cd1d125eeb81f",
+    "jp_sha256": "20ac2236d5a148973f4f67e726677aeb8e5a6b13932bf9497a6aece02cfab32b",
+    "archive": "script_arcade.cat",
+    "entry": "0007_script_aca_03_019_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031854",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031750",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031855",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hibari",
+        "Yagyuu"
+      ],
+      "jp": "邪魔者の春花を蹴散らし、\nオレはひばりにプレゼントを渡した。\r▽\n\n\u0007v2031854雲雀「うわあ！　ウサちゃんお菓子シリーズだ！　\n　　　柳生ちゃん\rありがとう！」\r▽\n\n\u0007v2031750柳生「ひばりの誕生日だからな。これくらい当然だ」\r▽\n\n\u0007v2031855雲雀「柳生ちゃん、だーい好き！」\r□",
+      "en_original": "I send Haruka rolling like the third wheel she is. Then I give my\npresent to Hibari.▽\n\n\u0007v2031854\"Wow! Every kind of Mr. Bunny candy ever! Thank you, Yagyū!\"▽\n\n\u0007v2031750\"No problem. Happy birthday!\"▽\n\n\u0007v2031855\"Aww, I love you, Yagyū!\"□",
+      "en": "I send Haruka rolling like the third wheel she is. Then I give my\npresent to Hibari.▽\n\n\u0007v2031854\"Wow! Every kind of Mr. Bunny candy ever! Thank you, Yagyū!\"▽\n\n\u0007v2031750\"No problem. Happy birthday!\"▽\n\n\u0007v2031855\"Aww, I love you, Yagyū!\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "よかった。\r\nなんとかひばりの機嫌は直ってくれた。\r▽\n\nこれで最高のらぶらぶバースデイを過ごせそうだ。\r□",
+      "en_original": "It's wonderful to see her happy again.▽\n\nAnd here I am with her, on her happiest day of the year.□",
+      "en": "It's wonderful to see her happy again.▽\n\nAnd here I am with her, on her happiest day of the year.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031856",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "\u0007v2031856雲雀「でも、せっかくのひばりの誕生日なんだから、\n　　　もうケン\rカはやめてね」\r▽\n\n今のはケンカではない。愛の裁きなのだ。\r▽\n\n\n……と反論しようと思ったがやめた。▽\nせっかくのバースデイなのだ。\r\nひばりにはいい気持ちでいてもらいたい。□\r",
+      "en_original": "\u0007v2031856\"But listen, no more fighting on my birthday, okay?\"▽\n\nEvery battle I'd fought today had been for love and justice.▽\n\n...I almost tell her that, but I hold back instead. I'll do anything\nto make her happy on her special day.□",
+      "en": "\u0007v2031856\"But listen, no more fighting on my birthday, okay?\"▽\n\nEvery battle I'd fought today had been for love and justice.▽\n\n...I almost tell her that, but I hold back instead. I'll do anything\nto make her happy on her special day.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031890",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031857",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka",
+        "Hibari"
+      ],
+      "jp": "\u0007v2031890春花「ハッピーバースデイ、ひばり」▽\n\n\nむっ。▽\n\nいつの間にか春花が復活していた。\n少し手心を加えたのがいけなかったようだ。▽\n\n\u0007v2031857雲雀「うん！　春花さんもありがとう！」□",
+      "en_original": "\u0007v2031890\"Of course.  Happy birthday, Hibari.\"▽\n\nWhat?▽\n\nHaruka is back already. I must have gone too easy on her.▽\n\n\u0007v2031857\"Thanks, Haruka!\"□",
+      "en": "\u0007v2031890\"Of course.  Happy birthday, Hibari.\"▽\n\nWhat?▽\n\nHaruka is back already. I must have gone too easy on her.▽\n\n\u0007v2031857\"Thanks, Haruka!\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "こいつ……オレとひばりの\nらぶらぶバースデイをぶち壊すつも\rりか。\r▽\n\nどうする？\r\nもう一度、叩きのめすか。\r▽\n\n……いや、ダメだ。\r\nひばりのバースデイをこれ以上、血に染めたくはない。\r\nここは力ではなく、言葉で解決しよう。\r▽\n\n\nそう。穏便に。平和的に。\r□",
+      "en_original": "This horrid woman still insists on driving a wedge in between\nus.▽\n\nWhat should I do? Should I thrash her again?▽\n\n...No, I can't. No more bloodshed on Hibari's birthday. I should\nsettle this not with force, but with words.▽\n\nThat's right. Gently and peacefully.",
+      "en": "This horrid woman still insists on driving a wedge in between\nus.▽\n\nWhat should I do? Should I thrash her again?▽\n\n...No, I can't. No more bloodshed on Hibari's birthday. I should\nsettle this not with force, but with words.▽\n\nThat's right. Gently and peacefully."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031751",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031891",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu",
+        "Haruka"
+      ],
+      "jp": "\u0007v2031751柳生「なんで貴様がここにいる？　邪魔だから帰っていいぞ」\r▽\n\n\u0007v2031891春花「あら、あなたこそ必要ないわ。\n　　　ひばりはわたしがいー\rっぱい可愛がってあげるから」\r▽\n\n\u0007s0065609そう言って春花はひばりに抱きついた。\r□",
+      "en_original": "\u0007v2031751\"Why are you still here? We don't need you. Go on home.\"▽\n\n\u0007v2031891\"Why don't you go home? She'll be safe with me, I promise.\"▽\n\n\u0007s0065609Saying that, she flings her arms around Hibari.□",
+      "en": "\u0007v2031751\"Why are you still here? We don't need you. Go on home.\"▽\n\n\u0007v2031891\"Why don't you go home? She'll be safe with me, I promise.\"▽\n\n\u0007s0065609Saying that, she flings her arms around Hibari.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031752",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "\u0007v2031752柳生「き、貴様！　オ、オレのひばりに！」\r▽\n\nあまりの怒りに脳の血管がぶちぶちと音を立てて切れた。\r□",
+      "en_original": "\u0007v2031752\"H-how dare you?! She's mine!\"▽\n\nI can feel my veins popping out of my forehead.",
+      "en": "\u0007v2031752\"H-how dare you?! She's mine!\"▽\n\nI can feel my veins popping out of my forehead."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031753",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "\u0007v2031753柳生「ぐっ、ぎぎぎぎっ！」\r▽\n\nしかし、我慢だ。\r▽\n\n血のバースデイなんてひばりは望んでいない。\r\nオレは無理矢理にっこり微笑むと、春花の側に近付いた。\r□",
+      "en_original": "\u0007v2031753\"Grr! Arrrggghhh!\"▽\n\nNo. I need to calm down.▽\n\nHibari doesn't want this. I take a deep breath and walk up to\nHaruka with a big, forced smile.",
+      "en": "\u0007v2031753\"Grr! Arrrggghhh!\"▽\n\nNo. I need to calm down.▽\n\nHibari doesn't want this. I take a deep breath and walk up to\nHaruka with a big, forced smile."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031754",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031892",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu",
+        "Haruka"
+      ],
+      "jp": "そして、こっそり足を踏み付けた。▽\n\n\u0007s0065541\u0007exs010するとお返しとばかりに春花も足を踏んでくる。\r▽\n\nひばりに争いを気付かれないように、\nオレたちはこっそりと小\r声で罵り合った。\r▽\n\n\u0007v2031754柳生「……帰れ。乳牛は帰れ。牧場に帰れ」\r▽\n\n\u0007v2031892春花「……牛はあなたでしょ野牛ちゃん。\n　　　そこで草でも食べて\rなさいよ」\r□",
+      "en_original": "Then I secretly stomp on her foot.▽\n\n\u0007s0065541\u0007exs010And she stomps on mine.▽\n\nWe whisper insults back and forth, just low enough to keep\nHibari from noticing.▽\n\n\u0007v2031754\"...Go home. Go home, milk cow. Go back to your farm.\"▽\n\n\u0007v2031892\"...You are the cow, Yagyū. Why not help yourself to that grass\nover there?\"□",
+      "en": "Then I secretly stomp on her foot.▽\n\n\u0007s0065541\u0007exs010And she stomps on mine.▽\n\nWe whisper insults back and forth, just low enough to keep\nHibari from noticing.▽\n\n\u0007v2031754\"...Go home. Go home, milk cow. Go back to your farm.\"▽\n\n\u0007v2031892\"...You are the cow, Yagyū. Why not help yourself to that grass\nover there?\"□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031858",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "\n\n\n\n\n\n\n\n\n\u0007m\u0007v2031858雲雀「さあ、ひばりのバースデイパーティーをはじめるよ」□",
+      "en_original": "\u0007m\u0007v2031858\"Let's get this party started!\"□",
+      "en": "\u0007m\u0007v2031858\"Let's get this party started!\"□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031755",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "\n\n\n\n\n\n\u0007h00.80\u0007m\u0007v2031755　　　　　　　　　　　　　　\u0007exs010柳生「おう！」□",
+      "en_original": "\u0007h00.80\u0007m\u0007v2031755                                          \u0007exs010\"All right!\"□",
+      "en": "\u0007h00.80\u0007m\u0007v2031755                                          \u0007exs010\"All right!\"□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031893",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007h02.00\u0007v2031893　　\u0007exs010春花「ええ！」\r□",
+      "en_original": "\u0007h02.00\u0007v2031893      \u0007exs010\"Yes, let's!\"□",
+      "en": "\u0007h02.00\u0007v2031893      \u0007exs010\"Yes, let's!\"□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\n\u0007mオレたちは笑みを浮かべながら、踏んでいた足にお互い力を\n込\rめた。\r□",
+      "en_original": "\u0007mThe harder we stomp, the wider we smile.□",
+      "en": "\u0007mThe harder we stomp, the wider we smile.□"
+    }
+  ]
+}

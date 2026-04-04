@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0033_In00C04No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0033_In00C04No01.bin/payload.json",
+    "en_sha256": "56b91ad28d26a709ee8b76b25a0b5b7b969463a639672c69d0f6ae3de755f42d",
+    "jp_sha256": "b063af92b9d58940a2ed8e7304832bbf86c3b6c6947ffea443d13436a97e198c",
+    "archive": "script_inter_00.cat",
+    "entry": "0033_In00C04No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "学炎祭なんてこわいお祭り、\n一体誰が考えたのかな……？",
+      "en_original": "Shinobi Battle Royale... Who came up with this whole idea?",
+      "en": "Shinobi Battle Royale... Who came up with this whole idea?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "学校が燃えちゃうのイヤだよぅ……。",
+      "en_original": "I don't want my school to get burned down...",
+      "en": "I don't want my school to get burned down..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "瞳術の力……。\nもっと使えるようになれば、\nみんなの役に立てるかな……。",
+      "en_original": "The Mystic Eye... If I can get the hang of this power,\nmaybe I can help everybody...",
+      "en": "The Mystic Eye... If I can get the hang of this power,\nmaybe I can help everybody..."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0030_In01C03No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0030_In01C03No06.bin/payload.json",
+    "en_sha256": "d15d5914883f1a6ef281c232b6ce7453474def8cce99fb595292dba05853f25c",
+    "jp_sha256": "9b4176530d68704ae2e6a9ea2d0d5e08c9126d52ee5e0557c1f01118a33e2989",
+    "archive": "script_inter_01.cat",
+    "entry": "0030_In01C03No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ん……？\n何飲んでるかって？",
+      "en_original": "Hmm? You want to know what I'm drinking?",
+      "en": "Hmm? You want to know what I'm drinking?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "や～だ、お酒じゃないよ～！\nトマトジュースだよ～♪",
+      "en_original": "Well, it's totally non-alcoholic, if you're wondering. It's\ntomato juice! ♪",
+      "en": "Well, it's totally non-alcoholic, if you're wondering. It's\ntomato juice! ♪"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あたしもコウモリたちもトマトジュースが好物だから、\nいつもここで飲んでるんだよね♪",
+      "en_original": "My bats love this stuff, and I do too! ♪",
+      "en": "My bats love this stuff, and I do too! ♪"
+    }
+  ]
+}

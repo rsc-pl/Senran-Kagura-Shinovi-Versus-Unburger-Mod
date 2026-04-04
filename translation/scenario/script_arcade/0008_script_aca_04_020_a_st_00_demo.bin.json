@@ -1,0 +1,133 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0008_script_aca_04_020_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0008_script_aca_04_020_a_st_00_demo.bin/payload.json",
+    "en_sha256": "0bd7ad746827d19d7a4ad76899671f77b5a417b58eb1586a1fd47ea5cf58392d",
+    "jp_sha256": "ff0e1fc5093b261bfc0a5af7600429b30475a6268e3cf6967744cee8a6b7e6e1",
+    "archive": "script_arcade.cat",
+    "entry": "0008_script_aca_04_020_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031859",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031860",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "\u0007v2031859雲雀「お、おももだちになってください！」\r▽\n\n……また噛んじゃった。\r▽\nさっきからひばりは鏡の前で何度も何度も練習をしてる。\r▽\n\n\u0007v2031860雲雀「ひばりと……お、お友達になってください！」\r▽\n\nやった！\r\n今度は成功だ！\r□",
+      "en_original": "\u0007v2031859\"Do you w-wanna be my f-frind? I-I mean 'friend'!\"▽\n\n...I say it wrong again. I'm practicing over and over in front of\na mirror.▽\n\n\u0007v2031860\"Do you wanna be my...f-friend?!\"▽\n\nYes! I got it right!□",
+      "en": "\u0007v2031859\"Do you w-wanna be my f-frind? I-I mean 'friend'!\"▽\n\n...I say it wrong again. I'm practicing over and over in front of\na mirror.▽\n\n\u0007v2031860\"Do you wanna be my...f-friend?!\"▽\n\nYes! I got it right!□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "最近、ひばりは気づいたの。\r▽\n\nどんな人とだって共通の趣味があればお友達になれるって。\r\nひばりは半蔵のみんなと友達になって、いっぱいいっぱい\n成\r長できたと思う。▽\n\r\nだから、もっとお友達を増やそうと思ったんだ。\r□",
+      "en_original": "I've figured something out.▽\n\nYou can be friends with anybody if you both like the same\nthing. All my Hanzō friends have taught me that, and it's\nhelped me grow up.▽\n\nSo now I want to make more friends.□",
+      "en": "I've figured something out.▽\n\nYou can be friends with anybody if you both like the same\nthing. All my Hanzō friends have taught me that, and it's\nhelped me grow up.▽\n\nSo now I want to make more friends.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そうすれば、ひばりはもっともっと成長できるはず。\r▽\n\n成長できればもうみんなの足を引っ張らなくなるし、\nそもそも\r友達がたくさんいたら、きっと毎日が楽しくなると\n思うんだ。\r□",
+      "en_original": "That'll help me grow up more and more.▽\n\nAnd when I do grow up, I won't drag down the team anymore.\nPlus having lots of friends makes life a lot more exciting.□",
+      "en": "That'll help me grow up more and more.▽\n\nAnd when I do grow up, I won't drag down the team anymore.\nPlus having lots of friends makes life a lot more exciting.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031861",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "だから、ひばりは新しい友達を探す旅に出るの。\r▽\n\n\n\u0007v2031861雲雀「お友達いーっぱい作るぞ！　おー！」□",
+      "en_original": "So I'm off to find new friends.▽\n\n\u0007v2031861\"Next stop, the Friend Zone! I mean...yeah!\"□",
+      "en": "So I'm off to find new friends.▽\n\n\u0007v2031861\"Next stop, the Friend Zone! I mean...yeah!\"□"
+    }
+  ]
+}

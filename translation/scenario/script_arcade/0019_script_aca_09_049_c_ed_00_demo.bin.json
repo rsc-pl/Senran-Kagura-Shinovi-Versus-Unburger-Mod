@@ -1,0 +1,357 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0019_script_aca_09_049_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0019_script_aca_09_049_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "2a8772bcb49b81fc5830006010b59f48553dd3123a5f43c5dff87e7b5c92714f",
+    "jp_sha256": "edf40fa17e118e3cabacef7ed1339f1dfee8f23f7116e3d77494c24968faf3f5",
+    "archive": "script_arcade.cat",
+    "entry": "0019_script_aca_09_049_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031905",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031906",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "\u0007v2031905春花「うふふ。みんな新たな快感に目覚めたようね」\r▽\n\nわたしの目の前には、新しい下僕たちが跪いている。\nその光景を眺めながら、わたしは１人悦に入った。\r▽\n\n\u0007v2031906春花「これからもっともっと可愛がってあげるからね」\r□",
+      "en_original": "\u0007v2031905\"He he he, isn't this lovely, everyone? Thank you all so much\nfor coming.\"▽\n\nMy new servants are kneeling before me. It's a rush just to\nlook at them, to feel their adoration.▽\n\n\u0007v2031906\"You'll feel right at home here. I'll treat you just as well as you\ndeserve.\"□",
+      "en": "\u0007v2031905\"He he he, isn't this lovely, everyone? Thank you all so much\nfor coming.\"▽\n\nMy new servants are kneeling before me. It's a rush just to\nlook at them, to feel their adoration.▽\n\n\u0007v2031906\"You'll feel right at home here. I'll treat you just as well as you\ndeserve.\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "まずは何から教えてあげようかな？\r▽\n\nうふふ。\r\nこれでしばらくは退屈せずにすみそうね。\r□",
+      "en_original": "Hmm, what to teach them first?▽\n\nThis is going to be so much fun...□",
+      "en": "Hmm, what to teach them first?▽\n\nThis is going to be so much fun...□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031844",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\u0007v2031844焔「……がるるるるるる！」\r□",
+      "en_original": "\u0007v2031844\"...Grr!\"",
+      "en": "\u0007v2031844\"...Grr!\""
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031907",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "わたしがニヤニヤしていると、いきなり焔ちゃんが唸り声を\n上\rげた。\r▽\n\n\u0007v2031907春花「どうしたの、焔ちゃん？　そんなに反抗的な唸り声を\r\n　　　出しちゃって。ほら、お座り！」\r▽\n\nしかし、焔ちゃんはまるで言うことを聞かない。\r\n怖い顔をしてわたしににじり寄ってくる。\r□",
+      "en_original": "Suddenly, Homura starts growling. My grin slips a bit.▽\n\n\u0007v2031907\"What's wrong with you, Homura? Are you being naughty? Sit!\nStay!\"▽\n\nBut Homura doesn't listen to me at all. She starts creeping\ncloser, with a frightening look on her face.□",
+      "en": "Suddenly, Homura starts growling. My grin slips a bit.▽\n\n\u0007v2031907\"What's wrong with you, Homura? Are you being naughty? Sit!\nStay!\"▽\n\nBut Homura doesn't listen to me at all. She starts creeping\ncloser, with a frightening look on her face.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031690",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "\u0007v2031690両奈「がるるるるるるる！」\r▽\n\n今度は両奈ちゃんまで唸り声を発した。\r▽\n\n\nこれはおかしい。\r▽\nみんなの様子が見る見るうちに変わっていく。\r\nもしかして、薬の副作用なの？\r□",
+      "en_original": "\u0007v2031690\"Grr!\"▽\n\nRyōna starts growling as well.▽\n\nSomething is wrong.▽\n\nThey're all changing. It's like someone's flipped a switch inside\nof them. Is this a side effect of the medicine?□",
+      "en": "\u0007v2031690\"Grr!\"▽\n\nRyōna starts growling as well.▽\n\nSomething is wrong.▽\n\nThey're all changing. It's like someone's flipped a switch inside\nof them. Is this a side effect of the medicine?□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031845",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031908",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura",
+        "Haruka"
+      ],
+      "jp": "そのとき、わたしは気付いた。\r▽\n\n\nみんなの目つきが……ドＳの目つきになっていることを。\r▽\n\nダメよ！\r\nこれは危険だわ！\r▽\n\n\u0007v2031845焔「……がるるるるるる！」\r▽\n\n\u0007v2031908春花「きゃあああああああ！」\r□",
+      "en_original": "The realization hits me all at once.▽\n\nThey have me surrounded now, all of them staring straight at\nme with sadistic glee in their eyes.▽\n\nNo! This is not good at all!▽\n\n\u0007v2031845\"...Grr!\"▽\n\n\u0007v2031908\"AHHH!\"□",
+      "en": "The realization hits me all at once.▽\n\nThey have me surrounded now, all of them staring straight at\nme with sadistic glee in their eyes.▽\n\nNo! This is not good at all!▽\n\n\u0007v2031845\"...Grr!\"▽\n\n\u0007v2031908\"AHHH!\"□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "気が付くとわたしはみんなの手でロープに縛られていた。\r▽\n\nどうやら「従順になる薬」の副作用で、みんなドＳに変わって\r\nしまったようだ。\r□",
+      "en_original": "I wake up to find my hands bound.▽\n\nThe taming medicine clearly has a few...kinks to work out. It's\nturned them all into cruel, vicious fiends.□",
+      "en": "I wake up to find my hands bound.▽\n\nThe taming medicine clearly has a few...kinks to work out. It's\nturned them all into cruel, vicious fiends.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031691",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "\u0007s0065541\u0007v2031691両奈「ほらほら！　これが気持ちいいんだろう！？」\r□",
+      "en_original": "\u0007s0065541\u0007v2031691\"Here you are! This is what you want, huh?!\"□",
+      "en": "\u0007s0065541\u0007v2031691\"Here you are! This is what you want, huh?!\"□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031846",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\u0007s0065541\u0007v2031846焔「いい声で鳴け！　ほらほらほらあ！」\r▽\n\n身動きのできないわたしに、みんなが様々な責め苦を\n浴びせか\rける。\r□",
+      "en_original": "\u0007s0065541\u0007v2031846\"Cry like a pig! Let us hear you scream!\"▽\n\nThey do...unspeakable things to me.□",
+      "en": "\u0007s0065541\u0007v2031846\"Cry like a pig! Let us hear you scream!\"▽\n\nThey do...unspeakable things to me.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031909",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007m\u0007v2031909春花「は、はい！　気持ちいいですー！」\r□",
+      "en_original": "\u0007m\u0007v2031909\"Y-yes! It feels sooo goood!\"□",
+      "en": "\u0007m\u0007v2031909\"Y-yes! It feels sooo goood!\"□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007mもはや、わたしにできることは、薬の効果がきれるのを\n待つだ\rけだった。\r□",
+      "en_original": "\u0007mAll I can do, until the medicine wears off, is endure...□",
+      "en": "\u0007mAll I can do, until the medicine wears off, is endure...□"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0044_In03C05No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0044_In03C05No04.bin/payload.json",
+    "en_sha256": "a40f680a4ac0bdd21a79bf741571d03c85d377b19245b86d9591ae4e8bbd13e4",
+    "jp_sha256": "c4173a3b8b61785aeb91b54657450897eb0703da2956dac6c9626a47ad5da06f",
+    "archive": "script_inter_03.cat",
+    "entry": "0044_In03C05No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "各校の選抜メンバー同士での\n決闘の際はお互いの力が拮抗しやすい。",
+      "en_original": "Remember, other schools' Elite members are just as well-\ndisciplined as you are. They won't go down as easily as a\nrank-and-file student will.",
+      "en": "Remember, other schools' Elite members are just as well-\ndisciplined as you are. They won't go down as easily as a\nrank-and-file student will."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "そういう場合は攻めるだけでなく\nガードをしてみるといい。",
+      "en_original": "Don't just run up and flail at them. Fight defensively when\nthey come at you.",
+      "en": "Don't just run up and flail at them. Fight defensively when\nthey come at you."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "敵の攻撃の大きな隙が見えてくるはずだ。",
+      "en_original": "Be patient and wait for an opening, then make your move.",
+      "en": "Be patient and wait for an opening, then make your move."
+    }
+  ]
+}

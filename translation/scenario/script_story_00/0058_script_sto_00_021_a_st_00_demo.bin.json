@@ -1,0 +1,412 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0058_script_sto_00_021_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0058_script_sto_00_021_a_st_00_demo.bin/payload.json",
+    "en_sha256": "b2b89c27ce48e57effbc87a413f31b8d926398b9b10c15d52d229744b974d3ab",
+    "jp_sha256": "64c91501716c81ae3eb9b510f52bd8c31ffa6bfa062568e4b7d1a2c4eb447144",
+    "archive": "script_story_00.cat",
+    "entry": "0058_script_sto_00_021_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "きたのですね。\r\nでは、今度こそ命のやりとりをしましょう。",
+      "en_original": "There you are. This time, you and I fight to the death.",
+      "en": "There you are. This time, you and I fight to the death."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "なあ、やっぱり、殺し合わなきゃダメなのかい？",
+      "en_original": "Hey, do we really have to try and kill each other?",
+      "en": "Hey, do we really have to try and kill each other?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "当たりまえです。\r\n最後に生き残った方こそが真の勝者が。",
+      "en_original": "Of course we do. Last one standing is the true victor.",
+      "en": "Of course we do. Last one standing is the true victor."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "それ以外での決着などありえません。",
+      "en_original": "A winner cannot be established any other way.",
+      "en": "A winner cannot be established any other way."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "わかったよ。\r\nそこまで言うならやってやる。",
+      "en_original": "Well, I'll fight you for real if you're sure...",
+      "en": "Well, I'll fight you for real if you're sure..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "でも、その前に１つだけ。",
+      "en_original": "But let me ask you one thing.",
+      "en": "But let me ask you one thing."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "なんでしょう。",
+      "en_original": "What is it?",
+      "en": "What is it?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "相手を殺すまで戦う……そんな戦いで勝ったとして、\r\nあんたは\u0007y014n02黒影に胸を張って報告できるのかい？",
+      "en_original": "Say you do kill me. Even if you do win the battle, could\nyou really tell \u0007y014n08Kurokage that?",
+      "en": "Say you do kill me. Even if you do win the battle, could\nyou really tell \u0007y014n08Kurokage that?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "なっ？",
+      "en_original": "Wh—?!",
+      "en": "Wh—?!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "お、お前に\u0007y014n02黒影様の何がわかる言うんじゃ！",
+      "en_original": "Y-you don't know nothin' about Master \u0007y014n08Kurokage!",
+      "en": "Y-you don't know nothin' about Master \u0007y014n08Kurokage!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "わからないさ。\r\nだから、聞いているんだ。",
+      "en_original": "You're right, I don't. That's why I'm asking you.",
+      "en": "You're right, I don't. That's why I'm asking you."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……\u0007y014n02黒影様はわしらが殺し合いをすることなど\n望んでいない。",
+      "en_original": "...Master \u0007y014n08Kurokage...doesn't want us killin' people.",
+      "en": "...Master \u0007y014n08Kurokage...doesn't want us killin' people."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "しかし、白も黒もない善だけの世界……\u0007y014n02黒影様の理想を\r\n実現するには、\u0007y006n03忍学校を統一する必要があるのです。",
+      "en_original": "But in order for Master \u0007y014n08Kurokage's wish to come true... we\nneed to unite all \u0007y006n15shinobi schools.",
+      "en": "But in order for Master \u0007y014n08Kurokage's wish to come true... we\nneed to unite all \u0007y006n15shinobi schools."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "理想の実現のためには誰かが手を汚さねばならない。\r\nならば、わしは……わしたちは喜んで汚れる役を\n演じるのみ。",
+      "en_original": "And in order for that to happen, someone's got to do the\ndirty work. And...we'll...we'll gladly stain our hands for\nhim!",
+      "en": "And in order for that to happen, someone's got to do the\ndirty work. And...we'll...we'll gladly stain our hands for\nhim!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "そうかい。わかったよ。\r\nまあ、話し合ってわかりあえるようなことじゃないな。",
+      "en_original": "I see. Well, it looks like we're not gonna talk this out,\nthen.",
+      "en": "I see. Well, it looks like we're not gonna talk this out,\nthen."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "そうじゃ。\r\n生死の分かれ目だけが、わしたちの接点なのです。",
+      "en_original": "You and me, we've got nothing to talk about. We're here\nto fight. That's all.",
+      "en": "You and me, we've got nothing to talk about. We're here\nto fight. That's all."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "よっしゃ！\r\nそれじゃ、戦うとするか！",
+      "en_original": "All right! Let's get it on!",
+      "en": "All right! Let's get it on!"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "拳と蹴りの優雅な戦い……。参りましょう！",
+      "en_original": "Now let us begin...the elegant battle between punches and\nkicks!",
+      "en": "Now let us begin...the elegant battle between punches and\nkicks!"
+    }
+  ]
+}

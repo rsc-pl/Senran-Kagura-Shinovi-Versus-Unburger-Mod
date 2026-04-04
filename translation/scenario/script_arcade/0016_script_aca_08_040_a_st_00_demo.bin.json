@@ -1,0 +1,275 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0016_script_aca_08_040_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0016_script_aca_08_040_a_st_00_demo.bin/payload.json",
+    "en_sha256": "b4be320be9be83459a815de0a299645e0bec4be2791d6b2b3247d60ebb8567d1",
+    "jp_sha256": "fdf06467d41d1ef5beda7916c2380867fcdae1eaec599bb7baa0d48cc0ade641",
+    "archive": "script_arcade.cat",
+    "entry": "0016_script_aca_08_040_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "勝者は全てを得て、敗者は全てを失う。\r▽\n\nそれが勝負の世界。\r▽\n\nあたしの生きている世界。\r□",
+      "en_original": "Winners take it all, and they leave nothing for the losers.▽\n\nCall it greed, or brutality, or spite, but there's no denying the\ntruth of it.▽\n\nThat's the world we live in.□",
+      "en": "Winners take it all, and they leave nothing for the losers.▽\n\nCall it greed, or brutality, or spite, but there's no denying the\ntruth of it.▽\n\nThat's the world we live in.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "戦場は人の心を狂わせ、常識や理性を失わせる。\r▽\n\n信じられるのは力のみ。\r▽\n\nそうでなければ生き残れない。\r□",
+      "en_original": "When thrown into battle, most ordinary people lose their\nminds. They don't know what to do or who to trust.▽\n\nWhen it comes down to it, all you can rely on is yourself, your\nown power.▽\n\nOtherwise, you're just another casualty.□",
+      "en": "When thrown into battle, most ordinary people lose their\nminds. They don't know what to do or who to trust.▽\n\nWhen it comes down to it, all you can rely on is yourself, your\nown power.▽\n\nOtherwise, you're just another casualty.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031707",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031708",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "\u0007v2031707未来「……きれいごとじゃやってられないのよ」\r▽\n\n今日の戦いは絶対に負けが許されない。\r\nある意味、\u0007y000n04半蔵学院との戦いに匹敵するほどの大一番だ。\r▽\n\n\u0007v2031708未来「やってやる！　力ずくで！」\r□",
+      "en_original": "\u0007v2031707\"...I can't win this battle by playing fair.\"▽\n\nAnd I can't afford to fail, either. In a sense, this is just as\nimportant as the fight against Hanzō.▽\n\n\u0007v2031708\"One way or another, I'm going to win.\"□",
+      "en": "\u0007v2031707\"...I can't win this battle by playing fair.\"▽\n\nAnd I can't afford to fail, either. In a sense, this is just as\nimportant as the fight against Hanzō.▽\n\n\u0007v2031708\"One way or another, I'm going to win.\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あたしは思い切り腕を引っ張った。\r▽\n\nすると、きらきらと輝く大きな箱が、あたしの胸の中に\n納まっ\rた。\r□",
+      "en_original": "I wrench my arm around in one quick movement.▽\n\nThen a big shiny box falls into my chest.□",
+      "en": "I wrench my arm around in one quick movement.▽\n\nThen a big shiny box falls into my chest.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031709",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "\u0007v2031709未来「やったー！　ノブナガ・オダ・グランドウォーカーの\r\n　　　フィギュアげっとー！」\r□",
+      "en_original": "\u0007v2031709\"Yaaay! I got the Nobunaga Oda Grandwalker figure!\"□",
+      "en": "\u0007v2031709\"Yaaay! I got the Nobunaga Oda Grandwalker figure!\"□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ガッツポーズをするあたしに嫉妬の視線が注がれる。▽\n\nどんな目で見られても構わない。\nここは戦場なのだ。□",
+      "en_original": "As I pump my fists and dance, others look on in envy.▽\n\nI don't care how I look to them now. This is a battlefield.□",
+      "en": "As I pump my fists and dance, others look on in envy.▽\n\nI don't care how I look to them now. This is a battlefield.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "今、あたしがいるのは、宇宙と戦国を舞台にした超人気アニメ\n「戦国スーパーウォーズ」の聖地である。▽\n\n聖地と呼ばれるだけあって、ここでは数量限定レアアイテムが\r\n販売されていた。\r▽\n\nそのレアアイテムをゲットするために、日本全国から\nガチのオ\rタクたちが聖地巡礼ツアーでやってくる。\r▽\n\n\nもちろんあたしもその１人だ。\r□",
+      "en_original": "Where I am right now is the mecca of \"Sengoku Super Wars,\" a\nvery popular series set in a sci-fi version of the Sengoku\nperiod.▽\n\nThis place sells very limited-edition items from the series.▽\n\nHardcore fans come on pilgrimages from all over Japan for a\nchance at rare items.▽\n\nI'm one of them, of course.□",
+      "en": "Where I am right now is the mecca of \"Sengoku Super Wars,\" a\nvery popular series set in a sci-fi version of the Sengoku\nperiod.▽\n\nThis place sells very limited-edition items from the series.▽\n\nHardcore fans come on pilgrimages from all over Japan for a\nchance at rare items.▽\n\nI'm one of them, of course.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ここでは「列を作って順番に」なんてお上品なルールはない。\r▽\n\n「戦国スーパーウォーズ」のキャッチコピー\n「力ずくでお前を\r奪う」通りに、アイテムも強い者が\n買うことができるのだ。\r□",
+      "en_original": "There's no fairness or politeness here. None of us ever form\nlines or wait our turn.▽\n\nA catchphrase from the series is, \"Whatever I want, I take.\"\nThe strongest of us live by that here.□",
+      "en": "There's no fairness or politeness here. None of us ever form\nlines or wait our turn.▽\n\nA catchphrase from the series is, \"Whatever I want, I take.\"\nThe strongest of us live by that here.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "「戦国スーパーウォーズ」はアニメ好きだけではなく、\n幅広いファンからも支持されている。\r▽\n\nそれだけにライバルとなる相手も多い。\r\n恐らくあたしも無傷では帰れないだろう。\r□",
+      "en_original": "Not only that, but Sengoku Super Wars has spread beyond the\nworld of manga and animation, to the so-called \"casual\" fans.▽\n\nThat means even more competition in a place like this. I don't\nknow if I'm coming out alive.□",
+      "en": "Not only that, but Sengoku Super Wars has spread beyond the\nworld of manga and animation, to the so-called \"casual\" fans.▽\n\nThat means even more competition in a place like this. I don't\nknow if I'm coming out alive.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031710",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "でも、あたしは「戦国スーパーウォーズ」のガチオタとして\n負\rける訳にはいかないのだ。\r▽\n\n\u0007v2031710未来「さあ、いくわよ！　レアアイテムは全部、あたしが\n　　　いた\rだく！」□",
+      "en_original": "But as a true fan of Sengoku Super Wars, I will not be defeated\nby anyone.▽\n\n\u0007v2031710\"I am ready! Those Ultra Rares are MINE!\"□",
+      "en": "But as a true fan of Sengoku Super Wars, I will not be defeated\nby anyone.▽\n\n\u0007v2031710\"I am ready! Those Ultra Rares are MINE!\"□"
+    }
+  ]
+}

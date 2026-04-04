@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0017_In01C02No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0017_In01C02No01.bin/payload.json",
+    "en_sha256": "36213204a69dd73251427880b8502b97cd6bd58beaece32cab08a85e1a4783b9",
+    "jp_sha256": "dc0cda9b764966c4f9175a959ce66f586b318ad27e671a79e5667ca078396bac",
+    "archive": "script_inter_01.cat",
+    "entry": "0017_In01C02No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "今日の晩御飯は何にしましょう……？",
+      "en_original": "What should I make for dinner today...?",
+      "en": "What should I make for dinner today...?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "冬物料理ということで鍋なんかも\nいいかもしれないですね。",
+      "en_original": "It's kinda cold, so a hot pot might be nice.",
+      "en": "It's kinda cold, so a hot pot might be nice."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "みんなの栄養管理はわしの役目。",
+      "en_original": "Part of my job around here is to keep people healthy.",
+      "en": "Part of my job around here is to keep people healthy."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "美味しくて健康的な食事を\n摂ることも重要なのですよ。",
+      "en_original": "Balanced diets are important when you're busy like us. And\nthey don't have to taste balanced at all...",
+      "en": "Balanced diets are important when you're busy like us. And\nthey don't have to taste balanced at all..."
+    }
+  ]
+}

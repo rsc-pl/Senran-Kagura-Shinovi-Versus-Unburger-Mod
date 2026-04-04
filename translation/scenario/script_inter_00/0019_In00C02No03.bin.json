@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0019_In00C02No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0019_In00C02No03.bin/payload.json",
+    "en_sha256": "240dc9d3f8d235b572ed59a66f4feeb7ed0f75b887a47ec5a61aeaa7fe6bd549",
+    "jp_sha256": "117fc43d3f0743cbf76707aa45012ae0ae3bb9ae9cbd10610c90b3c380ec6be4",
+    "archive": "script_inter_00.cat",
+    "entry": "0019_In00C02No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "新しい蛇女のやつら、\n日影たちのこと馬鹿にしやがって！",
+      "en_original": "Those new Hebijo people made fun of Hikage and the rest!",
+      "en": "Those new Hebijo people made fun of Hikage and the rest!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "あいつらは強い……。",
+      "en_original": "Homura's girls are strong. I know they are.",
+      "en": "Homura's girls are strong. I know they are."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "なんてったって、\nこのアタイを夢中にさせた女だからね。",
+      "en_original": "Especially Hikage. She's the one who turned me on the\nmost...",
+      "en": "Especially Hikage. She's the one who turned me on the\nmost..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "って、おいおい！\n変な意味じゃないぜ！？",
+      "en_original": "I mean, not to sound weird or anything...",
+      "en": "I mean, not to sound weird or anything..."
+    }
+  ]
+}

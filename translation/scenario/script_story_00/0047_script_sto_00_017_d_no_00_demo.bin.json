@@ -1,0 +1,346 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0047_script_sto_00_017_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0047_script_sto_00_017_d_no_00_demo.bin/payload.json",
+    "en_sha256": "fee1199bd4bd043ada0035b86951ee1eeb3ae1ee47a7bec912ba891dc20492ba",
+    "jp_sha256": "35dc0e164890dc2d49d20ad0bda12baea201260c5a0f1b487f5d0914418c90c8",
+    "archive": "script_story_00.cat",
+    "entry": "0047_script_sto_00_017_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ひばりの家は由緒正しい忍の一家だ。\r▽\n\nどれくらい由緒正しいかと言うと、忍のご先祖様があまりに\n多\rくて覚えきれないくらい。\r▽\n\n戦国時代から歴史の裏にはひばりのご先祖様の活躍が\nあったと言っても過言ではないらしい。\r□",
+      "en_original": "My house comes from a long line of shinobi.▽\n\nMore great ancestors than I can even remember.▽\n\nSince the Warring States period, my house has been in service\nto this country.□",
+      "en": "My house comes from a long line of shinobi.▽\n\nMore great ancestors than I can even remember.▽\n\nSince the Warring States period, my house has been in service\nto this country.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そんな家系にいながら、ひばりは忍になりたいなんて\n一度も思ったことがなかった。\r\n家に対する反発とか、反抗心とか、そういうことではない。\r▽\n\nひばりにはお兄ちゃんとお姉ちゃんがたくさんいて、\nみんな運\r動も勉強もよくできたから。□",
+      "en_original": "Myself, I never wanted to be a shinobi. Not out of some sense\nof rebellion or anything like that.▽\n\nIt's just that all my brothers and sisters have always been so\nmuch smarter and stronger than I am.□",
+      "en": "Myself, I never wanted to be a shinobi. Not out of some sense\nof rebellion or anything like that.▽\n\nIt's just that all my brothers and sisters have always been so\nmuch smarter and stronger than I am.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "対照的にひばりはドジでおっちょこちょいで\n何をやっても失敗ばかり。▽\n\nだから、忍の家系についてはひばり以外の誰かが\n継ぐものと思っていた。▽\n\nそれでひばりの家族は丸く収まっていた。□",
+      "en_original": "Compared to them, I've always been a klutz. No matter what I\ntry, I just keep on making mistakes.▽\n\nSo I thought someone else in the family would carry on our line\nof shinobi.▽\n\nAnd everyone was happy that way.□",
+      "en": "Compared to them, I've always been a klutz. No matter what I\ntry, I just keep on making mistakes.▽\n\nSo I thought someone else in the family would carry on our line\nof shinobi.▽\n\nAnd everyone was happy that way.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ドジな末っ子のひばりを、家族はいつも温かく\n見守ってくれる。▽\n\n柔らかなタオルに包まれたような毎日を\nひばりは過ごし\rていた。▽\n\nただ、心配だったことが１つだけあった。\nそれは、兄弟の誰にも「\u0007y018n02華眼」が現れなかったことだ。□",
+      "en_original": "My family was always nice to me, even when I made mistakes.▽\n\nAll their sweetness toward me spoiled me for years.▽\n\nBut there was one thing I worried about. None of my brothers\nor sisters ever got the mark of \u0007y018n05Kagan in their eyes.□",
+      "en": "My family was always nice to me, even when I made mistakes.▽\n\nAll their sweetness toward me spoiled me for years.▽\n\nBut there was one thing I worried about. None of my brothers\nor sisters ever got the mark of \u0007y018n05Kagan in their eyes.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y018n02華眼とは瞳の中に浮き出る華のような印……それが華眼だ。▽\n\n華眼を持つ者は\u0007y017n02瞳術で人の心を操ることができる。\r▽\n\nそれがひばりの家系の能力であり、\nご先祖様たちは代々華眼の力を使って活躍してきた。\r▽\n\nつまり、華眼を持つ者こそ、ひばりの家の正当な継承者を\n意味するのだ。□",
+      "en_original": "\u0007y018n05Kagan appears in the eyes as a flower shape.▽\n\nThose who have it can control people's minds with a power\ncalled the \u0007y017n10Mystic Eye. Each generation of my ancestors used\nthat power in their work as shinobi.▽\n\nIn short, Kagan marks the heir to our family legacy.□",
+      "en": "\u0007y018n05Kagan appears in the eyes as a flower shape.▽\n\nThose who have it can control people's minds with a power\ncalled the \u0007y017n10Mystic Eye. Each generation of my ancestors used\nthat power in their work as shinobi.▽\n\nIn short, Kagan marks the heir to our family legacy.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y018n02華眼は思春期に入る頃に出ると言われていた。▽\n\nしかし、お兄ちゃんもお姉ちゃんも\n中学を卒業する年齢になり……。▽\n\n残されたのは、ひばりだけだった。□",
+      "en_original": "No one's born with Kagan. It appears around puberty.▽\n\nBut each of my siblings passed through junior high school\nwithout it...▽\n\nAnd I was the only one left.□",
+      "en": "No one's born with Kagan. It appears around puberty.▽\n\nBut each of my siblings passed through junior high school\nwithout it...▽\n\nAnd I was the only one left.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そして、中学３年の春。\r\nひばりの瞳に華の印が現れた。\r□",
+      "en_original": "Then, in the spring of my last year at junior high school, Kagan\nappeared in my eyes.□",
+      "en": "Then, in the spring of my last year at junior high school, Kagan\nappeared in my eyes.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "すぐに家族親戚が大広間に集められ、ひばりの\u0007y018n02華眼の\nお披露目となった。\r▽\n\nみんなの拍手喝采の中で、ひばりだけが冷めていた。▽\n\r\n１人ぐらい「どうしてひばりなんかに華眼が」\nと言ってくれる人がいてほしかった。\r□",
+      "en_original": "Immediately, my whole extended family crowded together in\nmy living room to see it.▽\n\nThey applauded. Every single one of them. And I hated it.▽\n\nI wanted at least one person to say, \"Why'd it have to be her?\"□",
+      "en": "Immediately, my whole extended family crowded together in\nmy living room to see it.▽\n\nThey applauded. Every single one of them. And I hated it.▽\n\nI wanted at least one person to say, \"Why'd it have to be her?\"□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ずっと忍の修行をしていたお兄ちゃんやお姉ちゃんは、\nひばりにいくらでも文句を言ってもいいはずだった。▽\n\n将来はケーキ屋さんにでもなろうかな、\nなんて思って生きてきた女の子に\u0007y018n02華眼が出て、\n休みなく忍のエリート教育を受けてきた\nお兄ちゃんたちには出ない。▽\n\nこんな運命は理不尽すぎる。\nひばりが逆の立場だったら、絶対に納得できないと思う。□",
+      "en_original": "My brothers and sisters trained so hard to be shinobi. They had\nevery right to complain, but they never did.▽\n\nMe, I'd been thinking about running a cake shop — so of\ncourse, I got the \u0007y018n05Kagan. It couldn't have gone to my brothers\nor sisters, who'd devoted their whole lives to earning it.▽\n\nIf I were one of them, I could never have accepted that. So\nwhy were they so happy?□",
+      "en": "My brothers and sisters trained so hard to be shinobi. They had\nevery right to complain, but they never did.▽\n\nMe, I'd been thinking about running a cake shop — so of\ncourse, I got the \u0007y018n05Kagan. It couldn't have gone to my brothers\nor sisters, who'd devoted their whole lives to earning it.▽\n\nIf I were one of them, I could never have accepted that. So\nwhy were they so happy?□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも、ひばりの家族は違った。\r▽\n\nできの悪いひばりが一族の象徴を手にしても、\n誰もが素直に喜\rんでくれる。\r▽\n\nみんな優しすぎる。いい人すぎるのだ。□",
+      "en_original": "That's how my family's always been.▽\n\nEven when I, of all people, practically stole the family legacy\nfrom everyone else who deserved it more, they were happy\nwith me.▽\n\nThey're too kind. They're too nice.□",
+      "en": "That's how my family's always been.▽\n\nEven when I, of all people, practically stole the family legacy\nfrom everyone else who deserved it more, they were happy\nwith me.▽\n\nThey're too kind. They're too nice.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y018n02華眼を持ったことで、ひばりも忍の訓練を\n受けるようになった。▽\n\nほとんど基礎からのスタートなので、一緒に訓練を受ける\nお兄ちゃんたちに迷惑をかけてばかりだった。▽\n\nひばりの失敗のせいで同じ訓練が続いても、\n誰も文句１つ言わなかった。▽\n\nむしろ、ひばりができるようになるまで、\n手取り足取り何度でも教えてくれた。□",
+      "en_original": "Because I had the \u0007y018n05Kagan, I had to start training as a shinobi.▽\n\nI got a late start, and had to learn from the very basics. Of\ncourse, my brothers and sisters were happy to teach me, over\nand over.▽\n\nNo matter how often I tripped up, or how much they had to\nrepeat, no one ever complained.▽\n\nThey just kept on explaining until I more or less got the gist of\nit.□",
+      "en": "Because I had the \u0007y018n05Kagan, I had to start training as a shinobi.▽\n\nI got a late start, and had to learn from the very basics. Of\ncourse, my brothers and sisters were happy to teach me, over\nand over.▽\n\nNo matter how often I tripped up, or how much they had to\nrepeat, no one ever complained.▽\n\nThey just kept on explaining until I more or less got the gist of\nit.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y000n04半蔵学院に入学しても、家と状況はほとんど同じだった。\r▽\n\nどんなにドジをしても、どんなに迷惑をかけても、仲間たちは\r\n優しくひばりを受け止めてくれる。\r□",
+      "en_original": "Finally, I entered \u0007y000n13Hanzō Academy, but my situation hasn't\nchanged at all.▽\n\nMy friends still accept me, no matter how many mistakes I\nmake or how much trouble I cause.□",
+      "en": "Finally, I entered \u0007y000n13Hanzō Academy, but my situation hasn't\nchanged at all.▽\n\nMy friends still accept me, no matter how many mistakes I\nmake or how much trouble I cause.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ひばりにはそれが耐えられなかった。\r▽\n\n失敗したら怒ってほしい。\r\nダメなものはダメとしかってほしい。\r▽\n\nどうして、そんな簡単なことを、ひばりはみんなから\nやってもらえないのだろう。□",
+      "en_original": "I can't take it anymore.▽\n\nI want them to get angry, to scold me when I make a mistake.▽\n\nWhy does no one ever do that to me? It's so easy to get\nangry...□",
+      "en": "I can't take it anymore.▽\n\nI want them to get angry, to scold me when I make a mistake.▽\n\nWhy does no one ever do that to me? It's so easy to get\nangry...□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "それであるとき気付いたのだ。▽\n\nもしかしたら、ひばりの\u0007y018n02華眼の力は常に発動していて、\nみんなをコントロールしているのかもしれない。▽\n\nそれならば、ひばりに対してみんなが優しいことも\n説明がつく。□",
+      "en_original": "One day, it came to me.▽\n\nMaybe I'm using the \u0007y018n05Kagan's power and controlling them\nwithout even knowing.▽\n\nIf that's the case, then that'll explain why everyone's being\nnice to me.□",
+      "en": "One day, it came to me.▽\n\nMaybe I'm using the \u0007y018n05Kagan's power and controlling them\nwithout even knowing.▽\n\nIf that's the case, then that'll explain why everyone's being\nnice to me.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y018n02華眼の力が常に発動しているのだとしたら、\nひばりは一生誰とも対等に付き合えないことになる。▽\n\nそれは、つまり……。▽\n\n……ひばりには本当の友達ができない\nということを表していた。□",
+      "en_original": "If that's true, and I can't turn it off, then I'll never be on the\nsame level as anyone else I meet.▽\n\nBut that means...▽\n\n...I can never make real friends.□",
+      "en": "If that's true, and I can't turn it off, then I'll never be on the\nsame level as anyone else I meet.▽\n\nBut that means...▽\n\n...I can never make real friends.□"
+    }
+  ]
+}

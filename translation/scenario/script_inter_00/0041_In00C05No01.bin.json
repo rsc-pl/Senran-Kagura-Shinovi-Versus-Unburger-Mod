@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0041_In00C05No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0041_In00C05No01.bin/payload.json",
+    "en_sha256": "abaefe9e906dd9df8edeec715767ab47cc1c1eb7ad033fcf2521ed4641d27e58",
+    "jp_sha256": "0dc82a8c44fae4f3920cab41e7ca30d2dbcf0dab4887a89b36abf2a1e64c817e",
+    "archive": "script_inter_00.cat",
+    "entry": "0041_In00C05No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "学炎祭のしきたりは前々から聞いてはいたが、\n我も立ち会うのは初めてだ。",
+      "en_original": "I've heard of the Shinobi Battle Royale, but this is my first\nchance to see it.",
+      "en": "I've heard of the Shinobi Battle Royale, but this is my first\nchance to see it."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "なに、動じることはなし。\n真の強さは命がけの戦いの中でこそ得ん。",
+      "en_original": "Banish your worries. True strength can be attained\nthrough deadly struggle.",
+      "en": "Banish your worries. True strength can be attained\nthrough deadly struggle."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "絶好の修行の機と受け止め、\n全力で戦うべし！",
+      "en_original": "Take it as a mighty opportunity to gain that strength.\nShow them  your true  power!",
+      "en": "Take it as a mighty opportunity to gain that strength.\nShow them  your true  power!"
+    }
+  ]
+}

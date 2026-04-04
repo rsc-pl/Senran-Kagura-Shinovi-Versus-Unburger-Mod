@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0043_In03C05No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0043_In03C05No03.bin/payload.json",
+    "en_sha256": "3faef88778bedbb54dfbe08c0e2f74c7cea2296cde7fc39d3bd12b69d2c1374f",
+    "jp_sha256": "ec5e025231a1ba0f1450403c2b16de96e5a9371ae20d80cec64dd6aaf458547a",
+    "archive": "script_inter_03.cat",
+    "entry": "0043_In03C05No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "最近、新たな種類の隠密の目撃例が多発している。",
+      "en_original": "We've been getting reports of new assassin types.",
+      "en": "We've been getting reports of new assassin types."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "圧倒的な耐久力の『熊（くま）』や、\n重火器を使いこなす『亀（かめ）』、\n重要品を運搬する『鼠（ねずみ）』などだ。",
+      "en_original": "We've got Bear Assassins with ridiculous endurance,\nTurtle Assassins who use heavy arms, and Rat Assassins\nwho carry supplies.",
+      "en": "We've got Bear Assassins with ridiculous endurance,\nTurtle Assassins who use heavy arms, and Rat Assassins\nwho carry supplies."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "奴らは特殊な技能を持つため、\n他の敵より優先して倒せ。\nさもないと手痛い一撃を貰うぞ。",
+      "en_original": "They're all specialists, so do yourself a favor and kill them\nfirst. If you don't, you'll wish you had.",
+      "en": "They're all specialists, so do yourself a favor and kill them\nfirst. If you don't, you'll wish you had."
+    }
+  ]
+}

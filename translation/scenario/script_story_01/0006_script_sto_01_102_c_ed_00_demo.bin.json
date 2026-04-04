@@ -1,0 +1,390 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0006_script_sto_01_102_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0006_script_sto_01_102_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "5f174f59e8dae6ff05c33799085a485706a3305fb53607a355fdacdf55b20dd7",
+    "jp_sha256": "f527b137a23c4d615f04d575a0ce9564c2a48827ee057959aed877185cd19e9f",
+    "archive": "script_story_01.cat",
+    "entry": "0006_script_sto_01_102_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あばしっ！\r\n我が人生に一片の悔いなし！",
+      "en_original": "\"Abashiii...! I...have...like...no...regrets...urgh!\"",
+      "en": "\"Abashiii...! I...have...like...no...regrets...urgh!\""
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……礼を言うぞ四季。\r\nこれで良質なアクション場面が描けそうだ。",
+      "en_original": "...Thank you, Shiki. I think I can draw the scene now.",
+      "en": "...Thank you, Shiki. I think I can draw the scene now."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ほんと？\r\nよかったー！",
+      "en_original": "Yeah? Sweet!",
+      "en": "Yeah? Sweet!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "けど楽しかったー。\r\nこんな協力ならいつでもオッケーだよ！",
+      "en_original": "Seriously, that was fun. I can do it anytime you want.",
+      "en": "Seriously, that was fun. I can do it anytime you want."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "本当か？\r\n……実はもう１つ不安な場面があるのだ。",
+      "en_original": "Are you sure? ...Actually, I have one more scene I'm\nworried about.",
+      "en": "Are you sure? ...Actually, I have one more scene I'm\nworried about."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "なになに？\r\n余裕で協力するよー。",
+      "en_original": "I'm all over it. Whaddya need?",
+      "en": "I'm all over it. Whaddya need?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……我はラブシーンも描けないのだ。\r\n全くそういう経験がないからな。",
+      "en_original": "...I can't draw love scenes either. I...have no experience.",
+      "en": "...I can't draw love scenes either. I...have no experience."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "だから我とラブシーンをしてくれないか？\r\n何、軽く接吻をするくらいでいいのだ。",
+      "en_original": "Would you play a certain scene out with me? A little kiss\nshould be enough.",
+      "en": "Would you play a certain scene out with me? A little kiss\nshould be enough."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ら、ラブシーン！？\r\n……ってか女の子同士じゃん！",
+      "en_original": "L-love scenes?! Like, with you and me? Isn't that kinda...?",
+      "en": "L-love scenes?! Like, with you and me? Isn't that kinda...?"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "我は一向にかまわん。",
+      "en_original": "I don't mind at all.",
+      "en": "I don't mind at all."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ちょ、ちょっとむらっち？\r\n目がマジなんだけど冗談だよね？",
+      "en_original": "Y-You're starting to weird me out. I mean, you're joking,\nright?",
+      "en": "Y-You're starting to weird me out. I mean, you're joking,\nright?"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "我は一向にかまわんと言っている。",
+      "en_original": "I said I don't mind at all.",
+      "en": "I said I don't mind at all."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ひ、ひえええええ！",
+      "en_original": "Wh-whoooaaa!",
+      "en": "Wh-whoooaaa!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "漫画のためだ四季。\r\n１回だけ。１回だけでいいのだ。",
+      "en_original": "For the comic, Shiki. For artistic integrity. I need this.",
+      "en": "For the comic, Shiki. For artistic integrity. I need this."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "電気も消すし、雰囲気も作る。\r\nなんなら映画も借りてこよう。",
+      "en_original": "I can turn off the lights and set the mood. We can rent a\nvideo...",
+      "en": "I can turn off the lights and set the mood. We can rent a\nvideo..."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "お願いだから１回だけ。\r\n１回だけやってみよう。",
+      "en_original": "Please do it for me just once. Just one kiss, please.",
+      "en": "Please do it for me just once. Just one kiss, please."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ご、ごめんね、むらっち！\r\nチュウの練習はお風呂場の蛇口で我慢して！",
+      "en_original": "Uh, yeah, no, sorry, I-I can't. You can, you know, go find\nsomething to practice with in the bathroom or something.\nC-ya!",
+      "en": "Uh, yeah, no, sorry, I-I can't. You can, you know, go find\nsomething to practice with in the bathroom or something.\nC-ya!"
+    }
+  ]
+}

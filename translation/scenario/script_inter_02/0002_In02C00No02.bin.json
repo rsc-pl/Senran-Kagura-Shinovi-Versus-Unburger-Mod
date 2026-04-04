@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0002_In02C00No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0002_In02C00No02.bin/payload.json",
+    "en_sha256": "aa74575dd41c88bba001c275eceb7a6b7a2fcfb6bd1e09daaf2b44e866471860",
+    "jp_sha256": "11bd50587939939090bffe27c2850836c4c8d32425926ecd13d32b3456e91ec1",
+    "archive": "script_inter_02.cat",
+    "entry": "0002_In02C00No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "月閃のやつらめ……\nまさか蛇女に勝てるとでも思っているのか！\nふはは、傑作だ！",
+      "en_original": "Gessen Academy... Do they honestly think they stand a\nchance? Hilarious, aren't they?",
+      "en": "Gessen Academy... Do they honestly think they stand a\nchance? Hilarious, aren't they?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "以前の選抜メンバーと同じだと\n思われているのではかなわんな。\nキッチリと教え込んでやろう。",
+      "en_original": "Perhaps they've mistaken us for those pitiful renegades.\nWe will teach them the difference between us.",
+      "en": "Perhaps they've mistaken us for those pitiful renegades.\nWe will teach them the difference between us."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "最強の忍学校は蛇女だ！\nそしてそれを率いるのは、\nこの私だということをな！",
+      "en_original": "The most powerful school in the shinobi world is Hebijo\nAcademy! And all its greatest students stand behind me!!",
+      "en": "The most powerful school in the shinobi world is Hebijo\nAcademy! And all its greatest students stand behind me!!"
+    }
+  ]
+}

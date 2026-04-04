@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0020_In01C02No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0020_In01C02No04.bin/payload.json",
+    "en_sha256": "1164917e75d7bafb2d3a1299699c118e7b9fcec6952ceab7d157905263eb09c4",
+    "jp_sha256": "fe87a01e16843aef7d0ea0661c7c6002d1324b304621363705311db865b58172",
+    "archive": "script_inter_01.cat",
+    "entry": "0020_In01C02No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "自由……。\nわしは今も自由のはず……。",
+      "en_original": "What does \"freedom\" really even mean?",
+      "en": "What does \"freedom\" really even mean?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "なのに心が苦しいのは何故なのでしょう？",
+      "en_original": "I've got this heartache right now, and I don't know why.",
+      "en": "I've got this heartache right now, and I don't know why."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "わしの心が自由じゃないから？",
+      "en_original": "Something to do with not being free? That's all my brain's\nletting go of.",
+      "en": "Something to do with not being free? That's all my brain's\nletting go of."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "忍にとっての自由とは一体、\nなんなのでしょうか？",
+      "en_original": "We're shinobi. We follow orders. How's freedom even fit\ninto that?",
+      "en": "We're shinobi. We follow orders. How's freedom even fit\ninto that?"
+    }
+  ]
+}

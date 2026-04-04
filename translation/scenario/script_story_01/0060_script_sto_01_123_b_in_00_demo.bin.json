@@ -1,0 +1,434 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0060_script_sto_01_123_b_in_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0060_script_sto_01_123_b_in_00_demo.bin/payload.json",
+    "en_sha256": "6136536e555e3f2365dd305e70cd57bbb69190ddbe35f162fe727d6b6956099f",
+    "jp_sha256": "e528c5167baff82a99050bfae9a37bb2e5ed74d01b684084279bd39dd04d507d",
+    "archive": "script_story_01.cat",
+    "entry": "0060_script_sto_01_123_b_in_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "はあ……はあ……。\r\n私の勝ち……ですね。",
+      "en_original": "*pant* *pant* It seems...I am the victor.",
+      "en": "*pant* *pant* It seems...I am the victor."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "まだ……まだだよ！",
+      "en_original": "Not yet... It's not over!",
+      "en": "Not yet... It's not over!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "どうして？\r\nどうしてまだ立ち上がれるのですか？",
+      "en_original": "How? How can you still stand up?",
+      "en": "How? How can you still stand up?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雪泉ちゃん、私はまだ限界ギリギリじゃないよ。\r\nまだまだ雪泉ちゃんに全部ぶつけてない。",
+      "en_original": "I haven't hit my limit yet, Yumi. I haven't shown you\neverything I've got!",
+      "en": "I haven't hit my limit yet, Yumi. I haven't shown you\neverything I've got!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "わかりません。やられてもやられても立ち上がる……\nあ\rなたの強さの秘密はどこにあるのですか？",
+      "en_original": "I don't understand. No matter how many times you fall,\nyou climb back up. What's the secret to your strength?",
+      "en": "I don't understand. No matter how many times you fall,\nyou climb back up. What's the secret to your strength?"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私の強さに秘密なんてないよ。",
+      "en_original": "There is no 'secret to my strength.'",
+      "en": "There is no 'secret to my strength.'"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私が戦う相手はみんな私より強くて……\n私はみんなに離されないように必死に\n食いついてるだけだから。",
+      "en_original": "My opponents are always stronger than I am. I'm just doing\nmy best to keep up with them.",
+      "en": "My opponents are always stronger than I am. I'm just doing\nmy best to keep up with them."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "だって、離されて差が広がっちゃったら、\nみんな私と戦ってくれなくなるでしょ。",
+      "en_original": "Because nobody will fight me anymore if I become too\nweak for them.",
+      "en": "Because nobody will fight me anymore if I become too\nweak for them."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そんなの私、嫌だから。",
+      "en_original": "And I could never stand that.",
+      "en": "And I could never stand that."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……飛鳥さん。",
+      "en_original": "...Asuka.",
+      "en": "...Asuka."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私、みんなと友達でいたいから。\nライバルでいたいから。だから私は負けたくない……\n強くなりたいって思うんだよ。",
+      "en_original": "I want to keep up. I want to be equals, friends, rivals.\nThat's why I don't want to lose... That's why I want to be\nstronger.",
+      "en": "I want to keep up. I want to be equals, friends, rivals.\nThat's why I don't want to lose... That's why I want to be\nstronger."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "それにね、雪泉ちゃんが\u0007y014n02黒影さんのために\n戦うみたいに、私だって簡単に倒れたら\nじっちゃんに顔向けできないし。",
+      "en_original": "And just like you're fighting for \u0007y014n08Kurokage, I'm fighting\nwith pride as a granddaughter of \u0007y013n05Hanzō. If I lost without a\ngood fight, I'd be too embarrassed to face him.",
+      "en": "And just like you're fighting for \u0007y014n08Kurokage, I'm fighting\nwith pride as a granddaughter of \u0007y013n05Hanzō. If I lost without a\ngood fight, I'd be too embarrassed to face him."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……よくわかりました。\r\nならばとことんやりましょう。",
+      "en_original": "...I completely understand. Then let's fight beyond our\nlimits!",
+      "en": "...I completely understand. Then let's fight beyond our\nlimits!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "どちらかが死ぬかもしれない限界まで！",
+      "en_original": "To push our very lives to the point of no return!",
+      "en": "To push our very lives to the point of no return!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "うん！",
+      "en_original": "You got it!",
+      "en": "You got it!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "そして、戦いが終わったとき、私が生きていたら……。",
+      "en_original": "And if I survive this battle...",
+      "en": "And if I survive this battle..."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "そのときは飛鳥さん、私と友達になってください。",
+      "en_original": "Would you like to be my friend, Asuka?",
+      "en": "Would you like to be my friend, Asuka?"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "もちろん！\r\n雪泉ちゃんも最強の友達の仲間入りだよ！",
+      "en_original": "Why not?! You'll be one of the strongest friends I have!",
+      "en": "Why not?! You'll be one of the strongest friends I have!"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ありがとう、飛鳥さん！\r\nでは、残った私の力、全て振り絞ります！",
+      "en_original": "Thank you, Asuka. Then here's everything I've got left!",
+      "en": "Thank you, Asuka. Then here's everything I've got left!"
+    }
+  ]
+}

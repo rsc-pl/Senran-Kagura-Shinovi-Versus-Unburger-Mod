@@ -1,0 +1,192 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0022_script_sto_02_209_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0022_script_sto_02_209_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "38751abe231319d681021c9a9aa669cc89aca0dead696b4f23b6eb5a24493743",
+    "jp_sha256": "02aece97f4fe61297c8c5872db5ac35800d9be627e1910aaf35c977dd472f96c",
+    "archive": "script_story_02.cat",
+    "entry": "0022_script_sto_02_209_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "口ほどにもない。",
+      "en_original": "Hmph. How disappointing.",
+      "en": "Hmph. How disappointing."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……強い。強すぎる。\r\n蛇女にこんな人がいたなんて……。",
+      "en_original": "...Strong. Too strong. I didn't know Hebijo had anyone like\nyou.",
+      "en": "...Strong. Too strong. I didn't know Hebijo had anyone like\nyou."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "お前の知っている蛇女は、\n私が離脱して弱体化した蛇女だ。",
+      "en_original": "The Hebijo you knew was the weaker one. The one\nwithout me.",
+      "en": "The Hebijo you knew was the weaker one. The one\nwithout me."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私のミスのせいで父は発言権をなくし、\n代わりに強欲な\r政治家が幹部に名を連ねた。",
+      "en_original": "I made a mistake once. And because of it, my father lost\nhis position there to a pack of sniveling cowards.",
+      "en": "I made a mistake once. And because of it, my father lost\nhis position there to a pack of sniveling cowards."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "お前たちに潰される前から、\nすでに蛇女は腐っていたのだ。",
+      "en_original": "Hebijo was already rotten by the time you destroyed it.",
+      "en": "Hebijo was already rotten by the time you destroyed it."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "だが、もう違う！\r\n私たちが蛇女の誇りを取り戻す！",
+      "en_original": "But times have changed! We will restore Hebijo's pride\nand honor!",
+      "en": "But times have changed! We will restore Hebijo's pride\nand honor!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "お前の大事な焔たちを始末してな。",
+      "en_original": "After I eliminate your precious Homura and her team.",
+      "en": "After I eliminate your precious Homura and her team."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……うう。\r\n…………焔ちゃん……ごめん。",
+      "en_original": "...Ngh... I'm...sorry...Homura.",
+      "en": "...Ngh... I'm...sorry...Homura."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0026_In00C03No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0026_In00C03No02.bin/payload.json",
+    "en_sha256": "744dcde220d83919b368695e7d27046a847a892fb59ddb86c55c600fe27ceb68",
+    "jp_sha256": "f32841bb4e0ceebf41c00d843a34a5f10214c5760c5255d73523a2b37a10cf0a",
+    "archive": "script_inter_00.cat",
+    "entry": "0026_In00C03No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "月閃女学館……。\nふざけた連中だ……。",
+      "en_original": "Gessen Girls' Academy... I can't stand them...",
+      "en": "Gessen Girls' Academy... I can't stand them..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "だが、強いのもまた事実。\nオレとしたことがここまで手負うとは……。",
+      "en_original": "But I can't deny how strong they are. I didn't expect them\nto injure me this badly...",
+      "en": "But I can't deny how strong they are. I didn't expect them\nto injure me this badly..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "今夜からまた特別特訓メニューだ。",
+      "en_original": "Starting tonight, I'll be taking on the hardest special\ntraining I know.",
+      "en": "Starting tonight, I'll be taking on the hardest special\ntraining I know."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "次こそはあのふざけた口……。\nこの傘でふさいでくれる……。",
+      "en_original": "Next time, I'll ram this umbrella down Shiki's throat.",
+      "en": "Next time, I'll ram this umbrella down Shiki's throat."
+    }
+  ]
+}

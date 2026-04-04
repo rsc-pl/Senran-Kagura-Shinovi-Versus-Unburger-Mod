@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0037_In03C04No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0037_In03C04No05.bin/payload.json",
+    "en_sha256": "5c285a52788a56145213701a2ab23c605ad42c823ddffeff5303666c45380dd9",
+    "jp_sha256": "90748c7de2189c56e49d16b9eb9abceea34db2fb54653f659d0e93fd61c6e438",
+    "archive": "script_inter_03.cat",
+    "entry": "0037_In03C04No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "もう更衣室では色々試してみた？\n女の子たちは待ってるのよ？",
+      "en_original": "Have you been to the Dressing Room? Girls are waiting for\nyou there!",
+      "en": "Have you been to the Dressing Room? Girls are waiting for\nyou there!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "優しく吹きかけられる吐息……。\nねちっこく熱い視線……。\n激しくまさぐる指先を……ね。",
+      "en_original": "They're awaiting your gentle breath...your piercing\ngaze...your hard, groping fingers...",
+      "en": "They're awaiting your gentle breath...your piercing\ngaze...your hard, groping fingers..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "あら、ごめんごめん。\n気にしないでね。",
+      "en_original": "Oops, sorry. I didn't see you there.",
+      "en": "Oops, sorry. I didn't see you there."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "わたしが話しかけてるのは、\n画面の向こうにいるア・ナ・タ♪",
+      "en_original": "I was talking to our friend on the other side of the screen.\n♪",
+      "en": "I was talking to our friend on the other side of the screen.\n♪"
+    }
+  ]
+}

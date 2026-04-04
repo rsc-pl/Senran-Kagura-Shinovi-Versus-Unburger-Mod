@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0018_In00C02No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0018_In00C02No02.bin/payload.json",
+    "en_sha256": "e0f3129a1d6c567d741497a794fb6ec7354874ec38a9f1b89b6d125b59c9be04",
+    "jp_sha256": "6543b900248374f6495864d4d75e801952172b9820367062b7a937893bc1e0c2",
+    "archive": "script_inter_00.cat",
+    "entry": "0018_In00C02No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "月閃の奴ら……。\nなかなか強いな……。",
+      "en_original": "The Gessen students... They're strong...",
+      "en": "The Gessen students... They're strong..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "相手にとっちゃ不足なし！\nアタイの血も騒ぐぜ！",
+      "en_original": "They're worthy opponents! I'm excited to go up against\nthem!",
+      "en": "They're worthy opponents! I'm excited to go up against\nthem!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "……と、いきたいとこだが今回ばかりは\n悠長にしていられないぜ。",
+      "en_original": "...is what I'd like to say, but I can't be that easygoing this\ntime.",
+      "en": "...is what I'd like to say, but I can't be that easygoing this\ntime."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "命懸けの勝負……。\nアタイは絶対に勝たなくちゃいけないってのに……。",
+      "en_original": "This is life and death. And I have to win at any cost. And\neven though I know that...",
+      "en": "This is life and death. And I have to win at any cost. And\neven though I know that..."
+    }
+  ]
+}

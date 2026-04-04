@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0020_In02C02No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0020_In02C02No04.bin/payload.json",
+    "en_sha256": "a305c6bdfe61e6659be3a6883e69ad5d9186cd120baf2c390e99c624951fd3fd",
+    "jp_sha256": "713eb8b5f5e79b49b321e907645e51b017f74f58dbc570c9f58240a96c585177",
+    "archive": "script_inter_02.cat",
+    "entry": "0020_In02C02No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "雅緋があんなに清々しい顔をして\nお礼を言うなんて……。",
+      "en_original": "Miyabi looked so...so refreshed when she thanked us.",
+      "en": "Miyabi looked so...so refreshed when she thanked us."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ボクにはもう何も言うことはない……。",
+      "en_original": "Well, what can I say, except...",
+      "en": "Well, what can I say, except..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "これからもボクは雅緋のために尽くすよ！\n蛇女最強伝説を掲げるまでは！",
+      "en_original": "I'll stay by her side and help Hebijo become a legend!",
+      "en": "I'll stay by her side and help Hebijo become a legend!"
+    }
+  ]
+}

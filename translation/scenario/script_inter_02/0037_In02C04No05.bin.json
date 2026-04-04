@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0037_In02C04No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0037_In02C04No05.bin/payload.json",
+    "en_sha256": "ec4e919083e5e59afb93b3beb531d9d3bdd31b292beeff8069cc5bea26111106",
+    "jp_sha256": "74e40876b00132bc1c517f9d66d3f157b7992e0b4ccf92a9ecc467c7825b9a6f",
+    "archive": "script_inter_02.cat",
+    "entry": "0037_In02C04No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "えへへ、また買い物でお金使い過ぎちゃたよ～。",
+      "en_original": "Hehe, I went on another shopping spree.",
+      "en": "Hehe, I went on another shopping spree."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "だって、どれも絶対、必要なものだよ……？",
+      "en_original": "But trust me, I only bought some stuff I'm going to need.",
+      "en": "But trust me, I only bought some stuff I'm going to need."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "叩いてもらったら絶対、\n気持ちよさそうなムチとか……\n縛るのにちょうど良いロープとか。",
+      "en_original": "Like a whip for people to hit me with...and some rope to\ntie me up...",
+      "en": "Like a whip for people to hit me with...and some rope to\ntie me up..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "両奈ちゃん、悪い子？\nじゃあ、じゃあ！\n買ってきたのでいっぱい叱って！",
+      "en_original": "Am I a bad girl? Then you know what to do. The stuff's\nright over there!",
+      "en": "Am I a bad girl? Then you know what to do. The stuff's\nright over there!"
+    }
+  ]
+}

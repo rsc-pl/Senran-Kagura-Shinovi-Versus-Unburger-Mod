@@ -1,0 +1,407 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0010_script_sto_03_303_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0010_script_sto_03_303_d_no_00_demo.bin/payload.json",
+    "en_sha256": "ca7825ce5bc9e9784c351a09aed03fa8d0ca9b5b8edc389f553e4c20fa3274ae",
+    "jp_sha256": "fee81fb822ab7d4b692a862f9d0be28ba2b274d30a69819c5e0a5e217ec6955e",
+    "archive": "script_story_03.cat",
+    "entry": "0010_script_sto_03_303_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967966",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "\u0007v1967966春花「あらぁ～いらっしゃぁい～」\r□",
+      "en_original": "\u0007v1967966\"Oh, it's you. Welcome.\"□",
+      "en": "\u0007v1967966\"Oh, it's you. Welcome.\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967967",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967968",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "ハンバーガーショップのレジで、わたしは色っぽい声を\n出し\rた。▽\n\r\n\u0007v1967967春花「ご注文は？　何を食べたい？」▽\r\n\r\n客はウブな高校生だ。\r\n顔を真っ赤にして視線をそらす。\r▽\n\n\u0007v1967968春花「可愛い……」\r□",
+      "en_original": "I speak my greeting in a seductive voice while standing behind\nthe register at a fast food restaurant.▽\n\n\u0007v1967967\"Are you ready to order? What's your pleasure?\"▽\n\nThe customer is an ordinary high school boy, so of course, his\nface is bright red and he tries his best not to make eye contact\nwith me.▽\n\n\u0007v1967968\"How cute...\"□",
+      "en": "I speak my greeting in a seductive voice while standing behind\nthe register at a fast food restaurant.▽\n\n\u0007v1967967\"Are you ready to order? What's your pleasure?\"▽\n\nThe customer is an ordinary high school boy, so of course, his\nface is bright red and he tries his best not to make eye contact\nwith me.▽\n\n\u0007v1967968\"How cute...\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967969",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967970",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "わたしは身を乗り出して、高校生の耳元でささやいた。\r▽\n\n\u0007v1967969春花「わたしを食べたいなら……」\r▽\n\n高校生の体がビクンと反応する。▽\n\n\u0007v1967970春花「\u0007w004プ\u0007w005・\u0007w010ラ\u0007w005・\u0007w010イ\u0007w005・\u0007w010ス\u0007w005・\u0007w025レ\u0007w005・\u0007w015ス\u0007w005…\u0007w005…\u0007w005」\r□",
+      "en_original": "I lean over the counter and whisper right into his ear:▽\n\n\u0007v1967969\"If your pleasure is me...\"▽\n\nThe student perks up immediately.▽\n\n\u0007v1967970\"\u0007w004I'm\u0007w005 \u0007w010all\u0007w005 \u0007w010yours\u0007w005 \u0007w010for\u0007w005 \u0007w025no\u0007w005 \u0007w015charge\u0007w005...\u0007w005\"□",
+      "en": "I lean over the counter and whisper right into his ear:▽\n\n\u0007v1967969\"If your pleasure is me...\"▽\n\nThe student perks up immediately.▽\n\n\u0007v1967970\"\u0007w004I'm\u0007w005 \u0007w010all\u0007w005 \u0007w010yours\u0007w005 \u0007w010for\u0007w005 \u0007w025no\u0007w005 \u0007w015charge\u0007w005...\u0007w005\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967545",
+          "speaker_key": "store_manager",
+          "speaker": "Store Manager",
+          "speaker_jp": "店長",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967971",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Store Manager",
+        "Haruka"
+      ],
+      "jp": "\u0007v1967545店長「コラァァァァァァァァッ！」\r▽\n\n次の瞬間、わたしの体が高校生から引きはがされた。\r▽\n\n\u0007v1967971春花「な、何よ！？」\r▽\n\n店長がわたしの首根っこを掴み、レジから引きずり出した\nの\rだ。□\r",
+      "en_original": "\u0007v1967545\"HEEEEEEEEY!\"▽\n\nI'm swiftly pulled away from my prey in one fluid motion.▽\n\n\u0007v1967971\"Wh... What the—?!\"▽\n\nIt's my manager. He grabs me by the back of my collar and\nyanks me away from the register altogether.□",
+      "en": "\u0007v1967545\"HEEEEEEEEY!\"▽\n\nI'm swiftly pulled away from my prey in one fluid motion.▽\n\n\u0007v1967971\"Wh... What the—?!\"▽\n\nIt's my manager. He grabs me by the back of my collar and\nyanks me away from the register altogether.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967546",
+          "speaker_key": "store_manager",
+          "speaker": "Store Manager",
+          "speaker_jp": "店長",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967972",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1967547",
+          "speaker_key": "store_manager",
+          "speaker": "Store Manager",
+          "speaker_jp": "店長",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Store Manager",
+        "Haruka"
+      ],
+      "jp": "\u0007v1967546店長「春花くん、君はクビだ！」\r▽\n\n\u0007v1967972春花「ど、どうして？」\r▽\n\n\u0007v1967547店長「うちの店をおさわりハンバーガー屋にするつもりか！」□\r",
+      "en_original": "\u0007v1967546\"Haruka, you're fired!\"▽\n\n\u0007v1967972\"But...why?\"▽\n\n\u0007v1967547\"You know perfectly well why! This is an eatery, not a damned\nbrothel!\"□",
+      "en": "\u0007v1967546\"Haruka, you're fired!\"▽\n\n\u0007v1967972\"But...why?\"▽\n\n\u0007v1967547\"You know perfectly well why! This is an eatery, not a damned\nbrothel!\"□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967973",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967548",
+          "speaker_key": "store_manager",
+          "speaker": "Store Manager",
+          "speaker_jp": "店長",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka",
+        "Store Manager"
+      ],
+      "jp": "わたしは裏口まで引きずられ、店から追い出されてしまった。\r▽\n\n\u0007v1967973春花「それじゃ、お給料をもらえるかしら？」\r▽\n\n\u0007v1967548店長「給料が出るわけないだろ！」\r▽\n\n\nものすごい勢いでドアを閉められた。\r\nまあ１０分ぐらいしか働いていないのだから、仕方がないと\n言\rえば仕方がないか。\r□",
+      "en_original": "He proceeds to drag me to the back door and forcibly shove\nme out into the street.▽\n\n\u0007v1967973\"All right, so where's my pay?\"▽\n\n\u0007v1967548\"There is no pay!\"▽\n\nAnd with that, he slammed the door. But really, I can't blame\nhim. It only stands to reason that ten minutes of work\nwouldn't net me any money.□",
+      "en": "He proceeds to drag me to the back door and forcibly shove\nme out into the street.▽\n\n\u0007v1967973\"All right, so where's my pay?\"▽\n\n\u0007v1967548\"There is no pay!\"▽\n\nAnd with that, he slammed the door. But really, I can't blame\nhim. It only stands to reason that ten minutes of work\nwouldn't net me any money.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "それにしても、また初日でクビになってしまった。\r▽\n\nこれで連続２０回目だ。\nどうもわたしのサービスは理解されない。□",
+      "en_original": "Still...fired again on the first day!▽\n\nThat's 20 times in a row now. I guess no one really understands\nthe value of my services.□",
+      "en": "Still...fired again on the first day!▽\n\nThat's 20 times in a row now. I guess no one really understands\nthe value of my services.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "抜忍になってやった最初のバイトは、道路工事の交通誘導\nだっ\rた。\nわたしが赤色誘導灯を振っていると、車が何台も工事現場に\n突\rっ込んでいった。▽\r\n\nまったく意味不明よ。▽\r\n\nわたしは「運転、お疲れさま～」って、みんなにサービスで\nち\rょっとお尻を見せてあげただけなのに。\r▽\n運転手がよそ見運転するからいけないのであって、わたしは\n悪\rくないわ。□",
+      "en_original": "My first part-time job after we became renegades was as a\ntraffic guard during road construction. I waved my red signal\nbaton with gusto, but car after car still crashed right into the\nwork site.▽\n\nI just don't get it!▽\n\nAll I said was, 'Keep up the safe driving,' with a little hip\nmovement as...incentive.▽\n\nIt's their fault they weren't paying attention to the road!□",
+      "en": "My first part-time job after we became renegades was as a\ntraffic guard during road construction. I waved my red signal\nbaton with gusto, but car after car still crashed right into the\nwork site.▽\n\nI just don't get it!▽\n\nAll I said was, 'Keep up the safe driving,' with a little hip\nmovement as...incentive.▽\n\nIt's their fault they weren't paying attention to the road!□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "一般家庭にお邪魔する家庭教師もやってみたんだけど……。\r▽\n授業を始めて１時間もしないうちに、生徒の男の子が鼻血を\n出\rして止まらなくなったの。\r▽\n\nやる気を出してもらおうと思って、ちょっと胸元を開けただけ\n\rなのに。\r▽\n\n結局、母親にひっぱたかれて家を追い出されたっけ。\r\nホント、理不尽な話ね。\r□",
+      "en_original": "I also tried working as a private home tutor.▽\n\nBut within an hour of starting my first session, the male\nstudent I was tutoring got a severe nosebleed, and it just\nwouldn't stop.▽\n\nAll I did was open my shirt a little, to help incentivize him in\nhis studies!▽\n\nIn the end, I got yelled at by the mother and thrown out of the\nhouse. It was thoroughly uncalled for.□",
+      "en": "I also tried working as a private home tutor.▽\n\nBut within an hour of starting my first session, the male\nstudent I was tutoring got a severe nosebleed, and it just\nwouldn't stop.▽\n\nAll I did was open my shirt a little, to help incentivize him in\nhis studies!▽\n\nIn the end, I got yelled at by the mother and thrown out of the\nhouse. It was thoroughly uncalled for.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "その次にやってみたのが介護のバイト。\r▽\n\nこれはわたしのミスというより、寝たきりのおじいちゃんが\n元\r気になって失職しちゃったの。\r▽\n寝たきりがかわいそうだったから、わたしの秘伝の薬を\n飲ませ\rたら、ピンピンしてゲートボールなんか始めちゃって。▽\r\n\n自分で自分の仕事をなくしてたら世話ないわね。□\r",
+      "en_original": "After that, I tried my luck as a caretaker.▽\n\nAnd I got fired for helping an elderly, bedridden man regain\nhis vim and vigor, of all things!▽\n\nI mean, I felt bad seeing him stuck in bed all day, so I gave him\nsome special medicine...and the next thing you know, he's out\nthere playing racquetball.▽\n\nIsn't it weird to lose one's job for doing exactly what you're\nsupposed to do?□",
+      "en": "After that, I tried my luck as a caretaker.▽\n\nAnd I got fired for helping an elderly, bedridden man regain\nhis vim and vigor, of all things!▽\n\nI mean, I felt bad seeing him stuck in bed all day, so I gave him\nsome special medicine...and the next thing you know, he's out\nthere playing racquetball.▽\n\nIsn't it weird to lose one's job for doing exactly what you're\nsupposed to do?□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967974",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "そんなこんなでクビ続き。\r▽\n\n\u0007v1967974春花「はあ～。バイトって、難しいのね」\r▽\n\n結局、今日も一銭も稼げなかった。\r\nみんなになんて説明すればいいのだろう。\r▽\n\n\u0007s0000000わたしは溜め息をつきながら帰路についた。□",
+      "en_original": "Basically, I just keep getting fired continuously — and in\nrecord time.▽\n\n\u0007v1967974\"*sigh* Part-timing is tough.\"▽\n\nIn the end, I couldn't make a single yen. How am I supposed to\nexplain that to my companions?▽\n\n\u0007s0000000I walk back to base with a heavy heart.□",
+      "en": "Basically, I just keep getting fired continuously — and in\nrecord time.▽\n\n\u0007v1967974\"*sigh* Part-timing is tough.\"▽\n\nIn the end, I couldn't make a single yen. How am I supposed to\nexplain that to my companions?▽\n\n\u0007s0000000I walk back to base with a heavy heart.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "アジトの洞窟に戻ってくると、みんな武器を持ち、外出の準備\rを\nしている。▽\n\nなんだかただならぬ雰囲気だ。\r▽\n\nでも、わたしの心は妙に弾んでいた。\r\nどんな危険が待っているにしても、バイトをするよりかは\n楽し\rそうだ。▽\r\n\r\nわたしは胸を高ぶらせて、みんなの元へと駆け寄った。□",
+      "en_original": "When I get to the cave, I immediately notice that everybody\nhas their uniforms on and their weapons at the ready.▽\n\nThings seem pretty tense.▽\n\nWell, that works for me! I couldn't care less what manner of\ndanger we're about to face, it's guaranteed to be way more fun\nthan part-time work!▽\n\nI throw my chest out pridefully and approach my friends.□",
+      "en": "When I get to the cave, I immediately notice that everybody\nhas their uniforms on and their weapons at the ready.▽\n\nThings seem pretty tense.▽\n\nWell, that works for me! I couldn't care less what manner of\ndanger we're about to face, it's guaranteed to be way more fun\nthan part-time work!▽\n\nI throw my chest out pridefully and approach my friends.□"
+    }
+  ]
+}

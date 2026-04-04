@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0007_In00C00No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0007_In00C00No07.bin/payload.json",
+    "en_sha256": "e4adaf65a710a387466fb2cff2fe7392e47262ac877af1c6a1770e0b9553e1a3",
+    "jp_sha256": "1228a1eb8920cdee0ca07bad3ecbd08dccfe90dc944538f3ba530739fc551d02",
+    "archive": "script_inter_00.cat",
+    "entry": "0007_In00C00No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あちゃ～……。\nまたやっちゃった……。",
+      "en_original": "G'ahh, I blew it again...",
+      "en": "G'ahh, I blew it again..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "口寄せの術で、\nガマちゃんを召喚できたのはいいんだけど……。",
+      "en_original": "I managed to summon a toad...",
+      "en": "I managed to summon a toad..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "長い舌であちこちなめ回されて、\nもうベタベタ～……。",
+      "en_original": "But he licked me all over, and now I'm all wet and sticky...",
+      "en": "But he licked me all over, and now I'm all wet and sticky..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "はぁ～……。\nまだまだ一人前の忍への道は遠いなあ……。",
+      "en_original": "*sigh* Looks like I've still got a lot to learn...",
+      "en": "*sigh* Looks like I've still got a lot to learn..."
+    }
+  ]
+}

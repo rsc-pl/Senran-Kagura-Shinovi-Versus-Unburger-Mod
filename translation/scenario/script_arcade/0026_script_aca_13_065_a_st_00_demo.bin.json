@@ -1,0 +1,188 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0026_script_aca_13_065_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0026_script_aca_13_065_a_st_00_demo.bin/payload.json",
+    "en_sha256": "240e3c6f7b2eae159caba40927c1200f543872edb6393a21b0ddd36f69120043",
+    "jp_sha256": "740bb871acc0b99f6f81ee9ee9e1cc4b862c6e0fca4a55997da09d1b3e8fbf11",
+    "archive": "script_arcade.cat",
+    "entry": "0026_script_aca_13_065_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031648",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "\u0007v2031648四季「うっそ！　マジでマジでマジで！？\n　　　意味わかんないん\rだけど！」\r▽\n\nあたしは目の前のパソコンモニターに映った自分のブログの\nア\rクセス数を見てそう叫んだ。\r▽\n\nそりゃ叫ぶ。\r▽\n誰だって叫ぶよ。\r□",
+      "en_original": "\u0007v2031648\"No way?! Is this for real?! What's going on?!\"▽\n\nI shout at the screen, staring at my blog's pageview count.▽\n\nOf course I shout at the screen.▽\n\nAnybody would in this situation.□",
+      "en": "\u0007v2031648\"No way?! Is this for real?! What's going on?!\"▽\n\nI shout at the screen, staring at my blog's pageview count.▽\n\nOf course I shout at the screen.▽\n\nAnybody would in this situation.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031649",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "だってありえないくらいアクセス数が減ってるんだもん。\r▽\n\n\u0007v2031649四季「おかしくない？　超丸特オススメコスメ情報載せたのに。\n　　　これっておかしくない！？」□",
+      "en_original": "My readership is dropping like a rock.▽\n\n\u0007v2031649\"And this is after I put up the recommended cosmetics info.\nWhat's wrong?\"□",
+      "en": "My readership is dropping like a rock.▽\n\n\u0007v2031649\"And this is after I put up the recommended cosmetics info.\nWhat's wrong?\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "思いっきしバンバンとパソコンを叩いてみたけど数字は\n変わらない。▽\n\nってことはやっぱ、この数字は間違ってないんだ。\nあたしのブログは……人気がないってか。□",
+      "en_original": "I bang the computer a couple of times, but that doesn't change\nthe number.▽\n\nThe facts are clear. Nobody likes my blog...□",
+      "en": "I bang the computer a couple of times, but that doesn't change\nthe number.▽\n\nThe facts are clear. Nobody likes my blog...□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031650",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "\u0007v2031650四季「あー、そうですか！\n　　　もっと刺激的な内容がお好みです\rか！\n　　　わかったわかった。だったら、やってやんよってね！」\r▽\n\nあたしもコスメ情報ごときでアクセス数を稼げるとは\n思ってな\rかったもん。\r□",
+      "en_original": "\u0007v2031650\"Okay! I got it! You just want, like, cheap thrills, huh? Fine!\nWhatever!\"▽\n\nI shouldn't have expected too many hits on a blog about\ncosmetic tips in the first place.□",
+      "en": "\u0007v2031650\"Okay! I got it! You just want, like, cheap thrills, huh? Fine!\nWhatever!\"▽\n\nI shouldn't have expected too many hits on a blog about\ncosmetic tips in the first place.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あれでしょ？\r\nみんなが求めてるのって、結局、ちょっとバイオレンスで\nエッ\rチなものってことでしょ？▽\r\n\nだったら、楽勝楽勝。\r▽\n\nそっちがそれを求めるなら、\nあたしはただ提供するだけだって\rの。\r□",
+      "en_original": "What people really want to see is all that violent, nasty stuff.▽\n\nFine with me.▽\n\nIf you're looking for it, I'll let you have it.□",
+      "en": "What people really want to see is all that violent, nasty stuff.▽\n\nFine with me.▽\n\nIf you're looking for it, I'll let you have it.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031651",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "バイオレンスとエッチなネタなら、わんさか周りにあるもんね。\r▽\n\nちょっと気が引けるけど、みんなにはあたしがブログの女王様\rに\nなるための礎になってもらおうっと。\r▽\n\n\n\u0007v2031651四季「じゃあ、さっそくいっちゃおっか！　あげあげー！」□",
+      "en_original": "I know plenty of violent and pervy people.▽\n\nAnd if I have to sacrifice my friends', um, dignity to be the\nnew queen of the blogosphere, then that's what I'm gonna do.▽\n\n\u0007v2031651\"Let's par-tay!\"□",
+      "en": "I know plenty of violent and pervy people.▽\n\nAnd if I have to sacrifice my friends', um, dignity to be the\nnew queen of the blogosphere, then that's what I'm gonna do.▽\n\n\u0007v2031651\"Let's par-tay!\"□"
+    }
+  ]
+}

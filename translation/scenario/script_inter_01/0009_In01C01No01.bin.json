@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0009_In01C01No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0009_In01C01No01.bin/payload.json",
+    "en_sha256": "695d1aa2513078a07a6f1b77482f4a3cc5453367e0623aa5c2028cca6c6bc11a",
+    "jp_sha256": "e131030135ae2b1a88ed349253e22b064f9fcce9cac9485e966c8c687adc818e",
+    "archive": "script_inter_01.cat",
+    "entry": "0009_In01C01No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……………………。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "だいぶ描けた……。\n我ながらなかなかの出来だ……。\nと思う……。",
+      "en_original": "I'm almost done with my comic. It...actually turned out all\nright, I believe...",
+      "en": "I'm almost done with my comic. It...actually turned out all\nright, I believe..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "小文社の漫画新人賞でも狙ってみるか……。",
+      "en_original": "Maybe I should send it to the \"New Face\" competition at\nShōbunsha Publishing... ",
+      "en": "Maybe I should send it to the \"New Face\" competition at\nShōbunsha Publishing... "
+    }
+  ]
+}

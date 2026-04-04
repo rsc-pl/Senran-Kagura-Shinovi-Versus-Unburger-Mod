@@ -1,0 +1,325 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0013_script_aca_06_034_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0013_script_aca_06_034_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "2b74522f5034e511ce510e7bee921f2d35f5508b81e185930e247f4bb49b70e7",
+    "jp_sha256": "8d68c1d3524d022c28170e35760a8b312149e6a1149a6652e59ec18e0e6f7380",
+    "archive": "script_arcade.cat",
+    "entry": "0013_script_aca_06_034_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031719",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "\u0007v2031719美野里「うう。みのりはまだ負けてないもん！」\r▽\n\n\u0007s0000000美野里さんは悔しそうな顔でお菓子を投げてきました。\r▽\n\u0007s3735580わたくしは素早くキャッチして口に放り込みました。\r□",
+      "en_original": "\u0007v2031719\"Hey, I'm not done yet!\"▽\n\n\u0007s0000000As Minori says that, she scowls and throws a treat at me.\nI catch it. With my mouth.□",
+      "en": "\u0007v2031719\"Hey, I'm not done yet!\"▽\n\n\u0007s0000000As Minori says that, she scowls and throws a treat at me.\nI catch it. With my mouth.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "バリボリ、バリボリ。\r\u0007w020\nごっくん。▽\r\n\r\n……あら。これは。\r▽\n……なんて……。\r▽\n\u0007s0065627……美味しいの！\r□",
+      "en_original": "*crunch crunch*\u0007w020 *gulp*▽\n\n...Oh, my. This is...▽\n\n...Well, I...▽\n\n\u0007s0065627...It's so GOOD!\"□",
+      "en": "*crunch crunch*\u0007w020 *gulp*▽\n\n...Oh, my. This is...▽\n\n...Well, I...▽\n\n\u0007s0065627...It's so GOOD!\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031769",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031720",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi",
+        "Minori"
+      ],
+      "jp": "\u0007v2031769詠「こ、これで終わりなのですか？　\n　　ちゃんと実力を出し切っ\rていただかないと」\r▽\n\nわたくしが煽ると、美野里さんはさらに\u0007s3735580お菓子を投げて\nきたの\rです。\r▽\n\n\u0007v2031720美野里「負けるもんか！」\r□",
+      "en_original": "\u0007v2031769\"I-I mean... Ha! Is that the best you can do? Come on!\"▽\n\nWhen I taunt her, she throws another treat at me.▽\n\n\u0007v2031720\"I'm gonna getcha!\"□",
+      "en": "\u0007v2031769\"I-I mean... Ha! Is that the best you can do? Come on!\"▽\n\nWhen I taunt her, she throws another treat at me.▽\n\n\u0007v2031720\"I'm gonna getcha!\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "きた！\r▽\n\nきました！\r▽\n\n\u0007s0065671またまた逃さずキャッチです。\r□",
+      "en_original": "Here it comes!▽\n\nShe's fallen for my ruse!▽\n\n\u0007s0065671I snatch the treat out of the air and scarf it down.□",
+      "en": "Here it comes!▽\n\nShe's fallen for my ruse!▽\n\n\u0007s0065671I snatch the treat out of the air and scarf it down.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "バリボリ、バリボリ。\u0007w030\nごっくん。▽\r\n\r\n……素晴らしい。\nワンダフルですわ。□",
+      "en_original": "*crunch crunch* *gulp*▽\n\n...The taste is incredible.□\n",
+      "en": "*crunch crunch* *gulp*▽\n\n...The taste is incredible.□\n"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031721",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031770",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031771",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori",
+        "Yomi"
+      ],
+      "jp": "\u0007v2031721美野里「うえーん。みのりのお菓子攻撃が通用しないよ」\r▽\n\n\u0007v2031770詠「そ、そんなことありません。効いています。\n　　お菓子攻撃は\rかなりわたくしに効いています！」\r▽\n\nわたくしはよだれを拭きながら言いました。\r▽\n\n\u0007v2031771詠「ですからもっとお菓子を投げてください！」\r□",
+      "en_original": "\u0007v2031721\"Waaahhh! My snack attack's not working.\"▽\n\n\u0007v2031770\"Um, y-yes, it certainly is! I'm... I'm weakening! Ugh, augh!\"▽\n\nI discreetly wipe the drool off my chin.▽\n\n\u0007v2031771\"Oof, you'd better keep it up!\"□",
+      "en": "\u0007v2031721\"Waaahhh! My snack attack's not working.\"▽\n\n\u0007v2031770\"Um, y-yes, it certainly is! I'm... I'm weakening! Ugh, augh!\"▽\n\nI discreetly wipe the drool off my chin.▽\n\n\u0007v2031771\"Oof, you'd better keep it up!\"□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031722",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031772",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori",
+        "Yomi"
+      ],
+      "jp": "わたくしは親を待つ雛鳥のように口を開けました。\r▽\n\n\u0007v2031722美野里「……ぜいたくは敵じゃなかったの？」\r▽\n\n美野里さんが呆れた顔をして言いました。\r\nわたくしは口を開いたまま、人差し指を横に振りました。\r▽\n\n\u0007v2031772詠「ええ。贅沢は敵です。でも、お菓子は味方なのです」\r□",
+      "en_original": "I open my mouth like a baby bird waiting for its mother.▽\n\n\u0007v2031722\"...Wait a minute. You said candy was 'filthy poison.'\"▽\n\nHer face screws up in confusion. I think fast and start waving\nmy finger, remembering at the last moment to close my mouth.▽\n\n\u0007v2031772\"Um, poison is a valuable weapon in combat! Learn this lesson\nwell!\"□",
+      "en": "I open my mouth like a baby bird waiting for its mother.▽\n\n\u0007v2031722\"...Wait a minute. You said candy was 'filthy poison.'\"▽\n\nHer face screws up in confusion. I think fast and start waving\nmy finger, remembering at the last moment to close my mouth.▽\n\n\u0007v2031772\"Um, poison is a valuable weapon in combat! Learn this lesson\nwell!\"□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "美野里さんは溜め息をつくと、お菓子をわたくしに向かって\n放り投げました。\r▽\n\n\u0007s0065671わたくしは当然、余すことなくキャッチしたのです。\r□",
+      "en_original": "Minori sighs and throws another treat at me.▽\n\n\u0007s0065671I, of course, catch it without fail.□",
+      "en": "Minori sighs and throws another treat at me.▽\n\n\u0007s0065671I, of course, catch it without fail.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "バリボリ、\u0007w030バリボリ。\r▽\n\nごっくん。□",
+      "en_original": "*crunch crunch*▽\n\n*gulp*□",
+      "en": "*crunch crunch*▽\n\n*gulp*□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031773",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "\n\n\n\n\n\n\n\n\n\u0007m\u0007v2031773詠「おいしゅうございました！\u0007w015\nさあ、もういっちょお願いし\rます！」□",
+      "en_original": "\u0007m\u0007v2031773\"Mmm, so good...\u0007w015 The battle continues! Throw me more!\"□",
+      "en": "\u0007m\u0007v2031773\"Mmm, so good...\u0007w015 The battle continues! Throw me more!\"□"
+    }
+  ]
+}

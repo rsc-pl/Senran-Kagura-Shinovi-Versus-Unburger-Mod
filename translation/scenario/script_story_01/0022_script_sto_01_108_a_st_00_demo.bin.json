@@ -1,0 +1,368 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0022_script_sto_01_108_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0022_script_sto_01_108_a_st_00_demo.bin/payload.json",
+    "en_sha256": "eacbded75bfc3b59f0c5483ccfb01dd5fb56309658bc85b0b6e5d9eb8af601ae",
+    "jp_sha256": "b1c96864678560cd1b9a28faecd0836197a5cac3db7b4780b68824929a018f7f",
+    "archive": "script_story_01.cat",
+    "entry": "0022_script_sto_01_108_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "飛鳥さん。\r\nあなたは\u0007y010n02悪忍と仲良くしているそうですね？",
+      "en_original": "Asuka. Are you friends with that \u0007y010n12evil shinobi?",
+      "en": "Asuka. Are you friends with that \u0007y010n12evil shinobi?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "仲良くっていうか……ライバルだよ。",
+      "en_original": "I don't know about \"friends,\" exactly. We're more\nlike...rivals.",
+      "en": "I don't know about \"friends,\" exactly. We're more\nlike...rivals."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "ライバル……ですか。\r\nでは、その\u0007y010n02悪忍をあなたは殺せますか？",
+      "en_original": "Rivals? So...you can kill her, then?",
+      "en": "Rivals? So...you can kill her, then?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……殺す必要なんてないよ。\r\nお互いにわかりあえることだっていっぱいあるし。",
+      "en_original": "I don't need to kill her. We learn a lot from fighting each\nother.",
+      "en": "I don't need to kill her. We learn a lot from fighting each\nother."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "\u0007y009n02善忍と\u0007y010n02悪忍は相反する存在。\r\nわかりあう必要など皆無です。",
+      "en_original": "\u0007y010n12Evil shinobi revile everything we stand for. We have\nnothing to learn from them.",
+      "en": "\u0007y010n12Evil shinobi revile everything we stand for. We have\nnothing to learn from them."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "どうやら伝説の忍は\n孫の教育を間違えたようですね。",
+      "en_original": "It seems the legendary shinobi failed to train his\ngranddaughter properly.",
+      "en": "It seems the legendary shinobi failed to train his\ngranddaughter properly."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "じっちゃんのことを悪く言わないで。",
+      "en_original": "Don't you dare say a word against Grandpa!",
+      "en": "Don't you dare say a word against Grandpa!"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "じっちゃんは私に大切なことを\nいっぱい教えてくれたんだから。",
+      "en_original": "He's taught me all kinds of important things.",
+      "en": "He's taught me all kinds of important things."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "私のおじい様も大切なことを教えてくれました。",
+      "en_original": "Indeed. My grandfather taught me something as well.",
+      "en": "Indeed. My grandfather taught me something as well."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "悪を根絶し善だけの正しい世界を作る。\r\nそれがこの世界から涙を失くす唯一の方法だと。",
+      "en_original": "He taught me to eradicate evil and create a world where\nonly good remains. That is the only way to wipe all the\ntears from this existence.",
+      "en": "He taught me to eradicate evil and create a world where\nonly good remains. That is the only way to wipe all the\ntears from this existence."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……私は違いを受け止められない世界に\n笑顔は生まれないと思ってるよ。",
+      "en_original": "So, a world where no one's allowed to be different? I can't\nsee anyone being happy with that.",
+      "en": "So, a world where no one's allowed to be different? I can't\nsee anyone being happy with that."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "それはつまり\n悪を受け止めるということですか？",
+      "en_original": "You accept the existence of evil, then? You approve of it?",
+      "en": "You accept the existence of evil, then? You approve of it?"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "くだらない。\r\n全くお話になりませんね。",
+      "en_original": "How absurd. I can see there's no point discussing this with\nyou.",
+      "en": "How absurd. I can see there's no point discussing this with\nyou."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "くだらなくないよ！\r\nだって……。",
+      "en_original": "No, hear me out! Listen...",
+      "en": "No, hear me out! Listen..."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "あなたと議論する気はありません。",
+      "en_original": "This is not a matter for debate.",
+      "en": "This is not a matter for debate."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "どちらの主義主張が正しいのか。\r\nそれは忍らしく戦いで証明すればいいことです！",
+      "en_original": "We are shinobi. And as shinobi, we will settle our\ndifferences in battle!",
+      "en": "We are shinobi. And as shinobi, we will settle our\ndifferences in battle!"
+    }
+  ]
+}

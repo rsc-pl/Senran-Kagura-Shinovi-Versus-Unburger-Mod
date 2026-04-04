@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0009_In00C01No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0009_In00C01No01.bin/payload.json",
+    "en_sha256": "0daaaa87bd9310d0f275f3d67293d3e640a944c140424b615f6a7ba1b7d3f78f",
+    "jp_sha256": "6c1f3e5a72fa3cde130716f4a56badaa21daf2f1d301113d002ea22e95164b5e",
+    "archive": "script_inter_00.cat",
+    "entry": "0009_In00C01No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "なぜ月閃女学館が半蔵学院に学炎祭を\n仕掛けなければならないのか……。",
+      "en_original": "Why would Gessen Academy attack Hanzō Academy...?",
+      "en": "Why would Gessen Academy attack Hanzō Academy...?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "それに叢さんの言葉も……。",
+      "en_original": "And why would Murakumo say that...?",
+      "en": "And why would Murakumo say that...?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "不可解なことは多いですが、\n今わたくしたちがすべきは半蔵学院を守る。\nただそれだけです。",
+      "en_original": "There are many things we don't know yet, but what we do\nknow is that we have to protect Hanzō Academy. That's it.",
+      "en": "There are many things we don't know yet, but what we do\nknow is that we have to protect Hanzō Academy. That's it."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "雑念に惑わされず、\n目の前の事象に集中しましょう。",
+      "en_original": "No distractions. Focus on our task. Our mission.",
+      "en": "No distractions. Focus on our task. Our mission."
+    }
+  ]
+}

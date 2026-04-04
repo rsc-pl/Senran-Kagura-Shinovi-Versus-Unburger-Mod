@@ -1,0 +1,345 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0033_script_aca_16_084_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0033_script_aca_16_084_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "ea52d31dd65d0d49fe749bcf26aed9399a8cc8c480640b3190cb2e2c9ec4d114",
+    "jp_sha256": "4ca8980528599b60d90abbf7acd57c3c18decf4f1f6f77a81db33bd173842c31",
+    "archive": "script_arcade.cat",
+    "entry": "0033_script_aca_16_084_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031686",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031678",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki",
+        "Asuka"
+      ],
+      "jp": "\u0007v2031686紫「はあ、はあ」\r▽\n\n\u0007v2031678飛鳥「どうすっきりした？」\r▽\n\n飛鳥さんはニコニコ笑っている。\r▽\nその屈託のない笑顔はオレンジ色の太陽みたいで、\n見ているだ\rけでわたしの心が柔らかくなった。\r□",
+      "en_original": "\u0007v2031686\"*pant* *pant*\"▽\n\n\u0007v2031678\"How do you feel now? Better?\"▽\n\nAsuka is smiling.▽\n\nHer smile...it's like a golden sunrise. Just looking at it warms\nme up and calms me down.□",
+      "en": "\u0007v2031686\"*pant* *pant*\"▽\n\n\u0007v2031678\"How do you feel now? Better?\"▽\n\nAsuka is smiling.▽\n\nHer smile...it's like a golden sunrise. Just looking at it warms\nme up and calms me down.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031687",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031679",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031680",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "2031688",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki",
+        "Asuka"
+      ],
+      "jp": "\u0007v2031687紫「どうしてそんな風に笑えるんですか？」\r▽\n\n\u0007v2031679飛鳥「それはね、目の前に紫ちゃんがいるからだよ」\r▽\n\nわたしは飛鳥さんの言葉の意味がよくわからなかった。\r▽\n\n\u0007v2031680飛鳥「１人で笑うよりも２人で笑うほうが楽しいんだもん」▽\n\n\u0007v2031688紫「……ああ」□",
+      "en_original": "\u0007v2031687\"How can you smile like that?\"▽\n\n\u0007v2031679\"Because you're here with me, Murasaki.\"▽\n\nHonestly, I don't understand what she means.▽\n\n\u0007v2031680\"It's more fun to smile with someone than to smile alone.\"▽\n\n\u0007v2031688\"...Ah.\"□",
+      "en": "\u0007v2031687\"How can you smile like that?\"▽\n\n\u0007v2031679\"Because you're here with me, Murasaki.\"▽\n\nHonestly, I don't understand what she means.▽\n\n\u0007v2031680\"It's more fun to smile with someone than to smile alone.\"▽\n\n\u0007v2031688\"...Ah.\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そういうことか。\r▽\n\nわたしは心の中で頷いた。□",
+      "en_original": "I see.▽\n\nI nod in my heart.□",
+      "en": "I see.▽\n\nI nod in my heart.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "部屋に閉じこもっているときには大声で笑うことなんて\nほとんどなかった。▽\n\nでも、お姉ちゃんや蛇女の仲間と一緒にいると、\n自然に声を出\rして笑っていることがある。\r▽\nそんなときのわたしは今の飛鳥さんみたいな笑顔を\n浮かべてい\rるに違いない。\r□",
+      "en_original": "When I keep myself locked away, I rarely laugh out loud.▽\n\nBut when I'm with my sister, and my other Hebijo friends, I\nsometimes catch myself laughing naturally.▽\n\nI must look like Asuka when I'm laughing like that.□",
+      "en": "When I keep myself locked away, I rarely laugh out loud.▽\n\nBut when I'm with my sister, and my other Hebijo friends, I\nsometimes catch myself laughing naturally.▽\n\nI must look like Asuka when I'm laughing like that.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031681",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031682",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v2031681飛鳥「私は１人より２人。２人より大勢がいいな」\r▽\n\nわたしが返答に困っていると、飛鳥さんは鼻の頭をかいた。\r▽\n\n\u0007v2031682飛鳥「まあ、あくまで私の場合だけどね。\n　　　紫ちゃんには紫ちゃ\rんの好きな雰囲気があるだろうし」\r□",
+      "en_original": "\u0007v2031681\"Two people are better than one, and if there are even more,\nall the better!\"▽\n\nI have trouble responding, and Asuka scratches her nose.▽\n\n\u0007v2031682\"But that really is just me. You might prefer a different mood,\nand that's fine. To each their own!\"□",
+      "en": "\u0007v2031681\"Two people are better than one, and if there are even more,\nall the better!\"▽\n\nI have trouble responding, and Asuka scratches her nose.▽\n\n\u0007v2031682\"But that really is just me. You might prefer a different mood,\nand that's fine. To each their own!\"□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031689",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "わたしは小さく首を横に振った。\r▽\n\n仲間がいなければわたしの毎日はきっと灰色だ。\r▽\n昔は灰色でも我慢できたけど、今のわたしはオレンジ色の\n笑顔\rを知ってしまった。\r▽\n\nもう昔のわたしには戻れない。\r\nあとはどう折り合いをつけるかなのだ。▽\n\r\n\u0007v2031689紫「……飛鳥さん、いろいろとありがとうございました」\r▽\n\nわたしはお姉ちゃんと雅緋さんに謝ろうと思った。\r□",
+      "en_original": "I shake my head a little.▽\n\nIf not for my friends, my life would be boring and miserable.▽\n\nI was fine with boredom and misery before, but now I've felt\nhow much brighter life can be when other people smile with\nyou.▽\n\nI can't go back to the way I used to be anymore. Not entirely.\nWhich...means I might need to meet some people halfway.▽\n\n\u0007v2031689\"...Thank you very much, Asuka.\"▽\n\nI've decided to apologize to my sister and Miyabi.□",
+      "en": "I shake my head a little.▽\n\nIf not for my friends, my life would be boring and miserable.▽\n\nI was fine with boredom and misery before, but now I've felt\nhow much brighter life can be when other people smile with\nyou.▽\n\nI can't go back to the way I used to be anymore. Not entirely.\nWhich...means I might need to meet some people halfway.▽\n\n\u0007v2031689\"...Thank you very much, Asuka.\"▽\n\nI've decided to apologize to my sister and Miyabi.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "自分の部屋に戻ってくると、ベッドの上にメモが\n置いてあった。\r□",
+      "en_original": "When I return to my room, I find a note on my bed.□",
+      "en": "When I return to my room, I find a note on my bed.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n　　　　　\n\n\n\n\u0007mこれからはノックをして部屋に入るようにする。\r\n\n　　　　　　忌夢\n　　　　　　雅緋\u0007w005□",
+      "en_original": "\u0007mWe will knock on the door before we enter the room from\nnow on.\n\nImu and Miyabi\u0007w005□",
+      "en": "\u0007mWe will knock on the door before we enter the room from\nnow on.\n\nImu and Miyabi\u0007w005□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "２人からのメッセージだった。□",
+      "en_original": "They left me a message...□",
+      "en": "They left me a message...□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "わたしは嬉しくなって、ベッドに倒れ込んだ。\r▽\n\nべべたんを抱き締めると、気持ちいい睡魔がやってきた。□",
+      "en_original": "I flop onto the bed with a contented sigh, then snuggle up with\nBebeby and start to feel sleepy.□",
+      "en": "I flop onto the bed with a contented sigh, then snuggle up with\nBebeby and start to feel sleepy.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007mわたしはなんの不安もなく、幸せな眠りについた。□",
+      "en_original": "\u0007mSoon, I find myself slipping into a soft, gentle sleep...□",
+      "en": "\u0007mSoon, I find myself slipping into a soft, gentle sleep...□"
+    }
+  ]
+}

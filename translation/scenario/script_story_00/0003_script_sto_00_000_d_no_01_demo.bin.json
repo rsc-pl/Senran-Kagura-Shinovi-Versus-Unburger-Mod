@@ -1,0 +1,192 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0003_script_sto_00_000_d_no_01_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0003_script_sto_00_000_d_no_01_demo.bin/payload.json",
+    "en_sha256": "ac7b0274e4ba7214e53e5a876574b2a3cc14a4464097bd404466b92fe41689ed",
+    "jp_sha256": "37e7a6a1a0acd4b2dd9aa5a2712ed1828b1235d196ece4025831705acecd5f08",
+    "archive": "script_story_00.cat",
+    "entry": "0003_script_sto_00_000_d_no_01_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\u0007v1771202光あるところに影があり。\u0007w045\n\r\n\n影あるところに光がある。\n\u0007w055\n□",
+      "en_original": "\u0007v1771202Every light casts a shadow.\u0007w045\n\nYet within the depths of shadow, there is light.\n\u0007w055\n□",
+      "en": "\u0007v1771202Every light casts a shadow.\u0007w045\n\nYet within the depths of shadow, there is light.\n\u0007w055\n□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\u0007v1771203２つは表裏一体を成し、\u0007w020\n片方のみの存在はあり得ない。\u0007w060\nさりとて、\u0007w005２つが相容れることもまた不可能なり。\u0007w090\n\n\u0007v1771204その因果な均衡は、\n\u0007w020終わることのない、\n衝突の輪廻によって成り立っている。\u0007w090\n □",
+      "en_original": "\u0007v1771203They are opposite sides of the same coin.\u0007w020\nNeither one can survive without the other.\u0007w060\nBut they can also never work together.\u0007w090\n\n\u0007v1771204Therefore, they are doomed to fight a neverending battle.\nAnd from that endless battle comes the principle of balance.\u0007w090\n□",
+      "en": "\u0007v1771203They are opposite sides of the same coin.\u0007w020\nNeither one can survive without the other.\u0007w060\nBut they can also never work together.\u0007w090\n\n\u0007v1771204Therefore, they are doomed to fight a neverending battle.\nAnd from that endless battle comes the principle of balance.\u0007w090\n□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\u0007v1771205切っ先に想いを乗せ、\u0007w030\n交差する閃乱の舞い。\u0007w045\n\n時に勝利し、\u0007w020\n時に敗北し、\u0007w020\n白と黒の美しき陰影を描く。\u0007w070\n忍の世界とは\u0007w055死の\u0007w005美である。\u0007w120\n\n\u0007v1771206それは忍学校でも同じだ。\u0007w040\n□",
+      "en_original": "\u0007v1771205Still they fight through the ages with their very souls.\u0007w030\nWhirling like dancers in the fires of passion.\u0007w045\n\nSometimes, light wins.\u0007w020\nSometimes, shadow wins.\u0007w020\nYin and yang together in conflict.\u0007w070\nThe world of shinobi is beauty and death.\u0007w120\n\n\u0007v1771206And so it is in shinobi schools.\u0007w040\n□",
+      "en": "\u0007v1771205Still they fight through the ages with their very souls.\u0007w030\nWhirling like dancers in the fires of passion.\u0007w045\n\nSometimes, light wins.\u0007w020\nSometimes, shadow wins.\u0007w020\nYin and yang together in conflict.\u0007w070\nThe world of shinobi is beauty and death.\u0007w120\n\n\u0007v1771206And so it is in shinobi schools.\u0007w040\n□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\u0007v1771207現代の忍は、\u0007w020\n忍学校という養成機関によって\u0007w020\n育成されている。\u0007w045\n忍学校は日本国内に数校あると言われているが、\u0007w060\nその正確な数は定かではない。\u0007w060\n□",
+      "en_original": "\u0007v1771207From ages past to modern times,\u0007w020\nthese schools train each generation of shinobi.\u0007w045\nIt is said that there are several shinobi schools in Japan,\u0007w060\nbut no one truly knows how many.\u0007w060\n□",
+      "en": "\u0007v1771207From ages past to modern times,\u0007w020\nthese schools train each generation of shinobi.\u0007w045\nIt is said that there are several shinobi schools in Japan,\u0007w060\nbut no one truly knows how many.\u0007w060\n□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\u0007v1771208……学炎祭。\u0007w015\n\n□",
+      "en_original": "\u0007v1771208...The Shinobi Battle Royale.\u0007w015\n\n□",
+      "en": "\u0007v1771208...The Shinobi Battle Royale.\u0007w015\n\n□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\u0007v1771209\n忍学校に代々伝わる決戦である。\u0007w060\n\n学校の存亡を懸け、\u0007w020\n忍学生が戦う祭が、\u0007w030\n平成の世に蘇ろうとしていた。\u0007w120\n□",
+      "en_original": "\u0007v1771209\nThis dueling tradition has been passed down for generations\namong shinobi schools.\u0007w060\n\nA battle for the honor, and the life, of each shinobi student's\nschool. It began in the Warring States, and now, in the Heisei\nperiod, it still rages.\u0007w120\n□",
+      "en": "\u0007v1771209\nThis dueling tradition has been passed down for generations\namong shinobi schools.\u0007w060\n\nA battle for the honor, and the life, of each shinobi student's\nschool. It began in the Warring States, and now, in the Heisei\nperiod, it still rages.\u0007w120\n□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\u0007v1771210学炎祭というかつてない規模の戦いに、\u0007w030\n多くの忍学生が巻き込まれていく。\u0007w090\n\n\u0007v1771211彼女たちは、\u0007w020\n戦いの果てに、\u0007w020\n何を得て、\u0007w025\n何を失うのか。\u0007w060\n□",
+      "en_original": "\u0007v1771210The Shinobi Battle Royale draws shinobi students of all kinds\nfrom across Japan.\u0007w090\n\n\u0007v1771211Who stands to gain,\u0007w020\nand who will lose everything?\u0007w105\n□",
+      "en": "\u0007v1771210The Shinobi Battle Royale draws shinobi students of all kinds\nfrom across Japan.\u0007w090\n\n\u0007v1771211Who stands to gain,\u0007w020\nand who will lose everything?\u0007w105\n□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\u0007v1771212これより始まる物語は、\u0007w040\n忍学校で日々鍛錬を重ねる、\u0007w045\n戦いの軌跡……\u0007w040\n\nそう。\u0007w030\nそれは\u0007w020彼女たちの生きている証である。\u0007w150\n",
+      "en_original": "\u0007v1771212Witness the trials of these devoted students,\u0007w040 who push\nthemselves beyond all limits to become shinobi, growing\nstronger every day...\u0007w040\n\nAnd to prove that for this moment...\u0007w030they are alive.\u0007w150",
+      "en": "\u0007v1771212Witness the trials of these devoted students,\u0007w040 who push\nthemselves beyond all limits to become shinobi, growing\nstronger every day...\u0007w040\n\nAnd to prove that for this moment...\u0007w030they are alive.\u0007w150"
+    }
+  ]
+}

@@ -1,0 +1,1233 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0029_script_sto_02_211_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0029_script_sto_02_211_d_no_00_demo.bin/payload.json",
+    "en_sha256": "370963d96a6fe105b83b781a98adf04424ee07d87d75ea18821e5684fccf3e00",
+    "jp_sha256": "b5e57478629f32a451bb452abdb200b47a35f35772bd4a79c7677f450557023e",
+    "archive": "script_story_02.cat",
+    "entry": "0029_script_sto_02_211_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "忘れもしない。\r\nあれは小学校３年生の夏休みのことだった。\r▽\n\n真っ青な空に浮かぶ入道雲を眺めながら、\nボクは雅緋と草むらに寝転がり、溜め息ばかり\nついていた。□",
+      "en_original": "I'll never forget that day in the summer of the third grade.▽\n\nMiyabi and I lay in the grass, watching all the fluffy clouds\nwander across the blue sky. And we each let out a long sigh at\nthe same time.□",
+      "en": "I'll never forget that day in the summer of the third grade.▽\n\nMiyabi and I lay in the grass, watching all the fluffy clouds\nwander across the blue sky. And we each let out a long sigh at\nthe same time.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902263",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902264",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902263忌夢「なんかつまらないな」\r▽\n\nボクは雅緋の方を向くと、唇を尖らせながら言った。\r▽\n\n\u0007v1902264忌夢「もう忍者ごっこはつまらないよ」□",
+      "en_original": "\u0007v1902263\"I'm bored.\"▽\n\nI turned my head toward Miyabi and puffed up my cheeks.▽\n\n\u0007v1902264\"I'm tired of this, and I'm tired of playing shinobi.\"□",
+      "en": "\u0007v1902263\"I'm bored.\"▽\n\nI turned my head toward Miyabi and puffed up my cheeks.▽\n\n\u0007v1902264\"I'm tired of this, and I'm tired of playing shinobi.\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ボクのお父さんは当時現役の\u0007y010n02悪忍で、\n雅緋のお父さんとコンビを組んで任務にあたっていた。▽\n\nその娘である以上、２人の武勇伝は耳に入ってくる。\nボクも忍者ごっこではなく、早く本物の忍となって、\n危険な任務に挑んでみたかった。□",
+      "en_original": "My father was an active \u0007y010n12evil shinobi and worked together\nwith Miyabi's father on missions.▽\n\nBeing their daughters and hearing their stories, we wanted to\nbecome real shinobi and brave those same dangerous missions\nourselves.□",
+      "en": "My father was an active \u0007y010n12evil shinobi and worked together\nwith Miyabi's father on missions.▽\n\nBeing their daughters and hearing their stories, we wanted to\nbecome real shinobi and brave those same dangerous missions\nourselves.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902265",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901912",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1902266",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu",
+        "Miyabi"
+      ],
+      "jp": "\u0007v1902265忌夢「ねえ、本当の忍者ごっこしようよ？」\r▽\n\n\u0007v1901912雅緋「本当の忍者ごっこ？」\r▽\n\n\u0007v1902266忌夢「そう。ただの忍者ごっこじゃない。\n　　　お父さんたちみたいに、ちゃんとした武器を持って、\n　　　危ないところでやるんだ」\r▽\n\nボクの提案に雅緋の瞳が輝いた。\r□",
+      "en_original": "\u0007v1902265\"Hey, I know... Let's play REAL shinobi!\"▽\n\n\u0007v1901912\"What do you mean, 'real shinobi'?\"▽\n\n\u0007v1902266\"We'll borrow our dads' weapons and go have our own\ndangerous mission!\"▽\n\nThe idea put a sparkle in Miyabi's eyes.□",
+      "en": "\u0007v1902265\"Hey, I know... Let's play REAL shinobi!\"▽\n\n\u0007v1901912\"What do you mean, 'real shinobi'?\"▽\n\n\u0007v1902266\"We'll borrow our dads' weapons and go have our own\ndangerous mission!\"▽\n\nThe idea put a sparkle in Miyabi's eyes.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ボクたちは実家の忍蔵に侵入し、本物の忍道具を調達すると、\r\n近所の裏山へと入っていった。\r▽\n\nそこは絶対に行ってはいけないと、両親に口を酸っぱくして\r\n言われていた場所だった。\r□",
+      "en_original": "We each snuck into our home's shinobi room and grabbed an\narmful of real weapons. Once we were ready, we met up and\nheaded for the nearby mountain.▽\n\nThe mountain our parents had heavily warned us never to go\nnear under any circumstances.□",
+      "en": "We each snuck into our home's shinobi room and grabbed an\narmful of real weapons. Once we were ready, we met up and\nheaded for the nearby mountain.▽\n\nThe mountain our parents had heavily warned us never to go\nnear under any circumstances.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901913",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902267",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Imu"
+      ],
+      "jp": "\u0007v1901913雅緋「野犬とか出るのかな？」\r▽\n\n\u0007v1902267忌夢「熊が出るかもよ」\r▽\n\n親の注意なんかどこ吹く風で、ボクたちははしゃぎながら\n山奥\rへと上っていった。\r□",
+      "en_original": "\u0007v1901913\"Think we'll see any wild dogs?\"▽\n\n\u0007v1902267\"Ooh, or maybe a bear!\"▽\n\nWe forgot about our parents' warnings and headed up the\nmountain, laughing and talking.□",
+      "en": "\u0007v1901913\"Think we'll see any wild dogs?\"▽\n\n\u0007v1902267\"Ooh, or maybe a bear!\"▽\n\nWe forgot about our parents' warnings and headed up the\nmountain, laughing and talking.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "うっそうとした山道を進んでも、\nまるで怖いとは思わなかった。▽\n\n本物の手裏剣やクナイを持っているだけで、\n物凄く自分が強くなったような気がしていた。□",
+      "en_original": "No matter how dense the mountain path became, we felt no\nfear.▽\n\nWe were armed to the teeth with real shuriken and kunai.\nNothing could stop us.□",
+      "en": "No matter how dense the mountain path became, we felt no\nfear.▽\n\nWe were armed to the teeth with real shuriken and kunai.\nNothing could stop us.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902268",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901914",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu",
+        "Miyabi"
+      ],
+      "jp": "景色のいい山の中腹にきたところで、\n胸をときめかせて荷を解いた。▽\n\r\n\u0007v1902268忌夢「始める？」\r▽\n\n\u0007v1901914雅緋「うん。一騎打ちだ」\r□",
+      "en_original": "Once we found a nice spot, we put down our bags.▽\n\n\u0007v1902268\"You wanna start?\"▽\n\n\u0007v1901914\"Okay! Let's duel.\"□",
+      "en": "Once we found a nice spot, we put down our bags.▽\n\n\u0007v1902268\"You wanna start?\"▽\n\n\u0007v1901914\"Okay! Let's duel.\"□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "武器を構えながら、２人で木々の間を走り回った。▽\n\n一騎打ちなど言葉だけで、実際は落ち葉を投げたり、\n木に登ったりするだけだ。▽\n\nどんなに立派な武器を持ったところで、\n結局やることはいつもの忍者ごっこと同じだった。□",
+      "en_original": "We readied our weapons, started dashing back and forth\nbetween the trees, and...▽\n\n...in the end, we 'dueled' each other with thrown leaves and\npracticed our climbing and leaping from branch to branch,\nlaughing all the while.▽\n\nThough we had prepared ahead of time with real weapons, we\nwere children, after all. As soon as it was time to play shinobi,\nwe'd long stopped caring whether what we were playing with\nwas the real thing or not.□",
+      "en": "We readied our weapons, started dashing back and forth\nbetween the trees, and...▽\n\n...in the end, we 'dueled' each other with thrown leaves and\npracticed our climbing and leaping from branch to branch,\nlaughing all the while.▽\n\nThough we had prepared ahead of time with real weapons, we\nwere children, after all. As soon as it was time to play shinobi,\nwe'd long stopped caring whether what we were playing with\nwas the real thing or not.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901915",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902269",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Imu"
+      ],
+      "jp": "\u0007v1901915雅緋「……あれ……何これ？」\r▽\n\nふいに雅緋が立ち止まった。\r▽\n\n\u0007v1902269忌夢「どうしたの？」\r□",
+      "en_original": "\u0007v1901915\"...Hey...what's that?\"▽\n\nMiyabi suddenly stopped.▽\n\n\u0007v1902269\"What's wrong?\"□",
+      "en": "\u0007v1901915\"...Hey...what's that?\"▽\n\nMiyabi suddenly stopped.▽\n\n\u0007v1902269\"What's wrong?\"□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901916",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007v1901916雅緋「変な匂いがする」▽\n\n言われてみれば、なんだか妙に生臭い。▽\n\nボクと雅緋が辺りをうかがっていると……。□",
+      "en_original": "\u0007v1901916\"It smells funny.\"▽\n\nShe was right. There was a faint, raw odor coming\nfrom...somewhere.▽\n\nAs Miyabi and I searched the area...□",
+      "en": "\u0007v1901916\"It smells funny.\"▽\n\nShe was right. There was a faint, raw odor coming\nfrom...somewhere.▽\n\nAs Miyabi and I searched the area...□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "いきなり黒い塊が、空から降ってきた。□",
+      "en_original": "...a black clump suddenly dropped from the sky.",
+      "en": "...a black clump suddenly dropped from the sky."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902270",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902270忌夢「ひっ！」\r▽\n\n黒い塊はよく見ると、動物の死骸が固まったものだった。\r\nそこからいくつもの人の手足が生えている。\r▽\n\nまるで怖い漫画から飛び出してきたかのような\n姿形をしていた。□",
+      "en_original": "\u0007v1902270\"Eek!\"▽\n\nI took a closer look, then wished I hadn't. It was made of\nfused-together animal corpses, with countless human limbs\njutting out from inside.▽\n\nLike something out of a horror comic.□",
+      "en": "\u0007v1902270\"Eek!\"▽\n\nI took a closer look, then wished I hadn't. It was made of\nfused-together animal corpses, with countless human limbs\njutting out from inside.▽\n\nLike something out of a horror comic.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ボクたちが呆然としていると、\n黒い塊は奇声を上げて突っ込んできた。▽\r\n\r\nボクは死ぬ。\r\nこの化け物に殺される。\r▽\n\nあまりの恐怖にボクは目を閉じることしかできなかった。□",
+      "en_original": "We were still frozen in shock when it roared and charged us.▽\n\nI knew what was next: We were going to die. That monster\nwas going to kill us.▽\n\nMy body locked up in terror. All I could do was squeeze my\neyes shut.□",
+      "en": "We were still frozen in shock when it roared and charged us.▽\n\nI knew what was next: We were going to die. That monster\nwas going to kill us.▽\n\nMy body locked up in terror. All I could do was squeeze my\neyes shut.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、いつまで経っても痛みを感じない。\n化け物の奇声も消えていた。▽\n\nボクは恐る恐る目を開いてみた。□",
+      "en_original": "But the pain never came, and the monster's cries fell silent.▽\n\nStill terrified, I slowly opened one eye, then the other.□",
+      "en": "But the pain never came, and the monster's cries fell silent.▽\n\nStill terrified, I slowly opened one eye, then the other.□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ボクの目に飛び込んできたのは……\nわけのわからない光景だった。□",
+      "en_original": "I couldn't quite comprehend what I saw.□",
+      "en": "I couldn't quite comprehend what I saw.□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "化け物はなぜだかバラバラに切り刻まれていた。\r▽\n\nその側で雅緋と雅緋のお父さんが抱き合っている。\r▽\n\nそして、２人の足元には雅緋のお母さんの……\n首のない亡骸があった。□",
+      "en_original": "The monster was on the ground, chopped into lifeless pieces.▽\n\nMiyabi's father was there, clutching her to his chest.▽\n\nAnd right beside them lay Miyabi's mother...or rather, her\nheadless corpse.□",
+      "en": "The monster was on the ground, chopped into lifeless pieces.▽\n\nMiyabi's father was there, clutching her to his chest.▽\n\nAnd right beside them lay Miyabi's mother...or rather, her\nheadless corpse.□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あの場で起こったことは、\nあとから雅緋のお父さんに聞いた。\r▽\n\nボクは雅緋に謝った。\r\n何度も何度も謝った。\r▽\n\nボクが忍者ごっこしようなんて言わなければ、\n雅緋のお母さんは死ぬことはなかったのだから。▽\n\nでも、雅緋はボクを責めたりしなかった。□",
+      "en_original": "Afterwards, her father told me everything.▽\n\nI apologized to Miyabi. Over and over again, I told her how\nsorry I was.▽\n\nIf I hadn't asked to play shinobi, her mother would still be\nalive.▽\n\nBut Miyabi never blamed me.□",
+      "en": "Afterwards, her father told me everything.▽\n\nI apologized to Miyabi. Over and over again, I told her how\nsorry I was.▽\n\nIf I hadn't asked to play shinobi, her mother would still be\nalive.▽\n\nBut Miyabi never blamed me.□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901917",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007v1901917雅緋「……私に対して後ろめたいことがあるのなら、\n　　　お前も強い忍になってくれ。\n　　　それが母さんの仇を討つことに繋がるのだから……」▽\r\n\r\nボクはそのとき心に決めた。\r\n誰にも負けない強い忍になって、\n雅緋をずっと支え続けようと……。□",
+      "en_original": "\u0007v1901917\"If you really feel sorry for me, become a strong shinobi. Then\nyou can help me avenge my mother...\"▽\n\nThat's when I decided. I'll grow strong. I'll become invincible.\nAnd I'll always have Miyabi's back.□",
+      "en": "\u0007v1901917\"If you really feel sorry for me, become a strong shinobi. Then\nyou can help me avenge my mother...\"▽\n\nThat's when I decided. I'll grow strong. I'll become invincible.\nAnd I'll always have Miyabi's back.□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そして、ボクたちは蛇女に進学した。\r\n２人とも入学と同時に選抜チーム入りとなった。\r▽\n\nそれも当然だった。\r\nなぜなら、ボクたちは過酷な訓練を、\nすでに十分積んできたからだ。□",
+      "en_original": "Later on, Miyabi and I were accepted to Hebijo. In our very\nfirst year, we made the Elite squad.▽\n\nHow? Simple. We both already had intense training experience.□",
+      "en": "Later on, Miyabi and I were accepted to Hebijo. In our very\nfirst year, we made the Elite squad.▽\n\nHow? Simple. We both already had intense training experience.□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "今度は忍者ごっこじゃない。\r\n下手したら命を落とす可能性があるほどの\n厳しい訓練だった。\r▽\n\nまだ子供だったボクたちが耐えられたのは、\n強くなるという明確な目的があったからだろう。□",
+      "en_original": "No more games. The training we endured since that day was\ndeadly if either of us made a single mistake.▽\n\nAll that got us through it was our singularity of purpose.□",
+      "en": "No more games. The training we endured since that day was\ndeadly if either of us made a single mistake.▽\n\nAll that got us through it was our singularity of purpose.□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雅緋の強さを追求する態度は、\n蛇女に入学してさらに貪欲になった。▽\n\r\n雅緋の目はどこまでも高みを見つめていた。\r\nボクはそんな雅緋の態度に少し危険なものを感じていた。□",
+      "en_original": "Once Miyabi made it into Hebijo, her drive for power grew\neven more intense.▽\n\nMiyabi was always aiming for the top. Sometimes, it scared me\na little.□",
+      "en": "Once Miyabi made it into Hebijo, her drive for power grew\neven more intense.▽\n\nMiyabi was always aiming for the top. Sometimes, it scared me\na little.□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "たとえるなら、雅緋はいつ折れてもおかしくない\n細い刃だった。▽\n\n……そして、その刃は本当に折れてしまう。\r□",
+      "en_original": "I started thinking of her as a sharp, thin blade. Keen enough to\ncut through anything, but fragile enough to break.▽\n\nAnd eventually, that blade did break.□",
+      "en": "I started thinking of her as a sharp, thin blade. Keen enough to\ncut through anything, but fragile enough to break.▽\n\nAnd eventually, that blade did break.□"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y009n02善忍の\u0007y005n03忍学生を待ち伏せして殲滅するという、\n蛇女の任務中の\rことだった。▽\n\r\n突然、\u0007y011n02妖魔たちが襲ってきて、\n雅緋は禁法である\u0007y020n04深淵血塊を発\r動して\n迎え撃った。□",
+      "en_original": "It happened while we were both on a mission to ambush and\neliminate \u0007y009n12good shinobi \u0007y005n08students.▽\n\nAll of a sudden, a \u0007y011n04yōma attacked. Miyabi had to retaliate with\n\u0007y020n10Blood Riot.□",
+      "en": "It happened while we were both on a mission to ambush and\neliminate \u0007y009n12good shinobi \u0007y005n08students.▽\n\nAll of a sudden, a \u0007y011n04yōma attacked. Miyabi had to retaliate with\n\u0007y020n10Blood Riot.□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y020n04深淵血塊が発動した雅緋は、\n恐怖すら感じる強さだった。▽\n\nしかし、肉体も精神も制御不能になり、\n妖魔を追い払ったあとも延々と暴れ続けた。▽\n\nこのまま放っておけば、雅緋は死ぬまで暴れるだろう。□",
+      "en_original": "Empowered by her \u0007y020n10Blood Riot, she became an unstoppable\nberserker. Even the yōma had to retreat.▽\n\nBut 'unstoppable' meant exactly that. Even with the demon\ngone, she kept on thrashing and screaming.▽\n\nShe looked ready to pull herself apart, as if she might break\nher own spine.□",
+      "en": "Empowered by her \u0007y020n10Blood Riot, she became an unstoppable\nberserker. Even the yōma had to retreat.▽\n\nBut 'unstoppable' meant exactly that. Even with the demon\ngone, she kept on thrashing and screaming.▽\n\nShe looked ready to pull herself apart, as if she might break\nher own spine.□"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "どうする？\r\nどうしたらいいんだ？\r▽\n\nボクは必死になって蛇女で教わったことを思い出した。\r□",
+      "en_original": "I didn't know what to do.▽\n\nOn the verge of panic, I remembered a lesson from Hebijo.□",
+      "en": "I didn't know what to do.▽\n\nOn the verge of panic, I remembered a lesson from Hebijo.□"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y020n04深淵血塊……。\r\n深淵血塊について学んだこと……。\r□",
+      "en_original": "\u0007y020n10Blood Riot... I'd learned something about Blood Riot...□",
+      "en": "\u0007y020n10Blood Riot... I'd learned something about Blood Riot...□"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "頭の中をかき回しているうちに閃いた。□",
+      "en_original": "I racked my brain for it, then finally remembered.□",
+      "en": "I racked my brain for it, then finally remembered.□"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902271",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902271忌夢「そうだ。\u0007y021n04血塊反転だ！」\r▽\n\nまだ実際に試したことのない\u0007y019n04禁伝忍法だが、\n成功すれば、侵蝕した血の力を開放することができる。\r□",
+      "en_original": "\u0007v1902271\"That's it. \u0007y021n13Blood Reverse!\"▽\n\nIt's one of the \u0007y019n22Anathematic Ninja Arts. I'd never tried it\nbefore, but if I succeeded, I could stop the excess blood flow\nand cut off the source of her anger.□",
+      "en": "\u0007v1902271\"That's it. \u0007y021n13Blood Reverse!\"▽\n\nIt's one of the \u0007y019n22Anathematic Ninja Arts. I'd never tried it\nbefore, but if I succeeded, I could stop the excess blood flow\nand cut off the source of her anger.□"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902272",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "残った力を振り絞って、ボクは印を結んだ。▽\n\n精神を極限まで集中し、雅緋に向けて掌を向ける。▽\n\n\u0007v1902272忌夢「血塊……反転！」□",
+      "en_original": "With everything I had left, I created a seal.▽\n\nI focused all my energy and aimed my palm toward Miyabi.▽\n\n\u0007v1902272\"Blood...Reverse!\"□",
+      "en": "With everything I had left, I created a seal.▽\n\nI focused all my energy and aimed my palm toward Miyabi.▽\n\n\u0007v1902272\"Blood...Reverse!\"□"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ボクの手から放たれた力が、雅緋の全身から血を抜き、\n忍血塊を収縮させていく。▽\r\n\r\nしかし、雅緋の暴走は一向に治まらない。\r□",
+      "en_original": "With the power from my hand, I drew the excess blood from\nMiyabi and watched it dissipate in the air.▽\n\nBut Miyabi didn't stop.□",
+      "en": "With the power from my hand, I drew the excess blood from\nMiyabi and watched it dissipate in the air.▽\n\nBut Miyabi didn't stop.□"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902273",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902273忌夢「……くそ……やっぱり、ボクの力じゃ……」▽\n\n体に力が入らなくなる。\n生気が掌から抜けていくようだ。□",
+      "en_original": "\u0007v1902273\"...Damn it... Am I not...strong...enough?\"▽\n\nMy strength — my life — was flooding out of my body through\nmy palm.□",
+      "en": "\u0007v1902273\"...Damn it... Am I not...strong...enough?\"▽\n\nMy strength — my life — was flooding out of my body through\nmy palm.□"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "いや、諦めるな。\r▽\n\nたとえここで命が尽きても諦めるな。\r▽\n\nボクは必死に自分を鼓舞した。\r□",
+      "en_original": "No. I couldn't give up yet.▽\n\nEven if my life ended, I couldn't give up.▽\n\nI forced myself to press on.□",
+      "en": "No. I couldn't give up yet.▽\n\nEven if my life ended, I couldn't give up.▽\n\nI forced myself to press on.□"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902274",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902274忌夢「くそおおおおおっ！」▽\n\nボクのせいで雅緋はお母さんを失った。▽\n\nそのとき許してくれた恩を\nボクは返さなければならないんだ。□",
+      "en_original": "\u0007v1902274\"YEEEAAAUGH!!\"▽\n\nIt was because of me that Miyabi lost her mother.▽\n\nI had to save her life to be forgiven.□",
+      "en": "\u0007v1902274\"YEEEAAAUGH!!\"▽\n\nIt was because of me that Miyabi lost her mother.▽\n\nI had to save her life to be forgiven.□"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902275",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902275忌夢「うおおおおおっ！」▽\n\n雅緋を包む邪悪な気が、少しずつ弱まっていく。▽\n\nいける。\nもう一息だ。□",
+      "en_original": "\u0007v1902275\"HAAA!!!!\"▽\n\nThe evil aura around Miyabi was slowly weakening.▽\n\nIt was working. Just a little more...□",
+      "en": "\u0007v1902275\"HAAA!!!!\"▽\n\nThe evil aura around Miyabi was slowly weakening.▽\n\nIt was working. Just a little more...□"
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902276",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902276忌夢「あああああっ！」\r▽\n\nボクが最後の力を振り絞ると、忍血塊が消失し、\n雅緋は力なく地面に倒れた。\r□",
+      "en_original": "\u0007v1902276\"AAAHHH!!\"▽\n\nI squeezed out the last of my strength. The blood completely\ndisappeared as Miyabi collapsed to the ground.□",
+      "en": "\u0007v1902276\"AAAHHH!!\"▽\n\nI squeezed out the last of my strength. The blood completely\ndisappeared as Miyabi collapsed to the ground.□"
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902277",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902278",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902277忌夢「……や、やった」▽\n\n雅緋を想う気持ちの強さが、高難度の\u0007y019n04禁伝忍法を\n成功させたのだ。▽\n\n\u0007v1902278忌夢「……雅緋」▽\n\nボクは雅緋の元へと駆け寄った。\n雅緋は意識を失っていたが、ちゃんと呼吸をしていた。□",
+      "en_original": "\u0007v1902277\"...I-I did it.\"▽\n\nThe highly difficult \u0007y019n21Anathematic Ninja Art had succeeded.\nWhat I had in my heart for Miyabi, that's what saw it through.▽\n\n\u0007v1902278\"...Miyabi!\"▽\n\nI staggered over to her. She was unconscious, but still\nbreathing.□",
+      "en": "\u0007v1902277\"...I-I did it.\"▽\n\nThe highly difficult \u0007y019n21Anathematic Ninja Art had succeeded.\nWhat I had in my heart for Miyabi, that's what saw it through.▽\n\n\u0007v1902278\"...Miyabi!\"▽\n\nI staggered over to her. She was unconscious, but still\nbreathing.□"
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902279",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902279忌夢「……よかった……雅緋……本当によかった」▽\n\n返り血で真っ赤な雅緋を、ボクはきつく抱き締めた。□",
+      "en_original": "\u0007v1902279\"Thank goodness... Miyabi, thank goodness...\"▽\n\nI hugged her, not caring that she was covered in blood.□",
+      "en": "\u0007v1902279\"Thank goodness... Miyabi, thank goodness...\"▽\n\nI hugged her, not caring that she was covered in blood.□"
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、事件はこれでは終わらなかった。\r▽\n\n\u0007y020n04深淵血塊の後遺症で、雅緋は雅緋でなくなった。\r□",
+      "en_original": "But that wasn't the end of the story.▽\n\nShe paid the price for using \u0007y020n10Blood Riot. It clouded her mind and\nbroke her will. Miyabi was no longer Miyabi.□",
+      "en": "But that wasn't the end of the story.▽\n\nShe paid the price for using \u0007y020n10Blood Riot. It clouded her mind and\nbroke her will. Miyabi was no longer Miyabi.□"
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "目を開いて意識はあるものの、\nなんの反応も示さないのだ。▽\n\n急に戻るかもしれないし、一生このままかもしれない、と\n医師の説明もはっきりしなかった。□",
+      "en_original": "She was still aware, but she showed no signs of response. She\ndidn't speak, or walk, or smile.▽\n\nThe doctor couldn't say whether she'd recover quickly or stay\nin that state forever.□",
+      "en": "She was still aware, but she showed no signs of response. She\ndidn't speak, or walk, or smile.▽\n\nThe doctor couldn't say whether she'd recover quickly or stay\nin that state forever.□"
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そして私立蛇女子学園も、\nこの事件を機に\u0007y001n07秘立蛇女子学園と名を変え、\n再建された。▽\n\r\nまるで昨日までの出来事が夢だったかのように、\nボクたち自身も、ボクたちの周囲も、\n全てが大きく変わってしまったのだ。□",
+      "en_original": "After that tragedy, Hebijo Private Girls' Academy was rebuilt\nand renamed \u0007y001n33Hebijo Clandestine Girls' Academy.▽\n\nEverything around me changed. It felt like Miyabi and I didn't\nmatter anymore.□",
+      "en": "After that tragedy, Hebijo Private Girls' Academy was rebuilt\nand renamed \u0007y001n33Hebijo Clandestine Girls' Academy.▽\n\nEverything around me changed. It felt like Miyabi and I didn't\nmatter anymore.□"
+    },
+    {
+      "index": 41,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも、ボクは信じていた。\n雅緋はこのまま終わるような女ではない。▽\n\n必ず正気を取り戻し、また最強の忍を目指すはずだ。▽\n\nだから、ボクは雅緋を連れて、\n一旦、蛇女を離れることにした。□",
+      "en_original": "But I held on. I knew Miyabi wouldn't let it end that way.▽\n\nShe would definitely regain her old self and keep striving to\nbecome the strongest shinobi ever.▽\n\nThat's why I decided to take Miyabi and leave Hebijo\ntemporarily.□",
+      "en": "But I held on. I knew Miyabi wouldn't let it end that way.▽\n\nShe would definitely regain her old self and keep striving to\nbecome the strongest shinobi ever.▽\n\nThat's why I decided to take Miyabi and leave Hebijo\ntemporarily.□"
+    },
+    {
+      "index": 42,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "幸いなことに蛇女から少し離れた場所に療養所があった。\r\nそこで、ボクは雅緋と２人きりで生活することにした。\r▽\n\n魂の抜けた人形のような雅緋の身体を洗い、\n口を開けさせて消化のいいものを食べさせた。▽\n\r\n夜中になると何かに怯え、震える雅緋を抱きしめて寝た。\r□",
+      "en_original": "Luckily, there was a nursing home away from Hebijo. Miyabi\nand I moved there together.▽\n\nI kept her clean and fed her soft, nutritious foods.▽\n\nSome nights, she'd grow frightened, and I'd hold her trembling\nbody while we slept.□",
+      "en": "Luckily, there was a nursing home away from Hebijo. Miyabi\nand I moved there together.▽\n\nI kept her clean and fed her soft, nutritious foods.▽\n\nSome nights, she'd grow frightened, and I'd hold her trembling\nbody while we slept.□"
+    },
+    {
+      "index": 43,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ボクが治す。\n雅緋はボクが治してみせる。▽\n\nいつしか雅緋の存在がボクの全てになっていった。□",
+      "en_original": "I swore I'd find a way to cure her, to bring her back.▽\n\nWhatever I had to do, however long it took, she was all that\nmattered to me.□",
+      "en": "I swore I'd find a way to cure her, to bring her back.▽\n\nWhatever I had to do, however long it took, she was all that\nmattered to me.□"
+    },
+    {
+      "index": 44,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そして、それは雅緋が怨楼血によって復活した今も\n変わらない。▽\n\r\n雅緋のために。\r\nボクの全ては雅緋のために。\r▽\n\nそれがボクの生きる道なのだ。□",
+      "en_original": "And she still is. Having her back on her feet now doesn't\nchange that.▽\n\nIt's all for Miyabi. Everything I do, everything I am, is for\nMiyabi.▽\n\nThat's the path I've chosen for my life.□",
+      "en": "And she still is. Having her back on her feet now doesn't\nchange that.▽\n\nIt's all for Miyabi. Everything I do, everything I am, is for\nMiyabi.▽\n\nThat's the path I've chosen for my life.□"
+    }
+  ]
+}

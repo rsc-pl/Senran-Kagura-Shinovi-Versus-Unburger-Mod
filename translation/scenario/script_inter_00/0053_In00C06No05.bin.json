@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0053_In00C06No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0053_In00C06No05.bin/payload.json",
+    "en_sha256": "78249518574969e987476cf8e151747d4b4800cff6d461d00c2ce7641bbc9740",
+    "jp_sha256": "be02902c8c665adf6babdf80123a0ac6076bea1d22e18b0e201a7cd2dc1276ea",
+    "archive": "script_inter_00.cat",
+    "entry": "0053_In00C06No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "死を厭わず向かってくる者は強い。\n何も恐れるものがないからだ。",
+      "en_original": "Some warriors are fearless. They're not afraid of death,\nand that makes them very dangerous.",
+      "en": "Some warriors are fearless. They're not afraid of death,\nand that makes them very dangerous."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "だが生に貪欲な者もまた強い。\nどんな状況でも決して諦めない覚悟があるからだ。",
+      "en_original": "But a warrior with something to live for is even stronger,\nbecause you know they'll never give up.",
+      "en": "But a warrior with something to live for is even stronger,\nbecause you know they'll never give up."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "俺はお前たちに力の限り貪欲であって欲しい。",
+      "en_original": "Hold on to your passion for life, and let that passion give\nyou strength.",
+      "en": "Hold on to your passion for life, and let that passion give\nyou strength."
+    }
+  ]
+}

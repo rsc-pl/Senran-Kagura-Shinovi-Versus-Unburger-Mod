@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0006_In01C00No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0006_In01C00No06.bin/payload.json",
+    "en_sha256": "45506cb858df14e446e3194e96141d81bed2fa2b3f4d887a3f4e3628733f1711",
+    "jp_sha256": "dee9c5faaf7c9c17fd537cf589ad2959c1ac282f23b790f0dfa93006288e248f",
+    "archive": "script_inter_01.cat",
+    "entry": "0006_In01C00No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "私、かき氷が好物なんですが……。",
+      "en_original": "I do enjoy shaved ice, but...",
+      "en": "I do enjoy shaved ice, but..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "何故かどれだけ食べても、\n頭が痛くならないんです！",
+      "en_original": "No matter how much of it I eat, I've never had a...a brain\nfreeze.",
+      "en": "No matter how much of it I eat, I've never had a...a brain\nfreeze."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "みんなはあの頭の痛みも\nかき氷の醍醐味だと言いますが、\n私はその感覚がないのです……。",
+      "en_original": "I've been told that getting one is half the fun, but I still\nhaven't experienced it for myself.",
+      "en": "I've been told that getting one is half the fun, but I still\nhaven't experienced it for myself."
+    }
+  ]
+}

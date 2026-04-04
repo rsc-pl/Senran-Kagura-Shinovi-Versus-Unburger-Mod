@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0007_In03C00No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0007_In03C00No07.bin/payload.json",
+    "en_sha256": "1e2e31101382fd66cdbfa3f2294282fa7193275b5c44169b93db5ad2ab1df08d",
+    "jp_sha256": "e797777cae3c74c3dd5a3e39d06704e1ec2cc77dfa0178652cd158348cef41e6",
+    "archive": "script_inter_03.cat",
+    "entry": "0007_In03C00No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "カグラになるためならば、\n私たちはどんな苦行にでも耐えてみせる！",
+      "en_original": "We'll go through hell to be Kagura!",
+      "en": "We'll go through hell to be Kagura!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……というわけで、さっそく\n大蛇山の滝で寒中水泳だ！",
+      "en_original": "...So what do you say we go ice swimming at the Mt. Orochi\nwaterfall?",
+      "en": "...So what do you say we go ice swimming at the Mt. Orochi\nwaterfall?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "上りきるのが最も遅かったヤツが\n来週のゴミ出し当番だ！",
+      "en_original": "Last one to finish gets garbage duty all next week!",
+      "en": "Last one to finish gets garbage duty all next week!"
+    }
+  ]
+}

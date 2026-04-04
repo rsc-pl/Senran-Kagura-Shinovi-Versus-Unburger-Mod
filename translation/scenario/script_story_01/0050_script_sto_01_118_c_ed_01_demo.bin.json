@@ -1,0 +1,742 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0050_script_sto_01_118_c_ed_01_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0050_script_sto_01_118_c_ed_01_demo.bin/payload.json",
+    "en_sha256": "eb46311daad6cfa1fbb4619741f1cfa28894e3eca7e61262eb12a8b006b58564",
+    "jp_sha256": "0df2ba8f35f8a08bb22b8a1e3881a10327e2086edaa5f18ab4a96a428026365e",
+    "archive": "script_story_01.cat",
+    "entry": "0050_script_sto_01_118_c_ed_01_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "おーい！\r\nゆみちゃーん！",
+      "en_original": "Hey! Yumi!",
+      "en": "Hey! Yumi!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……終わったか。",
+      "en_original": "...We all won?",
+      "en": "...We all won?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "みなさん、無事でしたか。",
+      "en_original": "Is everyone all right?",
+      "en": "Is everyone all right?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "う、うん。",
+      "en_original": "Y-yeah.",
+      "en": "Y-yeah."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "どうしました。浮かない顔をして。",
+      "en_original": "What's wrong? You look glum.",
+      "en": "What's wrong? You look glum."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "……あたしさ、\u0007y010n02悪忍の書いた小説の\nファンになっちゃったんだ。",
+      "en_original": "...That \u0007y010n12evil shinobi I fought? She wrote a book, and I liked\nit.",
+      "en": "...That \u0007y010n12evil shinobi I fought? She wrote a book, and I liked\nit."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "それでさ、とどめを刺すことができなくて……。\r\nこんなんじゃ\u0007y014n02黒影様に怒られちゃうよね。",
+      "en_original": "So I couldn't finish her off... I'm afraid Master \u0007y014n08Kurokage\nwon't be happy.",
+      "en": "So I couldn't finish her off... I'm afraid Master \u0007y014n08Kurokage\nwon't be happy."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "……わしもです。",
+      "en_original": "...Same here.",
+      "en": "...Same here."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "春花の自由な心に……正直、惹かれてしまいました。",
+      "en_original": "Haruka's so free spirited, I, uh, I got a little jealous...",
+      "en": "Haruka's so free spirited, I, uh, I got a little jealous..."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ひかげちゃんといっぱい遊んじゃった……。",
+      "en_original": "I played with Hikage a lot...",
+      "en": "I played with Hikage a lot..."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "悪を認めるなんて……。\r\n我たちは\u0007y014n02黒影様の教えに背いてしまった。",
+      "en_original": "I can't believe I accepted evil... We've gone against Master\n\u0007y014n08Kurokage's teachings.",
+      "en": "I can't believe I accepted evil... We've gone against Master\n\u0007y014n08Kurokage's teachings."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "こんなんじゃ……くろかげおじいちゃん、\r悲しむかな。",
+      "en_original": "Will Grandpa Kurokage be disappointed?",
+      "en": "Will Grandpa Kurokage be disappointed?"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……みなさんに１つ聞いてもらいたいことがあります。",
+      "en_original": "...I'd like to say one thing to you all.",
+      "en": "...I'd like to say one thing to you all."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "おじい様は\u0007y010n02悪忍を殲滅せよと言いました。",
+      "en_original": "Grandfather told us to eliminate \u0007y010n12evil shinobi.",
+      "en": "Grandfather told us to eliminate \u0007y010n12evil shinobi."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "でも、蛇女や\u0007y003n04焔紅蓮隊と戦ってみて気付いたのです。",
+      "en_original": "But I noticed one thing throughout our battles with Hebijo\nand \u0007y003n22Homura's Crimson Squad.",
+      "en": "But I noticed one thing throughout our battles with Hebijo\nand \u0007y003n22Homura's Crimson Squad."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……私は悪の中にも光を見ました。",
+      "en_original": "...I saw a light within their evil.",
+      "en": "...I saw a light within their evil."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "やっぱそうだよね。\r\nあたしもそう思った。",
+      "en_original": "Oh, so it wasn't just me? *phew* Yeah, I saw it too.",
+      "en": "Oh, so it wasn't just me? *phew* Yeah, I saw it too."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "みのりもだよ。",
+      "en_original": "Me too.",
+      "en": "Me too."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "わしもです。",
+      "en_original": "So did I.",
+      "en": "So did I."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "我も同じく。",
+      "en_original": "And I as well.",
+      "en": "And I as well."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……\u0007y010n02悪忍も\u0007y009n02善忍も忍。",
+      "en_original": "\u0007y010n12Evil shinobi and \u0007y009n12good shinobi are both shinobi still.",
+      "en": "\u0007y010n12Evil shinobi and \u0007y009n12good shinobi are both shinobi still."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……でもそう考えてしまったら……。\r\n私たちはおじい様を裏切ることになってしまう。",
+      "en_original": "...But to think such things means to betray Grandfather...",
+      "en": "...But to think such things means to betray Grandfather..."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……だとしても私は知りたい。\r\n光と闇……善と悪の意味を。",
+      "en_original": "...Still, I want to know. I want to know what light and\ndark, good and evil truly mean.",
+      "en": "...Still, I want to know. I want to know what light and\ndark, good and evil truly mean."
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 28,
+        "speaker_key": "wang_pai",
+        "speaker": "Wang Pai",
+        "speaker_jp": "王牌",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Wang Pai"
+      ],
+      "jp": "それでいいネ！",
+      "en_original": "That's it!",
+      "en": "That's it!"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "この声は\u0007y015n02王牌先生！？",
+      "en_original": "Is that...Master \u0007y015n08Wang Pai?!",
+      "en": "Is that...Master \u0007y015n08Wang Pai?!"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 28,
+        "speaker_key": "wang_pai",
+        "speaker": "Wang Pai",
+        "speaker_jp": "王牌",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Wang Pai"
+      ],
+      "jp": "お前たちも忍なら、自分の頭で考え、\n自分の体で行動するネ！",
+      "en_original": "If you shinobi, you have to think and act for yourself!",
+      "en": "If you shinobi, you have to think and act for yourself!"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "はい。",
+      "en_original": "Of course.",
+      "en": "Of course."
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 28,
+        "speaker_key": "wang_pai",
+        "speaker": "Wang Pai",
+        "speaker_jp": "王牌",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Wang Pai"
+      ],
+      "jp": "そしてその答えを見つけるには\n\u0007y000n04半蔵学院がうってつけ\rネ！",
+      "en_original": "And \u0007y000n13Hanzō Academy is best place to find answer!",
+      "en": "And \u0007y000n13Hanzō Academy is best place to find answer!"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "……焔さんもそう言っていました。",
+      "en_original": "...Homura told me the same thing.",
+      "en": "...Homura told me the same thing."
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "確かに\u0007y010n02悪忍の心にも影響を与える飛鳥さんなら、\n私の望む答えを知っているかもしれません。",
+      "en_original": "If Asuka truly is capable of changing evil, she might have\nthe answer I'm looking for.",
+      "en": "If Asuka truly is capable of changing evil, she might have\nthe answer I'm looking for."
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 28,
+        "speaker_key": "wang_pai",
+        "speaker": "Wang Pai",
+        "speaker_jp": "王牌",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Wang Pai"
+      ],
+      "jp": "お前たちが自分の力で辿り着いた結果なら、\n\u0007y014n02黒影も文句は言わないはずネ。",
+      "en_original": "Whatever your conclusion, if you girls find it yourselves,\nI'm sure \u0007y014n08Kurokage will accept.",
+      "en": "Whatever your conclusion, if you girls find it yourselves,\nI'm sure \u0007y014n08Kurokage will accept."
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "わかりました。",
+      "en_original": "I understand.",
+      "en": "I understand."
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "みんな、\u0007y007n03学炎祭も残すところあと１つ！\r\nさあ、\u0007y000n04半蔵学院に向かいましょう！",
+      "en_original": "Everyone, our \u0007y007n21Shinobi Battle Royale is not over! Now, let\nus all head to \u0007y000n13Hanzō Academy! ",
+      "en": "Everyone, our \u0007y007n21Shinobi Battle Royale is not over! Now, let\nus all head to \u0007y000n13Hanzō Academy! "
+    }
+  ]
+}

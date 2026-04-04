@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0012_In03C01No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0012_In03C01No04.bin/payload.json",
+    "en_sha256": "bc206ae5a6a8e42d5d18f2bcc4abe608d435ac611499f890c348009c0c0c61dd",
+    "jp_sha256": "af8c168c76cd1827a803078763fc39ae88c8baa6a9e05ae187bad24e52af3fab",
+    "archive": "script_inter_03.cat",
+    "entry": "0012_In03C01No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "かつての母校に刃を向けることに\nためらいをお持ちですか？",
+      "en_original": "Do you feel uncomfortable fighting against our own\nschool?",
+      "en": "Do you feel uncomfortable fighting against our own\nschool?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "ですが、これでいいのです……。",
+      "en_original": "It has to be done, though...",
+      "en": "It has to be done, though..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "わたくしたちが蛇女としての誇りを\n持っているからこそ、\nあえてやらねばならないことなのです。",
+      "en_original": "We all have our roots in Hebijo. Its pride is our pride. We\nhave to show them that.",
+      "en": "We all have our roots in Hebijo. Its pride is our pride. We\nhave to show them that."
+    }
+  ]
+}

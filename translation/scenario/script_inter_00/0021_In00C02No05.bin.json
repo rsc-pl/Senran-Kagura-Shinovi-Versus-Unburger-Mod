@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0021_In00C02No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0021_In00C02No05.bin/payload.json",
+    "en_sha256": "c5bc15c6e1a12936c81c6de286a295776998c62939bb631523b27e90d6e9ef60",
+    "jp_sha256": "ea9c363abea093948f5a20a810cfec3b5c296a8057cbd87510f14c792ccd124d",
+    "archive": "script_inter_00.cat",
+    "entry": "0021_In00C02No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "おっぱいも味わいが肝心だ！",
+      "en_original": "What I love about boobs is that each pair feels different.",
+      "en": "What I love about boobs is that each pair feels different."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "例えば……。\n飛鳥なら張りが命のフレッシュおっぱいだろ。",
+      "en_original": "For example, Asuka's boobs are fresh and bouncy, like\nwater balloons.",
+      "en": "For example, Asuka's boobs are fresh and bouncy, like\nwater balloons."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "斑鳩は均整のとれた黄金比。\n柳生はやわらかマシュマロ。\n雲雀はまんまるもちもちだ！",
+      "en_original": "Ikaruga's are beautifully well-shaped, Yagyū's are soft like\nmarshmallows, and Hibari's are round and springy.",
+      "en": "Ikaruga's are beautifully well-shaped, Yagyū's are soft like\nmarshmallows, and Hibari's are round and springy."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "こんぐらい揉み分けられなけりゃ\nおっぱいマイスターへの道は遠いぜ！",
+      "en_original": "If you want to be a boob connoisseur, you have to know\nthese things.",
+      "en": "If you want to be a boob connoisseur, you have to know\nthese things."
+    }
+  ]
+}

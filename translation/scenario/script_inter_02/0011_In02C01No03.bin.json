@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0011_In02C01No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0011_In02C01No03.bin/payload.json",
+    "en_sha256": "2cd953fe6f1d97c2a763f50d2f147e1826ca47b636e94fd43545adec313c0497",
+    "jp_sha256": "b9648f129ba2e318fa52d5f9af5751e077ec6dfa6ec58a3ac896b1a6af8c3515",
+    "archive": "script_inter_02.cat",
+    "entry": "0011_In02C01No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "はぅ……ついに来ちゃった……。",
+      "en_original": "Mm... I'm up already...",
+      "en": "Mm... I'm up already..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "ここで勝たないと……。\nまた私のことを見てくれなくなっちゃう……。\nううん、それは今でも……。",
+      "en_original": "I've gotta win... Otherwise, Sis will give up on me again...\nNo. No, she already has...",
+      "en": "I've gotta win... Otherwise, Sis will give up on me again...\nNo. No, she already has..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……あ、だめ。\n……勝負に集中しなきゃ……。\nべべたん、力を貸してね……。",
+      "en_original": "...I can't get distracted. I should focus on the battle...\nBebeby, will you help me...?",
+      "en": "...I can't get distracted. I should focus on the battle...\nBebeby, will you help me...?"
+    }
+  ]
+}

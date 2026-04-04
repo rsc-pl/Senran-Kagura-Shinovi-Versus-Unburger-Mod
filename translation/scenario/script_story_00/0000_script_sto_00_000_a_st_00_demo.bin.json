@@ -1,0 +1,588 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0000_script_sto_00_000_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0000_script_sto_00_000_a_st_00_demo.bin/payload.json",
+    "en_sha256": "2beb7176e5573848e53b288cc26f83cb4c83dae1beb5c1ae774ba3183ad2d9f6",
+    "jp_sha256": "c42b9d281d95d3358e884ce75783f576d9928a3b8470c4dcec2d5859b47f65e1",
+    "archive": "script_story_00.cat",
+    "entry": "0000_script_sto_00_000_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "それでは本日の修行を始める。",
+      "en_original": "Time to begin today's training.",
+      "en": "Time to begin today's training."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "はい！ 霧夜先生。\r\nよろしくお願いします！",
+      "en_original": "Yes, Master Kiriya! I'll do my best!",
+      "en": "Yes, Master Kiriya! I'll do my best!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "飛鳥ちゃん、今日も元気いっぱいだね。",
+      "en_original": "Wow, Asuka. You're full of energy today.",
+      "en": "Wow, Asuka. You're full of energy today."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "いっしっしっし。",
+      "en_original": "Hee hee hee.",
+      "en": "Hee hee hee."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "そりゃあ、朝からあんだけプルンプルンさせてれば\n元気も出るさ。",
+      "en_original": "Of course she's full of energy! I would be too after all\nthose morning jiggles!",
+      "en": "Of course she's full of energy! I would be too after all\nthose morning jiggles!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ちょ、ちょっと、かつ姉！\r\nなんの話？",
+      "en_original": "K-Kat! What are you talking about?",
+      "en": "K-Kat! What are you talking about?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "アタイは見ちまったのさ。\r\n飛鳥が下着姿で乾布摩擦してるところをな！",
+      "en_original": "You know, dry brushing your skin in lingerie!",
+      "en": "You know, dry brushing your skin in lingerie!"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "あら、乾布摩擦ですか？\r\n飛鳥さん、古風な健康法を知っているのですね。",
+      "en_original": "Oh, you're dry skin brushing? A very tried-and-true health\ntechnique. I didn't know you practiced it.",
+      "en": "Oh, you're dry skin brushing? A very tried-and-true health\ntechnique. I didn't know you practiced it."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "子供の頃、じっちゃんに教わったんだ。\r\n乾布摩擦をすると風邪を引かないって。",
+      "en_original": "My grandpa taught me when I was young. He said it kept\nyou from catching colds. ",
+      "en": "My grandpa taught me when I was young. He said it kept\nyou from catching colds. "
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "いやぁ、いいもん拝ませてもらったぜ。\r\nごちそうさまでした。",
+      "en_original": "Well, it sure doesn't keep me from getting all sweaty and\nfeverish, let me tell you!",
+      "en": "Well, it sure doesn't keep me from getting all sweaty and\nfeverish, let me tell you!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "もう。かつ姉ったら。",
+      "en_original": "Stop it, Kat.",
+      "en": "Stop it, Kat."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ふーん。\r\n乾布摩擦をすれば風邪を引かないんだ。",
+      "en_original": "Hmm. Dry skin brushing keeps you from catching colds?",
+      "en": "Hmm. Dry skin brushing keeps you from catching colds?"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "おう！\r\nだからひばりも毎朝やるといいぜ。",
+      "en_original": "Yeah, it does! You should try it!",
+      "en": "Yeah, it does! You should try it!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "ただし！\r\nちゃーんと窓を開けて下着姿でやるんだぞ。",
+      "en_original": "In lingerie. With the window open. That's the only way it\nworks.",
+      "en": "In lingerie. With the window open. That's the only way it\nworks."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "うん！",
+      "en_original": "Got it!",
+      "en": "Got it!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "それより、もっと健康になりたかったら、\nすっぽんぽんでやってもいいぞ。",
+      "en_original": "Actually, it works even better if you're butt naked!",
+      "en": "Actually, it works even better if you're butt naked!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "葛城、お前も命知らずだな。\r\nオレの前でひばりに変なことを吹き込むとは……。",
+      "en_original": "Very bold of you, Katsuragi, to stuff Hibari's head full of\nself-serving nonsense in MY presence...",
+      "en": "Very bold of you, Katsuragi, to stuff Hibari's head full of\nself-serving nonsense in MY presence..."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "ちょ、ちょっと待て、柳生。\r\n刀を抜く奴があるか。",
+      "en_original": "C-calm down, Yagyū. I was just kidding. Put down that\numbrella!",
+      "en": "C-calm down, Yagyū. I was just kidding. Put down that\numbrella!"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "ありとあらゆるものから、ひばりを守る。\r\nそれがオレの生きる道だ。",
+      "en_original": "Make no mistake, I WILL protect Hibari from ANY harm.",
+      "en": "Make no mistake, I WILL protect Hibari from ANY harm."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ホント、ラブラブだねぇ。\r\n柳生ちゃんとひばりちゃんは。",
+      "en_original": "You're really head over heels for Hibari, aren't you?",
+      "en": "You're really head over heels for Hibari, aren't you?"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "ラ、ラブラブ！？\r\nべべべべべ、別に、そそそそ、そんなわけでは……。",
+      "en_original": "H-head over...?! N-n-n-no, we're N-NOT... It-it-it's not like\nth-that...",
+      "en": "H-head over...?! N-n-n-no, we're N-NOT... It-it-it's not like\nth-that..."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "さて、お喋りはそこまでだ。\r\n本日はデク人形を使った基礎訓練を行う。",
+      "en_original": "Enough with the banter. Today, you're in for basic\ntraining, with dummies.",
+      "en": "Enough with the banter. Today, you're in for basic\ntraining, with dummies."
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "基礎訓練、ですか？",
+      "en_original": "Basic training?",
+      "en": "Basic training?"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "お前たちがいかに成長しようとも、\n基礎をおろそかにする忍は早死にする。",
+      "en_original": "You may consider yourselves advanced, but if you neglect\nthe fundamentals, all the fancy tricks in the world won't\nsave you.",
+      "en": "You may consider yourselves advanced, but if you neglect\nthe fundamentals, all the fancy tricks in the world won't\nsave you."
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "忍の世界で生き抜きたければ、\n常に初心を忘れないことだ。",
+      "en_original": "If you want to survive in the world of shinobi, you need\nto be diligent in every way.",
+      "en": "If you want to survive in the world of shinobi, you need\nto be diligent in every way."
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "はい！",
+      "en_original": "Yes, sir!",
+      "en": "Yes, sir!"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0010_In00C01No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0010_In00C01No02.bin/payload.json",
+    "en_sha256": "96340e8ac841e9f2ed819ed83ed2dc164f63378d366a219b1f228c9d1ef2571f",
+    "jp_sha256": "e36904c5b638c17376856141ace022a658d21b71b4c69d714c86d3f0177d62ec",
+    "archive": "script_inter_00.cat",
+    "entry": "0010_In00C01No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "月閃女学館……。\n善忍の学校と聞いていましたが……。",
+      "en_original": "Gessen Academy... Supposedly, they're a good shinobi\nschool too...",
+      "en": "Gessen Academy... Supposedly, they're a good shinobi\nschool too..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "一体善とは何なのでしょうか……？",
+      "en_original": "But what does that even mean?",
+      "en": "But what does that even mean?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "こうして争ってしまったら善も悪も\n関係ありませんね……。",
+      "en_original": "Now that we're fighting, it doesn't matter who's 'good'\nanymore...",
+      "en": "Now that we're fighting, it doesn't matter who's 'good'\nanymore..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "結局わたくし達は忍である以上、\n常に争わなければならないようですね。",
+      "en_original": "As long as we live as shinobi, I guess we'll always be\nfighting someone.",
+      "en": "As long as we live as shinobi, I guess we'll always be\nfighting someone."
+    }
+  ]
+}

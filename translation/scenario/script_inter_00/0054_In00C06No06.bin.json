@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0054_In00C06No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0054_In00C06No06.bin/payload.json",
+    "en_sha256": "9dab5e394c73a20aecdc32e836b7163cd7d9b461f452f57cf1bb1ab170eba1db",
+    "jp_sha256": "d49761f354fb1f03f71279d10e7e724898cf1b920e5565eb2e7b2a66ac7d5b12",
+    "archive": "script_inter_00.cat",
+    "entry": "0054_In00C06No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "期末テストの採点か……。\n採点ミスの枚数は……。\n３枚ほどでいいだろう……。",
+      "en_original": "I have to grade the final exams... How many mistakes\nshould I allow? Three, I suppose...",
+      "en": "I have to grade the final exams... How many mistakes\nshould I allow? Three, I suppose..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "ん？\nああ、悪い。\nお前たちのではない。",
+      "en_original": "Hm? Oh, sorry. I'm not talking about your test scores.",
+      "en": "Hm? Oh, sorry. I'm not talking about your test scores."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "俺は表向きの仕事として\n数学教師もしているんだが……。",
+      "en_original": "As a cover, I'm working as a math teacher.",
+      "en": "As a cover, I'm working as a math teacher."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "カモフラージュのためとはいえ、\nできない人間のフリというのも疲れるものだな……。",
+      "en_original": "Necessary, I know, but not particularly exciting...",
+      "en": "Necessary, I know, but not particularly exciting..."
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0022_script_sto_03_309_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0022_script_sto_03_309_a_st_00_demo.bin/payload.json",
+    "en_sha256": "2c2bd83a27ea87dcda25a7688132907453d74e5e9240d70102e8518217ec4cc4",
+    "jp_sha256": "a9127687df5aadb9977f45fbbdcb4bc78228c87c782bae902f29f852685c7ebe",
+    "archive": "script_story_03.cat",
+    "entry": "0022_script_sto_03_309_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "雅緋、ここにいたか。",
+      "en_original": "Miyabi! There you are.",
+      "en": "Miyabi! There you are."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……焔か。\r\nわざわざ自分から死ににきたか？",
+      "en_original": "...Homura. Have you come all this way just to be killed?",
+      "en": "...Homura. Have you come all this way just to be killed?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "道元が生きていると聞いてな。\r\nそれは本当か？",
+      "en_original": "I heard that Dōgen is still alive. Is it true?",
+      "en": "I heard that Dōgen is still alive. Is it true?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "さあな。\r\nなぜそれをお前に教えなければならない？",
+      "en_original": "Maybe, maybe not. Why should I tell you?",
+      "en": "Maybe, maybe not. Why should I tell you?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "あいつは怨楼血を復活させようとした奴だ。\r\n生きているなら放っておくわけにはいかない。",
+      "en_original": "He's the one who tried to resurrect Orochi. If he's still\nalive, I need to take action.",
+      "en": "He's the one who tried to resurrect Orochi. If he's still\nalive, I need to take action."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "ふん。\r\nくだらないことを。",
+      "en_original": "Hmph. Ridiculous.",
+      "en": "Hmph. Ridiculous."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "道元様の目的は\u0007y011n02妖魔の殲滅だ。\r\n怨楼血の復活など求めるはずがない。",
+      "en_original": "Master Dōgen's purpose is the annihilation of all \u0007y011n04yōma.\nWhy would he try to revive Orochi?",
+      "en": "Master Dōgen's purpose is the annihilation of all \u0007y011n04yōma.\nWhy would he try to revive Orochi?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……道元はやはり生きているのか。",
+      "en_original": "...So he is still alive, then.",
+      "en": "...So he is still alive, then."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "道元様に逆らいし者よ。\r\nここで死ぬがいい！",
+      "en_original": "And you are a traitor to him. Prepare to die!",
+      "en": "And you are a traitor to him. Prepare to die!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……くっ！\r\n旋風が言う通り、洗脳されているのか？",
+      "en_original": "...Damn! Is this what Tsumuji was talking about? Have you\nbeen brainwashed?!",
+      "en": "...Damn! Is this what Tsumuji was talking about? Have you\nbeen brainwashed?!"
+    }
+  ]
+}

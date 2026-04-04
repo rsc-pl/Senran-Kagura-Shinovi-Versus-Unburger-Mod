@@ -1,0 +1,300 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0022_script_aca_11_055_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0022_script_aca_11_055_a_st_00_demo.bin/payload.json",
+    "en_sha256": "f879d75bf2e0874443134ecc0743208179a4fc38a1a3f948b090c4af495a9646",
+    "jp_sha256": "3ad726a9d052ab5f3a8943ac35b488d77607f0ee3fbf96764f68ae0c587afd08",
+    "archive": "script_arcade.cat",
+    "entry": "0022_script_aca_11_055_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031637",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "\u0007v2031637四季「食らいな、むらっち！\n　　　秘伝忍法……シキソクZEX！」□",
+      "en_original": "\u0007v2031637\"Take this, Murky! Secret Ninja Art...Shiki Soku ZX!\"□",
+      "en": "\u0007v2031637\"Take this, Murky! Secret Ninja Art...Shiki Soku ZX!\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031872",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031873",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "\u0007v2031872叢「くっ！」\r▽\n\n我は四季の攻撃を紙一重のところで回避した。\r\n飛び退いて周囲を見回すと、四季の姿が消えている。\r▽\n\n\u0007v2031873叢「どこだ」\r□",
+      "en_original": "\u0007v2031872\"Ugh!\"▽\n\nI dodge Shiki's attack by inches. I jump back and look around,\nbut I can't find her anywhere.▽\n\n\u0007v2031873\"Where is she?\"□",
+      "en": "\u0007v2031872\"Ugh!\"▽\n\nI dodge Shiki's attack by inches. I jump back and look around,\nbut I can't find her anywhere.▽\n\n\u0007v2031873\"Where is she?\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031638",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "\u0007s0065604\u0007v2031638四季「ここだよーん」\r▽\n\n我は四季に背中を取られていた。\r\n秘伝忍法は見せかけで、これが真の狙いだったのか。\r▽\n\n訓練だからよかったものの、実戦だったら確実に首を取られて\r\nいただろう。\r□",
+      "en_original": "\u0007s0065604\u0007v2031638\"Right over here!\"▽\n\nShiki sneaks around behind me before I notice. Her Secret\nNinja Art was a decoy.▽\n\nSince this is only training, I'm still alive. Had it been an actual\nfight, I would be dead for sure.□",
+      "en": "\u0007s0065604\u0007v2031638\"Right over here!\"▽\n\nShiki sneaks around behind me before I notice. Her Secret\nNinja Art was a decoy.▽\n\nSince this is only training, I'm still alive. Had it been an actual\nfight, I would be dead for sure.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031874",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "\u0007v2031874叢「腕を上げたな、四季」\r▽\n\n我が振り返ろうとすると、目の前が急に明るくなった。\r□",
+      "en_original": "\u0007v2031874\"You've become very skilled, Shiki.\"▽\n\nWhen I try to turn around, light floods into my eyes.□",
+      "en": "\u0007v2031874\"You've become very skilled, Shiki.\"▽\n\nWhen I try to turn around, light floods into my eyes.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031639",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "\u0007v2031639四季「いただき～」\r▽\n\n我は鬼の面を四季に取られてしまった。\r□",
+      "en_original": "\u0007v2031639\"Yyyoink!\"▽\n\nShiki has stolen my ogre mask.□",
+      "en": "\u0007v2031639\"Yyyoink!\"▽\n\nShiki has stolen my ogre mask.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031875",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031640",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031876",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo",
+        "Shiki"
+      ],
+      "jp": "\u0007v2031875叢「な、何をするの？」\r▽\n\n\u0007v2031640四季「いいじゃん。むらっち。お面なくても\n　　　全然イケてるって」\r▽\n\n\u0007v2031876叢「い、いいから、返して返して～」\r▽\n\n我は顔を両手で覆いながら四季に詰め寄った。\r\nお面をしてないなんて、恥ずかしくて耐えられない。□",
+      "en_original": "\u0007v2031875\"Wh-what are you doing?!\"▽\n\n\u0007v2031640\"Don't worry. You'll be fine without it.\"▽\n\n\u0007v2031876\"J-just give it back to me! Please!\"▽\n  \nI hide my face with both my hands as I approach her. I can't be\nseen without the mask. It's too embarrassing.□",
+      "en": "\u0007v2031875\"Wh-what are you doing?!\"▽\n\n\u0007v2031640\"Don't worry. You'll be fine without it.\"▽\n\n\u0007v2031876\"J-just give it back to me! Please!\"▽\n  \nI hide my face with both my hands as I approach her. I can't be\nseen without the mask. It's too embarrassing.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031641",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "四季は軽快に我をかわしながら、\n携帯で誰かに電話をし始めた。\r▽\n\n\u0007v2031641四季「あ、夜桜ちーん。うんうんうーん、\n　　　今からいいもの持っ\rてそっち行くー」\r▽\n\n\u0007s3670031そう言うと四季は駆け出した。\r□",
+      "en_original": "Shiki dodges me easily, while pulling out her phone and calling\nsomeone.▽\n\n\u0007v2031641\"Hey, Yozak. Yeah, totally. Hey, I'm gonna bring over\nsomething super-awesome, 'kay?\"▽\n\n\u0007s3670031As soon as she hangs up, she turns and starts running.□",
+      "en": "Shiki dodges me easily, while pulling out her phone and calling\nsomeone.▽\n\n\u0007v2031641\"Hey, Yozak. Yeah, totally. Hey, I'm gonna bring over\nsomething super-awesome, 'kay?\"▽\n\n\u0007s3670031As soon as she hangs up, she turns and starts running.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031877",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "\u0007v2031877叢「ああ。待って！」\r▽\n\n我は必死に四季を追いかけた。\r\n早くお面を取り返さないと、恥ずかしくて死んでしまう。□",
+      "en_original": "\u0007v2031877\"No, wait!\"▽\n\nI chase after her desperately. If I don't get that mask back, I'll\ndie of shame.□",
+      "en": "\u0007v2031877\"No, wait!\"▽\n\nI chase after her desperately. If I don't get that mask back, I'll\ndie of shame.□"
+    }
+  ]
+}

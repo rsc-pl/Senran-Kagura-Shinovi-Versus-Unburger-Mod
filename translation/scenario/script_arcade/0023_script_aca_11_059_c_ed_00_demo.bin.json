@@ -1,0 +1,382 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0023_script_aca_11_059_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0023_script_aca_11_059_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "948cdefda6b4c4b53bd63aad6da4339d22ea6116c7ca33578afe57eef6ca88f0",
+    "jp_sha256": "5f9ff501c9ffffd7ce157fcbe06915825caa68a1b411d36a46d2c5c69a57b171",
+    "archive": "script_arcade.cat",
+    "entry": "0023_script_aca_11_059_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031878",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "我は倒れた四季の手からお面を取り返した。\r▽\n\n\u0007v2031878叢「よし。我ここに復活せり」\r▽\n\n我は手早くお面をつけた。\r\nようやく顔を隠すことができて一安心だった。\r□",
+      "en_original": "I grab my mask back from Shiki just as she collapses.▽\n\n\u0007v2031878\"As it should be... My face is restored... I live again.\"▽\n\nI slap the mask back on. It envelops my face like a warm\nblanket.□",
+      "en": "I grab my mask back from Shiki just as she collapses.▽\n\n\u0007v2031878\"As it should be... My face is restored... I live again.\"▽\n\nI slap the mask back on. It envelops my face like a warm\nblanket.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031642",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031879",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki",
+        "Murakumo"
+      ],
+      "jp": "\u0007v2031642四季「ええ～。むらっち……\n　　　お面ない方がチョー可愛いのに」\r▽\n\n\u0007v2031879叢「えっ？」\r□",
+      "en_original": "\u0007v2031642\"Aww, boo. You really do look cuter without it, you know...\"▽\n\n\u0007v2031879\"Hmm?!\"□",
+      "en": "\u0007v2031642\"Aww, boo. You really do look cuter without it, you know...\"▽\n\n\u0007v2031879\"Hmm?!\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "何をバカな。\r▽\n\n我が可愛いわけがない。\r\n可愛くない者が自信を持っても滑稽なだけではないか。\r□",
+      "en_original": "What could she possibly mean by that?▽\n\nI'm not cute at all, and if I walked around thinking I were cute,\nthat would only embarrass me more in the end.□",
+      "en": "What could she possibly mean by that?▽\n\nI'm not cute at all, and if I walked around thinking I were cute,\nthat would only embarrass me more in the end.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031880",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031643",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo",
+        "Shiki"
+      ],
+      "jp": "\u0007v2031880叢「……お世辞はやめろ。\n　　可愛いなど我には関係ない言葉だ」\r▽\n\n\u0007v2031643四季「そんなことないって。むらっちは、可愛い、可愛い。\r\n　　　チョー可愛い」\r□",
+      "en_original": "\u0007v2031880\"...Stop flattering me. ...The word 'cute' holds no meaning for\nme.\"▽\n\n\u0007v2031643\"Yah, except it totally does! You are, like, sooo cute, seriously!\"□",
+      "en": "\u0007v2031880\"...Stop flattering me. ...The word 'cute' holds no meaning for\nme.\"▽\n\n\u0007v2031643\"Yah, except it totally does! You are, like, sooo cute, seriously!\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031881",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031644",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031882",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "2031645",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 4,
+          "voice_id": "2031883",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo",
+        "Shiki"
+      ],
+      "jp": "\u0007v2031881叢「我は可愛くないったら可愛くない！」\r▽\n\n\u0007v2031644四季「可愛い、可愛い、可愛い、可愛い！」\r▽\n\n\u0007v2031882叢「可愛くない、可愛くない、可愛くない！」\r▽\n\n\u0007v2031645四季「可愛い、可愛い、可愛い、可愛い！」\r▽\n\n\u0007v2031883叢「可愛くない、可愛くない、可愛くない！」\r□",
+      "en_original": "\u0007v2031881\"I am not...\"▽\n\n\u0007v2031644\"Yah, still cute!\"▽\n\n\u0007v2031882\"I refuse to listen to this...\"▽\n\n\u0007v2031645\"Who's cute? You're cute!\"▽\n\n\u0007v2031883\"Silence!\"□",
+      "en": "\u0007v2031881\"I am not...\"▽\n\n\u0007v2031644\"Yah, still cute!\"▽\n\n\u0007v2031882\"I refuse to listen to this...\"▽\n\n\u0007v2031645\"Who's cute? You're cute!\"▽\n\n\u0007v2031883\"Silence!\"□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "不毛な口論が途切れたところで、我たちは揃って大きな\n溜め息\rをついた。▽\n\r\nそして、顔を見合わせると二人揃って大笑いした。\r□",
+      "en_original": "Our pointless argument finally ends when we both stop and\nsigh.▽\n\nWe look at each other and burst into a laugh.□",
+      "en": "Our pointless argument finally ends when we both stop and\nsigh.▽\n\nWe look at each other and burst into a laugh.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031646",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031884",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Shiki",
+        "Murakumo"
+      ],
+      "jp": "\u0007v2031646四季「もう！　むらっちの意地っぱり」\r▽\n\n\u0007v2031884叢「四季こそ強情すぎだ」\r▽\n\nあんまりおかしくて、我たちはしばらく笑いが\n治まらなかっ\rた。□",
+      "en_original": "\u0007v2031646\"Sheesh, Murky. You're like, totally stubborn.\"▽\n\n\u0007v2031884\"No...you are stubborn.\"▽\n\nFor some reason, we both find that hilarious, and we go on\nlaughing for a good long while.□",
+      "en": "\u0007v2031646\"Sheesh, Murky. You're like, totally stubborn.\"▽\n\n\u0007v2031884\"No...you are stubborn.\"▽\n\nFor some reason, we both find that hilarious, and we go on\nlaughing for a good long while.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031885",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031647",
+          "speaker_key": "shiki",
+          "speaker": "Shiki",
+          "speaker_jp": "四季",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031886",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo",
+        "Shiki"
+      ],
+      "jp": "可愛いと言われて嬉しくない女の子はいない。\r\nそれは忍であっても同じだ。\r▽\n\nそこまで四季が言うのなら、我も少し自信を持っても\nいいのか\rもしれない。\r▽\n\n\u0007v2031885叢「……四季」\r▽\n\n\u0007v2031647四季「えっ？」\r▽\n\n\u0007v2031886叢「……自信を持たせてくれてありがとう。\n　　正直、嬉しかった」\r□",
+      "en_original": "She does have one good point: What girl, even a shinobi,\ndoesn't like being called cute?▽\n\nIf she insists on it that much, maybe she's...well, maybe she's\nnot entirely wrong.▽\n\n\u0007v2031885\"...Shiki.\"▽\n\n\u0007v2031647\"Huh?\"▽\n\n\u0007v2031886\"...I appreciate your encouragement. To be honest, I was happy.\"□",
+      "en": "She does have one good point: What girl, even a shinobi,\ndoesn't like being called cute?▽\n\nIf she insists on it that much, maybe she's...well, maybe she's\nnot entirely wrong.▽\n\n\u0007v2031885\"...Shiki.\"▽\n\n\u0007v2031647\"Huh?\"▽\n\n\u0007v2031886\"...I appreciate your encouragement. To be honest, I was happy.\"□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "我はそう言うと、自分の手でお面を少しだけずらした。\r□",
+      "en_original": "I reach up and nudge my mask to the side. Just a little bit.□",
+      "en": "I reach up and nudge my mask to the side. Just a little bit.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そして、かなり照れくさかったけれど、\n四季に向けて精一杯の笑顔を送った。□",
+      "en_original": "Just enough to let her see my blushing, trembling smile.□",
+      "en": "Just enough to let her see my blushing, trembling smile.□"
+    }
+  ]
+}

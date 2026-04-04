@@ -1,0 +1,456 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0030_script_sto_03_312_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0030_script_sto_03_312_a_st_00_demo.bin/payload.json",
+    "en_sha256": "1e3d06e35a4d8aa0077c2a261341e9e3bd0d1f6b404359d22d22364a9ff426bf",
+    "jp_sha256": "4d941449864846fd18fa6eb70b9bab15cf414ac607caca0c110864df61e54ef8",
+    "archive": "script_story_03.cat",
+    "entry": "0030_script_sto_03_312_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "あなたが柳生にちょっかい出した忍ね！\r\nあたしがやっつけてあげるから覚悟しなさい！",
+      "en_original": "So, you're the one who messed with Yagyū, are you? Well,\nI'm going to be the one to take you down, so watch out!",
+      "en": "So, you're the one who messed with Yagyū, are you? Well,\nI'm going to be the one to take you down, so watch out!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "うんうんうーん。\r\nそれって鬼やばくない？",
+      "en_original": "Yeah, totally. Isn't that, like, super crazy?",
+      "en": "Yeah, totally. Isn't that, like, super crazy?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "ちょ、ちょっと！\r\n人の話、聞いてるの！？",
+      "en_original": "H-hey! Are you listening to me?!",
+      "en": "H-hey! Are you listening to me?!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あっ、ごめん今メグと電話してるんだー。\r\nちょい待っててね。",
+      "en_original": "Oh, sorry, I'm talking with Meg right now. Just, like, one\nsec...?",
+      "en": "Oh, sorry, I'm talking with Meg right now. Just, like, one\nsec...?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "え？\r\nう、うん……。",
+      "en_original": "Huh? Oh...o-okay...",
+      "en": "Huh? Oh...o-okay..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "うんうん、でもそれってマジカミッテルと思うよー。\r\nってかパチこいてないよね？",
+      "en_original": "Mm, yeah, that's like, so godlike YES. You're not, like,\nyankin' my leg off, are ya?",
+      "en": "Mm, yeah, that's like, so godlike YES. You're not, like,\nyankin' my leg off, are ya?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "カミッテル？\r\nパチコク？",
+      "en_original": "Godlike...yes? Yanking...her leg off?",
+      "en": "Godlike...yes? Yanking...her leg off?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "……この忍、外国の人なのかな？\r\nそういえばどことなくそんな感じもするけど。",
+      "en_original": "...Is this shinobi a foreigner? She does kind of seem like\none...",
+      "en": "...Is this shinobi a foreigner? She does kind of seem like\none..."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "うーん、じゃあとりまメールしてみる。\r\nあとーんす！",
+      "en_original": "Okay, so I'll text you back. Laters!",
+      "en": "Okay, so I'll text you back. Laters!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "はーい、ごめんねー。\r\n待たせちゃった？",
+      "en_original": "...Hey, sorry, were you waiting long?",
+      "en": "...Hey, sorry, were you waiting long?"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "ノープロブレムよ！\r\nユーが月閃のニンジャね。",
+      "en_original": "N-no problem! You...are Gessen ninja!",
+      "en": "N-no problem! You...are Gessen ninja!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "アイアムスーパーニンジャミライ！\r\nアイデストロイユー！",
+      "en_original": "I...am Super Ninja Mirai! I...destroy you!",
+      "en": "I...am Super Ninja Mirai! I...destroy you!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "何それ。\r\nめっちゃウケルんだけど。",
+      "en_original": "Ha ha ha! What? No, seriously, what? You are so hilarious!",
+      "en": "Ha ha ha! What? No, seriously, what? You are so hilarious!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "あ、あれ？\r\n外国の人じゃないの！？",
+      "en_original": "W-wait, you're...not a foreigner?",
+      "en": "W-wait, you're...not a foreigner?"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ってかあたしを倒すつもりなのかなー？\r\nそれちょっとチョズいてるんじゃない？",
+      "en_original": "Okay, so like, you think you can beat me? Aren't you, like,\nbeing totally bumptious?",
+      "en": "Okay, so like, you think you can beat me? Aren't you, like,\nbeing totally bumptious?"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "チョズいてるって、何よ！\r\n日本語を話しなさいよ！",
+      "en_original": "What the hell are you even saying?! Speak like a normal\nperson, dammit!",
+      "en": "What the hell are you even saying?! Speak like a normal\nperson, dammit!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "え？　知らないの？\r\nありえんてぃー。",
+      "en_original": "Huh? Like, you don't know what I said? That's totes cray-\ncray!",
+      "en": "Huh? Like, you don't know what I said? That's totes cray-\ncray!"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "も、もういいわ！\r\nこれ以上話をしてるとこっちまでおかしくなりそうよ！",
+      "en_original": "D-dammit! TALK NORMALLY! You're gonna drive me nuts!",
+      "en": "D-dammit! TALK NORMALLY! You're gonna drive me nuts!"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "未来ちゃんどいひー。\r\nそんなこと言うならあたしちょっとガチでいっちゃお。",
+      "en_original": "Whoa, Mirai. That's like, totally uncalled for. Like, oh my\ngod, I might have to, like, totally get serious.",
+      "en": "Whoa, Mirai. That's like, totally uncalled for. Like, oh my\ngod, I might have to, like, totally get serious."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "日本語の乱れは心の乱れ！\r\nあたし、絶対に負けないんだから！",
+      "en_original": "Stop committing crimes against our language! It's bad for\nall of us! Especially you!",
+      "en": "Stop committing crimes against our language! It's bad for\nall of us! Especially you!"
+    }
+  ]
+}

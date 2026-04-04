@@ -1,0 +1,205 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0000_script_aca_00_000_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0000_script_aca_00_000_a_st_00_demo.bin/payload.json",
+    "en_sha256": "eacbb8a1b57f06ffedba1bb5b4eb9fe656479c7bdbe769ca2f7a3755ca2e2f99",
+    "jp_sha256": "f0d1ed58fdb066307efe669e788b9877505bdb61b03fe54ac72584ab687557e7",
+    "archive": "script_arcade.cat",
+    "entry": "0000_script_aca_00_000_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031668",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031669",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v2031668飛鳥「私は太くて大きいのがいい！」▽\r\n\nその方が絶対にいいに決まってる。\r\nだから、私は自信満々にもう一回叫んだ。\r▽\n\n\u0007v2031669飛鳥「だって大きくないと満足できないよ！」\r□",
+      "en_original": "\u0007v2031668\"I want it to be big and thick!\"▽\n\nThere's no doubt about it. So I yell it out once more with\nconfidence.▽\n\n\u0007v2031669\"Otherwise, I can't be satisfied!\"□",
+      "en": "\u0007v2031668\"I want it to be big and thick!\"▽\n\nThere's no doubt about it. So I yell it out once more with\nconfidence.▽\n\n\u0007v2031669\"Otherwise, I can't be satisfied!\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031815",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v2031815半蔵「うむ。飛鳥、お前の言う通りじゃ。太さこそ真理。\n　　　大き\rさこそ正義。ワシもそう思う」\r▽\n\nじっちゃんも私の言葉に大きく頷いた。\r□",
+      "en_original": "\u0007v2031815\"Yes. Asuka, you're right. Thickness is truth. Size is justice. I\ncompletely agree with you.\"▽\n\nGrandpa nods at me.□",
+      "en": "\u0007v2031815\"Yes. Asuka, you're right. Thickness is truth. Size is justice. I\ncompletely agree with you.\"▽\n\nGrandpa nods at me.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031816",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v2031816半蔵「とは言え、もうひとひねり欲しいところじゃ……\n　　　なんと\r言っても新作の太巻きだからのう」▽\r\n\r\n私はじっちゃんと一緒に、実家のお寿司屋で\n新商品のアイデア\rを出し合っていた。\r▽\n\nうちの名物である太巻きを更にパワーアップさせ、\n太巻き界に\rビッグウェイブを起こそうと知恵を絞って\nいるのである。\r□",
+      "en_original": "\u0007v2031816\"But the most important thing is to give it a good twist...\nBecause I'm trying to make a new futomaki roll no one's ever\nmade before.\"▽\n\nI'm trying to come up with ideas to help Grandpa's sushi\nrestaurant.▽\n\nWe want to create a big wave in the culinary world by\nimproving his signature futomaki roll.□",
+      "en": "\u0007v2031816\"But the most important thing is to give it a good twist...\nBecause I'm trying to make a new futomaki roll no one's ever\nmade before.\"▽\n\nI'm trying to come up with ideas to help Grandpa's sushi\nrestaurant.▽\n\nWe want to create a big wave in the culinary world by\nimproving his signature futomaki roll.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031670",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031817",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Hanzou"
+      ],
+      "jp": "\u0007v2031670飛鳥「それじゃあ、今までにない食材を使うとかは？」\r▽\n\n\u0007v2031817半蔵「ふむ。それは面白そうじゃな」\r▽\n\nそれならいろんな人にアイデアを聞いた方がいいかもしれない。▽\n\nみんなの好きなものが入った太巻きなら、\n大ヒット商品になる\rのは間違いない。\r□",
+      "en_original": "\u0007v2031670\"How about using brand-new ingredients?\"▽\n\n\u0007v2031817\"Hm. That sounds interesting.\"▽\n\nIf that's the case, it might be best to ask around for ideas.▽\n\nIf we pack everyone's favorite food into one roll, it's sure to\nbe awesome.□",
+      "en": "\u0007v2031670\"How about using brand-new ingredients?\"▽\n\n\u0007v2031817\"Hm. That sounds interesting.\"▽\n\nIf that's the case, it might be best to ask around for ideas.▽\n\nIf we pack everyone's favorite food into one roll, it's sure to\nbe awesome.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031818",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031671",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Asuka"
+      ],
+      "jp": "\u0007v2031818半蔵「なるほど。まーけてぃんぐってやつじゃな。\n　　　今までのワ\rシにはなかった発想じゃ」\r▽\n\nじっちゃんからオーケーをもらったので、\n私はみんなの意見を\r聞きに行くことにした。\r▽\n\n\u0007v2031671飛鳥「どんな太巻きのアイデアが出るかな。うー！楽しみ！」□",
+      "en_original": "\u0007v2031818\"Hmm, like one of those, whaddya-call-em, focus groups? Never\ntried that before.\"▽\n\nGrandpa gives his approval, and I hit the streets right then and\nthere.▽\n\n\u0007v2031671\"Fresh new ideas, here I come!\"□",
+      "en": "\u0007v2031818\"Hmm, like one of those, whaddya-call-em, focus groups? Never\ntried that before.\"▽\n\nGrandpa gives his approval, and I hit the streets right then and\nthere.▽\n\n\u0007v2031671\"Fresh new ideas, here I come!\"□"
+    }
+  ]
+}

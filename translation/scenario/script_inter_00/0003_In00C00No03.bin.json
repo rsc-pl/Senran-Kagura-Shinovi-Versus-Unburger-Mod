@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0003_In00C00No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0003_In00C00No03.bin/payload.json",
+    "en_sha256": "7dffad0cd9cf078ff9d227447f02772f2aaada03334e57bf1c4d0bc394833878",
+    "jp_sha256": "0474a1543efd78e9e063f816086165fadae30cc13a9600f6951a085358296396",
+    "archive": "script_inter_00.cat",
+    "entry": "0003_In00C00No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "焔ちゃんたち、\nみんな元気そうでよかった！",
+      "en_original": "I'm glad Homura and the others are doing well!",
+      "en": "I'm glad Homura and the others are doing well!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "新しい蛇女のメンバー、すごく強かったけど……。\nでも焔ちゃんたちなら大丈夫！",
+      "en_original": "The new Hebijo members are pretty tough, but I'm sure\nHomura and her friends will be okay.",
+      "en": "The new Hebijo members are pretty tough, but I'm sure\nHomura and her friends will be okay."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "だってみんなの強さは、\n全力で戦った私たちが一番よく知ってるんだから！",
+      "en_original": "They've already shown us just how strong they are!",
+      "en": "They've already shown us just how strong they are!"
+    }
+  ]
+}

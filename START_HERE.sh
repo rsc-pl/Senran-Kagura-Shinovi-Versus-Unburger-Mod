@@ -1,0 +1,122 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+
+ok='[OK]'
+no='[--]'
+
+has_workspace=0
+has_translation=0
+has_speaker_schema=0
+has_runtime=0
+has_build=0
+[[ -f "$SCRIPT_DIR/workspace/tree_manifest.json" ]] && has_workspace=1
+manifest="$SCRIPT_DIR/translation/translation_manifest.json"
+if [[ -f "$manifest" ]]; then
+  has_translation=1
+  if command -v python3 >/dev/null 2>&1 && python3 - "$manifest" <<'PY' >/dev/null 2>&1
+import json, sys
+d=json.load(open(sys.argv[1], encoding='utf-8'))
+raise SystemExit(0 if int(d.get('format_version', 0)) >= 2 else 1)
+PY
+  then
+    has_speaker_schema=1
+  fi
+fi
+[[ -f "$SCRIPT_DIR/.local/jimaku_asr_runtime.env" ]] && has_runtime=1
+[[ -d "$SCRIPT_DIR/build/rebuilt_game_tree" ]] && has_build=1
+
+printf '\nSENRAN KAGURA SHINOVI VERSUS — project workflow\n\n'
+printf 'Current state:\n'
+(( has_workspace ))   && printf '  %s Game files imported into workspace/\n' "$ok" || printf '  %s Game files not imported yet\n' "$no"
+if (( has_translation && has_speaker_schema )); then
+  printf '  %s Translation JSON schema v2 with speaker context\n' "$ok"
+elif (( has_translation )); then
+  printf '  [!!] Translation JSON files use the old schema; refresh required\n'
+else
+  printf '  %s Translation JSON files not created yet\n' "$no"
+fi
+(( has_runtime ))     && printf '  %s Jimaku ASR runtime configured\n' "$ok" || printf '  %s Jimaku ASR runtime not configured\n' "$no"
+(( has_build ))       && printf '  %s Rebuilt output exists in build/rebuilt_game_tree/\n' "$ok" || printf '  %s No rebuilt output yet\n' "$no"
+
+report="$SCRIPT_DIR/logs/JIMAKU_ASR_REPORT.json"
+asr_complete=0
+jimaku_dir="$SCRIPT_DIR/translation/jimaku"
+if [[ -d "$jimaku_dir" ]] && command -v python3 >/dev/null 2>&1; then
+  status_line="$(python3 - "$jimaku_dir" <<'PY'
+import glob, json, os, sys
+from collections import Counter
+root=sys.argv[1]
+counts=Counter()
+records=0
+for path in sorted(glob.glob(os.path.join(root, '*.json'))):
+    try:
+        data=json.load(open(path, encoding='utf-8'))
+    except Exception:
+        continue
+    for record in data.get('records', []):
+        if not isinstance(record, dict):
+            continue
+        records += 1
+        counts[str(record.get('asr_status') or 'missing_status')] += 1
+completed=int(counts.get('completed', 0))
+unmapped=int(counts.get('unmapped_sound_event', 0))
+pending=records-completed-unmapped
+print(completed, pending, unmapped, records)
+PY
+)"
+  read -r actual_completed actual_pending actual_unmapped actual_records <<<"$status_line"
+  printf '  [OK] Jimaku JSON status: completed=%s, pending=%s, unmapped=%s, records=%s\n' \
+    "$actual_completed" "$actual_pending" "$actual_unmapped" "$actual_records"
+  if (( actual_completed >= 4921 && actual_pending == 0 && actual_unmapped == 1 && actual_records == 4922 )); then
+    asr_complete=1
+  fi
+else
+  printf '  %s Jimaku JSON status unavailable\n' "$no"
+fi
+
+# The report is retained as historical run metadata. It does not override the
+# current per-record state after a schema refresh/carry-over.
+if [[ -f "$report" ]] && command -v python3 >/dev/null 2>&1; then
+  python3 - "$report" <<'PY'
+import json, sys
+p=sys.argv[1]
+try:
+    d=json.load(open(p, encoding='utf-8'))
+    counts=d.get('final_status_counts', {})
+    completed=int(counts.get('completed', 0))
+    pending=sum(int(v) for k,v in counts.items() if k != 'completed' and k != 'unmapped_sound_event')
+    unmapped=int(counts.get('unmapped_sound_event', 0))
+    version=d.get('tool_version', '?')
+    print(f"  [--] Last ASR report (historical): v{version}, completed={completed}, pending={pending}, unmapped={unmapped}")
+except Exception as exc:
+    print(f"  [!!] Could not read Jimaku report: {exc}")
+PY
+else
+  printf '  %s No historical Jimaku ASR report\n' "$no"
+fi
+
+printf '\nRecommended next action:\n'
+if (( ! has_workspace )); then
+  printf '  ./01_unpack_game_files.sh\n'
+elif (( ! has_translation )); then
+  printf '  ./02_create_translation_files.sh\n'
+elif (( ! has_speaker_schema )); then
+  printf '  ./02_create_translation_files.sh --refresh-translation\n'
+elif (( ! has_runtime )); then
+  printf '  ./03_setup_jimaku_asr.sh\n'
+elif (( ! asr_complete )); then
+  printf '  ./04_run_jimaku_asr.sh --game-root "/path/to/Senran Kagura Shinovi Versus"\n'
+else
+  printf '  Jimaku mapping/ASR is complete. Continue editing translation/*.json.\n'
+  printf '  After editing, build with: ./05_build_translated_game_files.sh\n'
+fi
+
+printf '\nMain shortcuts:\n'
+printf '  01  Import/unpack clean game files\n'
+printf '  02  Create translator-facing JSON files\n'
+printf '  03  Configure Jimaku Qwen ASR once\n'
+printf '  04  Run/resume Jimaku ASR\n'
+printf '  05  Build translated game files\n'
+printf '  06  Export public diff-only patch\n'
+printf '  07  Apply public patch locally\n\n'

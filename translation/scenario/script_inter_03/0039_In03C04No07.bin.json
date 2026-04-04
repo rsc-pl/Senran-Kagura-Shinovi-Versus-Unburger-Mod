@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0039_In03C04No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0039_In03C04No07.bin/payload.json",
+    "en_sha256": "60e833a9a01e3b780d1bf7bdb433ff0c853785595f9b60d733160abb661f0040",
+    "jp_sha256": "b721c8c74d6fac8df4e704442692254610ab0a7c0d62c294553e3aee3c13cc24",
+    "archive": "script_inter_03.cat",
+    "entry": "0039_In03C04No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "はぁ、拾い物のイスだと腰が痛くなるわね……。",
+      "en_original": "It's so hard to sit down on this ramshackle furniture...",
+      "en": "It's so hard to sit down on this ramshackle furniture..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "……………………。\n地下から犬を連れてこようかしら。",
+      "en_original": "...Maybe I should bring one of my dogs up from the\nbasement.",
+      "en": "...Maybe I should bring one of my dogs up from the\nbasement."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "あら、あなたも座る？\nそのかわいいお尻の下敷きに\nなったら犬も喜ぶわよ。",
+      "en_original": "Would you care to join me for a sit-down? My dogs are\nalways happy to seat a lovely lady.",
+      "en": "Would you care to join me for a sit-down? My dogs are\nalways happy to seat a lovely lady."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "え、いいの？\n……そう。\n楽しいのに、残念だわ……。",
+      "en_original": "What? You don't want to? Well, come back if you change\nyour mind...",
+      "en": "What? You don't want to? Well, come back if you change\nyour mind..."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0006_In03C00No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0006_In03C00No06.bin/payload.json",
+    "en_sha256": "bf0df31666b1461fb6c1a715d6fd22d8128c9a98923b11c674e3d8ef2f77c78d",
+    "jp_sha256": "28f2a84cca3c994208a66af69f89ec0c8a5f083075f6a14904ad33ca4d2d9976",
+    "archive": "script_inter_03.cat",
+    "entry": "0006_In03C00No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "最近、自分自身が恐ろしい……。\n溢れ出してくる力を制御できない\n時があるんだ……。",
+      "en_original": "These days, I'm afraid of myself... Sometimes, this\nuncontrollable power just builds inside me...",
+      "en": "These days, I'm afraid of myself... Sometimes, this\nuncontrollable power just builds inside me..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "次から次へと頭に浮かんでくる、\nハイセンスなギャグ！",
+      "en_original": "...Then it flares up into my hands, and I seize a pen, and I\nwrite these really, really funny jokes!",
+      "en": "...Then it flares up into my hands, and I seize a pen, and I\nwrite these really, really funny jokes!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "危うく開放してしまいそうになる！",
+      "en_original": "I almost showed them to other people last time.",
+      "en": "I almost showed them to other people last time."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "こういう大事なネタというのは\n舞台で披露する時のために\nとっておかなくてはな、やはり。",
+      "en_original": "But no, I ought to save them all for some special occasion.\nMaybe we should have an open mic night.",
+      "en": "But no, I ought to save them all for some special occasion.\nMaybe we should have an open mic night."
+    }
+  ]
+}

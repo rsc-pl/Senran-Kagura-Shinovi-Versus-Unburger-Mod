@@ -1,0 +1,177 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_sample.cat.d/entries/0019_script_sample_nov0101.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_sample.cat.d/entries/0019_script_sample_nov0101.bin/payload.json",
+    "en_sha256": "af1e10ce315fe01dd41825bfd2e7706de842a68b9276332d4c115132c348c9f0",
+    "jp_sha256": "af1e10ce315fe01dd41825bfd2e7706de842a68b9276332d4c115132c348c9f0",
+    "archive": "script_sample.cat",
+    "entry": "0019_script_sample_nov0101.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770214",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "温かい布団を抜け出して窓を開ける。\r\n目の前には雲１つない冬景色が広がっていた。\r\n遠くの稜線にかかる朝日がくっきりと見える。▽\r\n\r\n冷たい空気が入り込んできて、部屋のよどんだ空気と混じり合\r\nう。\r\n２月の朝は寒い。\r\nでも、そんなことを言っていたら、１人前の忍にはなれない。▽\r\n\r\n\u0007v1770214飛鳥「さーて、やるぞー！」\r\n私は窓を開けたまま、思い切ってパジャマを脱ぐ。\r\n下着姿で乾布摩擦だ。\r\n□",
+      "en_original": "温かい布団を抜け出して窓を開ける。\r\n目の前には雲１つない冬景色が広がっていた。\r\n遠くの稜線にかかる朝日がくっきりと見える。▽\r\n\r\n冷たい空気が入り込んできて、部屋のよどんだ空気と混じり合\r\nう。\r\n２月の朝は寒い。\r\nでも、そんなことを言っていたら、１人前の忍にはなれない。▽\r\n\r\n\u0007v1770214飛鳥「さーて、やるぞー！」\r\n私は窓を開けたまま、思い切ってパジャマを脱ぐ。\r\n下着姿で乾布摩擦だ。\r\n□",
+      "en": "温かい布団を抜け出して窓を開ける。\r\n目の前には雲１つない冬景色が広がっていた。\r\n遠くの稜線にかかる朝日がくっきりと見える。▽\r\n\r\n冷たい空気が入り込んできて、部屋のよどんだ空気と混じり合\r\nう。\r\n２月の朝は寒い。\r\nでも、そんなことを言っていたら、１人前の忍にはなれない。▽\r\n\r\n\u0007v1770214飛鳥「さーて、やるぞー！」\r\n私は窓を開けたまま、思い切ってパジャマを脱ぐ。\r\n下着姿で乾布摩擦だ。\r\n□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私は飛鳥。\r\n国立半蔵学院という高校の２年生だ。▽\r\n\r\nといっても、普通の高校生じゃない。\r\n私はこの高校の中にある「忍学科」の生徒なのだ。▽\r\n\r\n半蔵学院は普通科の高校で、全校生徒は約１０００人。\r\nその１０００人の中に、私のような忍学生が紛れている。\r\nマンモス進学校と忍の養成機関……半蔵学院は２つの顔を持っ\r\nているのだ。\r\n□",
+      "en_original": "私は飛鳥。\r\n国立半蔵学院という高校の２年生だ。▽\r\n\r\nといっても、普通の高校生じゃない。\r\n私はこの高校の中にある「忍学科」の生徒なのだ。▽\r\n\r\n半蔵学院は普通科の高校で、全校生徒は約１０００人。\r\nその１０００人の中に、私のような忍学生が紛れている。\r\nマンモス進学校と忍の養成機関……半蔵学院は２つの顔を持っ\r\nているのだ。\r\n□",
+      "en": "私は飛鳥。\r\n国立半蔵学院という高校の２年生だ。▽\r\n\r\nといっても、普通の高校生じゃない。\r\n私はこの高校の中にある「忍学科」の生徒なのだ。▽\r\n\r\n半蔵学院は普通科の高校で、全校生徒は約１０００人。\r\nその１０００人の中に、私のような忍学生が紛れている。\r\nマンモス進学校と忍の養成機関……半蔵学院は２つの顔を持っ\r\nているのだ。\r\n□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "この時代に忍なんているの？▽\r\n\r\nそんなことを思う人がいてもおかしくない。\r\n確かに忍と言えば、大昔の大名や領主といった主のもと、諜報\r\n活動や破壊活動、暗殺など、闇の世界を生きた歴史上の人たち\r\nのことだ。▽\r\n\r\nでも、普通の人が知らないだけで、今も忍は存在している。\r\n時代が変わっても、政治家や企業といった大きな権力が、闇の\r\n世界に生きる者を必要とし続けているのだ。\r\n□",
+      "en_original": "この時代に忍なんているの？▽\r\n\r\nそんなことを思う人がいてもおかしくない。\r\n確かに忍と言えば、大昔の大名や領主といった主のもと、諜報\r\n活動や破壊活動、暗殺など、闇の世界を生きた歴史上の人たち\r\nのことだ。▽\r\n\r\nでも、普通の人が知らないだけで、今も忍は存在している。\r\n時代が変わっても、政治家や企業といった大きな権力が、闇の\r\n世界に生きる者を必要とし続けているのだ。\r\n□",
+      "en": "この時代に忍なんているの？▽\r\n\r\nそんなことを思う人がいてもおかしくない。\r\n確かに忍と言えば、大昔の大名や領主といった主のもと、諜報\r\n活動や破壊活動、暗殺など、闇の世界を生きた歴史上の人たち\r\nのことだ。▽\r\n\r\nでも、普通の人が知らないだけで、今も忍は存在している。\r\n時代が変わっても、政治家や企業といった大きな権力が、闇の\r\n世界に生きる者を必要とし続けているのだ。\r\n□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "忍には２種類ある。\r\n国家に所属する善忍と、違法行為を犯す悪忍だ。\r\n同じ忍でありながら、この２者は反目し合い、戦う運命に\r\nある。▽\r\n\r\nこの間も大きな戦いがあった。\r\n私たち善忍の忍学生と、蛇女子学園という悪忍育成学校の忍学\r\n生が、激しくぶつかり合ったのだ。▽\r\n\r\n私と、委員長タイプの斑鳩ちゃん、姉御気質のかつ姉、クール\r\nな柳生ちゃん、そしてドジっ子のひばりちゃん。\r\nこの忍学科の５人で、蛇女を相手に命がけで戦った。\r\n□",
+      "en_original": "忍には２種類ある。\r\n国家に所属する善忍と、違法行為を犯す悪忍だ。\r\n同じ忍でありながら、この２者は反目し合い、戦う運命に\r\nある。▽\r\n\r\nこの間も大きな戦いがあった。\r\n私たち善忍の忍学生と、蛇女子学園という悪忍育成学校の忍学\r\n生が、激しくぶつかり合ったのだ。▽\r\n\r\n私と、委員長タイプの斑鳩ちゃん、姉御気質のかつ姉、クール\r\nな柳生ちゃん、そしてドジっ子のひばりちゃん。\r\nこの忍学科の５人で、蛇女を相手に命がけで戦った。\r\n□",
+      "en": "忍には２種類ある。\r\n国家に所属する善忍と、違法行為を犯す悪忍だ。\r\n同じ忍でありながら、この２者は反目し合い、戦う運命に\r\nある。▽\r\n\r\nこの間も大きな戦いがあった。\r\n私たち善忍の忍学生と、蛇女子学園という悪忍育成学校の忍学\r\n生が、激しくぶつかり合ったのだ。▽\r\n\r\n私と、委員長タイプの斑鳩ちゃん、姉御気質のかつ姉、クール\r\nな柳生ちゃん、そしてドジっ子のひばりちゃん。\r\nこの忍学科の５人で、蛇女を相手に命がけで戦った。\r\n□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "蛇女の子たちは強かった。\r\nリーダーの焔ちゃん、詠ちゃん、日影さん、未来ちゃん、春花\r\nさん……どの子もみんな、私たちより実力は上だったと思う。▽\r\n\r\n辛い戦いだった。\r\n悲しい思いをたくさんした。\r\nそれでも、私たちは正々堂々と戦い抜いた。\r\n□",
+      "en_original": "蛇女の子たちは強かった。\r\nリーダーの焔ちゃん、詠ちゃん、日影さん、未来ちゃん、春花\r\nさん……どの子もみんな、私たちより実力は上だったと思う。▽\r\n\r\n辛い戦いだった。\r\n悲しい思いをたくさんした。\r\nそれでも、私たちは正々堂々と戦い抜いた。\r\n□",
+      "en": "蛇女の子たちは強かった。\r\nリーダーの焔ちゃん、詠ちゃん、日影さん、未来ちゃん、春花\r\nさん……どの子もみんな、私たちより実力は上だったと思う。▽\r\n\r\n辛い戦いだった。\r\n悲しい思いをたくさんした。\r\nそれでも、私たちは正々堂々と戦い抜いた。\r\n□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770215",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1770216",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あれからもう半年が経った。▽\r\n\r\nあの大きな戦いを乗り越えた自信を胸に、私たちは日々の修行\r\nに励んでいる。\r\n卒業して一人前の忍になれるよう、霧夜先生という厳しい先生\r\nに特訓してもらっている。▽\r\n\r\n\u0007v1770215飛鳥「……乾布摩擦、完了！」▽\r\n\r\n私は制服を着ると、脇差と手裏剣を手に、部屋から飛び出し\r\nた。\r\n白い息を１つ吐き、大声で気合を入れる。▽\r\n\r\n\u0007v1770216飛鳥「よーし！　今日もがんばるぞ！」",
+      "en_original": "あれからもう半年が経った。▽\r\n\r\nあの大きな戦いを乗り越えた自信を胸に、私たちは日々の修行\r\nに励んでいる。\r\n卒業して一人前の忍になれるよう、霧夜先生という厳しい先生\r\nに特訓してもらっている。▽\r\n\r\n\u0007v1770215飛鳥「……乾布摩擦、完了！」▽\r\n\r\n私は制服を着ると、脇差と手裏剣を手に、部屋から飛び出し\r\nた。\r\n白い息を１つ吐き、大声で気合を入れる。▽\r\n\r\n\u0007v1770216飛鳥「よーし！　今日もがんばるぞ！」",
+      "en": "あれからもう半年が経った。▽\r\n\r\nあの大きな戦いを乗り越えた自信を胸に、私たちは日々の修行\r\nに励んでいる。\r\n卒業して一人前の忍になれるよう、霧夜先生という厳しい先生\r\nに特訓してもらっている。▽\r\n\r\n\u0007v1770215飛鳥「……乾布摩擦、完了！」▽\r\n\r\n私は制服を着ると、脇差と手裏剣を手に、部屋から飛び出し\r\nた。\r\n白い息を１つ吐き、大声で気合を入れる。▽\r\n\r\n\u0007v1770216飛鳥「よーし！　今日もがんばるぞ！」"
+    }
+  ]
+}

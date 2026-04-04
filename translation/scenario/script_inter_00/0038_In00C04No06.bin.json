@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0038_In00C04No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0038_In00C04No06.bin/payload.json",
+    "en_sha256": "abb1f80222f40b731ee7f36e46984c17ae178f2c2b008813dd7a8d9d75041de4",
+    "jp_sha256": "05d4001cbbf561f00e669c7b702e5e31cc5dd210080c0206c9a635af7576d72a",
+    "archive": "script_inter_00.cat",
+    "entry": "0038_In00C04No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "うえ～ん！\n期間限定のうさちゃんマフィン、\n全部売り切れちゃったよ～！",
+      "en_original": "Waaahhh! Mr. Bunny muffins are all sold out! They were\nlimited-time-only...",
+      "en": "Waaahhh! Mr. Bunny muffins are all sold out! They were\nlimited-time-only..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ずっと楽しみにしてたのになぁ……。\nどうしても食べたいなぁ……。",
+      "en_original": "I was looking forward to them... I really want some...",
+      "en": "I was looking forward to them... I really want some..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……………………。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "……柳生ちゃんに頼んだら、\nなんとかしてくれないかな……。",
+      "en_original": "...If I ask Yagyū, maybe she can get them from\nsomewhere...",
+      "en": "...If I ask Yagyū, maybe she can get them from\nsomewhere..."
+    }
+  ]
+}

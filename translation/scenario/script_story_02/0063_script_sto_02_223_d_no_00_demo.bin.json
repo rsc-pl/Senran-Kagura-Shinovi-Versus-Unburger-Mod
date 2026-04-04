@@ -1,0 +1,908 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0063_script_sto_02_223_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0063_script_sto_02_223_d_no_00_demo.bin/payload.json",
+    "en_sha256": "d2775a0c40313b1961c79833579b68539dc1c90865813757d4b8297d90a4120d",
+    "jp_sha256": "204d1b76506c31a212193f970078e9308d1825f7c30fb64b30a56749ba328ada",
+    "archive": "script_story_02.cat",
+    "entry": "0063_script_sto_02_223_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私がまどろみから目を覚ますと、\nそこは保健室のベッドの上だった。\r▽\n\n忌夢との戦いを終えたあと、どうやら精根尽きて、\n意識を失っ\rてしまったらしい。\r□",
+      "en_original": "After a long slumber, I awaken in the school infirmary.▽\n\nThe battle with Imu had drained me more than I realized. I must\nhave passed out.□",
+      "en": "After a long slumber, I awaken in the school infirmary.▽\n\nThe battle with Imu had drained me more than I realized. I must\nhave passed out.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902280",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "顔を横に向けて隣のベッドを見ると、\n忌夢もこちらを向いていて目が合ってしまった。▽\n\r\n\u0007v1902280忌夢「雅緋、目が覚めたんだね」\r▽\n\nどうやら忌夢も保健室に運びこまれていたらしい。\r□",
+      "en_original": "I tilt my head to the side and look at the next bed. Imu lies\nthere, with her head tilted toward me. Our eyes meet.▽\n\n\u0007v1902280\"Miyabi, you're awake.\"▽\n\nSomeone must have carried us both here.□",
+      "en": "I tilt my head to the side and look at the next bed. Imu lies\nthere, with her head tilted toward me. Our eyes meet.▽\n\n\u0007v1902280\"Miyabi, you're awake.\"▽\n\nSomeone must have carried us both here.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902281",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v1902281忌夢「ボクはまだ体が痛くて動かないんだ」▽\n\n\u0007y011n02妖魔並みの力を発動したのだから、\n体にかかった負荷も相当なものだったのだろう。▽\n\nしかし、顔色は悪くないので、時間が経てばちゃんと\n回復するに違いない。□",
+      "en_original": "\u0007v1902281\"Ugh, I can barely move.\"▽\n\nHer body had held enough power to rival a \u0007y011n04yōma. The strain\nmust have been incredible.▽\n\nBut from the look of her, she'll recover completely with time.□",
+      "en": "\u0007v1902281\"Ugh, I can barely move.\"▽\n\nHer body had held enough power to rival a \u0007y011n04yōma. The strain\nmust have been incredible.▽\n\nBut from the look of her, she'll recover completely with time.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901918",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "忌夢の無事を確認して、私は紫たちのことが気になった。\r▽\n\n\u0007v1901918雅緋「……忌夢、紫は？」▽\n\r\n私は恐る恐る聞いた。\r▽\n\nすると、忌夢は小さく笑いながら、\n人差し指で奥のベッドを指差した。\r□",
+      "en_original": "Once I know she's safe, my thoughts turn to Murasaki and the\nothers.▽\n\n\u0007v1901918\"...Imu, where's Murasaki?\"▽\n\nI hesitate to ask, but I need to know.▽\n\nImu gives a faint smile and points to the bed farther down.□",
+      "en": "Once I know she's safe, my thoughts turn to Murasaki and the\nothers.▽\n\n\u0007v1901918\"...Imu, where's Murasaki?\"▽\n\nI hesitate to ask, but I need to know.▽\n\nImu gives a faint smile and points to the bed farther down.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901460",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901919",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki",
+        "Miyabi"
+      ],
+      "jp": "\u0007v1901460紫「……雅緋さん……わたしなら……大丈夫です」\r▽\n\n姿は見えないが紫の声だけ聞こえた。\r▽\n\n\u0007v1901919雅緋「紫、無事だったのか」\r□",
+      "en_original": "\u0007v1901460\"...Are you asking about me? I'm... I'm fine.\"▽\n\nI can't see Murasaki, but I hear her voice.▽\n\n\u0007v1901919\"Murasaki! You're sure you're okay?\"□",
+      "en": "\u0007v1901460\"...Are you asking about me? I'm... I'm fine.\"▽\n\nI can't see Murasaki, but I hear her voice.▽\n\n\u0007v1901919\"Murasaki! You're sure you're okay?\"□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901461",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901462",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1901920",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki",
+        "Miyabi"
+      ],
+      "jp": "\u0007v1901461紫「……はい」▽\n\n忌夢の奥のベッドから、紫の頭だけがひょっこりのぞいた。▽\n\n\u0007v1901462紫「撃たれたあと……ちゃんと手当てをしてもらったので」▽\n\n\u0007v1901920雅緋「手当て？」□",
+      "en_original": "\u0007v1901461\"I'm sure.\"▽\n\nFrom the bed past Imu, Murasaki's head peeks up.▽\n\n\u0007v1901462\"The shot went clean through... It missed everything vital, and\nthey got to me quickly.\"▽\n\n\u0007v1901920\"'They'?\"□",
+      "en": "\u0007v1901461\"I'm sure.\"▽\n\nFrom the bed past Imu, Murasaki's head peeks up.▽\n\n\u0007v1901462\"The shot went clean through... It missed everything vital, and\nthey got to me quickly.\"▽\n\n\u0007v1901920\"'They'?\"□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901463",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "\u0007v1901463紫「……だから、両備ちゃんと両奈ちゃんのこと、\n　　許してあげてください」\r▽\n\n紫がそう言うと、ベッドの脇のカーテンが開き、\n両備と両奈が入ってきた。\r▽\n\n２人とも頭に包帯を巻き、顔は絆創膏だらけ、\n腕にはギプスをしていた。\r□",
+      "en_original": "\u0007v1901463\"...So please forgive Ryōbi and Ryōna.\"▽\n\nJust as she says those words, the bed curtains open and Ryōbi\nand Ryōna step in. ▽\n\nBoth of them have bandages wrapped around their heads.\nTheir arms are in slings.□",
+      "en": "\u0007v1901463\"...So please forgive Ryōbi and Ryōna.\"▽\n\nJust as she says those words, the bed curtains open and Ryōbi\nand Ryōna step in. ▽\n\nBoth of them have bandages wrapped around their heads.\nTheir arms are in slings.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901921",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902282",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Imu"
+      ],
+      "jp": "\u0007v1901921雅緋「……ずいぶん派手に忌夢にやられたな」▽\n\n私の言葉に２人は苦笑を浮かべた。▽\n\n\u0007v1902282忌夢「お前たち、言いたいことがあるなら早く言え」▽\n\n忌夢がムッとした顔で言い放った。□",
+      "en_original": "\u0007v1901921\"...Looks like Imu gave you quite a beating.\"▽\n\nBoth of them give the same bitter smile.▽\n\n\u0007v1902282\"If you've got something to say, say it quick.\"▽\n\nImu's face grows stern as she says this.□",
+      "en": "\u0007v1901921\"...Looks like Imu gave you quite a beating.\"▽\n\nBoth of them give the same bitter smile.▽\n\n\u0007v1902282\"If you've got something to say, say it quick.\"▽\n\nImu's face grows stern as she says this.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902335",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901609",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryoubi",
+        "Ryouna"
+      ],
+      "jp": "すると、両備と両奈は私に頭を下げた。\r▽\n\n\u0007v1902335両備「ごめんなさい」\r▽\n\n\u0007v1901609両奈「ごめんなさい」\r▽\n\n私はベッドから体を起こすと、１つ小さな溜め息をついた。\r□",
+      "en_original": "Ryōbi and Ryōna lower their heads.▽\n\n\u0007v1902335\"I'm sorry.\"▽\n\n\u0007v1901609\"I'm sorry.\"▽\n\nI sit up in bed and give a small sigh.□",
+      "en": "Ryōbi and Ryōna lower their heads.▽\n\n\u0007v1902335\"I'm sorry.\"▽\n\n\u0007v1901609\"I'm sorry.\"▽\n\nI sit up in bed and give a small sigh.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901922",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901610",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Ryouna"
+      ],
+      "jp": "\u0007v1901922雅緋「いや、謝っても許さん」▽\n\n私がそう言うと、２人は頭を上げて、寂しそうな顔をした。\r▽\n\n\u0007v1901610両奈「……そうだよね。許してもらえるわけないよね」\r□",
+      "en_original": "\u0007v1901922\"Apologizing won't make me forgive you.\"▽\n\nBoth of them raise their heads with a look of sorrow in their\neyes.▽\n\n\u0007v1901610\"...You're right. No one in their right minds would forgive us\nfor what we've done.\"□",
+      "en": "\u0007v1901922\"Apologizing won't make me forgive you.\"▽\n\nBoth of them raise their heads with a look of sorrow in their\neyes.▽\n\n\u0007v1901610\"...You're right. No one in their right minds would forgive us\nfor what we've done.\"□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901923",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902336",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Ryoubi"
+      ],
+      "jp": "\u0007v1901923雅緋「両奈、勘違いするな。私が許さないと言っているのは、\n　　　不意打ちのことだ」▽\n\n\u0007v1902336両備「えっ？」▽\n\n両備が不思議そうな顔をする。□",
+      "en_original": "\u0007v1901923\"What you've done is not the problem, Ryōna. It's how you did\nit.\"▽\n\n\u0007v1902336\"Huh?\"▽\n\nRyōbi tilts her head ever-so-slightly, confused.□",
+      "en": "\u0007v1901923\"What you've done is not the problem, Ryōna. It's how you did\nit.\"▽\n\n\u0007v1902336\"Huh?\"▽\n\nRyōbi tilts her head ever-so-slightly, confused.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901924",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007v1901924雅緋「姉の仇討ちなら正面からこい。\n　　　私は逃げも隠れもしない。いつでも相手になってやる」▽\n\r\n私は得意げに胸を叩いた。\r▽\n\n両備と両奈はきょとんとした顔をすると、\nまた深々と私に向かって頭を下げた。□",
+      "en_original": "\u0007v1901924\"If you want to avenge your sister, then come at me directly. I\nwon't run or hide. I'll always take you on.\"▽\n\nI pound my chest proudly.▽\n\nBoth of them stare blankly, then lower their heads once again.□",
+      "en": "\u0007v1901924\"If you want to avenge your sister, then come at me directly. I\nwon't run or hide. I'll always take you on.\"▽\n\nI pound my chest proudly.▽\n\nBoth of them stare blankly, then lower their heads once again.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901611",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902337",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryouna",
+        "Ryoubi"
+      ],
+      "jp": "\u0007v1901611両奈「お姉ちゃんのことが誤解だってことは\n　　　わかっているんです」▽\n\r\n\u0007v1902337両備「鈴音先生に話を聞きましたから……」\r▽\n\nどうやら２人はすでに事実を知っていたらしい。\r□",
+      "en_original": "\u0007v1901611\"We knew it was all a misunderstanding.\"▽\n\n\u0007v1902337\"Master Suzune told us...\"▽\n\nIt seems both of them already know the truth.□",
+      "en": "\u0007v1901611\"We knew it was all a misunderstanding.\"▽\n\n\u0007v1902337\"Master Suzune told us...\"▽\n\nIt seems both of them already know the truth.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901925",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902331",
+          "speaker_key": "suzune",
+          "speaker": "Suzune",
+          "speaker_jp": "鈴音",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Suzune"
+      ],
+      "jp": "\u0007v1901925雅緋「……なんだ。鈴音先生もお喋りだな」▽\n\n\u0007v1902331鈴音「お喋りで悪かったな」▽\n\n保健室のドアが開いて、鈴音先生がやってきた。□",
+      "en_original": "\u0007v1901925\"Did she, now? Master Suzune has a very loose tongue.\"▽\n\n\u0007v1902331\"Yes, but she has ears like a fox.\"▽\n\nThe infirmary door opens. Master Suzune walks in.□",
+      "en": "\u0007v1901925\"Did she, now? Master Suzune has a very loose tongue.\"▽\n\n\u0007v1902331\"Yes, but she has ears like a fox.\"▽\n\nThe infirmary door opens. Master Suzune walks in.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902332",
+          "speaker_key": "suzune",
+          "speaker": "Suzune",
+          "speaker_jp": "鈴音",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "鈴音先生は手にしていた大きな封筒を、\n私に押し付けるようにして渡した。▽\n\r\n\u0007v1902332鈴音「ちゃんと目を通しておけ」\r▽\n\n私が封筒の中から書類を出した。\r\n書類の表紙には「選抜チームの心得」と書かれていた。\r□",
+      "en_original": "She shoves a large envelope into my hand.▽\n\n\u0007v1902332\"Make sure to look through this.\"▽\n\nThe envelope is full of documents. The header on the first\npage reads, \"Rules for Hebijo's Elite.\"□",
+      "en": "She shoves a large envelope into my hand.▽\n\n\u0007v1902332\"Make sure to look through this.\"▽\n\nThe envelope is full of documents. The header on the first\npage reads, \"Rules for Hebijo's Elite.\"□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902333",
+          "speaker_key": "suzune",
+          "speaker": "Suzune",
+          "speaker_jp": "鈴音",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "\u0007v1902333鈴音「今日、学校から承認が下りた。\n　　　お前たち５人を蛇女の選抜チームとする」▽\n\n鈴音の言葉に忌夢と紫が歓喜の声を上げた。□",
+      "en_original": "\u0007v1902333\"The school's decision came down today. You five are now\nHebijo's Elite class.\"▽\n\nImu and Murasaki can't help but squeal with excitement.□",
+      "en": "\u0007v1902333\"The school's decision came down today. You five are now\nHebijo's Elite class.\"▽\n\nImu and Murasaki can't help but squeal with excitement.□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902334",
+          "speaker_key": "suzune",
+          "speaker": "Suzune",
+          "speaker_jp": "鈴音",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901926",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Suzune",
+        "Miyabi"
+      ],
+      "jp": "\u0007v1902334鈴音「そして、雅緋。お前が選抜チームの筆頭だ」\r▽\n\n忌夢と紫がさらに大きな声で喜んだ。\r\n両備と両奈もギプスをした手で拍手をする。\r▽\n\n\u0007v1901926雅緋「ありがとうございます。\n　　　今後も蛇女の名誉を汚すことな\rくまい進します。\n　　　この５人で」□",
+      "en_original": "\u0007v1902334\"And Miyabi. You're the Elite team leader.\"▽\n\nImu and Murasaki squeak even higher. Ryōbi and Ryōna clap in\ntheir slings.▽\n\n\u0007v1901926\"Thank you very much. The five of us together will carry\nHebijo's name with pride.\"□",
+      "en": "\u0007v1902334\"And Miyabi. You're the Elite team leader.\"▽\n\nImu and Murasaki squeak even higher. Ryōbi and Ryōna clap in\ntheir slings.▽\n\n\u0007v1901926\"Thank you very much. The five of us together will carry\nHebijo's name with pride.\"□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902338",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901927",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1902339",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryoubi",
+        "Miyabi"
+      ],
+      "jp": "５人という言葉に両備と両奈が反応した。\r▽\n\n\u0007v1902338両備「……５人って？　私たちも入っているの？」\r▽\n\n\u0007v1901927雅緋「当たり前だろ。私たちはチームなんだから」\r▽\n\n\u0007v1902339両備「で、でも……」\r▽\n\n両備のギプスから少しだけはみ出た掌を、\n私はしっかりと握ってやった。\r□",
+      "en_original": "Continuing to move in sync, Ryōbi and Ryōna both give me a\ndouble take.▽\n\n\u0007v1902338\"...Five people? Counting us?\"▽\n\n\u0007v1901927\"Of course. We're a team, remember?\"▽\n\n\u0007v1902339\"B-but...\"▽\n\nI grasp Ryōbi's hand as it protrudes from her sling.□",
+      "en": "Continuing to move in sync, Ryōbi and Ryōna both give me a\ndouble take.▽\n\n\u0007v1902338\"...Five people? Counting us?\"▽\n\n\u0007v1901927\"Of course. We're a team, remember?\"▽\n\n\u0007v1902339\"B-but...\"▽\n\nI grasp Ryōbi's hand as it protrudes from her sling.□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901928",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901612",
+          "speaker_key": "ryouna",
+          "speaker": "Ryouna",
+          "speaker_jp": "両奈",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1902283",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi",
+        "Ryouna",
+        "Imu"
+      ],
+      "jp": "\u0007v1901928雅緋「人は変わる。善くも悪くも同じではいられない。\n　　　だから、お前たちも変わればいい」▽\n\n\u0007v1901612両奈「ホントに？　ホントに一緒にいていいの？」▽\n\n両備と両奈の目が潤んだ。▽\n\nそんな２人の態度に忌夢がイライラした顔をする。▽\n\n\u0007v1902283忌夢「雅緋がチームだって言ってるんだ。\n　　　それでもういいだろ」□",
+      "en_original": "\u0007v1901928\"Everybody changes. For the better, when we can. That's just\nas true for you as it is for me.\"▽\n\n\u0007v1901612\"You're really...really going to let us stay?!\"▽\n\nTheir eyes start tearing up.▽\n\nImu looks at them both and scrunches up her face.▽\n\n\u0007v1902283\"Miyabi said you're part of the team. What more do you want?\"□",
+      "en": "\u0007v1901928\"Everybody changes. For the better, when we can. That's just\nas true for you as it is for me.\"▽\n\n\u0007v1901612\"You're really...really going to let us stay?!\"▽\n\nTheir eyes start tearing up.▽\n\nImu looks at them both and scrunches up her face.▽\n\n\u0007v1902283\"Miyabi said you're part of the team. What more do you want?\"□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901464",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1902284",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki",
+        "Imu"
+      ],
+      "jp": "\u0007v1901464紫「……お姉ちゃんは変わらないね。\n　　雅緋さんのことスキスキ\rで」\r▽\n\n紫に痛いところを突かれて、忌夢は顔を真っ赤にする。\r▽\n\n\u0007v1902284忌夢「バ、バカを言うな。\n　　　スキスキなのは、雅緋だけじゃない。\n　　　妹のお前のこともスキスキだ」▽\n\r\n自分で言っておいて、忌夢はさらに顔を赤くした。\r\nもはや、ゆでだこのようだった。\r▽\n\nその様子を見て、私たちは一斉に笑った。\r□",
+      "en_original": "\u0007v1901464\"Better listen to Sis. She always knows...what Miyabi wants.\"▽\n\nMurasaki's line needles Imu hard. She starts turning beet red.▽\n\n\u0007v1902284\"Yeah, well, maybe I ought to pay a little more attention to\nwhat you want too, Sis. Would that make you happy?\"▽\n\nAs she says that, Imu's face grows even redder. She looks like\na boiled octopus.▽\n\nSeeing that, I can't help but burst out laughing.□",
+      "en": "\u0007v1901464\"Better listen to Sis. She always knows...what Miyabi wants.\"▽\n\nMurasaki's line needles Imu hard. She starts turning beet red.▽\n\n\u0007v1902284\"Yeah, well, maybe I ought to pay a little more attention to\nwhat you want too, Sis. Would that make you happy?\"▽\n\nAs she says that, Imu's face grows even redder. She looks like\na boiled octopus.▽\n\nSeeing that, I can't help but burst out laughing.□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901465",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901466",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "\u0007v1901465紫「……あっ」\r▽\n\n紫が小さな声を漏らした。\r▽\n\n\u0007v1901466紫「……みんなで揃って笑うなんて……初めてかも……」□",
+      "en_original": "\u0007v1901465\"Ah...\"▽\n\nMurasaki squeaks again.▽\n\n\u0007v1901466\"I think this is the first time we've all laughed together.\"□",
+      "en": "\u0007v1901465\"Ah...\"▽\n\nMurasaki squeaks again.▽\n\n\u0007v1901466\"I think this is the first time we've all laughed together.\"□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901929",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1901930",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "紫に言われて、\n忌夢、両備、両奈は照れくさそうな顔をした。▽\n\r\n\u0007v1901929雅緋「きっと、これからも初めてのことが多いはずだ」\r▽\n\n私は改めて全員の顔を見渡した。\r▽\n\n\u0007v1901930雅緋「なにしろ私たちは、たった今、始まったんだからな」\r□",
+      "en_original": "Hearing that, Imu, Ryōbi, and Ryōna all blush.▽\n\n\u0007v1901929\"There'll be plenty of firsts ahead, for all of us.\"▽\n\nI look over everybody's faces.▽\n\n\u0007v1901930\"We've just gotten started, you know.\"□",
+      "en": "Hearing that, Imu, Ryōbi, and Ryōna all blush.▽\n\n\u0007v1901929\"There'll be plenty of firsts ahead, for all of us.\"▽\n\nI look over everybody's faces.▽\n\n\u0007v1901930\"We've just gotten started, you know.\"□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901931",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私の言葉にみんなはしっかりと力強く頷いた。\r▽\n\n始まったばかりの私たちだから、\n失敗や戸惑いも多いことだろう。▽\n\r\nそれでもこれからは５人で全てを分かち合っていくのだ。\r\n喜びも悲しみも、楽しみも怒りも。\r▽\n\n\u0007v1901931雅緋「さあ、私たちで作ろう！　蛇女の新しい誇りを！」□",
+      "en_original": "Everybody gives me a strong nod.▽\n\nWe're all still new at this, in many ways, and no doubt there'll\nbe lots of failures and much confusion to come.▽\n\nBut we're a team, and we can work the rough spots out...\nthrough all the sorrow, excitement, anger and happiness.▽\n\n\u0007v1901931\"For each other, and for the honor of Hebijo, let's forge a new\nlegend together!\"□",
+      "en": "Everybody gives me a strong nod.▽\n\nWe're all still new at this, in many ways, and no doubt there'll\nbe lots of failures and much confusion to come.▽\n\nBut we're a team, and we can work the rough spots out...\nthrough all the sorrow, excitement, anger and happiness.▽\n\n\u0007v1901931\"For each other, and for the honor of Hebijo, let's forge a new\nlegend together!\"□"
+    }
+  ]
+}

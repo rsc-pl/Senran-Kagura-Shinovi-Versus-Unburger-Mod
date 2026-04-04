@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0035_In01C04No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0035_In01C04No03.bin/payload.json",
+    "en_sha256": "f599f0ebb5823b5fe6962ca90c2701f280ffedbfee2f03e6c04f07470ec3b748",
+    "jp_sha256": "b90f23d61c80201fa7201a16bb6156dc712916ca175b583488d9bfd936e46dc4",
+    "archive": "script_inter_01.cat",
+    "entry": "0035_In01C04No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "みのりはもう大人だから、\n遊んでくれる人もひとりで探せるもん！",
+      "en_original": "I'm so grown up, I can make my own play dates now!",
+      "en": "I'm so grown up, I can make my own play dates now!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "誰かお人形遊びとか、\n追いかけっこしてくれる人はいないかなぁ～？",
+      "en_original": "Anybody want to play dolls or tag with me?",
+      "en": "Anybody want to play dolls or tag with me?"
+    }
+  ]
+}

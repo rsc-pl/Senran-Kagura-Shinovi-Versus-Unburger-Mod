@@ -1,0 +1,38 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_sample.cat.d/entries/0001_script_sample_00_aaa_cmd.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_sample.cat.d/entries/0001_script_sample_00_aaa_cmd.bin/payload.json",
+    "en_sha256": "29d126d1b134c4c9bdfe63b80fd0df47cb31b2cd46af6ec24a1b303fd901f0ed",
+    "jp_sha256": "29d126d1b134c4c9bdfe63b80fd0df47cb31b2cd46af6ec24a1b303fd901f0ed",
+    "archive": "script_sample.cat",
+    "entry": "0001_script_sample_00_aaa_cmd.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "おはようございます。",
+      "en_original": "おはようございます。",
+      "en": "おはようございます。"
+    }
+  ]
+}

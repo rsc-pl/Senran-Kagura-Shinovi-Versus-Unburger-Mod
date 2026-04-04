@@ -1,0 +1,500 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0020_script_sto_00_007_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0020_script_sto_00_007_a_st_00_demo.bin/payload.json",
+    "en_sha256": "e569e81d0aa6fe0c7aaa9d1c24008c6c5e1d33fb2b3d2c4231842600defbb20b",
+    "jp_sha256": "91050b41331e96dc09d546e8d697b58c81e0bd2d6d66dc24c35f4aff3ae6965e",
+    "archive": "script_story_00.cat",
+    "entry": "0020_script_sto_00_007_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "……遅い。\r\nオレの相手はまだこないのか？",
+      "en_original": "She's late. What is keeping my opponent?",
+      "en": "She's late. What is keeping my opponent?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ごめんごめーん！\r\nちょーっち、友達との電話が長引いちゃってさー。",
+      "en_original": "My bad! My friend called, and she was, like, \"Yah!\" And I\nwas like, \"Gag me.\"",
+      "en": "My bad! My friend called, and she was, like, \"Yah!\" And I\nwas like, \"Gag me.\""
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ほら、アンナって話が長いじゃん？\r\nでもイイ奴だからムシするのも\nなんかありえないしさー。",
+      "en_original": "But y'know, she's real sweet, and super excited about this\nguy, and I didn't want to just say, \"Anna, I totally have to\ngo fight some chick...\"",
+      "en": "But y'know, she's real sweet, and super excited about this\nguy, and I didn't want to just say, \"Anna, I totally have to\ngo fight some chick...\""
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "しょうがないから\n５分だけ話すかーってなったんだけど、\nなんだかんだで３０分くらい話しちゃってさー。",
+      "en_original": "So I'm like, \"Okay, I'll let her talk for five minutes,\" and\nthen half an hour later, yeah!",
+      "en": "So I'm like, \"Okay, I'll let her talk for five minutes,\" and\nthen half an hour later, yeah!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "……お前がオレの相手か。",
+      "en_original": "...You. Are my opponent.",
+      "en": "...You. Are my opponent."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "うっわ。テンションひくっ！\r\n若いんだからー、もっとアゲていこうよー。",
+      "en_original": "Ugh. What's with the sulking? Like, you're still young.  You\ngotta be more amped, you know?",
+      "en": "Ugh. What's with the sulking? Like, you're still young.  You\ngotta be more amped, you know?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "アゲる？\r\nお前にあげるものなど何もない。",
+      "en_original": "Amped? I'm sorry but I'm not here to play music.",
+      "en": "Amped? I'm sorry but I'm not here to play music."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "ははは、ウケるー。\r\n柳生ちんってそういう芸風なんだねー。",
+      "en_original": "Hee hee! I take it back. You're hilarious.",
+      "en": "Hee hee! I take it back. You're hilarious."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あたしは四季、よろしくゥ♪",
+      "en_original": "I'm Shiki. Nice to meet you!",
+      "en": "I'm Shiki. Nice to meet you!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "……。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "わかるわかる。シズエもそういうタイプなんだよねー。\r\n普段はおとなしいのに、たまーにギャグかますんだー。",
+      "en_original": "Oh, no, I totally get what you're going for. Like, my friend\nShizue, she's, like, super quiet all the time, and then BOOM!\nPuns and jokes outta nowhere.",
+      "en": "Oh, no, I totally get what you're going for. Like, my friend\nShizue, she's, like, super quiet all the time, and then BOOM!\nPuns and jokes outta nowhere."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "でもそれが超ウケんの。あ、こんどシズエ紹介するよ。\r\nきっと相性バッチリだと思うんだよねー。",
+      "en_original": "But that's what makes her cool, right? Oh, I'll introduce\nyou to Shizue. You two are SO gonna be BFFs.",
+      "en": "But that's what makes her cool, right? Oh, I'll introduce\nyou to Shizue. You two are SO gonna be BFFs."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "……お喋りはいい。\r\n早く始めよう。",
+      "en_original": "...Enough talk. Let's begin.",
+      "en": "...Enough talk. Let's begin."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "やんのはいいんだけどー。\r\n別にあたし学校どうのこうのって興味ないし。",
+      "en_original": "Oh, right, we're gonna \"fight for our schools,\" or honor, or\nwhatever.",
+      "en": "Oh, right, we're gonna \"fight for our schools,\" or honor, or\nwhatever."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "っていうか、柳生ちんの眼帯、超かわいくない？",
+      "en_original": "But more importantly: your eyepatch is seriously mega-\ncute!",
+      "en": "But more importantly: your eyepatch is seriously mega-\ncute!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "……この眼帯がかわいい？",
+      "en_original": "My eyepatch is...cute?",
+      "en": "My eyepatch is...cute?"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "じゃ、あたしが勝ったらさ、その眼帯ちょーだい。",
+      "en_original": "Ooh! So if I win, could you, like, give that to me?",
+      "en": "Ooh! So if I win, could you, like, give that to me?"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "ふざけるな。\r\nこの眼帯には指一本たりとも触れさせない。",
+      "en_original": "Don't be absurd. You won't lay a finger on it.",
+      "en": "Don't be absurd. You won't lay a finger on it."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あれ～。\r\nその眼帯、大事なもの？",
+      "en_original": "What is it, like a precious family heirloom or something?",
+      "en": "What is it, like a precious family heirloom or something?"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "だったら、よけい欲しいし。",
+      "en_original": "Hee hee! Now I GOTTA have it.",
+      "en": "Hee hee! Now I GOTTA have it."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "だったら勝手にしろ。\r\nいずれにしてもオレは絶対に負けない。",
+      "en_original": "Your desires mean nothing. I won't lose.",
+      "en": "Your desires mean nothing. I won't lose."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "んじゃ、アゲていくよ～！",
+      "en_original": "Okay, let's party with PASSION!",
+      "en": "Okay, let's party with PASSION!"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0051_In00C06No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0051_In00C06No03.bin/payload.json",
+    "en_sha256": "71cef1a27c6418bbfa5c31f3d6ab83b2e7d1425945530c059c4176b54ae9c97d",
+    "jp_sha256": "7960bd3759822a73e811497a3e5a26cc8c23be03dac8f20e49040cc7aae1970b",
+    "archive": "script_inter_00.cat",
+    "entry": "0051_In00C06No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "抜忍は常に命を狙われ続ける。\n決して生活は楽ではないだろう。",
+      "en_original": "Renegades live on the run, watching their backs and\nsleeping with one eye open. It's a harder life than you or I\ncan imagine.",
+      "en": "Renegades live on the run, watching their backs and\nsleeping with one eye open. It's a harder life than you or I\ncan imagine."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "それでも気丈に振舞える\n彼女らの強さには感心するな。",
+      "en_original": "But Homura and the others are still in good spirits.\nThat's...actually quite impressive.",
+      "en": "But Homura and the others are still in good spirits.\nThat's...actually quite impressive."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "師の顔を一度見てみたいものだ……。",
+      "en_original": "I'd like to see their master once if I get a chance...",
+      "en": "I'd like to see their master once if I get a chance..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "きっと戦いの中でしか拝めないのだろうが……。",
+      "en_original": "I suppose I'll only see her in battle, however...",
+      "en": "I suppose I'll only see her in battle, however..."
+    }
+  ]
+}

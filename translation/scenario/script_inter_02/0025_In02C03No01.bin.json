@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0025_In02C03No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0025_In02C03No01.bin/payload.json",
+    "en_sha256": "d47e6bc2851335e530b77c8d525f092de3ff224a7dd2b5688e1f923544cb9a89",
+    "jp_sha256": "01042fbc4b141b7d30942b251e0ba89ea47abc226e42a204b02933655292cbcc",
+    "archive": "script_inter_02.cat",
+    "entry": "0025_In02C03No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "半蔵なんて両備の敵ではないわ。\n両備の目標はもっと……\nもっともっと高いところにあるんだから！",
+      "en_original": "Hanzō National Academy is no match for me. No, I've got\nbigger fish to fry...",
+      "en": "Hanzō National Academy is no match for me. No, I've got\nbigger fish to fry..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "弱い分際で、\n両備の相手をしようなんて、\nそれだけで万死に値するわね。",
+      "en_original": "They're so pathetic even trying to stand up to me. They\ndeserve what I'm about to do to them.",
+      "en": "They're so pathetic even trying to stand up to me. They\ndeserve what I'm about to do to them."
+    }
+  ]
+}

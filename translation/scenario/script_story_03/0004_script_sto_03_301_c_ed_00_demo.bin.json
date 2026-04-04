@@ -1,0 +1,302 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0004_script_sto_03_301_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0004_script_sto_03_301_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "276c4f110ef00d6e631d33b776ccf8dfb752947eb00ff177b219556ec523ae4f",
+    "jp_sha256": "8f3e04d82aa635ae85f0aaa16b05c8cc34d0b41f7c25a0b7b2abaed3d12e68ee",
+    "archive": "script_story_03.cat",
+    "entry": "0004_script_sto_03_301_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "わたくしの勝ちですね。",
+      "en_original": "It seems I am the victor.",
+      "en": "It seems I am the victor."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "くうう……。\r\n腹が減って……力が出なかった。",
+      "en_original": "Damn... If only I weren't so hungry, I could've easily\nbeaten you...",
+      "en": "Damn... If only I weren't so hungry, I could've easily\nbeaten you..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "でも……焔ちゃんの気持ちはわかりました。\r\nたまには贅沢をすることにしましょう。",
+      "en_original": "I understand where you're coming from, though. It is\nhealthy to indulge in luxury from time to time.",
+      "en": "I understand where you're coming from, though. It is\nhealthy to indulge in luxury from time to time."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "な、何！？\r\n本当か！　本当にいいのか！？",
+      "en_original": "W-wait... Do you mean...? Can we really?!",
+      "en": "W-wait... Do you mean...? Can we really?!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "はい。\r\n今日は腕によりをかけて作りますわ。",
+      "en_original": "Yes. And I swear I will put my heart and soul into it.",
+      "en": "Yes. And I swear I will put my heart and soul into it."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "もやしのフルコースを！",
+      "en_original": "A full course of bean sprouts, fit for a queen!",
+      "en": "A full course of bean sprouts, fit for a queen!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "も、もやし？\r\n肉とかじゃないのか？",
+      "en_original": "B-bean sprouts? Not meat?",
+      "en": "B-bean sprouts? Not meat?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "ふんふんふ～ん♪\r\n久しぶりのもやし～♪",
+      "en_original": "Hmm hmm hmmmm! ♪\nNo pouts, no doubts, just my bean sprouts! ♪",
+      "en": "Hmm hmm hmmmm! ♪\nNo pouts, no doubts, just my bean sprouts! ♪"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "いや、詠。私が言っているのは肉とか……。",
+      "en_original": "Uh, Yomi? You realize it's MEAT I've been craving...",
+      "en": "Uh, Yomi? You realize it's MEAT I've been craving..."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "もやしは究極～♪\r\nもやしは至高～♪",
+      "en_original": "Ultimate sprouts, yahaa!! ♪\nSupreme sprouts, yeeheee!! ♪",
+      "en": "Ultimate sprouts, yahaa!! ♪\nSupreme sprouts, yeeheee!! ♪"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ダメだ……まるで聞こえていない。",
+      "en_original": "...It's no use. My words hold no meaning to her anymore.",
+      "en": "...It's no use. My words hold no meaning to her anymore."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "はあ～。よけいに腹が減ってきた。",
+      "en_original": "*sigh* Now I'm even hungrier.",
+      "en": "*sigh* Now I'm even hungrier."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "とほほ。\r\nこんなことなら勝負するんじゃなかった。",
+      "en_original": "If I'd've known this was going to happen, I never would've\naccepted her challenge.",
+      "en": "If I'd've known this was going to happen, I never would've\naccepted her challenge."
+    }
+  ]
+}

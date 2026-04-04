@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0052_In00C06No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0052_In00C06No04.bin/payload.json",
+    "en_sha256": "0b011f1df47757c17e9ff9705ce36f1c8c740d90732e22ef4596cc961dfff3be",
+    "jp_sha256": "7112be2d32b6ae825cb0d152eaa82b9f0d94b9592e2da73245ffcd242921f476",
+    "archive": "script_inter_00.cat",
+    "entry": "0052_In00C06No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "同属である善忍との修行だけでは\n目覚めないという性質上、\n絶秘伝忍法を習得した忍は少ない。",
+      "en_original": "Since you can't master the Ultimate Secret Ninja Art by\ntraining with your own side, only a few shinobi have\nmastered it in history.",
+      "en": "Since you can't master the Ultimate Secret Ninja Art by\ntraining with your own side, only a few shinobi have\nmastered it in history."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "きっとこれが月閃との戦いの\n切り札となってくれるだろう。",
+      "en_original": "Heh. Gessen Academy will certainly be in for a surprise.",
+      "en": "Heh. Gessen Academy will certainly be in for a surprise."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "自分の忍の道に自信を持て。\nさあ、行って来い！",
+      "en_original": "Be confident in your progress down the Path of the\nShinobi. Show them what you've learned here!",
+      "en": "Be confident in your progress down the Path of the\nShinobi. Show them what you've learned here!"
+    }
+  ]
+}

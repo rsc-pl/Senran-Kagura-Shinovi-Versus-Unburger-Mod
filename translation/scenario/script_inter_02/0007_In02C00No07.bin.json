@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0007_In02C00No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0007_In02C00No07.bin/payload.json",
+    "en_sha256": "104f27d5c6a9ae8b9421579f7eb96bdbbb9fa6fdcfca27b5f0efff1eae8cb3d0",
+    "jp_sha256": "56eaf1640e184a2585298762506db7b422243e547def464f95c2531f8b33c53d",
+    "archive": "script_inter_02.cat",
+    "entry": "0007_In02C00No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "お、おっぱい……見るか？",
+      "en_original": "Hey, you wanna see...my b-boobs?",
+      "en": "Hey, you wanna see...my b-boobs?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "く、くそっ……！\nやっぱり私には無理だ！\nやはり私は女子らしくなれない！",
+      "en_original": "N-no, I can't do this! I can't act like a girl. I don't even\nknow how!",
+      "en": "N-no, I can't do this! I can't act like a girl. I don't even\nknow how!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "私が女子らしくなれば、\n恋文が止まるだろうと女子らしい\n両奈に相談してみたのだが……。",
+      "en_original": "Ryōna told me if I were more feminine, the love letters\nwould stop. But I don't even know where to begin...",
+      "en": "Ryōna told me if I were more feminine, the love letters\nwould stop. But I don't even know where to begin..."
+    }
+  ]
+}

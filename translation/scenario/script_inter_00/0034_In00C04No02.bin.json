@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0034_In00C04No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0034_In00C04No02.bin/payload.json",
+    "en_sha256": "20cd428a9aef1dc46a1bd83b527596f07238f735d9acb0408301f07dfab1ff89",
+    "jp_sha256": "e339482cd90ba790cbf112f7a3873f882aac421e0134849597053a9deb2f80f5",
+    "archive": "script_inter_00.cat",
+    "entry": "0034_In00C04No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ひばり、勝負はいつだって真剣だよ！\n遊びなんかじゃないもん！",
+      "en_original": "People say I look like I'm joking when I fight, but I'm\nalways serious!",
+      "en": "People say I look like I'm joking when I fight, but I'm\nalways serious!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ぽかぽかパンチだって、\nバタバタキックだって、\n一生懸命編み出したんだから！",
+      "en_original": "I tried really hard when I came up with my Windmill\nPunches and my Struggling Kicks!",
+      "en": "I tried really hard when I came up with my Windmill\nPunches and my Struggling Kicks!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ほ、本当だよ？",
+      "en_original": "I-I'm not lying.",
+      "en": "I-I'm not lying."
+    }
+  ]
+}

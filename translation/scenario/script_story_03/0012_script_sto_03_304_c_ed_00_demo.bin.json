@@ -1,0 +1,324 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0012_script_sto_03_304_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0012_script_sto_03_304_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "86308ea29599956f4fbb3c3b53a5d6d1d474be14019965769d5c5a999540642a",
+    "jp_sha256": "5ae827904dc975bd40c311ea2bcbb2c90687994d00b02bd613fe7e4cb3eba50f",
+    "archive": "script_story_03.cat",
+    "entry": "0012_script_sto_03_304_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "あー。\r\n少しだけあんたの顔を思い出してきたわ。",
+      "en_original": "Hey, I think I'm starting to remember you now.",
+      "en": "Hey, I think I'm starting to remember you now."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "なんやわしの周りをちょろちょろしてた先輩がそういえ\rば\nおったな。",
+      "en_original": "There was always this upperclassman buzzing around me...",
+      "en": "There was always this upperclassman buzzing around me..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "なっ！",
+      "en_original": "Hey!",
+      "en": "Hey!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "それがあんたやったんか。\r\nすまんの、忘れてて。",
+      "en_original": "Guess that was you. Sorry I didn't remember you before.",
+      "en": "Guess that was you. Sorry I didn't remember you before."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ななっ！",
+      "en_original": "Gh...ghraah!!",
+      "en": "Gh...ghraah!!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "昔のわしは無感情やったからね。\r\n多分、知らず知らずにあんたを傷つけていたのかもし\rれん。",
+      "en_original": "See, back then, I had no emotion. So I was probably hurting\nyour feelings without even realizing it.",
+      "en": "See, back then, I had no emotion. So I was probably hurting\nyour feelings without even realizing it."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "だから、謝るわ。\r\n悪かったの、すまんすまん。",
+      "en_original": "You deserve an apology. Sorry 'bout that. My bad.",
+      "en": "You deserve an apology. Sorry 'bout that. My bad."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "あ、謝って済むと思ってるのか！？",
+      "en_original": "You... You think everything's fine just because you\napologize for it?!",
+      "en": "You... You think everything's fine just because you\napologize for it?!"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "だいたいだな、水着上下反転事件だって、ハンドタオル\rが\n油揚げになってた事件だって……ボクは忘れちゃいな\rい！",
+      "en_original": "There's also the vertical swimsuit incident, the fried hand\ntowel incident... Ugh, so many incidents!",
+      "en": "There's also the vertical swimsuit incident, the fried hand\ntowel incident... Ugh, so many incidents!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "まだそんなにあるんか。",
+      "en_original": "There's more?",
+      "en": "There's more?"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "今日はここまでにしといてやる！",
+      "en_original": "I'll leave things as they are for today.",
+      "en": "I'll leave things as they are for today."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "だけど、忘れるな！\r\nボクは必ずお前に復讐する！",
+      "en_original": "But I swear, I will exact my revenge on you!",
+      "en": "But I swear, I will exact my revenge on you!"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "これは抜忍狩りだけの問題じゃない！\r\nボクのプライドの問題なんだ！",
+      "en_original": "This isn't just about renegade hunting. It's a matter of\npride!",
+      "en": "This isn't just about renegade hunting. It's a matter of\npride!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "……まあ、わしにはようわからんけど、狙われても仕方\r\nないんやろうな。やっぱり。",
+      "en_original": "...Huh. Don't really get what you're so upset about,\nbut...looks like one way or another, I'm a marked woman.",
+      "en": "...Huh. Don't really get what you're so upset about,\nbut...looks like one way or another, I'm a marked woman."
+    }
+  ]
+}

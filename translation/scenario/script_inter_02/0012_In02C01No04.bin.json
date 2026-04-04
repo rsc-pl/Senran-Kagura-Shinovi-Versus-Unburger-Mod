@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0012_In02C01No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0012_In02C01No04.bin/payload.json",
+    "en_sha256": "35b5c3940a372ae3f92f700777e9841f93885cbd5a07a8a69ade515e17679392",
+    "jp_sha256": "2d4944363d2fd9294256c7da7157440586adc02e8251d7f481645ba7b8fdccf8",
+    "archive": "script_inter_02.cat",
+    "entry": "0012_In02C01No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "絆……もし本当にそんなものがあるとしたら、\n私とお姉ちゃんの絆を切ったのは……\n私の力……。",
+      "en_original": "Do people really bond with other people? If Sis and I ever\nhad a bond, I think I broke it with...my power...",
+      "en": "Do people really bond with other people? If Sis and I ever\nhad a bond, I think I broke it with...my power..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "でも……だからこそ……。\nお姉ちゃんとの絆を取り戻すのも、\n……この力……なのかも……。",
+      "en_original": "But then maybe my power can fix that bond, too...",
+      "en": "But then maybe my power can fix that bond, too..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "だから……これから、どんなことが起こっても……\n私はお姉ちゃんを守ります……。",
+      "en_original": "Okay... From now on, whatever happens to her, I WILL\nprotect her, at any cost...",
+      "en": "Okay... From now on, whatever happens to her, I WILL\nprotect her, at any cost..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "何が起こってもです……。",
+      "en_original": "No matter what...",
+      "en": "No matter what..."
+    }
+  ]
+}

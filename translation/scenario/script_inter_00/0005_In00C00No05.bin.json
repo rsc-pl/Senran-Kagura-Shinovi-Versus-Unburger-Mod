@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0005_In00C00No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0005_In00C00No05.bin/payload.json",
+    "en_sha256": "f1e1f643b7a944d3831c9db065242fdc6c60233575f026e4bb25491fe50e957f",
+    "jp_sha256": "8b9b834ebf3a45053ba3701de255395ec8006b4418a7872f09fd3393aac1c0ed",
+    "archive": "script_inter_00.cat",
+    "entry": "0005_In00C00No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "最近、新しい特技を編み出したんだ！",
+      "en_original": "I've learned a new trick!",
+      "en": "I've learned a new trick!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "なんと、太巻き２本同時丸かぶり！",
+      "en_original": "I can bite two sushi rolls at the same time!",
+      "en": "I can bite two sushi rolls at the same time!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "大きくて先っぽしか\n咥えられないんだけどね……。",
+      "en_original": "They're a little too big for my mouth, though. I can't\nswallow them both at once...",
+      "en": "They're a little too big for my mouth, though. I can't\nswallow them both at once..."
+    }
+  ]
+}

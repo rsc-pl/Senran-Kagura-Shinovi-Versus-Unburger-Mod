@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0020_In00C02No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0020_In00C02No04.bin/payload.json",
+    "en_sha256": "3ee214bc9d2a98f6b16ec24c880b4ba5a42616644717ced7c54f9fe81c8fb725",
+    "jp_sha256": "a87abfe99055a2ce5d632c9db73a7f5cbe85e5364d5f5b3f87d48224a2ece4c1",
+    "archive": "script_inter_00.cat",
+    "entry": "0020_In00C02No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "いよーっしゃあ！\n力がみなぎってくるぜ！",
+      "en_original": "Woo! I can feel the power!",
+      "en": "Woo! I can feel the power!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "強いやつとの勝負は楽しい！",
+      "en_original": "Tough fights are the best fights!",
+      "en": "Tough fights are the best fights!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "こんな単純なことなのに、\nしばらく忘れちまってたな……。",
+      "en_original": "I can't believe I forgot how fun this is.",
+      "en": "I can't believe I forgot how fun this is."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "こっからがアタイの本番！\n参ったと言わせるまで、アタイは戦い続けるぜ！",
+      "en_original": "But I'm serious too! I'm gonna keep on fighting until the\nother girl gives in!",
+      "en": "But I'm serious too! I'm gonna keep on fighting until the\nother girl gives in!"
+    }
+  ]
+}

@@ -1,0 +1,3781 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "text_unicode",
+  "source": {
+    "en_json": "archives/text/text_unicode.cat.d/entries/0005.json",
+    "jp_json": "archives/text/text_unicode_jp.cat.d/entries/0005.json",
+    "en_sha256": "8f220d617c8486217fe0313690e98a3709e5f4b640eccf8c3b66d31328ae1ec5",
+    "jp_sha256": "2aad06bb683ec4c588615d1d982f2467fed2a770a3363577865ccec6038ad514",
+    "section": "0005.json"
+  },
+  "records": [
+    {
+      "index": 0,
+      "id": 0,
+      "jp": "新型の傀儡を使った基礎訓練だ。\n気を抜くんじゃないぞ。【霧夜】",
+      "en_original": "These are new basic training dummies.\nKeep your guard up. —Kiriya",
+      "en": "These are new basic training dummies.\nKeep your guard up. —Kiriya"
+    },
+    {
+      "index": 1,
+      "id": 1,
+      "jp": "最近ひばりはお菓子ばかり……。\nそろそろ厳しくせねば。【柳生】",
+      "en_original": "I should let Hibari know she's been\nsnacking too much. —Yagyū",
+      "en": "I should let Hibari know she's been\nsnacking too much. —Yagyū"
+    },
+    {
+      "index": 2,
+      "id": 2,
+      "jp": "アタイもそろそろ卒業試験だ！\n悩んでないで特訓特訓！【葛城】",
+      "en_original": "Test soon. Less thinking, more\ntraining! —Katsuragi",
+      "en": "Test soon. Less thinking, more\ntraining! —Katsuragi"
+    },
+    {
+      "index": 3,
+      "id": 3,
+      "jp": "最近は平穏な日々が続いてますが\n何か不穏な気配が……。【斑鳩】",
+      "en_original": "It's been too quiet lately... —Ikaruga",
+      "en": "It's been too quiet lately... —Ikaruga"
+    },
+    {
+      "index": 4,
+      "id": 4,
+      "jp": "ひばりもみんなを守れる力が\n欲しいよ……。【雲雀】",
+      "en_original": "I want the power to protect everyone\ntoo... —Hibari",
+      "en": "I want the power to protect everyone\ntoo... —Hibari"
+    },
+    {
+      "index": 5,
+      "id": 5,
+      "jp": "お父さん、お母さんのためにも、\n勝つしかないんだ！【葛城】",
+      "en_original": "I must win this battle for my father\nand mother! —Katsuragi",
+      "en": "I must win this battle for my father\nand mother! —Katsuragi"
+    },
+    {
+      "index": 6,
+      "id": 6,
+      "jp": "怖いなぁ……ひばりの相手は\nどんな子なんだろう……？【雲雀】",
+      "en_original": "I'm scared... Who is my opponent...?\n—Hibari",
+      "en": "I'm scared... Who is my opponent...?\n—Hibari"
+    },
+    {
+      "index": 7,
+      "id": 7,
+      "jp": "どんな相手だろうと構わん……。\n容赦なく叩きのめす！【柳生】",
+      "en_original": "No matter who I face, I'll show no\nmercy! —Yagyū",
+      "en": "No matter who I face, I'll show no\nmercy! —Yagyū"
+    },
+    {
+      "index": 8,
+      "id": 8,
+      "jp": "あの大狼財閥のご令嬢……。\nなぜ学炎祭なんて……。【斑鳩】",
+      "en_original": "Why is Tairō Corporation's daughter\nmixed up in this? —Ikaruga",
+      "en": "Why is Tairō Corporation's daughter\nmixed up in this? —Ikaruga"
+    },
+    {
+      "index": 9,
+      "id": 9,
+      "jp": "私がみんなを守らなきゃ……。\n絶対、負けられない！【飛鳥】",
+      "en_original": "I have to protect everyone.. I can't be\ndefeated! —Asuka",
+      "en": "I have to protect everyone.. I can't be\ndefeated! —Asuka"
+    },
+    {
+      "index": 10,
+      "id": 10,
+      "jp": "なんとか月閃の攻撃を耐えたけど\n次は私たちの番か……。【飛鳥】",
+      "en_original": "We survived Gessen, but our number's\nup now, huh? —Asuka",
+      "en": "We survived Gessen, but our number's\nup now, huh? —Asuka"
+    },
+    {
+      "index": 11,
+      "id": 11,
+      "jp": "私がやらなきゃ半蔵学院が……。\nみんなの学校が……。【飛鳥】",
+      "en_original": "What happens to Hanzō Academy if I\nlose here? —Asuka",
+      "en": "What happens to Hanzō Academy if I\nlose here? —Asuka"
+    },
+    {
+      "index": 12,
+      "id": 12,
+      "jp": "ニューカマーって奴か！いいね！\n楽しくなってきたぜ！【葛城】",
+      "en_original": "Ooh, fresh meat! —Katsuragi",
+      "en": "Ooh, fresh meat! —Katsuragi"
+    },
+    {
+      "index": 13,
+      "id": 13,
+      "jp": "新しい蛇女子学園……。\nまた傷つけ合うのかな？【飛鳥】",
+      "en_original": "The new Hebijo... I wish we didn't\nhave to hurt each other. —Asuka",
+      "en": "The new Hebijo... I wish we didn't\nhave to hurt each other. —Asuka"
+    },
+    {
+      "index": 14,
+      "id": 14,
+      "jp": "月閃に続き、蛇女まで……。\n新たな力をさずけねば。【霧夜】",
+      "en_original": "Time for a whole new lesson. —Kiriya",
+      "en": "Time for a whole new lesson. —Kiriya"
+    },
+    {
+      "index": 15,
+      "id": 15,
+      "jp": "絶対に負けられないんだ……。\n絶対に……絶対に……。【葛城】",
+      "en_original": "I can't lose this... No matter what...\n—Katsuragi",
+      "en": "I can't lose this... No matter what...\n—Katsuragi"
+    },
+    {
+      "index": 16,
+      "id": 16,
+      "jp": "オレの相手は恐らく……。\n多分相変わらずだろう。【柳生】",
+      "en_original": "So I will face... Hmph. What a surprise.\n—Yagyū",
+      "en": "So I will face... Hmph. What a surprise.\n—Yagyū"
+    },
+    {
+      "index": 17,
+      "id": 17,
+      "jp": "この眼のせいでみんな……。\n何でひばりなんだろう？【雲雀】",
+      "en_original": "It's always because of my eyes... Why\nme? —Hibari",
+      "en": "It's always because of my eyes... Why\nme? —Hibari"
+    },
+    {
+      "index": 18,
+      "id": 18,
+      "jp": "焔ちゃん達、無事だったんだ。\nまた本気で戦いたいな！【飛鳥】",
+      "en_original": "I want to fight Homura for real again!\n—Asuka",
+      "en": "I want to fight Homura for real again!\n—Asuka"
+    },
+    {
+      "index": 19,
+      "id": 19,
+      "jp": "かなわないとしても戦う。\n大切なもののために。【柳生】",
+      "en_original": "I will face any odds to protect those\ndear to me! —Yagyū",
+      "en": "I will face any odds to protect those\ndear to me! —Yagyū"
+    },
+    {
+      "index": 20,
+      "id": 20,
+      "jp": "ひばり、戦いたくないな……。\nでも怖くても戦うんだ！【雲雀】",
+      "en_original": "I don't wanna fight... But even if I'm\nscared, I gotta fight! —Hibari",
+      "en": "I don't wanna fight... But even if I'm\nscared, I gotta fight! —Hibari"
+    },
+    {
+      "index": 21,
+      "id": 21,
+      "jp": "決めた！　絶対に殺さない！\nアタイのルールで勝つ！【葛城】",
+      "en_original": "Right, I'm not gonna kill her. I'm gonna\nbeat her my way! —Katsuragi",
+      "en": "Right, I'm not gonna kill her. I'm gonna\nbeat her my way! —Katsuragi"
+    },
+    {
+      "index": 22,
+      "id": 22,
+      "jp": "わたくしは負けるわけにはいきません。\n相手が誰であれ……。【斑鳩】",
+      "en_original": "I cannot be defeated. No matter who\nmy opponent is... —Ikaruga",
+      "en": "I cannot be defeated. No matter who\nmy opponent is... —Ikaruga"
+    },
+    {
+      "index": 23,
+      "id": 23,
+      "jp": "この世には善も悪も必要なんだ。\nだよね？　じっちゃん。【飛鳥】",
+      "en_original": "Grandpa, we need both good and evil,\nright? —Asuka",
+      "en": "Grandpa, we need both good and evil,\nright? —Asuka"
+    },
+    {
+      "index": 24,
+      "id": 24,
+      "jp": "任務説明_ID24",
+      "en_original": "任務説明_ID24",
+      "en": "任務説明_ID24"
+    },
+    {
+      "index": 25,
+      "id": 25,
+      "jp": "任務説明_ID25",
+      "en_original": "任務説明_ID25",
+      "en": "任務説明_ID25"
+    },
+    {
+      "index": 26,
+      "id": 26,
+      "jp": "任務説明_ID26",
+      "en_original": "任務説明_ID26",
+      "en": "任務説明_ID26"
+    },
+    {
+      "index": 27,
+      "id": 27,
+      "jp": "任務説明_ID27",
+      "en_original": "任務説明_ID27",
+      "en": "任務説明_ID27"
+    },
+    {
+      "index": 28,
+      "id": 28,
+      "jp": "任務説明_ID28",
+      "en_original": "任務説明_ID28",
+      "en": "任務説明_ID28"
+    },
+    {
+      "index": 29,
+      "id": 29,
+      "jp": "任務説明_ID29",
+      "en_original": "任務説明_ID29",
+      "en": "任務説明_ID29"
+    },
+    {
+      "index": 30,
+      "id": 30,
+      "jp": "任務説明_ID30",
+      "en_original": "任務説明_ID30",
+      "en": "任務説明_ID30"
+    },
+    {
+      "index": 31,
+      "id": 31,
+      "jp": "任務説明_ID31",
+      "en_original": "任務説明_ID31",
+      "en": "任務説明_ID31"
+    },
+    {
+      "index": 32,
+      "id": 32,
+      "jp": "任務説明_ID32",
+      "en_original": "任務説明_ID32",
+      "en": "任務説明_ID32"
+    },
+    {
+      "index": 33,
+      "id": 33,
+      "jp": "任務説明_ID33",
+      "en_original": "任務説明_ID33",
+      "en": "任務説明_ID33"
+    },
+    {
+      "index": 34,
+      "id": 34,
+      "jp": "任務説明_ID34",
+      "en_original": "任務説明_ID34",
+      "en": "任務説明_ID34"
+    },
+    {
+      "index": 35,
+      "id": 35,
+      "jp": "任務説明_ID35",
+      "en_original": "任務説明_ID35",
+      "en": "任務説明_ID35"
+    },
+    {
+      "index": 36,
+      "id": 36,
+      "jp": "任務説明_ID36",
+      "en_original": "任務説明_ID36",
+      "en": "任務説明_ID36"
+    },
+    {
+      "index": 37,
+      "id": 37,
+      "jp": "任務説明_ID37",
+      "en_original": "任務説明_ID37",
+      "en": "任務説明_ID37"
+    },
+    {
+      "index": 38,
+      "id": 38,
+      "jp": "任務説明_ID38",
+      "en_original": "任務説明_ID38",
+      "en": "任務説明_ID38"
+    },
+    {
+      "index": 39,
+      "id": 39,
+      "jp": "任務説明_ID39",
+      "en_original": "任務説明_ID39",
+      "en": "任務説明_ID39"
+    },
+    {
+      "index": 40,
+      "id": 40,
+      "jp": "任務説明_ID40",
+      "en_original": "任務説明_ID40",
+      "en": "任務説明_ID40"
+    },
+    {
+      "index": 41,
+      "id": 41,
+      "jp": "任務説明_ID41",
+      "en_original": "任務説明_ID41",
+      "en": "任務説明_ID41"
+    },
+    {
+      "index": 42,
+      "id": 42,
+      "jp": "任務説明_ID42",
+      "en_original": "任務説明_ID42",
+      "en": "任務説明_ID42"
+    },
+    {
+      "index": 43,
+      "id": 43,
+      "jp": "任務説明_ID43",
+      "en_original": "任務説明_ID43",
+      "en": "任務説明_ID43"
+    },
+    {
+      "index": 44,
+      "id": 44,
+      "jp": "任務説明_ID44",
+      "en_original": "任務説明_ID44",
+      "en": "任務説明_ID44"
+    },
+    {
+      "index": 45,
+      "id": 45,
+      "jp": "任務説明_ID45",
+      "en_original": "任務説明_ID45",
+      "en": "任務説明_ID45"
+    },
+    {
+      "index": 46,
+      "id": 46,
+      "jp": "任務説明_ID46",
+      "en_original": "任務説明_ID46",
+      "en": "任務説明_ID46"
+    },
+    {
+      "index": 47,
+      "id": 47,
+      "jp": "任務説明_ID47",
+      "en_original": "任務説明_ID47",
+      "en": "任務説明_ID47"
+    },
+    {
+      "index": 48,
+      "id": 48,
+      "jp": "任務説明_ID48",
+      "en_original": "任務説明_ID48",
+      "en": "任務説明_ID48"
+    },
+    {
+      "index": 49,
+      "id": 49,
+      "jp": "任務説明_ID49",
+      "en_original": "任務説明_ID49",
+      "en": "任務説明_ID49"
+    },
+    {
+      "index": 50,
+      "id": 50,
+      "jp": "任務説明_ID50",
+      "en_original": "任務説明_ID50",
+      "en": "任務説明_ID50"
+    },
+    {
+      "index": 51,
+      "id": 51,
+      "jp": "任務説明_ID51",
+      "en_original": "任務説明_ID51",
+      "en": "任務説明_ID51"
+    },
+    {
+      "index": 52,
+      "id": 52,
+      "jp": "任務説明_ID52",
+      "en_original": "任務説明_ID52",
+      "en": "任務説明_ID52"
+    },
+    {
+      "index": 53,
+      "id": 53,
+      "jp": "任務説明_ID53",
+      "en_original": "任務説明_ID53",
+      "en": "任務説明_ID53"
+    },
+    {
+      "index": 54,
+      "id": 54,
+      "jp": "任務説明_ID54",
+      "en_original": "任務説明_ID54",
+      "en": "任務説明_ID54"
+    },
+    {
+      "index": 55,
+      "id": 55,
+      "jp": "任務説明_ID55",
+      "en_original": "任務説明_ID55",
+      "en": "任務説明_ID55"
+    },
+    {
+      "index": 56,
+      "id": 56,
+      "jp": "任務説明_ID56",
+      "en_original": "任務説明_ID56",
+      "en": "任務説明_ID56"
+    },
+    {
+      "index": 57,
+      "id": 57,
+      "jp": "任務説明_ID57",
+      "en_original": "任務説明_ID57",
+      "en": "任務説明_ID57"
+    },
+    {
+      "index": 58,
+      "id": 58,
+      "jp": "任務説明_ID58",
+      "en_original": "任務説明_ID58",
+      "en": "任務説明_ID58"
+    },
+    {
+      "index": 59,
+      "id": 59,
+      "jp": "任務説明_ID59",
+      "en_original": "任務説明_ID59",
+      "en": "任務説明_ID59"
+    },
+    {
+      "index": 60,
+      "id": 60,
+      "jp": "任務説明_ID60",
+      "en_original": "任務説明_ID60",
+      "en": "任務説明_ID60"
+    },
+    {
+      "index": 61,
+      "id": 61,
+      "jp": "任務説明_ID61",
+      "en_original": "任務説明_ID61",
+      "en": "任務説明_ID61"
+    },
+    {
+      "index": 62,
+      "id": 62,
+      "jp": "任務説明_ID62",
+      "en_original": "任務説明_ID62",
+      "en": "任務説明_ID62"
+    },
+    {
+      "index": 63,
+      "id": 63,
+      "jp": "任務説明_ID63",
+      "en_original": "任務説明_ID63",
+      "en": "任務説明_ID63"
+    },
+    {
+      "index": 64,
+      "id": 64,
+      "jp": "任務説明_ID64",
+      "en_original": "任務説明_ID64",
+      "en": "任務説明_ID64"
+    },
+    {
+      "index": 65,
+      "id": 65,
+      "jp": "任務説明_ID65",
+      "en_original": "任務説明_ID65",
+      "en": "任務説明_ID65"
+    },
+    {
+      "index": 66,
+      "id": 66,
+      "jp": "任務説明_ID66",
+      "en_original": "任務説明_ID66",
+      "en": "任務説明_ID66"
+    },
+    {
+      "index": 67,
+      "id": 67,
+      "jp": "任務説明_ID67",
+      "en_original": "任務説明_ID67",
+      "en": "任務説明_ID67"
+    },
+    {
+      "index": 68,
+      "id": 68,
+      "jp": "任務説明_ID68",
+      "en_original": "任務説明_ID68",
+      "en": "任務説明_ID68"
+    },
+    {
+      "index": 69,
+      "id": 69,
+      "jp": "任務説明_ID69",
+      "en_original": "任務説明_ID69",
+      "en": "任務説明_ID69"
+    },
+    {
+      "index": 70,
+      "id": 70,
+      "jp": "任務説明_ID70",
+      "en_original": "任務説明_ID70",
+      "en": "任務説明_ID70"
+    },
+    {
+      "index": 71,
+      "id": 71,
+      "jp": "任務説明_ID71",
+      "en_original": "任務説明_ID71",
+      "en": "任務説明_ID71"
+    },
+    {
+      "index": 72,
+      "id": 72,
+      "jp": "任務説明_ID72",
+      "en_original": "任務説明_ID72",
+      "en": "任務説明_ID72"
+    },
+    {
+      "index": 73,
+      "id": 73,
+      "jp": "任務説明_ID73",
+      "en_original": "任務説明_ID73",
+      "en": "任務説明_ID73"
+    },
+    {
+      "index": 74,
+      "id": 74,
+      "jp": "任務説明_ID74",
+      "en_original": "任務説明_ID74",
+      "en": "任務説明_ID74"
+    },
+    {
+      "index": 75,
+      "id": 75,
+      "jp": "任務説明_ID75",
+      "en_original": "任務説明_ID75",
+      "en": "任務説明_ID75"
+    },
+    {
+      "index": 76,
+      "id": 76,
+      "jp": "任務説明_ID76",
+      "en_original": "任務説明_ID76",
+      "en": "任務説明_ID76"
+    },
+    {
+      "index": 77,
+      "id": 77,
+      "jp": "任務説明_ID77",
+      "en_original": "任務説明_ID77",
+      "en": "任務説明_ID77"
+    },
+    {
+      "index": 78,
+      "id": 78,
+      "jp": "任務説明_ID78",
+      "en_original": "任務説明_ID78",
+      "en": "任務説明_ID78"
+    },
+    {
+      "index": 79,
+      "id": 79,
+      "jp": "任務説明_ID79",
+      "en_original": "任務説明_ID79",
+      "en": "任務説明_ID79"
+    },
+    {
+      "index": 80,
+      "id": 80,
+      "jp": "任務説明_ID80",
+      "en_original": "任務説明_ID80",
+      "en": "任務説明_ID80"
+    },
+    {
+      "index": 81,
+      "id": 81,
+      "jp": "任務説明_ID81",
+      "en_original": "任務説明_ID81",
+      "en": "任務説明_ID81"
+    },
+    {
+      "index": 82,
+      "id": 82,
+      "jp": "任務説明_ID82",
+      "en_original": "任務説明_ID82",
+      "en": "任務説明_ID82"
+    },
+    {
+      "index": 83,
+      "id": 83,
+      "jp": "任務説明_ID83",
+      "en_original": "任務説明_ID83",
+      "en": "任務説明_ID83"
+    },
+    {
+      "index": 84,
+      "id": 84,
+      "jp": "任務説明_ID84",
+      "en_original": "任務説明_ID84",
+      "en": "任務説明_ID84"
+    },
+    {
+      "index": 85,
+      "id": 85,
+      "jp": "任務説明_ID85",
+      "en_original": "任務説明_ID85",
+      "en": "任務説明_ID85"
+    },
+    {
+      "index": 86,
+      "id": 86,
+      "jp": "任務説明_ID86",
+      "en_original": "任務説明_ID86",
+      "en": "任務説明_ID86"
+    },
+    {
+      "index": 87,
+      "id": 87,
+      "jp": "任務説明_ID87",
+      "en_original": "任務説明_ID87",
+      "en": "任務説明_ID87"
+    },
+    {
+      "index": 88,
+      "id": 88,
+      "jp": "任務説明_ID88",
+      "en_original": "任務説明_ID88",
+      "en": "任務説明_ID88"
+    },
+    {
+      "index": 89,
+      "id": 89,
+      "jp": "任務説明_ID89",
+      "en_original": "任務説明_ID89",
+      "en": "任務説明_ID89"
+    },
+    {
+      "index": 90,
+      "id": 90,
+      "jp": "任務説明_ID90",
+      "en_original": "任務説明_ID90",
+      "en": "任務説明_ID90"
+    },
+    {
+      "index": 91,
+      "id": 91,
+      "jp": "任務説明_ID91",
+      "en_original": "任務説明_ID91",
+      "en": "任務説明_ID91"
+    },
+    {
+      "index": 92,
+      "id": 92,
+      "jp": "任務説明_ID92",
+      "en_original": "任務説明_ID92",
+      "en": "任務説明_ID92"
+    },
+    {
+      "index": 93,
+      "id": 93,
+      "jp": "任務説明_ID93",
+      "en_original": "任務説明_ID93",
+      "en": "任務説明_ID93"
+    },
+    {
+      "index": 94,
+      "id": 94,
+      "jp": "任務説明_ID94",
+      "en_original": "任務説明_ID94",
+      "en": "任務説明_ID94"
+    },
+    {
+      "index": 95,
+      "id": 95,
+      "jp": "任務説明_ID95",
+      "en_original": "任務説明_ID95",
+      "en": "任務説明_ID95"
+    },
+    {
+      "index": 96,
+      "id": 96,
+      "jp": "任務説明_ID96",
+      "en_original": "任務説明_ID96",
+      "en": "任務説明_ID96"
+    },
+    {
+      "index": 97,
+      "id": 97,
+      "jp": "任務説明_ID97",
+      "en_original": "任務説明_ID97",
+      "en": "任務説明_ID97"
+    },
+    {
+      "index": 98,
+      "id": 98,
+      "jp": "任務説明_ID98",
+      "en_original": "任務説明_ID98",
+      "en": "任務説明_ID98"
+    },
+    {
+      "index": 99,
+      "id": 99,
+      "jp": "任務説明_ID99",
+      "en_original": "任務説明_ID99",
+      "en": "任務説明_ID99"
+    },
+    {
+      "index": 100,
+      "id": 100,
+      "jp": "学炎祭前だけど、ちょっとくらい\n遊んだっていいよね？【美野里】",
+      "en_original": "We can still squeeze a little play time\nin, right? —Minori",
+      "en": "We can still squeeze a little play time\nin, right? —Minori"
+    },
+    {
+      "index": 101,
+      "id": 101,
+      "jp": "おもちゃを片づけない悪い子は\n厳しくお仕置きじゃ！【夜桜】",
+      "en_original": "Kid or not, you slack on cleanup duty,\nyou get punished! —Yozakura",
+      "en": "Kid or not, you slack on cleanup duty,\nyou get punished! —Yozakura"
+    },
+    {
+      "index": 102,
+      "id": 102,
+      "jp": "秘伝忍法！　南都撲殺剣！\nきさまはもう散っている。【叢】",
+      "en_original": "Secret Ninja Art! Nanto Mosatsuken!\nYou're already done. —Murakumo",
+      "en": "Secret Ninja Art! Nanto Mosatsuken!\nYou're already done. —Murakumo"
+    },
+    {
+      "index": 103,
+      "id": 103,
+      "jp": "悪は善をも蝕む存在だとは……。\n一刻も早く滅ぼさねば。【雪泉】",
+      "en_original": "I must destroy evil before any trace of\nit can spread. —Yumi",
+      "en": "I must destroy evil before any trace of\nit can spread. —Yumi"
+    },
+    {
+      "index": 104,
+      "id": 104,
+      "jp": "みのりはちゃんと大人だから、\n忍ごっこできるもん！【美野里】",
+      "en_original": "I'm so mature, I can play shinobi now!\n—Minori",
+      "en": "I'm so mature, I can play shinobi now!\n—Minori"
+    },
+    {
+      "index": 105,
+      "id": 105,
+      "jp": "あたしの相手ってどんな子だろ？\n可愛いアクセ好きかな？【四季】",
+      "en_original": "So this girl I'm gonna fight, like, how\ndoes she accessorize? —Shiki",
+      "en": "So this girl I'm gonna fight, like, how\ndoes she accessorize? —Shiki"
+    },
+    {
+      "index": 106,
+      "id": 106,
+      "jp": "我の相手は鳳凰財閥の令嬢……。\n思い出したくもない……。【叢】",
+      "en_original": "A child of the Houou Organization...\nWhat a headache. —Murakumo",
+      "en": "A child of the Houou Organization...\nWhat a headache. —Murakumo"
+    },
+    {
+      "index": 107,
+      "id": 107,
+      "jp": "半蔵学院の不純な忍共は\nわしが叩き直します！【夜桜】",
+      "en_original": "I'll punish those filthy-minded Hanzō\nshinobi! —Yozakura",
+      "en": "I'll punish those filthy-minded Hanzō\nshinobi! —Yozakura"
+    },
+    {
+      "index": 108,
+      "id": 108,
+      "jp": "私は決して認めない……。\n悪を認める善忍を……。【雪泉】",
+      "en_original": "No true good shinobi can ever accept\nevil! —Yumi",
+      "en": "No true good shinobi can ever accept\nevil! —Yumi"
+    },
+    {
+      "index": 109,
+      "id": 109,
+      "jp": "悪を知る必要など無い……。\n存在そのものが罪だから。【叢】",
+      "en_original": "Evil exists, and it shouldn't exist. End\nof story. —Murakumo",
+      "en": "Evil exists, and it shouldn't exist. End\nof story. —Murakumo"
+    },
+    {
+      "index": 110,
+      "id": 110,
+      "jp": "人を見た目で判断する奴って\nろくな奴じゃないよね。【四季】",
+      "en_original": "People are, like, so judgmental. It's\ndouchey. —Shiki",
+      "en": "People are, like, so judgmental. It's\ndouchey. —Shiki"
+    },
+    {
+      "index": 111,
+      "id": 111,
+      "jp": "悪は悪い！　理屈じゃなく無くて\nそう決まってるんじゃ！【夜桜】",
+      "en_original": "Evil's evil. You can't reason with it!\n—Yozakura",
+      "en": "Evil's evil. You can't reason with it!\n—Yozakura"
+    },
+    {
+      "index": 112,
+      "id": 112,
+      "jp": "悪忍ってどんな生活してるの？\nだれか知らないかな？【美野里】",
+      "en_original": "How do evil shinobi live? Does anyone\nknow? —Minori",
+      "en": "How do evil shinobi live? Does anyone\nknow? —Minori"
+    },
+    {
+      "index": 113,
+      "id": 113,
+      "jp": "悪を滅ぼす事が善の生きる道！\nその道を突き進むのみ！【雪泉】",
+      "en_original": "I will advance the cause of good by\ndestroying evil! —Yumi",
+      "en": "I will advance the cause of good by\ndestroying evil! —Yumi"
+    },
+    {
+      "index": 114,
+      "id": 114,
+      "jp": "あたしって意外と本読むんだ♪\n漫画も小説も雑誌もね♪【四季】",
+      "en_original": "I'll read anything you give me. Books,\ncomics, magazines... —Shiki",
+      "en": "I'll read anything you give me. Books,\ncomics, magazines... —Shiki"
+    },
+    {
+      "index": 115,
+      "id": 115,
+      "jp": "みのりと忍ごっこで遊ぶ人、\nこの指と～まれっ！【美野里】",
+      "en_original": "Anyone wanna play shinobi with me?\nCome on! —Minori",
+      "en": "Anyone wanna play shinobi with me?\nCome on! —Minori"
+    },
+    {
+      "index": 116,
+      "id": 116,
+      "jp": "同郷と言えど、悪忍は悪忍……。\n戦う運命は避けられまい。【叢】",
+      "en_original": "No matter where she's from, she's evil.\nWe must fight. —Murakumo",
+      "en": "No matter where she's from, she's evil.\nWe must fight. —Murakumo"
+    },
+    {
+      "index": 117,
+      "id": 117,
+      "jp": "わしは家族を取り戻すんじゃ！\n立ち止まる暇は無い！【夜桜】",
+      "en_original": "I'll get my family back! I have no time\nto waste! —Yozakura",
+      "en": "I'll get my family back! I have no time\nto waste! —Yozakura"
+    },
+    {
+      "index": 118,
+      "id": 118,
+      "jp": "善と悪は絶対に相容れない！\nそれを証明してみせる！【雪泉】",
+      "en_original": "Good and evil can never be friends! I'll\nprove it! —Yumi",
+      "en": "Good and evil can never be friends! I'll\nprove it! —Yumi"
+    },
+    {
+      "index": 119,
+      "id": 119,
+      "jp": "本当の大人……。\nみのりもなれるかな？【美野里】",
+      "en_original": "I wanna be a grown up! —Minori",
+      "en": "I wanna be a grown up! —Minori"
+    },
+    {
+      "index": 120,
+      "id": 120,
+      "jp": "あたしが本当に欲しいもの……。\nそれは……。【四季】",
+      "en_original": "What I want is...ummm... —Shiki",
+      "en": "What I want is...ummm... —Shiki"
+    },
+    {
+      "index": 121,
+      "id": 121,
+      "jp": "自由な……生き方……。\nわしに自由なんて……。【夜桜】",
+      "en_original": "Living freely, huh? Can't do that right\nnow... —Yozakura",
+      "en": "Living freely, huh? Can't do that right\nnow... —Yozakura"
+    },
+    {
+      "index": 122,
+      "id": 122,
+      "jp": "解せぬ……。　善忍が悪忍の為に\n刃を振るうなど……。【叢】",
+      "en_original": "Why would good shinobi fight for evil\nshinobi...? —Murakumo",
+      "en": "Why would good shinobi fight for evil\nshinobi...? —Murakumo"
+    },
+    {
+      "index": 123,
+      "id": 123,
+      "jp": "善と悪……光と影……。\n真実は、戦いの末に。【雪泉】",
+      "en_original": "Good, evil, light, darkness... The battle\nwill bring out the truth. —Yumi",
+      "en": "Good, evil, light, darkness... The battle\nwill bring out the truth. —Yumi"
+    },
+    {
+      "index": 124,
+      "id": 124,
+      "jp": "任務説明_ID124",
+      "en_original": "任務説明_ID124",
+      "en": "任務説明_ID124"
+    },
+    {
+      "index": 125,
+      "id": 125,
+      "jp": "任務説明_ID125",
+      "en_original": "任務説明_ID125",
+      "en": "任務説明_ID125"
+    },
+    {
+      "index": 126,
+      "id": 126,
+      "jp": "任務説明_ID126",
+      "en_original": "任務説明_ID126",
+      "en": "任務説明_ID126"
+    },
+    {
+      "index": 127,
+      "id": 127,
+      "jp": "任務説明_ID127",
+      "en_original": "任務説明_ID127",
+      "en": "任務説明_ID127"
+    },
+    {
+      "index": 128,
+      "id": 128,
+      "jp": "任務説明_ID128",
+      "en_original": "任務説明_ID128",
+      "en": "任務説明_ID128"
+    },
+    {
+      "index": 129,
+      "id": 129,
+      "jp": "任務説明_ID129",
+      "en_original": "任務説明_ID129",
+      "en": "任務説明_ID129"
+    },
+    {
+      "index": 130,
+      "id": 130,
+      "jp": "任務説明_ID130",
+      "en_original": "任務説明_ID130",
+      "en": "任務説明_ID130"
+    },
+    {
+      "index": 131,
+      "id": 131,
+      "jp": "任務説明_ID131",
+      "en_original": "任務説明_ID131",
+      "en": "任務説明_ID131"
+    },
+    {
+      "index": 132,
+      "id": 132,
+      "jp": "任務説明_ID132",
+      "en_original": "任務説明_ID132",
+      "en": "任務説明_ID132"
+    },
+    {
+      "index": 133,
+      "id": 133,
+      "jp": "任務説明_ID133",
+      "en_original": "任務説明_ID133",
+      "en": "任務説明_ID133"
+    },
+    {
+      "index": 134,
+      "id": 134,
+      "jp": "任務説明_ID134",
+      "en_original": "任務説明_ID134",
+      "en": "任務説明_ID134"
+    },
+    {
+      "index": 135,
+      "id": 135,
+      "jp": "任務説明_ID135",
+      "en_original": "任務説明_ID135",
+      "en": "任務説明_ID135"
+    },
+    {
+      "index": 136,
+      "id": 136,
+      "jp": "任務説明_ID136",
+      "en_original": "任務説明_ID136",
+      "en": "任務説明_ID136"
+    },
+    {
+      "index": 137,
+      "id": 137,
+      "jp": "任務説明_ID137",
+      "en_original": "任務説明_ID137",
+      "en": "任務説明_ID137"
+    },
+    {
+      "index": 138,
+      "id": 138,
+      "jp": "任務説明_ID138",
+      "en_original": "任務説明_ID138",
+      "en": "任務説明_ID138"
+    },
+    {
+      "index": 139,
+      "id": 139,
+      "jp": "任務説明_ID139",
+      "en_original": "任務説明_ID139",
+      "en": "任務説明_ID139"
+    },
+    {
+      "index": 140,
+      "id": 140,
+      "jp": "任務説明_ID140",
+      "en_original": "任務説明_ID140",
+      "en": "任務説明_ID140"
+    },
+    {
+      "index": 141,
+      "id": 141,
+      "jp": "任務説明_ID141",
+      "en_original": "任務説明_ID141",
+      "en": "任務説明_ID141"
+    },
+    {
+      "index": 142,
+      "id": 142,
+      "jp": "任務説明_ID142",
+      "en_original": "任務説明_ID142",
+      "en": "任務説明_ID142"
+    },
+    {
+      "index": 143,
+      "id": 143,
+      "jp": "任務説明_ID143",
+      "en_original": "任務説明_ID143",
+      "en": "任務説明_ID143"
+    },
+    {
+      "index": 144,
+      "id": 144,
+      "jp": "任務説明_ID144",
+      "en_original": "任務説明_ID144",
+      "en": "任務説明_ID144"
+    },
+    {
+      "index": 145,
+      "id": 145,
+      "jp": "任務説明_ID145",
+      "en_original": "任務説明_ID145",
+      "en": "任務説明_ID145"
+    },
+    {
+      "index": 146,
+      "id": 146,
+      "jp": "任務説明_ID146",
+      "en_original": "任務説明_ID146",
+      "en": "任務説明_ID146"
+    },
+    {
+      "index": 147,
+      "id": 147,
+      "jp": "任務説明_ID147",
+      "en_original": "任務説明_ID147",
+      "en": "任務説明_ID147"
+    },
+    {
+      "index": 148,
+      "id": 148,
+      "jp": "任務説明_ID148",
+      "en_original": "任務説明_ID148",
+      "en": "任務説明_ID148"
+    },
+    {
+      "index": 149,
+      "id": 149,
+      "jp": "任務説明_ID149",
+      "en_original": "任務説明_ID149",
+      "en": "任務説明_ID149"
+    },
+    {
+      "index": 150,
+      "id": 150,
+      "jp": "任務説明_ID150",
+      "en_original": "任務説明_ID150",
+      "en": "任務説明_ID150"
+    },
+    {
+      "index": 151,
+      "id": 151,
+      "jp": "任務説明_ID151",
+      "en_original": "任務説明_ID151",
+      "en": "任務説明_ID151"
+    },
+    {
+      "index": 152,
+      "id": 152,
+      "jp": "任務説明_ID152",
+      "en_original": "任務説明_ID152",
+      "en": "任務説明_ID152"
+    },
+    {
+      "index": 153,
+      "id": 153,
+      "jp": "任務説明_ID153",
+      "en_original": "任務説明_ID153",
+      "en": "任務説明_ID153"
+    },
+    {
+      "index": 154,
+      "id": 154,
+      "jp": "任務説明_ID154",
+      "en_original": "任務説明_ID154",
+      "en": "任務説明_ID154"
+    },
+    {
+      "index": 155,
+      "id": 155,
+      "jp": "任務説明_ID155",
+      "en_original": "任務説明_ID155",
+      "en": "任務説明_ID155"
+    },
+    {
+      "index": 156,
+      "id": 156,
+      "jp": "任務説明_ID156",
+      "en_original": "任務説明_ID156",
+      "en": "任務説明_ID156"
+    },
+    {
+      "index": 157,
+      "id": 157,
+      "jp": "任務説明_ID157",
+      "en_original": "任務説明_ID157",
+      "en": "任務説明_ID157"
+    },
+    {
+      "index": 158,
+      "id": 158,
+      "jp": "任務説明_ID158",
+      "en_original": "任務説明_ID158",
+      "en": "任務説明_ID158"
+    },
+    {
+      "index": 159,
+      "id": 159,
+      "jp": "任務説明_ID159",
+      "en_original": "任務説明_ID159",
+      "en": "任務説明_ID159"
+    },
+    {
+      "index": 160,
+      "id": 160,
+      "jp": "任務説明_ID160",
+      "en_original": "任務説明_ID160",
+      "en": "任務説明_ID160"
+    },
+    {
+      "index": 161,
+      "id": 161,
+      "jp": "任務説明_ID161",
+      "en_original": "任務説明_ID161",
+      "en": "任務説明_ID161"
+    },
+    {
+      "index": 162,
+      "id": 162,
+      "jp": "任務説明_ID162",
+      "en_original": "任務説明_ID162",
+      "en": "任務説明_ID162"
+    },
+    {
+      "index": 163,
+      "id": 163,
+      "jp": "任務説明_ID163",
+      "en_original": "任務説明_ID163",
+      "en": "任務説明_ID163"
+    },
+    {
+      "index": 164,
+      "id": 164,
+      "jp": "任務説明_ID164",
+      "en_original": "任務説明_ID164",
+      "en": "任務説明_ID164"
+    },
+    {
+      "index": 165,
+      "id": 165,
+      "jp": "任務説明_ID165",
+      "en_original": "任務説明_ID165",
+      "en": "任務説明_ID165"
+    },
+    {
+      "index": 166,
+      "id": 166,
+      "jp": "任務説明_ID166",
+      "en_original": "任務説明_ID166",
+      "en": "任務説明_ID166"
+    },
+    {
+      "index": 167,
+      "id": 167,
+      "jp": "任務説明_ID167",
+      "en_original": "任務説明_ID167",
+      "en": "任務説明_ID167"
+    },
+    {
+      "index": 168,
+      "id": 168,
+      "jp": "任務説明_ID168",
+      "en_original": "任務説明_ID168",
+      "en": "任務説明_ID168"
+    },
+    {
+      "index": 169,
+      "id": 169,
+      "jp": "任務説明_ID169",
+      "en_original": "任務説明_ID169",
+      "en": "任務説明_ID169"
+    },
+    {
+      "index": 170,
+      "id": 170,
+      "jp": "任務説明_ID170",
+      "en_original": "任務説明_ID170",
+      "en": "任務説明_ID170"
+    },
+    {
+      "index": 171,
+      "id": 171,
+      "jp": "任務説明_ID171",
+      "en_original": "任務説明_ID171",
+      "en": "任務説明_ID171"
+    },
+    {
+      "index": 172,
+      "id": 172,
+      "jp": "任務説明_ID172",
+      "en_original": "任務説明_ID172",
+      "en": "任務説明_ID172"
+    },
+    {
+      "index": 173,
+      "id": 173,
+      "jp": "任務説明_ID173",
+      "en_original": "任務説明_ID173",
+      "en": "任務説明_ID173"
+    },
+    {
+      "index": 174,
+      "id": 174,
+      "jp": "任務説明_ID174",
+      "en_original": "任務説明_ID174",
+      "en": "任務説明_ID174"
+    },
+    {
+      "index": 175,
+      "id": 175,
+      "jp": "任務説明_ID175",
+      "en_original": "任務説明_ID175",
+      "en": "任務説明_ID175"
+    },
+    {
+      "index": 176,
+      "id": 176,
+      "jp": "任務説明_ID176",
+      "en_original": "任務説明_ID176",
+      "en": "任務説明_ID176"
+    },
+    {
+      "index": 177,
+      "id": 177,
+      "jp": "任務説明_ID177",
+      "en_original": "任務説明_ID177",
+      "en": "任務説明_ID177"
+    },
+    {
+      "index": 178,
+      "id": 178,
+      "jp": "任務説明_ID178",
+      "en_original": "任務説明_ID178",
+      "en": "任務説明_ID178"
+    },
+    {
+      "index": 179,
+      "id": 179,
+      "jp": "任務説明_ID179",
+      "en_original": "任務説明_ID179",
+      "en": "任務説明_ID179"
+    },
+    {
+      "index": 180,
+      "id": 180,
+      "jp": "任務説明_ID180",
+      "en_original": "任務説明_ID180",
+      "en": "任務説明_ID180"
+    },
+    {
+      "index": 181,
+      "id": 181,
+      "jp": "任務説明_ID181",
+      "en_original": "任務説明_ID181",
+      "en": "任務説明_ID181"
+    },
+    {
+      "index": 182,
+      "id": 182,
+      "jp": "任務説明_ID182",
+      "en_original": "任務説明_ID182",
+      "en": "任務説明_ID182"
+    },
+    {
+      "index": 183,
+      "id": 183,
+      "jp": "任務説明_ID183",
+      "en_original": "任務説明_ID183",
+      "en": "任務説明_ID183"
+    },
+    {
+      "index": 184,
+      "id": 184,
+      "jp": "任務説明_ID184",
+      "en_original": "任務説明_ID184",
+      "en": "任務説明_ID184"
+    },
+    {
+      "index": 185,
+      "id": 185,
+      "jp": "任務説明_ID185",
+      "en_original": "任務説明_ID185",
+      "en": "任務説明_ID185"
+    },
+    {
+      "index": 186,
+      "id": 186,
+      "jp": "任務説明_ID186",
+      "en_original": "任務説明_ID186",
+      "en": "任務説明_ID186"
+    },
+    {
+      "index": 187,
+      "id": 187,
+      "jp": "任務説明_ID187",
+      "en_original": "任務説明_ID187",
+      "en": "任務説明_ID187"
+    },
+    {
+      "index": 188,
+      "id": 188,
+      "jp": "任務説明_ID188",
+      "en_original": "任務説明_ID188",
+      "en": "任務説明_ID188"
+    },
+    {
+      "index": 189,
+      "id": 189,
+      "jp": "任務説明_ID189",
+      "en_original": "任務説明_ID189",
+      "en": "任務説明_ID189"
+    },
+    {
+      "index": 190,
+      "id": 190,
+      "jp": "任務説明_ID190",
+      "en_original": "任務説明_ID190",
+      "en": "任務説明_ID190"
+    },
+    {
+      "index": 191,
+      "id": 191,
+      "jp": "任務説明_ID191",
+      "en_original": "任務説明_ID191",
+      "en": "任務説明_ID191"
+    },
+    {
+      "index": 192,
+      "id": 192,
+      "jp": "任務説明_ID192",
+      "en_original": "任務説明_ID192",
+      "en": "任務説明_ID192"
+    },
+    {
+      "index": 193,
+      "id": 193,
+      "jp": "任務説明_ID193",
+      "en_original": "任務説明_ID193",
+      "en": "任務説明_ID193"
+    },
+    {
+      "index": 194,
+      "id": 194,
+      "jp": "任務説明_ID194",
+      "en_original": "任務説明_ID194",
+      "en": "任務説明_ID194"
+    },
+    {
+      "index": 195,
+      "id": 195,
+      "jp": "任務説明_ID195",
+      "en_original": "任務説明_ID195",
+      "en": "任務説明_ID195"
+    },
+    {
+      "index": 196,
+      "id": 196,
+      "jp": "任務説明_ID196",
+      "en_original": "任務説明_ID196",
+      "en": "任務説明_ID196"
+    },
+    {
+      "index": 197,
+      "id": 197,
+      "jp": "任務説明_ID197",
+      "en_original": "任務説明_ID197",
+      "en": "任務説明_ID197"
+    },
+    {
+      "index": 198,
+      "id": 198,
+      "jp": "任務説明_ID198",
+      "en_original": "任務説明_ID198",
+      "en": "任務説明_ID198"
+    },
+    {
+      "index": 199,
+      "id": 199,
+      "jp": "任務説明_ID199",
+      "en_original": "任務説明_ID199",
+      "en": "任務説明_ID199"
+    },
+    {
+      "index": 200,
+      "id": 200,
+      "jp": "今こそ、蛇女子学園の復興の刻！\nまずは肩慣らしからだ！【雅緋】",
+      "en_original": "Get ready to restore Hebijo Academy!\nBegin warmups! —Miyabi",
+      "en": "Get ready to restore Hebijo Academy!\nBegin warmups! —Miyabi"
+    },
+    {
+      "index": 201,
+      "id": 201,
+      "jp": "なぜ選抜メンバーに５人も……？\nボクと雅緋で充分だよ！【忌夢】",
+      "en_original": "Why do we need five people? Miyabi\nand I are more than enough! —Imu",
+      "en": "Why do we need five people? Miyabi\nand I are more than enough! —Imu"
+    },
+    {
+      "index": 202,
+      "id": 202,
+      "jp": "ボクの妹は昔から不登校でね。\n問題の多い奴さ……。【忌夢】",
+      "en_original": "My sister is withdrawn, so to speak.\nShe has a lot of problems... —Imu",
+      "en": "My sister is withdrawn, so to speak.\nShe has a lot of problems... —Imu"
+    },
+    {
+      "index": 203,
+      "id": 203,
+      "jp": "ここが噂の蛇女子学園ね。\nねぇ、雅緋って奴は居る？【？】",
+      "en_original": "So this is Hebijo? Is there a Miyabi\nhere? —???",
+      "en": "So this is Hebijo? Is there a Miyabi\nhere? —???"
+    },
+    {
+      "index": 204,
+      "id": 204,
+      "jp": "次は両奈ちゃんの出番だよ～♪\n絶対絶対、イジメてね♪【両奈】",
+      "en_original": "Okay, it's my turn! Please, please tease\nme, okay? —Ryōna",
+      "en": "Okay, it's my turn! Please, please tease\nme, okay? —Ryōna"
+    },
+    {
+      "index": 205,
+      "id": 205,
+      "jp": "まずは半蔵学院へのお礼だね♪\n楽しめるといいなぁ～♪【両奈】",
+      "en_original": "Let's pay back Hanzō Academy first!\nI'm gonna enjoy this... —Ryōna",
+      "en": "Let's pay back Hanzō Academy first!\nI'm gonna enjoy this... —Ryōna"
+    },
+    {
+      "index": 206,
+      "id": 206,
+      "jp": "両備は目的を果たすまで\n止まれないの……。【両備】",
+      "en_original": "I can't stop until I accomplish my goal...\n—Ryōbi",
+      "en": "I can't stop until I accomplish my goal...\n—Ryōbi"
+    },
+    {
+      "index": 207,
+      "id": 207,
+      "jp": "初めての任務……怖いな……。\nもう、帰りたいな……。【紫】",
+      "en_original": "The first mission... I'm scared... I\nwanna go home already... —Murasaki",
+      "en": "The first mission... I'm scared... I\nwanna go home already... —Murasaki"
+    },
+    {
+      "index": 208,
+      "id": 208,
+      "jp": "葛城……。　蛇女を潰した恨み、\n晴らさせてもらう！【忌夢】",
+      "en_original": "Katsuragi... I'll make you pay for\ndestroying Hebijo! —Imu",
+      "en": "Katsuragi... I'll make you pay for\ndestroying Hebijo! —Imu"
+    },
+    {
+      "index": 209,
+      "id": 209,
+      "jp": "学生の決闘なんてただの遊びだ。\n忍の本当の敵とは……。【雅緋】",
+      "en_original": "Fighting students is child's play. The\ntrue enemy is... —Miyabi",
+      "en": "Fighting students is child's play. The\ntrue enemy is... —Miyabi"
+    },
+    {
+      "index": 210,
+      "id": 210,
+      "jp": "昔の仲間だろうが関係ない！\n頭に風穴開けてやるわ！【両備】",
+      "en_original": "Ex-classmates or not, I'll shoot holes in\ntheir heads! —Ryōbi",
+      "en": "Ex-classmates or not, I'll shoot holes in\ntheir heads! —Ryōbi"
+    },
+    {
+      "index": 211,
+      "id": 211,
+      "jp": "雅緋の悲願が叶うまで……\n寄り道はしてられない！【忌夢】",
+      "en_original": "Until Miyabi's wish is granted, I can't\nfool around! —Imu",
+      "en": "Until Miyabi's wish is granted, I can't\nfool around! —Imu"
+    },
+    {
+      "index": 212,
+      "id": 212,
+      "jp": "月閃に行くのは久しぶりだな～♪\n……みんな、元気かな？【両奈】",
+      "en_original": "How's Gessen these days? We haven't\nbeen in a while. —Ryōna",
+      "en": "How's Gessen these days? We haven't\nbeen in a while. —Ryōna"
+    },
+    {
+      "index": 213,
+      "id": 213,
+      "jp": "わたしだけのべべたん……。\n今日も一緒だよ……。【紫】",
+      "en_original": "My dear Bebeby... It's you and me again\ntoday... —Murasaki",
+      "en": "My dear Bebeby... It's you and me again\ntoday... —Murasaki"
+    },
+    {
+      "index": 214,
+      "id": 214,
+      "jp": "いよいよ大将戦か……。\n善忍などに私は負けん！【雅緋】",
+      "en_original": "Now for the main event. No good\nshinobi can take me! —Miyabi",
+      "en": "Now for the main event. No good\nshinobi can take me! —Miyabi"
+    },
+    {
+      "index": 215,
+      "id": 215,
+      "jp": "やっと抜忍狩りの任務ね！\n穴だらけにしてやるわ！【両備】",
+      "en_original": "Finally, time to turn those renegades\ninto Swiss cheese! —Ryōbi",
+      "en": "Finally, time to turn those renegades\ninto Swiss cheese! —Ryōbi"
+    },
+    {
+      "index": 216,
+      "id": 216,
+      "jp": "今更、引き返せないんだ……。\n絶対絶対許さない……。【両奈】",
+      "en_original": "It's too late to go back... I will never,\never forgive them... —Ryōna",
+      "en": "It's too late to go back... I will never,\never forgive them... —Ryōna"
+    },
+    {
+      "index": 217,
+      "id": 217,
+      "jp": "わたしは、信じない……。\n絆なんて、信じない……。【紫】",
+      "en_original": "Do people ever really 'bond' with each\nother? I don't... —Murasaki",
+      "en": "Do people ever really 'bond' with each\nother? I don't... —Murasaki"
+    },
+    {
+      "index": 218,
+      "id": 218,
+      "jp": "雅緋……あと一歩だよ……。\nあと少しで悲願が……。【忌夢】",
+      "en_original": "One more step, Miyabi. We're almost\nthere... —Imu",
+      "en": "One more step, Miyabi. We're almost\nthere... —Imu"
+    },
+    {
+      "index": 219,
+      "id": 219,
+      "jp": "蛇女の誇り、今こそ取り戻す！\n待っていろ、焔……！【雅緋】",
+      "en_original": "We'll regain our pride as Hebijo now!\nHere I come, Homura...! —Miyabi",
+      "en": "We'll regain our pride as Hebijo now!\nHere I come, Homura...! —Miyabi"
+    },
+    {
+      "index": 220,
+      "id": 220,
+      "jp": "時計の針は、巻き戻せないの。\nどんな運命であれ……。【両奈】",
+      "en_original": "You can't turn back the clock, even if\nthe clock is wrong... —Ryōna",
+      "en": "You can't turn back the clock, even if\nthe clock is wrong... —Ryōna"
+    },
+    {
+      "index": 221,
+      "id": 221,
+      "jp": "今更、生き方は変えられない。\n引き金を引けば終わる。【両備】",
+      "en_original": "I can't change my ways, but I can pull a\ntrigger... —Ryōbi",
+      "en": "I can't change my ways, but I can pull a\ntrigger... —Ryōbi"
+    },
+    {
+      "index": 222,
+      "id": 222,
+      "jp": "ボクはお前に嫉妬していたんだ。\n紫……許してくれ……。【忌夢】",
+      "en_original": "I've been so jealous of you, Murasaki...\nPlease forgive me... —Imu",
+      "en": "I've been so jealous of you, Murasaki...\nPlease forgive me... —Imu"
+    },
+    {
+      "index": 223,
+      "id": 223,
+      "jp": "忌夢……いままでありがとう。\n今度は私が救う番だ。【雅緋】",
+      "en_original": "You've done so much for me, Imu. Time\nfor me to thank you. —Miyabi",
+      "en": "You've done so much for me, Imu. Time\nfor me to thank you. —Miyabi"
+    },
+    {
+      "index": 224,
+      "id": 224,
+      "jp": "任務説明_ID224",
+      "en_original": "任務説明_ID224",
+      "en": "任務説明_ID224"
+    },
+    {
+      "index": 225,
+      "id": 225,
+      "jp": "任務説明_ID225",
+      "en_original": "任務説明_ID225",
+      "en": "任務説明_ID225"
+    },
+    {
+      "index": 226,
+      "id": 226,
+      "jp": "任務説明_ID226",
+      "en_original": "任務説明_ID226",
+      "en": "任務説明_ID226"
+    },
+    {
+      "index": 227,
+      "id": 227,
+      "jp": "任務説明_ID227",
+      "en_original": "任務説明_ID227",
+      "en": "任務説明_ID227"
+    },
+    {
+      "index": 228,
+      "id": 228,
+      "jp": "任務説明_ID228",
+      "en_original": "任務説明_ID228",
+      "en": "任務説明_ID228"
+    },
+    {
+      "index": 229,
+      "id": 229,
+      "jp": "任務説明_ID229",
+      "en_original": "任務説明_ID229",
+      "en": "任務説明_ID229"
+    },
+    {
+      "index": 230,
+      "id": 230,
+      "jp": "任務説明_ID230",
+      "en_original": "任務説明_ID230",
+      "en": "任務説明_ID230"
+    },
+    {
+      "index": 231,
+      "id": 231,
+      "jp": "任務説明_ID231",
+      "en_original": "任務説明_ID231",
+      "en": "任務説明_ID231"
+    },
+    {
+      "index": 232,
+      "id": 232,
+      "jp": "任務説明_ID232",
+      "en_original": "任務説明_ID232",
+      "en": "任務説明_ID232"
+    },
+    {
+      "index": 233,
+      "id": 233,
+      "jp": "任務説明_ID233",
+      "en_original": "任務説明_ID233",
+      "en": "任務説明_ID233"
+    },
+    {
+      "index": 234,
+      "id": 234,
+      "jp": "任務説明_ID234",
+      "en_original": "任務説明_ID234",
+      "en": "任務説明_ID234"
+    },
+    {
+      "index": 235,
+      "id": 235,
+      "jp": "任務説明_ID235",
+      "en_original": "任務説明_ID235",
+      "en": "任務説明_ID235"
+    },
+    {
+      "index": 236,
+      "id": 236,
+      "jp": "任務説明_ID236",
+      "en_original": "任務説明_ID236",
+      "en": "任務説明_ID236"
+    },
+    {
+      "index": 237,
+      "id": 237,
+      "jp": "任務説明_ID237",
+      "en_original": "任務説明_ID237",
+      "en": "任務説明_ID237"
+    },
+    {
+      "index": 238,
+      "id": 238,
+      "jp": "任務説明_ID238",
+      "en_original": "任務説明_ID238",
+      "en": "任務説明_ID238"
+    },
+    {
+      "index": 239,
+      "id": 239,
+      "jp": "任務説明_ID239",
+      "en_original": "任務説明_ID239",
+      "en": "任務説明_ID239"
+    },
+    {
+      "index": 240,
+      "id": 240,
+      "jp": "任務説明_ID240",
+      "en_original": "任務説明_ID240",
+      "en": "任務説明_ID240"
+    },
+    {
+      "index": 241,
+      "id": 241,
+      "jp": "任務説明_ID241",
+      "en_original": "任務説明_ID241",
+      "en": "任務説明_ID241"
+    },
+    {
+      "index": 242,
+      "id": 242,
+      "jp": "任務説明_ID242",
+      "en_original": "任務説明_ID242",
+      "en": "任務説明_ID242"
+    },
+    {
+      "index": 243,
+      "id": 243,
+      "jp": "任務説明_ID243",
+      "en_original": "任務説明_ID243",
+      "en": "任務説明_ID243"
+    },
+    {
+      "index": 244,
+      "id": 244,
+      "jp": "任務説明_ID244",
+      "en_original": "任務説明_ID244",
+      "en": "任務説明_ID244"
+    },
+    {
+      "index": 245,
+      "id": 245,
+      "jp": "任務説明_ID245",
+      "en_original": "任務説明_ID245",
+      "en": "任務説明_ID245"
+    },
+    {
+      "index": 246,
+      "id": 246,
+      "jp": "任務説明_ID246",
+      "en_original": "任務説明_ID246",
+      "en": "任務説明_ID246"
+    },
+    {
+      "index": 247,
+      "id": 247,
+      "jp": "任務説明_ID247",
+      "en_original": "任務説明_ID247",
+      "en": "任務説明_ID247"
+    },
+    {
+      "index": 248,
+      "id": 248,
+      "jp": "任務説明_ID248",
+      "en_original": "任務説明_ID248",
+      "en": "任務説明_ID248"
+    },
+    {
+      "index": 249,
+      "id": 249,
+      "jp": "任務説明_ID249",
+      "en_original": "任務説明_ID249",
+      "en": "任務説明_ID249"
+    },
+    {
+      "index": 250,
+      "id": 250,
+      "jp": "任務説明_ID250",
+      "en_original": "任務説明_ID250",
+      "en": "任務説明_ID250"
+    },
+    {
+      "index": 251,
+      "id": 251,
+      "jp": "任務説明_ID251",
+      "en_original": "任務説明_ID251",
+      "en": "任務説明_ID251"
+    },
+    {
+      "index": 252,
+      "id": 252,
+      "jp": "任務説明_ID252",
+      "en_original": "任務説明_ID252",
+      "en": "任務説明_ID252"
+    },
+    {
+      "index": 253,
+      "id": 253,
+      "jp": "任務説明_ID253",
+      "en_original": "任務説明_ID253",
+      "en": "任務説明_ID253"
+    },
+    {
+      "index": 254,
+      "id": 254,
+      "jp": "任務説明_ID254",
+      "en_original": "任務説明_ID254",
+      "en": "任務説明_ID254"
+    },
+    {
+      "index": 255,
+      "id": 255,
+      "jp": "任務説明_ID255",
+      "en_original": "任務説明_ID255",
+      "en": "任務説明_ID255"
+    },
+    {
+      "index": 256,
+      "id": 256,
+      "jp": "任務説明_ID256",
+      "en_original": "任務説明_ID256",
+      "en": "任務説明_ID256"
+    },
+    {
+      "index": 257,
+      "id": 257,
+      "jp": "任務説明_ID257",
+      "en_original": "任務説明_ID257",
+      "en": "任務説明_ID257"
+    },
+    {
+      "index": 258,
+      "id": 258,
+      "jp": "任務説明_ID258",
+      "en_original": "任務説明_ID258",
+      "en": "任務説明_ID258"
+    },
+    {
+      "index": 259,
+      "id": 259,
+      "jp": "任務説明_ID259",
+      "en_original": "任務説明_ID259",
+      "en": "任務説明_ID259"
+    },
+    {
+      "index": 260,
+      "id": 260,
+      "jp": "任務説明_ID260",
+      "en_original": "任務説明_ID260",
+      "en": "任務説明_ID260"
+    },
+    {
+      "index": 261,
+      "id": 261,
+      "jp": "任務説明_ID261",
+      "en_original": "任務説明_ID261",
+      "en": "任務説明_ID261"
+    },
+    {
+      "index": 262,
+      "id": 262,
+      "jp": "任務説明_ID262",
+      "en_original": "任務説明_ID262",
+      "en": "任務説明_ID262"
+    },
+    {
+      "index": 263,
+      "id": 263,
+      "jp": "任務説明_ID263",
+      "en_original": "任務説明_ID263",
+      "en": "任務説明_ID263"
+    },
+    {
+      "index": 264,
+      "id": 264,
+      "jp": "任務説明_ID264",
+      "en_original": "任務説明_ID264",
+      "en": "任務説明_ID264"
+    },
+    {
+      "index": 265,
+      "id": 265,
+      "jp": "任務説明_ID265",
+      "en_original": "任務説明_ID265",
+      "en": "任務説明_ID265"
+    },
+    {
+      "index": 266,
+      "id": 266,
+      "jp": "任務説明_ID266",
+      "en_original": "任務説明_ID266",
+      "en": "任務説明_ID266"
+    },
+    {
+      "index": 267,
+      "id": 267,
+      "jp": "任務説明_ID267",
+      "en_original": "任務説明_ID267",
+      "en": "任務説明_ID267"
+    },
+    {
+      "index": 268,
+      "id": 268,
+      "jp": "任務説明_ID268",
+      "en_original": "任務説明_ID268",
+      "en": "任務説明_ID268"
+    },
+    {
+      "index": 269,
+      "id": 269,
+      "jp": "任務説明_ID269",
+      "en_original": "任務説明_ID269",
+      "en": "任務説明_ID269"
+    },
+    {
+      "index": 270,
+      "id": 270,
+      "jp": "任務説明_ID270",
+      "en_original": "任務説明_ID270",
+      "en": "任務説明_ID270"
+    },
+    {
+      "index": 271,
+      "id": 271,
+      "jp": "任務説明_ID271",
+      "en_original": "任務説明_ID271",
+      "en": "任務説明_ID271"
+    },
+    {
+      "index": 272,
+      "id": 272,
+      "jp": "任務説明_ID272",
+      "en_original": "任務説明_ID272",
+      "en": "任務説明_ID272"
+    },
+    {
+      "index": 273,
+      "id": 273,
+      "jp": "任務説明_ID273",
+      "en_original": "任務説明_ID273",
+      "en": "任務説明_ID273"
+    },
+    {
+      "index": 274,
+      "id": 274,
+      "jp": "任務説明_ID274",
+      "en_original": "任務説明_ID274",
+      "en": "任務説明_ID274"
+    },
+    {
+      "index": 275,
+      "id": 275,
+      "jp": "任務説明_ID275",
+      "en_original": "任務説明_ID275",
+      "en": "任務説明_ID275"
+    },
+    {
+      "index": 276,
+      "id": 276,
+      "jp": "任務説明_ID276",
+      "en_original": "任務説明_ID276",
+      "en": "任務説明_ID276"
+    },
+    {
+      "index": 277,
+      "id": 277,
+      "jp": "任務説明_ID277",
+      "en_original": "任務説明_ID277",
+      "en": "任務説明_ID277"
+    },
+    {
+      "index": 278,
+      "id": 278,
+      "jp": "任務説明_ID278",
+      "en_original": "任務説明_ID278",
+      "en": "任務説明_ID278"
+    },
+    {
+      "index": 279,
+      "id": 279,
+      "jp": "任務説明_ID279",
+      "en_original": "任務説明_ID279",
+      "en": "任務説明_ID279"
+    },
+    {
+      "index": 280,
+      "id": 280,
+      "jp": "任務説明_ID280",
+      "en_original": "任務説明_ID280",
+      "en": "任務説明_ID280"
+    },
+    {
+      "index": 281,
+      "id": 281,
+      "jp": "任務説明_ID281",
+      "en_original": "任務説明_ID281",
+      "en": "任務説明_ID281"
+    },
+    {
+      "index": 282,
+      "id": 282,
+      "jp": "任務説明_ID282",
+      "en_original": "任務説明_ID282",
+      "en": "任務説明_ID282"
+    },
+    {
+      "index": 283,
+      "id": 283,
+      "jp": "任務説明_ID283",
+      "en_original": "任務説明_ID283",
+      "en": "任務説明_ID283"
+    },
+    {
+      "index": 284,
+      "id": 284,
+      "jp": "任務説明_ID284",
+      "en_original": "任務説明_ID284",
+      "en": "任務説明_ID284"
+    },
+    {
+      "index": 285,
+      "id": 285,
+      "jp": "任務説明_ID285",
+      "en_original": "任務説明_ID285",
+      "en": "任務説明_ID285"
+    },
+    {
+      "index": 286,
+      "id": 286,
+      "jp": "任務説明_ID286",
+      "en_original": "任務説明_ID286",
+      "en": "任務説明_ID286"
+    },
+    {
+      "index": 287,
+      "id": 287,
+      "jp": "任務説明_ID287",
+      "en_original": "任務説明_ID287",
+      "en": "任務説明_ID287"
+    },
+    {
+      "index": 288,
+      "id": 288,
+      "jp": "任務説明_ID288",
+      "en_original": "任務説明_ID288",
+      "en": "任務説明_ID288"
+    },
+    {
+      "index": 289,
+      "id": 289,
+      "jp": "任務説明_ID289",
+      "en_original": "任務説明_ID289",
+      "en": "任務説明_ID289"
+    },
+    {
+      "index": 290,
+      "id": 290,
+      "jp": "任務説明_ID290",
+      "en_original": "任務説明_ID290",
+      "en": "任務説明_ID290"
+    },
+    {
+      "index": 291,
+      "id": 291,
+      "jp": "任務説明_ID291",
+      "en_original": "任務説明_ID291",
+      "en": "任務説明_ID291"
+    },
+    {
+      "index": 292,
+      "id": 292,
+      "jp": "任務説明_ID292",
+      "en_original": "任務説明_ID292",
+      "en": "任務説明_ID292"
+    },
+    {
+      "index": 293,
+      "id": 293,
+      "jp": "任務説明_ID293",
+      "en_original": "任務説明_ID293",
+      "en": "任務説明_ID293"
+    },
+    {
+      "index": 294,
+      "id": 294,
+      "jp": "任務説明_ID294",
+      "en_original": "任務説明_ID294",
+      "en": "任務説明_ID294"
+    },
+    {
+      "index": 295,
+      "id": 295,
+      "jp": "任務説明_ID295",
+      "en_original": "任務説明_ID295",
+      "en": "任務説明_ID295"
+    },
+    {
+      "index": 296,
+      "id": 296,
+      "jp": "任務説明_ID296",
+      "en_original": "任務説明_ID296",
+      "en": "任務説明_ID296"
+    },
+    {
+      "index": 297,
+      "id": 297,
+      "jp": "任務説明_ID297",
+      "en_original": "任務説明_ID297",
+      "en": "任務説明_ID297"
+    },
+    {
+      "index": 298,
+      "id": 298,
+      "jp": "任務説明_ID298",
+      "en_original": "任務説明_ID298",
+      "en": "任務説明_ID298"
+    },
+    {
+      "index": 299,
+      "id": 299,
+      "jp": "任務説明_ID299",
+      "en_original": "任務説明_ID299",
+      "en": "任務説明_ID299"
+    },
+    {
+      "index": 300,
+      "id": 300,
+      "jp": "最近、みんなたるんでるぞ！\nそんな時こそ実戦訓練だ！【焔】",
+      "en_original": "Everyone seems too soft lately! It's\ntime to do some training! —Homura",
+      "en": "Everyone seems too soft lately! It's\ntime to do some training! —Homura"
+    },
+    {
+      "index": 301,
+      "id": 301,
+      "jp": "野草以外の料理が食べたければ、\nわたくしに勝つことですね！【詠】",
+      "en_original": "Sick of wild grass? Too bad, unless you\nget past me! —Yomi",
+      "en": "Sick of wild grass? Too bad, unless you\nget past me! —Yomi"
+    },
+    {
+      "index": 302,
+      "id": 302,
+      "jp": "あたしの秘密のお楽しみタイムは\n絶対に秘密なんだから！【未来】",
+      "en_original": "My secret fun time is absolutely my\nown! —Mirai",
+      "en": "My secret fun time is absolutely my\nown! —Mirai"
+    },
+    {
+      "index": 303,
+      "id": 303,
+      "jp": "また戦いの日々が始まるのね♪\nテンション上がるぅ♪【春花】",
+      "en_original": "Such fearsome battles lie ahead. How\ninvigorating! —Haruka",
+      "en": "Such fearsome battles lie ahead. How\ninvigorating! —Haruka"
+    },
+    {
+      "index": 304,
+      "id": 304,
+      "jp": "わしには身に覚えのない因縁が\n沢山あるんやね……。【日影】",
+      "en_original": "I seem to have a lot of problems I\ndidn't even know about. —Hikage",
+      "en": "I seem to have a lot of problems I\ndidn't even know about. —Hikage"
+    },
+    {
+      "index": 305,
+      "id": 305,
+      "jp": "みんなの前じゃ恥ずかしくって\n執筆活動なんて……。【未来】",
+      "en_original": "I can't write when people are looking\nat me... —Mirai",
+      "en": "I can't write when people are looking\nat me... —Mirai"
+    },
+    {
+      "index": 306,
+      "id": 306,
+      "jp": "日用品の買い出しはわたくしの役目。\n花嫁修業、楽しいですわ！【詠】",
+      "en_original": "I'll take care of the shopping. Being a\ngood wife is fun! —Yomi",
+      "en": "I'll take care of the shopping. Being a\ngood wife is fun! —Yomi"
+    },
+    {
+      "index": 307,
+      "id": 307,
+      "jp": "私たちは惹かれあう……。\n磁石のSとMの様に。【春花】",
+      "en_original": "We'll come together like steel and\nmagnets. S＆M, if you will. —Haruka",
+      "en": "We'll come together like steel and\nmagnets. S＆M, if you will. —Haruka"
+    },
+    {
+      "index": 308,
+      "id": 308,
+      "jp": "前の忌夢さんめっさ怒ってたな。\n詫びの品でも贈ろかな。【日影】",
+      "en_original": "Imu seemed pretty mad. I should get\nher a present or something. —Hikage",
+      "en": "Imu seemed pretty mad. I should get\nher a present or something. —Hikage"
+    },
+    {
+      "index": 309,
+      "id": 309,
+      "jp": "蛇女の刺客が迫っているようだ。\nそろそろ決着を付けねば。【焔】",
+      "en_original": "We have to stop the Hebijo assassins.\n—Homura",
+      "en": "We have to stop the Hebijo assassins.\n—Homura"
+    },
+    {
+      "index": 310,
+      "id": 310,
+      "jp": "わたくしの故郷である貧民街……。\n何としても守ってみせる！【詠】",
+      "en_original": "The slums are my hometown... I'll\nprotect them at any cost! —Yomi",
+      "en": "The slums are my hometown... I'll\nprotect them at any cost! —Yomi"
+    },
+    {
+      "index": 311,
+      "id": 311,
+      "jp": "わし、会話っちゅうんが苦手や。\n話が噛み合わんくてな。【日影】",
+      "en_original": "Conversations are hard for me. I just\ncan't read people. —Hikage",
+      "en": "Conversations are hard for me. I just\ncan't read people. —Hikage"
+    },
+    {
+      "index": 312,
+      "id": 312,
+      "jp": "最近の言葉って難しいよね。\n流行言葉とか意味不明！【未来】",
+      "en_original": "I hate this modern slang. It's just a\nbunch of gibberish. —Mirai",
+      "en": "I hate this modern slang. It's just a\nbunch of gibberish. —Mirai"
+    },
+    {
+      "index": 313,
+      "id": 313,
+      "jp": "大人の遊びって楽しいわよ♪\nお子様には痛いかもね？【春花】",
+      "en_original": "I love adult games, but they are best\nkept to adults. —Haruka",
+      "en": "I love adult games, but they are best\nkept to adults. —Haruka"
+    },
+    {
+      "index": 314,
+      "id": 314,
+      "jp": "私は飛鳥の為に戦うんじゃない！\n本当に違うからな！【焔】",
+      "en_original": "I'm not fighting for Asuka! Seriously,\nI'm not! —Homura",
+      "en": "I'm not fighting for Asuka! Seriously,\nI'm not! —Homura"
+    },
+    {
+      "index": 315,
+      "id": 315,
+      "jp": "わたくし、食べ物で遊ぶような輩が\n心の底から許せませんの！【詠】",
+      "en_original": "I can't forgive those who play with\ntheir food! —Yomi",
+      "en": "I can't forgive those who play with\ntheir food! —Yomi"
+    },
+    {
+      "index": 316,
+      "id": 316,
+      "jp": "感情がわからんと困る事もある。\n誰か感情を教えて～な。【日影】",
+      "en_original": "Can anyone teach me how feelings are\nsupposed to work? —Hikage",
+      "en": "Can anyone teach me how feelings are\nsupposed to work? —Hikage"
+    },
+    {
+      "index": 317,
+      "id": 317,
+      "jp": "あたしの眼帯には秘密があるの。\n誰も知らない秘密がね。【未来】",
+      "en_original": "There's a secret about my eyepatch\nthat no one knows. —Mirai",
+      "en": "There's a secret about my eyepatch\nthat no one knows. —Mirai"
+    },
+    {
+      "index": 318,
+      "id": 318,
+      "jp": "頼れるお姉さんも疲れるわ……。\nたまには甘えても……。【春花】",
+      "en_original": "It's always Big Sister Haruka to the\nrescue. When's it my turn? —Haruka",
+      "en": "It's always Big Sister Haruka to the\nrescue. When's it my turn? —Haruka"
+    },
+    {
+      "index": 319,
+      "id": 319,
+      "jp": "抜忍の生き方は想像以上に辛い。\nそれでも誇りは失わない！【焔】",
+      "en_original": "This lifestyle's tougher than I thought,\nbut I've got my pride. —Homura",
+      "en": "This lifestyle's tougher than I thought,\nbut I've got my pride. —Homura"
+    },
+    {
+      "index": 320,
+      "id": 320,
+      "jp": "蛇女子学園へ乗り込みますわ！\n妖魔は復活させません！【詠】",
+      "en_original": "We'll assault Hebijo Academy before\nthey revive the yōma! —Yomi",
+      "en": "We'll assault Hebijo Academy before\nthey revive the yōma! —Yomi"
+    },
+    {
+      "index": 321,
+      "id": 321,
+      "jp": "わしには戦う理由があるんや。\n阿呆の目、覚まさんと。【日影】",
+      "en_original": "I've got a reason to fight. I need to\nwake up that dumbass. —Hikage",
+      "en": "I've got a reason to fight. I need to\nwake up that dumbass. —Hikage"
+    },
+    {
+      "index": 322,
+      "id": 322,
+      "jp": "あたしのファンと会うまでは……\nあたしはまだ死ねない！【未来】",
+      "en_original": "I can't die. Not before I've met my fan!\n—Mirai",
+      "en": "I can't die. Not before I've met my fan!\n—Mirai"
+    },
+    {
+      "index": 323,
+      "id": 323,
+      "jp": "私たちは求め合い、満たし合い…\nそして惹かれあう……。【春花】",
+      "en_original": "When her desires meld with mine... Ah,\nsuch satisfaction... —Haruka",
+      "en": "When her desires meld with mine... Ah,\nsuch satisfaction... —Haruka"
+    },
+    {
+      "index": 324,
+      "id": 324,
+      "jp": "道元！　今度こそ貴様を斬り、\n悲劇の連鎖を断ち切る！【焔】",
+      "en_original": "Dōgen! I'll cut you down to end this\nchain of tragedies! —Homura",
+      "en": "Dōgen! I'll cut you down to end this\nchain of tragedies! —Homura"
+    },
+    {
+      "index": 325,
+      "id": 325,
+      "jp": "任務説明_ID325",
+      "en_original": "任務説明_ID325",
+      "en": "任務説明_ID325"
+    },
+    {
+      "index": 326,
+      "id": 326,
+      "jp": "任務説明_ID326",
+      "en_original": "任務説明_ID326",
+      "en": "任務説明_ID326"
+    },
+    {
+      "index": 327,
+      "id": 327,
+      "jp": "任務説明_ID327",
+      "en_original": "任務説明_ID327",
+      "en": "任務説明_ID327"
+    },
+    {
+      "index": 328,
+      "id": 328,
+      "jp": "任務説明_ID328",
+      "en_original": "任務説明_ID328",
+      "en": "任務説明_ID328"
+    },
+    {
+      "index": 329,
+      "id": 329,
+      "jp": "任務説明_ID329",
+      "en_original": "任務説明_ID329",
+      "en": "任務説明_ID329"
+    },
+    {
+      "index": 330,
+      "id": 330,
+      "jp": "任務説明_ID330",
+      "en_original": "任務説明_ID330",
+      "en": "任務説明_ID330"
+    },
+    {
+      "index": 331,
+      "id": 331,
+      "jp": "任務説明_ID331",
+      "en_original": "任務説明_ID331",
+      "en": "任務説明_ID331"
+    },
+    {
+      "index": 332,
+      "id": 332,
+      "jp": "任務説明_ID332",
+      "en_original": "任務説明_ID332",
+      "en": "任務説明_ID332"
+    },
+    {
+      "index": 333,
+      "id": 333,
+      "jp": "任務説明_ID333",
+      "en_original": "任務説明_ID333",
+      "en": "任務説明_ID333"
+    },
+    {
+      "index": 334,
+      "id": 334,
+      "jp": "任務説明_ID334",
+      "en_original": "任務説明_ID334",
+      "en": "任務説明_ID334"
+    },
+    {
+      "index": 335,
+      "id": 335,
+      "jp": "任務説明_ID335",
+      "en_original": "任務説明_ID335",
+      "en": "任務説明_ID335"
+    },
+    {
+      "index": 336,
+      "id": 336,
+      "jp": "任務説明_ID336",
+      "en_original": "任務説明_ID336",
+      "en": "任務説明_ID336"
+    },
+    {
+      "index": 337,
+      "id": 337,
+      "jp": "任務説明_ID337",
+      "en_original": "任務説明_ID337",
+      "en": "任務説明_ID337"
+    },
+    {
+      "index": 338,
+      "id": 338,
+      "jp": "任務説明_ID338",
+      "en_original": "任務説明_ID338",
+      "en": "任務説明_ID338"
+    },
+    {
+      "index": 339,
+      "id": 339,
+      "jp": "任務説明_ID339",
+      "en_original": "任務説明_ID339",
+      "en": "任務説明_ID339"
+    },
+    {
+      "index": 340,
+      "id": 340,
+      "jp": "任務説明_ID340",
+      "en_original": "任務説明_ID340",
+      "en": "任務説明_ID340"
+    },
+    {
+      "index": 341,
+      "id": 341,
+      "jp": "任務説明_ID341",
+      "en_original": "任務説明_ID341",
+      "en": "任務説明_ID341"
+    },
+    {
+      "index": 342,
+      "id": 342,
+      "jp": "任務説明_ID342",
+      "en_original": "任務説明_ID342",
+      "en": "任務説明_ID342"
+    },
+    {
+      "index": 343,
+      "id": 343,
+      "jp": "任務説明_ID343",
+      "en_original": "任務説明_ID343",
+      "en": "任務説明_ID343"
+    },
+    {
+      "index": 344,
+      "id": 344,
+      "jp": "任務説明_ID344",
+      "en_original": "任務説明_ID344",
+      "en": "任務説明_ID344"
+    },
+    {
+      "index": 345,
+      "id": 345,
+      "jp": "任務説明_ID345",
+      "en_original": "任務説明_ID345",
+      "en": "任務説明_ID345"
+    },
+    {
+      "index": 346,
+      "id": 346,
+      "jp": "任務説明_ID346",
+      "en_original": "任務説明_ID346",
+      "en": "任務説明_ID346"
+    },
+    {
+      "index": 347,
+      "id": 347,
+      "jp": "任務説明_ID347",
+      "en_original": "任務説明_ID347",
+      "en": "任務説明_ID347"
+    },
+    {
+      "index": 348,
+      "id": 348,
+      "jp": "任務説明_ID348",
+      "en_original": "任務説明_ID348",
+      "en": "任務説明_ID348"
+    },
+    {
+      "index": 349,
+      "id": 349,
+      "jp": "任務説明_ID349",
+      "en_original": "任務説明_ID349",
+      "en": "任務説明_ID349"
+    },
+    {
+      "index": 350,
+      "id": 350,
+      "jp": "任務説明_ID350",
+      "en_original": "任務説明_ID350",
+      "en": "任務説明_ID350"
+    },
+    {
+      "index": 351,
+      "id": 351,
+      "jp": "任務説明_ID351",
+      "en_original": "任務説明_ID351",
+      "en": "任務説明_ID351"
+    },
+    {
+      "index": 352,
+      "id": 352,
+      "jp": "任務説明_ID352",
+      "en_original": "任務説明_ID352",
+      "en": "任務説明_ID352"
+    },
+    {
+      "index": 353,
+      "id": 353,
+      "jp": "任務説明_ID353",
+      "en_original": "任務説明_ID353",
+      "en": "任務説明_ID353"
+    },
+    {
+      "index": 354,
+      "id": 354,
+      "jp": "任務説明_ID354",
+      "en_original": "任務説明_ID354",
+      "en": "任務説明_ID354"
+    },
+    {
+      "index": 355,
+      "id": 355,
+      "jp": "任務説明_ID355",
+      "en_original": "任務説明_ID355",
+      "en": "任務説明_ID355"
+    },
+    {
+      "index": 356,
+      "id": 356,
+      "jp": "任務説明_ID356",
+      "en_original": "任務説明_ID356",
+      "en": "任務説明_ID356"
+    },
+    {
+      "index": 357,
+      "id": 357,
+      "jp": "任務説明_ID357",
+      "en_original": "任務説明_ID357",
+      "en": "任務説明_ID357"
+    },
+    {
+      "index": 358,
+      "id": 358,
+      "jp": "任務説明_ID358",
+      "en_original": "任務説明_ID358",
+      "en": "任務説明_ID358"
+    },
+    {
+      "index": 359,
+      "id": 359,
+      "jp": "任務説明_ID359",
+      "en_original": "任務説明_ID359",
+      "en": "任務説明_ID359"
+    },
+    {
+      "index": 360,
+      "id": 360,
+      "jp": "任務説明_ID360",
+      "en_original": "任務説明_ID360",
+      "en": "任務説明_ID360"
+    },
+    {
+      "index": 361,
+      "id": 361,
+      "jp": "任務説明_ID361",
+      "en_original": "任務説明_ID361",
+      "en": "任務説明_ID361"
+    },
+    {
+      "index": 362,
+      "id": 362,
+      "jp": "任務説明_ID362",
+      "en_original": "任務説明_ID362",
+      "en": "任務説明_ID362"
+    },
+    {
+      "index": 363,
+      "id": 363,
+      "jp": "任務説明_ID363",
+      "en_original": "任務説明_ID363",
+      "en": "任務説明_ID363"
+    },
+    {
+      "index": 364,
+      "id": 364,
+      "jp": "任務説明_ID364",
+      "en_original": "任務説明_ID364",
+      "en": "任務説明_ID364"
+    },
+    {
+      "index": 365,
+      "id": 365,
+      "jp": "任務説明_ID365",
+      "en_original": "任務説明_ID365",
+      "en": "任務説明_ID365"
+    },
+    {
+      "index": 366,
+      "id": 366,
+      "jp": "任務説明_ID366",
+      "en_original": "任務説明_ID366",
+      "en": "任務説明_ID366"
+    },
+    {
+      "index": 367,
+      "id": 367,
+      "jp": "任務説明_ID367",
+      "en_original": "任務説明_ID367",
+      "en": "任務説明_ID367"
+    },
+    {
+      "index": 368,
+      "id": 368,
+      "jp": "任務説明_ID368",
+      "en_original": "任務説明_ID368",
+      "en": "任務説明_ID368"
+    },
+    {
+      "index": 369,
+      "id": 369,
+      "jp": "任務説明_ID369",
+      "en_original": "任務説明_ID369",
+      "en": "任務説明_ID369"
+    },
+    {
+      "index": 370,
+      "id": 370,
+      "jp": "任務説明_ID370",
+      "en_original": "任務説明_ID370",
+      "en": "任務説明_ID370"
+    },
+    {
+      "index": 371,
+      "id": 371,
+      "jp": "任務説明_ID371",
+      "en_original": "任務説明_ID371",
+      "en": "任務説明_ID371"
+    },
+    {
+      "index": 372,
+      "id": 372,
+      "jp": "任務説明_ID372",
+      "en_original": "任務説明_ID372",
+      "en": "任務説明_ID372"
+    },
+    {
+      "index": 373,
+      "id": 373,
+      "jp": "任務説明_ID373",
+      "en_original": "任務説明_ID373",
+      "en": "任務説明_ID373"
+    },
+    {
+      "index": 374,
+      "id": 374,
+      "jp": "任務説明_ID374",
+      "en_original": "任務説明_ID374",
+      "en": "任務説明_ID374"
+    },
+    {
+      "index": 375,
+      "id": 375,
+      "jp": "任務説明_ID375",
+      "en_original": "任務説明_ID375",
+      "en": "任務説明_ID375"
+    },
+    {
+      "index": 376,
+      "id": 376,
+      "jp": "任務説明_ID376",
+      "en_original": "任務説明_ID376",
+      "en": "任務説明_ID376"
+    },
+    {
+      "index": 377,
+      "id": 377,
+      "jp": "任務説明_ID377",
+      "en_original": "任務説明_ID377",
+      "en": "任務説明_ID377"
+    },
+    {
+      "index": 378,
+      "id": 378,
+      "jp": "任務説明_ID378",
+      "en_original": "任務説明_ID378",
+      "en": "任務説明_ID378"
+    },
+    {
+      "index": 379,
+      "id": 379,
+      "jp": "任務説明_ID379",
+      "en_original": "任務説明_ID379",
+      "en": "任務説明_ID379"
+    },
+    {
+      "index": 380,
+      "id": 380,
+      "jp": "任務説明_ID380",
+      "en_original": "任務説明_ID380",
+      "en": "任務説明_ID380"
+    },
+    {
+      "index": 381,
+      "id": 381,
+      "jp": "任務説明_ID381",
+      "en_original": "任務説明_ID381",
+      "en": "任務説明_ID381"
+    },
+    {
+      "index": 382,
+      "id": 382,
+      "jp": "任務説明_ID382",
+      "en_original": "任務説明_ID382",
+      "en": "任務説明_ID382"
+    },
+    {
+      "index": 383,
+      "id": 383,
+      "jp": "任務説明_ID383",
+      "en_original": "任務説明_ID383",
+      "en": "任務説明_ID383"
+    },
+    {
+      "index": 384,
+      "id": 384,
+      "jp": "任務説明_ID384",
+      "en_original": "任務説明_ID384",
+      "en": "任務説明_ID384"
+    },
+    {
+      "index": 385,
+      "id": 385,
+      "jp": "任務説明_ID385",
+      "en_original": "任務説明_ID385",
+      "en": "任務説明_ID385"
+    },
+    {
+      "index": 386,
+      "id": 386,
+      "jp": "任務説明_ID386",
+      "en_original": "任務説明_ID386",
+      "en": "任務説明_ID386"
+    },
+    {
+      "index": 387,
+      "id": 387,
+      "jp": "任務説明_ID387",
+      "en_original": "任務説明_ID387",
+      "en": "任務説明_ID387"
+    },
+    {
+      "index": 388,
+      "id": 388,
+      "jp": "任務説明_ID388",
+      "en_original": "任務説明_ID388",
+      "en": "任務説明_ID388"
+    },
+    {
+      "index": 389,
+      "id": 389,
+      "jp": "任務説明_ID389",
+      "en_original": "任務説明_ID389",
+      "en": "任務説明_ID389"
+    },
+    {
+      "index": 390,
+      "id": 390,
+      "jp": "任務説明_ID390",
+      "en_original": "任務説明_ID390",
+      "en": "任務説明_ID390"
+    },
+    {
+      "index": 391,
+      "id": 391,
+      "jp": "任務説明_ID391",
+      "en_original": "任務説明_ID391",
+      "en": "任務説明_ID391"
+    },
+    {
+      "index": 392,
+      "id": 392,
+      "jp": "任務説明_ID392",
+      "en_original": "任務説明_ID392",
+      "en": "任務説明_ID392"
+    },
+    {
+      "index": 393,
+      "id": 393,
+      "jp": "任務説明_ID393",
+      "en_original": "任務説明_ID393",
+      "en": "任務説明_ID393"
+    },
+    {
+      "index": 394,
+      "id": 394,
+      "jp": "任務説明_ID394",
+      "en_original": "任務説明_ID394",
+      "en": "任務説明_ID394"
+    },
+    {
+      "index": 395,
+      "id": 395,
+      "jp": "任務説明_ID395",
+      "en_original": "任務説明_ID395",
+      "en": "任務説明_ID395"
+    },
+    {
+      "index": 396,
+      "id": 396,
+      "jp": "任務説明_ID396",
+      "en_original": "任務説明_ID396",
+      "en": "任務説明_ID396"
+    },
+    {
+      "index": 397,
+      "id": 397,
+      "jp": "任務説明_ID397",
+      "en_original": "任務説明_ID397",
+      "en": "任務説明_ID397"
+    },
+    {
+      "index": 398,
+      "id": 398,
+      "jp": "任務説明_ID398",
+      "en_original": "任務説明_ID398",
+      "en": "任務説明_ID398"
+    },
+    {
+      "index": 399,
+      "id": 399,
+      "jp": "任務説明_ID399",
+      "en_original": "任務説明_ID399",
+      "en": "任務説明_ID399"
+    },
+    {
+      "index": 400,
+      "id": 400,
+      "jp": "じっちゃんのお手伝いだよ！\n美味しい具材を集めなきゃ！",
+      "en_original": "I'm helping my grandpa! I need to\ncollect delicious ingredients!",
+      "en": "I'm helping my grandpa! I need to\ncollect delicious ingredients!"
+    },
+    {
+      "index": 401,
+      "id": 401,
+      "jp": "他に美味しいもの持ってる人、\nどこかに居ないかな？",
+      "en_original": "Doesn't anyone have any other\ndelicious food for me?",
+      "en": "Doesn't anyone have any other\ndelicious food for me?"
+    },
+    {
+      "index": 402,
+      "id": 402,
+      "jp": "柳生ちゃんならスルメとか\n持ってそうだよね！",
+      "en_original": "I bet that Yagyū has dried squid!!",
+      "en": "I bet that Yagyū has dried squid!!"
+    },
+    {
+      "index": 403,
+      "id": 403,
+      "jp": "どうせ詠ちゃんなら\n『アレ』、持ってるよね……。",
+      "en_original": "I know Yomi always has some of\n'those' with her, for sure...",
+      "en": "I know Yomi always has some of\n'those' with her, for sure..."
+    },
+    {
+      "index": 404,
+      "id": 404,
+      "jp": "だいぶ食材も集まってきたから\nそろそろ帰ろうかな……。",
+      "en_original": "I think I've collected enough\ningredients. I should go home now...",
+      "en": "I think I've collected enough\ningredients. I should go home now..."
+    },
+    {
+      "index": 405,
+      "id": 405,
+      "jp": "最近、風紀が酷く乱れています！\nここはわたくしの出番のようですね！",
+      "en_original": "I have to show these shinobi students\nthe meaning of morality!",
+      "en": "I have to show these shinobi students\nthe meaning of morality!"
+    },
+    {
+      "index": 406,
+      "id": 406,
+      "jp": "まだまだ風紀は乱れています！\nわたくしは止まりませんわ！",
+      "en_original": "Looks like they still need to be\n'corrected'...",
+      "en": "Looks like they still need to be\n'corrected'..."
+    },
+    {
+      "index": 407,
+      "id": 407,
+      "jp": "海は風紀が乱れる場所！\n海がわたくしを呼んでいますわ！",
+      "en_original": "The waves on the beach are like a\nsiren song. I must stand firm!",
+      "en": "The waves on the beach are like a\nsiren song. I must stand firm!"
+    },
+    {
+      "index": 408,
+      "id": 408,
+      "jp": "不登校も風紀の乱れ！\n登校は学生の義務ですわ！",
+      "en_original": "Cutting class is a violation of a\nstudent's sacred duty!",
+      "en": "Cutting class is a violation of a\nstudent's sacred duty!"
+    },
+    {
+      "index": 409,
+      "id": 409,
+      "jp": "わたくしこそが風紀！\nわたくしこそがルールなのです！",
+      "en_original": "I am law and order!",
+      "en": "I am law and order!"
+    },
+    {
+      "index": 410,
+      "id": 410,
+      "jp": "みんなアタイのセクハラに\n慣れすぎてつまんねぇな……。",
+      "en_original": "Bah, nobody cares when I grope them\nanymore. So boring...",
+      "en": "Bah, nobody cares when I grope them\nanymore. So boring..."
+    },
+    {
+      "index": 411,
+      "id": 411,
+      "jp": "無い乳に用はねぇ！\n次こそはお宝を見つけてやるぜ！",
+      "en_original": "I'm looking for a treasure, not some\nwashboard chest!",
+      "en": "I'm looking for a treasure, not some\nwashboard chest!"
+    },
+    {
+      "index": 412,
+      "id": 412,
+      "jp": "まだ見ぬぷるんぷるんなお宝が\nこのアタイを待ってるはず！",
+      "en_original": "I'm sure that an undiscovered\nbouncing treasure awaits me!",
+      "en": "I'm sure that an undiscovered\nbouncing treasure awaits me!"
+    },
+    {
+      "index": 413,
+      "id": 413,
+      "jp": "いいねぇ！　いいねぇ！\n新しいおっぱいはやっぱりいい！",
+      "en_original": "Yes! This is what I'm talking about!\nNew boobs are always the best!",
+      "en": "Yes! This is what I'm talking about!\nNew boobs are always the best!"
+    },
+    {
+      "index": 414,
+      "id": 414,
+      "jp": "アタイは絶対に負けない！\nセクハラの道を極めるまでは！",
+      "en_original": "I won't be defeated until I master the\nPath of Sexual Harassment!",
+      "en": "I won't be defeated until I master the\nPath of Sexual Harassment!"
+    },
+    {
+      "index": 415,
+      "id": 415,
+      "jp": "ひばりが行方不明になった……。\n少し厳しくしすぎたようだ……。",
+      "en_original": "Hibari is missing in action... I think I\nwas a bit too hard on her...",
+      "en": "Hibari is missing in action... I think I\nwas a bit too hard on her..."
+    },
+    {
+      "index": 416,
+      "id": 416,
+      "jp": "ひばりが行きそうな所……。\nお菓子に関連した場所か？",
+      "en_original": "Now, where would Hibari have gone?\nSomeplace that sells sweets...?",
+      "en": "Now, where would Hibari have gone?\nSomeplace that sells sweets...?"
+    },
+    {
+      "index": 417,
+      "id": 417,
+      "jp": "そろそろ誕生日のケーキを\n取りにいかねば……。",
+      "en_original": "I should go get Hibari's birthday cake.",
+      "en": "I should go get Hibari's birthday cake."
+    },
+    {
+      "index": 418,
+      "id": 418,
+      "jp": "ひばりの誕生日ケーキは\nなんとしても死守せねば……。",
+      "en_original": "I must protect the cake, at all costs...",
+      "en": "I must protect the cake, at all costs..."
+    },
+    {
+      "index": 419,
+      "id": 419,
+      "jp": "どこにもいない……。\nあとは奴のところしか……。",
+      "en_original": "I still can't find Hibari. The only place\nleft to check is...with him...",
+      "en": "I still can't find Hibari. The only place\nleft to check is...with him..."
+    },
+    {
+      "index": 420,
+      "id": 420,
+      "jp": "ひばり、新しいお友達作りに\n行ってきま～す♪",
+      "en_original": "I'm going to go make friends!",
+      "en": "I'm going to go make friends!"
+    },
+    {
+      "index": 421,
+      "id": 421,
+      "jp": "この調子でもっともっと\nお友達いっぱい作ろ～♪",
+      "en_original": "I'll make a lot more friends!",
+      "en": "I'll make a lot more friends!"
+    },
+    {
+      "index": 422,
+      "id": 422,
+      "jp": "他にもウサちゃんお菓子\n持ってる人居ないかなぁ～？",
+      "en_original": "Where can I find more people that\nhave rabbit-shaped sweets...?",
+      "en": "Where can I find more people that\nhave rabbit-shaped sweets...?"
+    },
+    {
+      "index": 423,
+      "id": 423,
+      "jp": "忍兎が居なくなっちゃった！\nどこ行っちゃったんだろう……？",
+      "en_original": "Ninto has gone somewhere! Where did\nhe go...?",
+      "en": "Ninto has gone somewhere! Where did\nhe go...?"
+    },
+    {
+      "index": 424,
+      "id": 424,
+      "jp": "そろそろ半蔵学院に戻ろうかな。\n柳生ちゃん、探してたかな……？",
+      "en_original": "Better go back to Hanzō. Maybe\nYagyū's been looking for me...?",
+      "en": "Better go back to Hanzō. Maybe\nYagyū's been looking for me...?"
+    },
+    {
+      "index": 425,
+      "id": 425,
+      "jp": "近頃、みんなヘラヘラしすぎだ！\n私にだって鉄板ネタぐらい……。",
+      "en_original": "If everyone's just going to joke\naround, well... I can do that too.",
+      "en": "If everyone's just going to joke\naround, well... I can do that too."
+    },
+    {
+      "index": 426,
+      "id": 426,
+      "jp": "下ネタじゃ参考にならん……。\nもっとまともなネタはないのか？",
+      "en_original": "Nasty jokes aren't my type... Aren't\nthere any normal jokes I can use?",
+      "en": "Nasty jokes aren't my type... Aren't\nthere any normal jokes I can use?"
+    },
+    {
+      "index": 427,
+      "id": 427,
+      "jp": "ものまねはハードルが高すぎる！\nもっと流行のネタとか無いのか？",
+      "en_original": "Impressions are hard! Couldn't I just do\npop culture references?",
+      "en": "Impressions are hard! Couldn't I just do\npop culture references?"
+    },
+    {
+      "index": 428,
+      "id": 428,
+      "jp": "もう一発芸でも何でもいい……。\n私でもできるネタはないのか？",
+      "en_original": "There's got to be some short skit I can\ndo, or something...",
+      "en": "There's got to be some short skit I can\ndo, or something..."
+    },
+    {
+      "index": 429,
+      "id": 429,
+      "jp": "誰か……。　誰でもいい……。\n私にネタを伝授してくれ……。",
+      "en_original": "Please... Is there anyone who can teach\nme funny jokes...? Please...",
+      "en": "Please... Is there anyone who can teach\nme funny jokes...? Please..."
+    },
+    {
+      "index": 430,
+      "id": 430,
+      "jp": "最近みなさん、贅沢しすぎでは？\n贅沢はわたくしが取り締まりますわ！",
+      "en_original": "You're too comfortable. Comfort\nequals vulnerability!",
+      "en": "You're too comfortable. Comfort\nequals vulnerability!"
+    },
+    {
+      "index": 431,
+      "id": 431,
+      "jp": "質素倹約！\n欲しがりません、勝つまでは！",
+      "en_original": "Simplicity is a virtue! Desires are\ndistractions!",
+      "en": "Simplicity is a virtue! Desires are\ndistractions!"
+    },
+    {
+      "index": 432,
+      "id": 432,
+      "jp": "もやしがあればお腹いっぱい！\nもやし以外何もいりませんわ！",
+      "en_original": "Sprouts satisfy our stomachs! We need\nnothing but sprouts!",
+      "en": "Sprouts satisfy our stomachs! We need\nnothing but sprouts!"
+    },
+    {
+      "index": 433,
+      "id": 433,
+      "jp": "無駄無駄無駄無駄無駄無駄無駄\n無駄無駄無駄無駄ばかりですわ！",
+      "en_original": "All you do is waste and waste! Don't\nyou ever save anything?",
+      "en": "All you do is waste and waste! Don't\nyou ever save anything?"
+    },
+    {
+      "index": 434,
+      "id": 434,
+      "jp": "もう……空腹の限界ですわ……。\n何でもいいから食べないと……。",
+      "en_original": "I'm...starving... I need something to\neat...",
+      "en": "I'm...starving... I need something to\neat..."
+    },
+    {
+      "index": 435,
+      "id": 435,
+      "jp": "わし、トキメキっちゅう素敵な\n感情を探しに行ってくるわ。",
+      "en_original": "I need excitement. Something to make\nme...feel.",
+      "en": "I need excitement. Something to make\nme...feel."
+    },
+    {
+      "index": 436,
+      "id": 436,
+      "jp": "う～ん……トキメキっちゅうんは\nどないな気持ちなんやろう……？",
+      "en_original": "So... What's it like to feel excited?",
+      "en": "So... What's it like to feel excited?"
+    },
+    {
+      "index": 437,
+      "id": 437,
+      "jp": "トキメキってどこにあるんや？\nどっかに転がってへんかな？",
+      "en_original": "Where can I find me a thrill? Are there\nany just lyin' around?",
+      "en": "Where can I find me a thrill? Are there\nany just lyin' around?"
+    },
+    {
+      "index": 438,
+      "id": 438,
+      "jp": "わしのトキメキは一体、\nどこにあるんやろうなぁ……？",
+      "en_original": "Where in the world could my thrill\nbe...?",
+      "en": "Where in the world could my thrill\nbe...?"
+    },
+    {
+      "index": 439,
+      "id": 439,
+      "jp": "トキメキっちゅうんは人それぞれ\n違うもんなんやなぁ……。",
+      "en_original": "Different people get thrilled in\ndifferent ways, right?",
+      "en": "Different people get thrilled in\ndifferent ways, right?"
+    },
+    {
+      "index": 440,
+      "id": 440,
+      "jp": "この戦いは絶対に負けられない。\nあたしの命を賭けても。",
+      "en_original": "I must win this battle even if it costs\nme my life.",
+      "en": "I must win this battle even if it costs\nme my life."
+    },
+    {
+      "index": 441,
+      "id": 441,
+      "jp": "レアアイテムは誰にも渡さない！\n特にニワカファンなんかには！",
+      "en_original": "I got the Rare! No one else gets it! Ha!",
+      "en": "I got the Rare! No one else gets it! Ha!"
+    },
+    {
+      "index": 442,
+      "id": 442,
+      "jp": "どいつもこいつもわかってない！\n真のファンは他に居ないの！？",
+      "en_original": "Nobody understands! Aren't there any\nother true fans out there?!",
+      "en": "Nobody understands! Aren't there any\nother true fans out there?!"
+    },
+    {
+      "index": 443,
+      "id": 443,
+      "jp": "次の聖地は人気の名所ね。\nなかなかの激戦になりそうだわ！",
+      "en_original": "The next place is a popular one.\nProbably gonna get rough!",
+      "en": "The next place is a popular one.\nProbably gonna get rough!"
+    },
+    {
+      "index": 444,
+      "id": 444,
+      "jp": "次のアイテムは誰にも渡さない！\n例え堕落サイドに落ちても……。",
+      "en_original": "The next item's mine, even if I have to\ntake it by force!",
+      "en": "The next item's mine, even if I have to\ntake it by force!"
+    },
+    {
+      "index": 445,
+      "id": 445,
+      "jp": "新しいお薬が出来たわ！\n早く誰かで実験しなくちゃ♪",
+      "en_original": "The new medicine is done! I should\ntest it on someone...",
+      "en": "The new medicine is done! I should\ntest it on someone..."
+    },
+    {
+      "index": 446,
+      "id": 446,
+      "jp": "次の実験台は……。\n半蔵のあの子なんてどうかしら？",
+      "en_original": "My next subject will be...how about\nthat girl from Hanzō Academy?",
+      "en": "My next subject will be...how about\nthat girl from Hanzō Academy?"
+    },
+    {
+      "index": 447,
+      "id": 447,
+      "jp": "もっと真面目な子で試したいわ。\nどこかに委員長的な子は……？",
+      "en_original": "I need a reliable guinea pig. Like a class\nrep...",
+      "en": "I need a reliable guinea pig. Like a class\nrep..."
+    },
+    {
+      "index": 448,
+      "id": 448,
+      "jp": "なかなかいい調子ね♪\n色んな子で遊びたいわ♪",
+      "en_original": "So far, the tests are promising, but I\nneed more girl subjects...",
+      "en": "So far, the tests are promising, but I\nneed more girl subjects..."
+    },
+    {
+      "index": 449,
+      "id": 449,
+      "jp": "もっとわたしを楽しませてくれる子は\n居ないのかしら……？",
+      "en_original": "Isn't there anyone who can satisfy\nme...?",
+      "en": "Isn't there anyone who can satisfy\nme...?"
+    },
+    {
+      "index": 450,
+      "id": 450,
+      "jp": "正義とは何か……？\n善忍として見つけてみせます！",
+      "en_original": "What is righteousness...? As a good\nshinobi, I must know!",
+      "en": "What is righteousness...? As a good\nshinobi, I must know!"
+    },
+    {
+      "index": 451,
+      "id": 451,
+      "jp": "正義の形は１つのはず……。\n私が信ずる正義はどこに……？",
+      "en_original": "Where can I find the one true meaning\nof righteousness?",
+      "en": "Where can I find the one true meaning\nof righteousness?"
+    },
+    {
+      "index": 452,
+      "id": 452,
+      "jp": "お金も色気も正義では無いはず！\n真の正義を探さなくては！",
+      "en_original": "It isn't money or looks... Whatever it\nis, I need to find it!",
+      "en": "It isn't money or looks... Whatever it\nis, I need to find it!"
+    },
+    {
+      "index": 453,
+      "id": 453,
+      "jp": "正義のあり方は時代と共に\n移り変わるようです……。",
+      "en_original": "It seems righteousness varies from one\nera to the next...",
+      "en": "It seems righteousness varies from one\nera to the next..."
+    },
+    {
+      "index": 454,
+      "id": 454,
+      "jp": "私……正義というものが\nわからなくなってきました……。",
+      "en_original": "Righteousness...is a most confusing\nconcept.",
+      "en": "Righteousness...is a most confusing\nconcept."
+    },
+    {
+      "index": 455,
+      "id": 455,
+      "jp": "我の面は弱き心を隠す鎧……。\n面なくしてはか弱き乙女なり。",
+      "en_original": "My mask is like armor for my stupid,\nfragile heart...",
+      "en": "My mask is like armor for my stupid,\nfragile heart..."
+    },
+    {
+      "index": 456,
+      "id": 456,
+      "jp": "あぁっ……我のお面が……！\n早く取り戻さないと死んじゃう！",
+      "en_original": "M-My mask...! I have to get it back, or I\nwill die!",
+      "en": "M-My mask...! I have to get it back, or I\nwill die!"
+    },
+    {
+      "index": 457,
+      "id": 457,
+      "jp": "みんなに素顔を見られたら……。\nあぁっ……！　恥ずかしいぃっ！",
+      "en_original": "If people see my f-face... Ahhh...! I'm\nso embarrassed!",
+      "en": "If people see my f-face... Ahhh...! I'm\nso embarrassed!"
+    },
+    {
+      "index": 458,
+      "id": 458,
+      "jp": "可愛いなんてお世辞は不要です！\n早くお面を返してください！",
+      "en_original": "I don't need any f-flattery! Just give\nme my mask back!",
+      "en": "I don't need any f-flattery! Just give\nme my mask back!"
+    },
+    {
+      "index": 459,
+      "id": 459,
+      "jp": "お面……。　お面……。\nお面……。　お面……。",
+      "en_original": "My mask... My mask... My mask... My\nmask...",
+      "en": "My mask... My mask... My mask... My\nmask..."
+    },
+    {
+      "index": 460,
+      "id": 460,
+      "jp": "わしの武器は両の拳のみ。\nどんな相手もこの拳で打ち砕く！",
+      "en_original": "My fists are all I need to crush my\nenemies!",
+      "en": "My fists are all I need to crush my\nenemies!"
+    },
+    {
+      "index": 461,
+      "id": 461,
+      "jp": "飛び道具にも必ず隙はある！\nわしの拳を受けてみい！",
+      "en_original": "Long-ranged weapons are weak\nagainst punching!",
+      "en": "Long-ranged weapons are weak\nagainst punching!"
+    },
+    {
+      "index": 462,
+      "id": 462,
+      "jp": "居合術……。　一度、刀使いとは\n勝負してみたかったんじゃ！",
+      "en_original": "I've always wanted to fight a\nquickdraw swordswoman!",
+      "en": "I've always wanted to fight a\nquickdraw swordswoman!"
+    },
+    {
+      "index": 463,
+      "id": 463,
+      "jp": "わしの拳と雅緋さんの妖刀……。\nどちらが強いか勝負じゃ！",
+      "en_original": "My fists and Miyabi's magic sword...\nLet's do this!",
+      "en": "My fists and Miyabi's magic sword...\nLet's do this!"
+    },
+    {
+      "index": 464,
+      "id": 464,
+      "jp": "武器は多ければ強い訳じゃない！\nその六爪、わしの拳で打ち砕く！",
+      "en_original": "Weapons aren't a numbers game. I'll\nbreak all six of your claws!",
+      "en": "Weapons aren't a numbers game. I'll\nbreak all six of your claws!"
+    },
+    {
+      "index": 465,
+      "id": 465,
+      "jp": "ブログのアクセス数アップの為、\n素敵で過激なネタ探しにゴ～♪",
+      "en_original": "I need some clickbait for my blog. Any\nsuper-hot news?",
+      "en": "I need some clickbait for my blog. Any\nsuper-hot news?"
+    },
+    {
+      "index": 466,
+      "id": 466,
+      "jp": "もっとバイオレンスでエッチな\nネタは無いかな～？",
+      "en_original": "Isn't there any news that's more\nviolent and nasty?",
+      "en": "Isn't there any news that's more\nviolent and nasty?"
+    },
+    {
+      "index": 467,
+      "id": 467,
+      "jp": "やっぱみんなキャラ濃いわ～！\nマジでリスペクトするわ～♪",
+      "en_original": "Everybody is so cool! I seriously\nrespect them!",
+      "en": "Everybody is so cool! I seriously\nrespect them!"
+    },
+    {
+      "index": 468,
+      "id": 468,
+      "jp": "蛇女の雅緋ってイケメンだし、\n女子のアクセス数稼げるかも♪",
+      "en_original": "Miyabi's so hunky, I can get the girls to\nclick all over her!",
+      "en": "Miyabi's so hunky, I can get the girls to\nclick all over her!"
+    },
+    {
+      "index": 469,
+      "id": 469,
+      "jp": "もう十分ネタは集まったし、\nブログにアゲちゃおうかな～♪",
+      "en_original": "I got lotsa news to post now! Time to\nupload it all to my blog.",
+      "en": "I got lotsa news to post now! Time to\nupload it all to my blog."
+    },
+    {
+      "index": 470,
+      "id": 470,
+      "jp": "みのりのお菓子が無いよ～！\nみんなにお菓子貰いに行こ～♪",
+      "en_original": "I ran out of sweets! I'll have to go get\nsome from other people now.",
+      "en": "I ran out of sweets! I'll have to go get\nsome from other people now."
+    },
+    {
+      "index": 471,
+      "id": 471,
+      "jp": "みのりお腹空いた～！\nもっといっぱいお菓子頂戴！",
+      "en_original": "I'm hungry! Give me candy!",
+      "en": "I'm hungry! Give me candy!"
+    },
+    {
+      "index": 472,
+      "id": 472,
+      "jp": "誰かウサちゃんキャンディーとか\n持ってる子いないかな～？",
+      "en_original": "Does anyone have any rabbit-shaped\ncandies?",
+      "en": "Does anyone have any rabbit-shaped\ncandies?"
+    },
+    {
+      "index": 473,
+      "id": 473,
+      "jp": "甘い物って幸せだなぁ～♪\n虫歯が怖いけど……。",
+      "en_original": "Eating sweets is like eating happiness!\nBut with cavities!",
+      "en": "Eating sweets is like eating happiness!\nBut with cavities!"
+    },
+    {
+      "index": 474,
+      "id": 474,
+      "jp": "もっとちゃんとした\n美味しいお菓子が食べたいよ～！",
+      "en_original": "The best sweets are traditional AND\nyummy! Tradummy!",
+      "en": "The best sweets are traditional AND\nyummy! Tradummy!"
+    },
+    {
+      "index": 475,
+      "id": 475,
+      "jp": "最近、私をイケメンのように扱う\n女子が増えてきて困るのだ……。",
+      "en_original": "Why do other girls think of me as\n'handsome'?",
+      "en": "Why do other girls think of me as\n'handsome'?"
+    },
+    {
+      "index": 476,
+      "id": 476,
+      "jp": "まったく、どいつもこいつも！\n私は正真正銘の女だ！",
+      "en_original": "Seriously! What's wrong with them?!\nI'm a girl, every inch of me!",
+      "en": "Seriously! What's wrong with them?!\nI'm a girl, every inch of me!"
+    },
+    {
+      "index": 477,
+      "id": 477,
+      "jp": "私のどこが男なんだ！？\n忍学生は男に餓え過ぎだろ！",
+      "en_original": "Do I LOOK like a man? How desperate\nARE you fools?",
+      "en": "Do I LOOK like a man? How desperate\nARE you fools?"
+    },
+    {
+      "index": 478,
+      "id": 478,
+      "jp": "一体、どうすれば……。\n私は女になれるのだ……？",
+      "en_original": "So, what do I do about it? How can I be\nmore feminine?",
+      "en": "So, what do I do about it? How can I be\nmore feminine?"
+    },
+    {
+      "index": 479,
+      "id": 479,
+      "jp": "忌夢……あいつなら……。\nあいつなら本当の私を……。",
+      "en_original": "Imu... She can... She can understand my\ntrue self...",
+      "en": "Imu... She can... She can understand my\ntrue self..."
+    },
+    {
+      "index": 480,
+      "id": 480,
+      "jp": "お願い……。\nお願いだから一人にさせて……。",
+      "en_original": "Please... Please leave me alone...",
+      "en": "Please... Please leave me alone..."
+    },
+    {
+      "index": 481,
+      "id": 481,
+      "jp": "お姉ちゃんも、雅緋さんも……。\nわたしに構わないで……。",
+      "en_original": "Sis... Miyabi... Please leave me alone...",
+      "en": "Sis... Miyabi... Please leave me alone..."
+    },
+    {
+      "index": 482,
+      "id": 482,
+      "jp": "みんな……みんな……。\nわたしの側から居なくなる……。",
+      "en_original": "Everyone... Everyone's leaving me...",
+      "en": "Everyone... Everyone's leaving me..."
+    },
+    {
+      "index": 483,
+      "id": 483,
+      "jp": "……………………。\nわたしなんか、いらない……。",
+      "en_original": "...I guess I'm just worthless...",
+      "en": "...I guess I'm just worthless..."
+    },
+    {
+      "index": 484,
+      "id": 484,
+      "jp": "誰……？\nわたしに話しかけるのは……？",
+      "en_original": "Who...? Who is talking to me...?",
+      "en": "Who...? Who is talking to me...?"
+    },
+    {
+      "index": 485,
+      "id": 485,
+      "jp": "あぁ、雅緋……。　雅緋……。\nどうすればボクのことを……。",
+      "en_original": "Oh, Miyabi... Miyabi...! How can I get\nher...to notice me...?",
+      "en": "Oh, Miyabi... Miyabi...! How can I get\nher...to notice me...?"
+    },
+    {
+      "index": 486,
+      "id": 486,
+      "jp": "ボクももっとしなやかな動きで\n女子力を上げねば！",
+      "en_original": "I should learn to move more like a\nlady.",
+      "en": "I should learn to move more like a\nlady."
+    },
+    {
+      "index": 487,
+      "id": 487,
+      "jp": "葛城に任せてもアテにならん！\nもっとこう、可愛い感じの……。",
+      "en_original": "Relying on Katsuragi was a really bad\nidea! I need something cute...",
+      "en": "Relying on Katsuragi was a really bad\nidea! I need something cute..."
+    },
+    {
+      "index": 488,
+      "id": 488,
+      "jp": "上目遣いに屈託のない笑顔……。\nもっと可愛さを教えてくれ！",
+      "en_original": "That innocent glance... I need to learn\nhow to do that!",
+      "en": "That innocent glance... I need to learn\nhow to do that!"
+    },
+    {
+      "index": 489,
+      "id": 489,
+      "jp": "ボクは可愛くなる！\n可愛くなって雅緋と……。",
+      "en_original": "I'm going to be cute! Then, Miyabi and I\nwill...",
+      "en": "I'm going to be cute! Then, Miyabi and I\nwill..."
+    },
+    {
+      "index": 490,
+      "id": 490,
+      "jp": "どいつもこいつも爆乳ばっか！\nムカつくから撃ち抜いてやる！",
+      "en_original": "All these giant boobs... I just want to\ndeflate them all!",
+      "en": "All these giant boobs... I just want to\ndeflate them all!"
+    },
+    {
+      "index": 491,
+      "id": 491,
+      "jp": "まだまだイライラが収まらない！\n次の八つ当たり相手は……。",
+      "en_original": "I'm still mad! Who should I vent my\nanger on next...?",
+      "en": "I'm still mad! Who should I vent my\nanger on next...?"
+    },
+    {
+      "index": 492,
+      "id": 492,
+      "jp": "まったく、乳のでかい奴は……。\nぷるぷる、ぷるぷる揺らして！",
+      "en_original": "Good Lord, busty people are always\nshaking their boobs so shamelessly!",
+      "en": "Good Lord, busty people are always\nshaking their boobs so shamelessly!"
+    },
+    {
+      "index": 493,
+      "id": 493,
+      "jp": "半蔵学院の飛鳥……。\nアイツなら豊胸術の極意を……？",
+      "en_original": "Asuka... Does she know the Swelling\nMelon technique?",
+      "en": "Asuka... Does she know the Swelling\nMelon technique?"
+    },
+    {
+      "index": 494,
+      "id": 494,
+      "jp": "ついに……ついにこの時が……。\n今こそ貧乳との決別の時……！",
+      "en_original": "Finally... The time has come... Goodbye,\ntiny boobs!",
+      "en": "Finally... The time has come... Goodbye,\ntiny boobs!"
+    },
+    {
+      "index": 495,
+      "id": 495,
+      "jp": "両奈にはご主人さまが必要なの！\n絶対、絶対イジメて欲しいの！",
+      "en_original": "I need a master. Someone to tease\nme...tease me hard!",
+      "en": "I need a master. Someone to tease\nme...tease me hard!"
+    },
+    {
+      "index": 496,
+      "id": 496,
+      "jp": "雅緋ちゃんなら両奈ちゃんに\nひどい事してくれるかも……♪",
+      "en_original": "Miyabi might consider being rough\nwith me... ♪",
+      "en": "Miyabi might consider being rough\nwith me... ♪"
+    },
+    {
+      "index": 497,
+      "id": 497,
+      "jp": "誰か……両奈ちゃんと一緒に\n踊ってくれるご主人さまは……。",
+      "en_original": "Where can I find a master to dance\nwith?",
+      "en": "Where can I find a master to dance\nwith?"
+    },
+    {
+      "index": 498,
+      "id": 498,
+      "jp": "んん～……♪　な～んか素敵な\nご主人さまの匂いがする～♪",
+      "en_original": "Mmm, I smell the presence of my sweet\nmaster!",
+      "en": "Mmm, I smell the presence of my sweet\nmaster!"
+    },
+    {
+      "index": 499,
+      "id": 499,
+      "jp": "ふ～んふふふふふ～ん♪\nご主人～さまは～ど～こなの～？",
+      "en_original": "Oh where, oh where can my sweet\nmaster be? ♪",
+      "en": "Oh where, oh where can my sweet\nmaster be? ♪"
+    },
+    {
+      "index": 500,
+      "id": 500,
+      "jp": "長年世話になった半蔵学院……。\n我も去る時が来たようだ……。",
+      "en_original": "I learned so much at Hanzō\nAcademy...but it's time to leave.",
+      "en": "I learned so much at Hanzō\nAcademy...but it's time to leave."
+    },
+    {
+      "index": 501,
+      "id": 501,
+      "jp": "雲雀！　柳生！　２人共なかなか\nいい面構えになったものだ！",
+      "en_original": "Hibari! Yagyū!  You two have grown.\nIt's quite impressive!",
+      "en": "Hibari! Yagyū!  You two have grown.\nIt's quite impressive!"
+    },
+    {
+      "index": 502,
+      "id": 502,
+      "jp": "斑鳩！　葛城！　貴様ら２人も\n卒業試験に向け、精進するのだ！",
+      "en_original": "Ikaruga! Katsuragi! Start preparing for\nyour graduation test! ",
+      "en": "Ikaruga! Katsuragi! Start preparing for\nyour graduation test! "
+    },
+    {
+      "index": 503,
+      "id": 503,
+      "jp": "飛鳥！　明日の半蔵学院を背負う\nうぬの死の美！　見せてみよ！",
+      "en_original": "Asuka! You represent Hanzō Academy.\nProve your worth!",
+      "en": "Asuka! You represent Hanzō Academy.\nProve your worth!"
+    },
+    {
+      "index": 504,
+      "id": 504,
+      "jp": "今こそ我の卒業試験の刻……！\n我が死の美……いざ咲き乱れん！",
+      "en_original": "It's time to put all my skills to the final\ntest!",
+      "en": "It's time to put all my skills to the final\ntest!"
+    },
+    {
+      "index": 505,
+      "id": 505,
+      "jp": "教師として……忍として……。\n最後の戦いに挑む時が来たか。",
+      "en_original": "As a teacher...and a shinobi...I must\novercome this final challenge.",
+      "en": "As a teacher...and a shinobi...I must\novercome this final challenge."
+    },
+    {
+      "index": 506,
+      "id": 506,
+      "jp": "未来！　詠！　抜忍になろうと\n忍としての誇りを忘れるな！",
+      "en_original": "Mirai! Yomi! Renegades or not, hold\nyour heads high!",
+      "en": "Mirai! Yomi! Renegades or not, hold\nyour heads high!"
+    },
+    {
+      "index": 507,
+      "id": 507,
+      "jp": "日影！　春花！　さあ、来い！\nこの戦いがお前らの卒業試験だ！　",
+      "en_original": "Hikage! Haruka! Bring it on! This battle\nis your graduation test!",
+      "en": "Hikage! Haruka! Bring it on! This battle\nis your graduation test!"
+    },
+    {
+      "index": 508,
+      "id": 508,
+      "jp": "焔！　お前のギラギラした圧力、\n若き頃の大道寺を思い出すぞ！",
+      "en_original": "Homura! Your determination reminds\nme of a young Daidōji.",
+      "en": "Homura! Your determination reminds\nme of a young Daidōji."
+    },
+    {
+      "index": 509,
+      "id": 509,
+      "jp": "今こそ約束を果たそう……。\nいざ、超と呼ばれる死の美たれ！",
+      "en_original": "Let's keep our old promise. Bring on\nthe beauty of death!",
+      "en": "Let's keep our old promise. Bring on\nthe beauty of death!"
+    },
+    {
+      "index": 510,
+      "id": 510,
+      "jp": "任務説明_アーケードID110",
+      "en_original": "任務説明_アーケードID110",
+      "en": "任務説明_アーケードID110"
+    },
+    {
+      "index": 511,
+      "id": 511,
+      "jp": "任務説明_アーケードID111",
+      "en_original": "任務説明_アーケードID111",
+      "en": "任務説明_アーケードID111"
+    },
+    {
+      "index": 512,
+      "id": 512,
+      "jp": "任務説明_アーケードID112",
+      "en_original": "任務説明_アーケードID112",
+      "en": "任務説明_アーケードID112"
+    },
+    {
+      "index": 513,
+      "id": 513,
+      "jp": "任務説明_アーケードID113",
+      "en_original": "任務説明_アーケードID113",
+      "en": "任務説明_アーケードID113"
+    },
+    {
+      "index": 514,
+      "id": 514,
+      "jp": "任務説明_アーケードID114",
+      "en_original": "任務説明_アーケードID114",
+      "en": "任務説明_アーケードID114"
+    },
+    {
+      "index": 515,
+      "id": 515,
+      "jp": "また戦おうって、約束したよね。\nだから……飛鳥、舞い忍びます！",
+      "en_original": "We made a promise to fight again,\nright? So...I will not abide you!",
+      "en": "We made a promise to fight again,\nright? So...I will not abide you!"
+    },
+    {
+      "index": 516,
+      "id": 516,
+      "jp": "決着つけようって、約束したな。\nだから……焔、舞い殉じる！",
+      "en_original": "We promised to fight again, huh? Well,\nthen...let's dance!",
+      "en": "We promised to fight again, huh? Well,\nthen...let's dance!"
+    },
+    {
+      "index": 517,
+      "id": 517,
+      "jp": "③：弱攻撃　④：強攻撃\nタッチ：注視（ロックオン）",
+      "en_original": "③: Weak Attack\n④: Strong Attack\nTouch or ⑤ : Lock on",
+      "en": "③: Weak Attack\n④: Strong Attack\nTouch or ⑤ : Lock on"
+    },
+    {
+      "index": 518,
+      "id": 518,
+      "jp": "②→③：ジャンプ弱攻撃\n②→④：ジャンプ強攻撃",
+      "en_original": "②→③: Weak Aerial Attack\n②→④: Strong Aerial Attack",
+      "en": "②→③: Weak Aerial Attack\n②→④: Strong Aerial Attack"
+    },
+    {
+      "index": 519,
+      "id": 519,
+      "jp": "①（短く）：ショートダッシュ\n①（長く）：ロングダッシュ",
+      "en_original": "①: Short Dash\n①(Hold): Long Dash",
+      "en": "①: Short Dash\n①(Hold): Long Dash"
+    },
+    {
+      "index": 520,
+      "id": 520,
+      "jp": "特定の技で敵を吹き飛ばし、\n緑リングと同時に①で自動追尾、\n追尾後に③で飛翔乱舞",
+      "en_original": "Chase a launched enemy with ①,\nthen perform an Aerial Rave with\n③.",
+      "en": "Chase a launched enemy with ①,\nthen perform an Aerial Rave with\n③."
+    },
+    {
+      "index": 521,
+      "id": 521,
+      "jp": "⑥：リミットブレイク\n（発動時に体力10％消費）",
+      "en_original": "⑥: Limit Break\n(consumes 10% of HP)",
+      "en": "⑥: Limit Break\n(consumes 10% of HP)"
+    },
+    {
+      "index": 522,
+      "id": 522,
+      "jp": "⑬：ガード\n（敵の攻撃に合わせると弾き）",
+      "en_original": "⑬: Guard\n(or, with precise timing, parry)",
+      "en": "⑬: Guard\n(or, with precise timing, parry)"
+    },
+    {
+      "index": 523,
+      "id": 523,
+      "jp": "吹き飛ばされ中に②：空中受身",
+      "en_original": "②, while being thrown: Recover",
+      "en": "②, while being thrown: Recover"
+    },
+    {
+      "index": 524,
+      "id": 524,
+      "jp": "⑤：挑発",
+      "en_original": "Hold ⑤: Taunt",
+      "en": "Hold ⑤: Taunt"
+    },
+    {
+      "index": 525,
+      "id": 525,
+      "jp": "⑫：忍転身\n（忍法ゲージが１本以上必要）",
+      "en_original": "⑫: Shinobi Transformation\n(requires 1 Ninja Art Gauge)",
+      "en": "⑫: Shinobi Transformation\n(requires 1 Ninja Art Gauge)"
+    },
+    {
+      "index": 526,
+      "id": 526,
+      "jp": "⑬＋タッチスクリーン：命駆\n（胸元を開くようにスライド）",
+      "en_original": "⑬ + ④, or ⑬ + touchscreen:\nGo Frantic",
+      "en": "⑬ + ④, or ⑬ + touchscreen:\nGo Frantic"
+    },
+    {
+      "index": 527,
+      "id": 527,
+      "jp": "⑫＋③/④：秘伝忍法\n（忍転身中/命駆中のみ）",
+      "en_original": "⑫ + ③/④, after Transformation\nor while Frantic: Secret Ninja Art",
+      "en": "⑫ + ③/④, after Transformation\nor while Frantic: Secret Ninja Art"
+    },
+    {
+      "index": 528,
+      "id": 528,
+      "jp": "自由にアクションを試して\nみましょう。",
+      "en_original": "Feel free to test out some of\nthese actions now!",
+      "en": "Feel free to test out some of\nthese actions now!"
+    },
+    {
+      "index": 529,
+      "id": 529,
+      "jp": "仮説明_0002",
+      "en_original": "仮説明_0002",
+      "en": "仮説明_0002"
+    },
+    {
+      "index": 530,
+      "id": 530,
+      "jp": "仮説明_0003",
+      "en_original": "仮説明_0003",
+      "en": "仮説明_0003"
+    },
+    {
+      "index": 531,
+      "id": 531,
+      "jp": "仮説明_0004",
+      "en_original": "仮説明_0004",
+      "en": "仮説明_0004"
+    },
+    {
+      "index": 532,
+      "id": 532,
+      "jp": "仮説明_0005",
+      "en_original": "仮説明_0005",
+      "en": "仮説明_0005"
+    },
+    {
+      "index": 533,
+      "id": 533,
+      "jp": "仮説明_0006",
+      "en_original": "仮説明_0006",
+      "en": "仮説明_0006"
+    },
+    {
+      "index": 534,
+      "id": 534,
+      "jp": "仮説明_0007",
+      "en_original": "仮説明_0007",
+      "en": "仮説明_0007"
+    },
+    {
+      "index": 535,
+      "id": 535,
+      "jp": "仮説明_0008",
+      "en_original": "仮説明_0008",
+      "en": "仮説明_0008"
+    },
+    {
+      "index": 536,
+      "id": 536,
+      "jp": "仮説明_0009",
+      "en_original": "仮説明_0009",
+      "en": "仮説明_0009"
+    },
+    {
+      "index": 537,
+      "id": 537,
+      "jp": "仮説明_0010",
+      "en_original": "仮説明_0010",
+      "en": "仮説明_0010"
+    }
+  ]
+}

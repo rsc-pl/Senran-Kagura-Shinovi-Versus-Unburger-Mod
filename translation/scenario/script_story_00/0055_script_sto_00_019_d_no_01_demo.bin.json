@@ -1,0 +1,1004 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0055_script_sto_00_019_d_no_01_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0055_script_sto_00_019_d_no_01_demo.bin/payload.json",
+    "en_sha256": "95f3bbf294884e1b8705ace8e1b6eefffa34c3d987733cc9dab505dcd20d6d29",
+    "jp_sha256": "9b4229af88675799705531b4449b0f724524afd66c218fd32e695073e5b84506",
+    "archive": "script_story_00.cat",
+    "entry": "0055_script_sto_00_019_d_no_01_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771101",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1771101半蔵「がーはっはっは！」\r□",
+      "en_original": "\u0007v1771101\"Ha ha ha ha ha!\"□",
+      "en": "\u0007v1771101\"Ha ha ha ha ha!\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771217",
+          "speaker_key": "kiriya",
+          "speaker": "Kiriya",
+          "speaker_jp": "霧夜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1770451",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kiriya",
+        "Asuka"
+      ],
+      "jp": "桜吹雪とともに、突然、目の前に現れる。\r\n我ながら美麗な演出で登場じゃ。\r▽\n\n\u0007v1771217霧夜「は、半蔵様！？」\r▽\n\n\u0007v1770451飛鳥「じっちゃん！」□",
+      "en_original": "I appear in a burst of flower petals. Great entrance, if I say so\nmyself.▽\n\n\u0007v1771217\"M-Master Hanzō?!\"▽\n\n\u0007v1770451\"Grandpa!\"□",
+      "en": "I appear in a burst of flower petals. Great entrance, if I say so\nmyself.▽\n\n\u0007v1771217\"M-Master Hanzō?!\"▽\n\n\u0007v1770451\"Grandpa!\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771102",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1771102半蔵「うむ」▽\n\nワシはぐるりとその場の面々を見渡した。\n半蔵の\u0007y005n03忍学生のほかに、蛇女の抜忍までいる。▽\n\nみずみずしいボインちゃんばかりで最高の眺めじゃ。\nまあ、霧夜が１人邪魔じゃがな。□",
+      "en_original": "\u0007v1771102\"Well, now.\"▽\n\nI look over every one of them. Not just Hanzō shinobi students\nhere today, but the renegades from Hebijo.▽\n\nTheir boobs are nothing short of miraculous, and there're so\nmany of them all around me. I just wish Kiriya weren't there.□",
+      "en": "\u0007v1771102\"Well, now.\"▽\n\nI look over every one of them. Not just Hanzō shinobi students\nhere today, but the renegades from Hebijo.▽\n\nTheir boobs are nothing short of miraculous, and there're so\nmany of them all around me. I just wish Kiriya weren't there.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "今日、ワシがここにきた理由は１つ。\r▽\n\nそれは寿司屋での話の続きをすることじゃ。□",
+      "en_original": "But that's not the reason I stopped by.▽\n\nI have to tell them the rest of the story I started at the\nrestaurant.□",
+      "en": "But that's not the reason I stopped by.▽\n\nI have to tell them the rest of the story I started at the\nrestaurant.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771103",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1770452",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Asuka"
+      ],
+      "jp": "\u0007v1771103半蔵「……この間の昔話じゃが、覚えているかの」▽\n\n\u0007v1770452飛鳥「うん。じっちゃんの友達だった人のことでしょ」▽\n\n飛鳥たちの視線が一斉にワシの方に向く。▽\n\nおいおいわかるという言葉の意味を、\n今こそ明かさねばならない。□",
+      "en_original": "\u0007v1771103\"...You ladies remember that story I talked about the other\nday?\"▽\n\n\u0007v1770452\"About your friend, right?\"▽\n\nEveryone looks at me.▽\n\nI told them they'd \"find out soon\" what I was talking about.\nNow, it's that time.□",
+      "en": "\u0007v1771103\"...You ladies remember that story I talked about the other\nday?\"▽\n\n\u0007v1770452\"About your friend, right?\"▽\n\nEveryone looks at me.▽\n\nI told them they'd \"find out soon\" what I was talking about.\nNow, it's that time.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771104",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1771104半蔵「ワシのかつての親友……名を\u0007y014n02黒影という」▽\n\r\n黒影という名前に霧夜の目が反応した。\r▽\n\n霧夜の立場なら、当然、知っている名前だろう。\r□",
+      "en_original": "\u0007v1771104\"That friend of mine... His name is \u0007y014n08Kurokage.\"▽\n\nKiriya's eyes go wide as soon as he hears the name.▽\n\nI'm not surprised he knows it, being a teacher and all.□",
+      "en": "\u0007v1771104\"That friend of mine... His name is \u0007y014n08Kurokage.\"▽\n\nKiriya's eyes go wide as soon as he hears the name.▽\n\nI'm not surprised he knows it, being a teacher and all.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771105",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1770453",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Asuka"
+      ],
+      "jp": "\u0007v1771105半蔵「そして、\u0007y002n05月閃女学館の５人は……\n　　　\u0007y014n02黒影の愛弟子たちなんじゃ」▽\r\n\r\n\u0007v1770453飛鳥「えっ？」▽\n\r\n飛鳥たちは一様に驚いた顔をする。\r□",
+      "en_original": "\u0007v1771105\"And those five students from \u0007y002n06Gessen? They're \u0007y014n10Kurokage's\nbeloved disciples.\"▽\n\n\u0007v1770453\"What?\"▽\n\nAll of them seem shocked.□",
+      "en": "\u0007v1771105\"And those five students from \u0007y002n06Gessen? They're \u0007y014n10Kurokage's\nbeloved disciples.\"▽\n\n\u0007v1770453\"What?\"▽\n\nAll of them seem shocked.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "人生というのは不思議なものじゃ。\r\n長く生きていると、とにかくいろいろなことが起こる。\r▽\n\n良き友と出会い、別れ……また別の形で出会う。\r▽\n\nだからこそ、ワシは飛鳥たちにちゃんと話しておかねば\nならんのじゃ。□",
+      "en_original": "Life is a long, strange story, if you manage to stick around for\nit.▽\n\nMeeting a good friend, losing your friend... Meeting up again in\na whole different way...▽\n\nThat's why I have to tell Asuka and the others about this.□",
+      "en": "Life is a long, strange story, if you manage to stick around for\nit.▽\n\nMeeting a good friend, losing your friend... Meeting up again in\na whole different way...▽\n\nThat's why I have to tell Asuka and the others about this.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "純粋すぎた男……\u0007y014n02黒影の話を。\r□",
+      "en_original": "About \u0007y014n08Kurokage, the man who was too pure.□",
+      "en": "About \u0007y014n08Kurokage, the man who was too pure.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y014n02黒影とワシは忍学校時代からのよき友であり、\nライバルじゃった。▽\n\r\n忍学生時代は常に２人で、成績の１位と２位を争っていた。\r\nとは言え、ワシらは忍としては対照的なタイプじゃった。▽\r\n\r\nワシはチームを率いて戦うのを得意とし、\n\u0007y014n02黒影は個人戦で最大の力を発揮した。□",
+      "en_original": "\u0007y014n08Kurokage and I had been good friends and rivals since shinobi\nschool.▽\n\nWe always competed over everything. One of us would always\ncome in first, and the other would always get second. But as\nshinobi, we were completely different.▽\n\nI was a team player, but \u0007y014n08Kurokage was at his best when he\nfought alone.□",
+      "en": "\u0007y014n08Kurokage and I had been good friends and rivals since shinobi\nschool.▽\n\nWe always competed over everything. One of us would always\ncome in first, and the other would always get second. But as\nshinobi, we were completely different.▽\n\nI was a team player, but \u0007y014n08Kurokage was at his best when he\nfought alone.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771234",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "\u0007v1771234黒影「オレは１人が向いている。\n　　　誰かのせいでオレは死にたくないし、\n　　　自分のせいで誰かを死なせたくもない」▽\n\n\u0007y014n02黒影は口を開けばいつもそんなことを言っていた。▽\n\n冷たい言葉のようにもとれるが、逆にワシは\nそこに黒影の優しさを感じていた。□",
+      "en_original": "\u0007v1771234\"I fight better on my own. That way, I'll never die for someone\nelse's mistake, and no one else will ever die for mine.\"▽\n\n\u0007y014n08Kurokage was always talking like that.▽\n\nIt sounded cold-blooded, but I knew it was his way of being\nkind.□",
+      "en": "\u0007v1771234\"I fight better on my own. That way, I'll never die for someone\nelse's mistake, and no one else will ever die for mine.\"▽\n\n\u0007y014n08Kurokage was always talking like that.▽\n\nIt sounded cold-blooded, but I knew it was his way of being\nkind.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "当時は今よりも\u0007y009n02善忍と\u0007y010n02悪忍との抗争が激しかった。\r\n殉職した善忍の話が毎日のように耳に入ってくるほどだった。\r▽\n\nそんな話を聞くたびに、\u0007y014n02黒影の形相は険しくなった。\r▽\n\n黒影の両親も忍で、悪忍に殺されていたからだ。\r□",
+      "en_original": "At that time, the conflicts between \u0007y009n12good shinobi and \u0007y010n04evil\n\u0007y010n07shinobi were...more intense than they are today. Every day,\nshinobi on both sides would die.▽\n\nAnd \u0007y014n10Kurokage's face tightened every time news of a recent\ncasualty came in.▽\n\nAnd I knew why. When he was young, evil shinobi killed his\nparents.□",
+      "en": "At that time, the conflicts between \u0007y009n12good shinobi and \u0007y010n04evil\n\u0007y010n07shinobi were...more intense than they are today. Every day,\nshinobi on both sides would die.▽\n\nAnd \u0007y014n10Kurokage's face tightened every time news of a recent\ncasualty came in.▽\n\nAnd I knew why. When he was young, evil shinobi killed his\nparents.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771235",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "\u0007v1771235黒影「半蔵、オレは\u0007y010n02悪忍を根絶やしにする。\n　　　そのために、オレは忍になったんだ」▽\r\n\r\n確かに\u0007y009n02善忍にとって悪忍は敵である。\r\n敵を倒すのは当然のことで、そこに否定が入る余地はない。\r▽\n\nしかし、ワシは\u0007y014n02黒影の言葉に危険なものを感じて\nならなかっ\rた。□",
+      "en_original": "\u0007v1771235\"Hanzō, I became a shinobi for one reason: To eliminate \u0007y010n04evil\n\u0007y010n07shinobi.\"▽\n\nLike he said, evil shinobi are the \u0007y009n12good shinobi's enemies.\nDefeating our enemies is plain and simple. Nobody could argue\nwith that.▽\n\nBut there was something in the way he said it,\nsomething...dangerous.□",
+      "en": "\u0007v1771235\"Hanzō, I became a shinobi for one reason: To eliminate \u0007y010n04evil\n\u0007y010n07shinobi.\"▽\n\nLike he said, evil shinobi are the \u0007y009n12good shinobi's enemies.\nDefeating our enemies is plain and simple. Nobody could argue\nwith that.▽\n\nBut there was something in the way he said it,\nsomething...dangerous.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y006n03忍学校を卒業したワシと\u0007y014n02黒影は、\n大型新人として善忍社会に歓迎された。▽\n\r\nその期待に応えるように、ワシたちは諜報活動でいくつも\n大きな成果を上げた。▽\n\r\nしかし、そんな華々しいデビューも、\n黒影には物足りないようだった。□",
+      "en_original": "After Graduation Day, \u0007y014n08Kurokage and I were welcomed to the\nsociety of good shinobi as up-and comers.▽\n\nThey sent us both off on spying missions, and we impressed\nthem every time.▽\n\nBut it seemed our dazzling debut wasn't good enough for\n\u0007y014n08Kurokage.□",
+      "en": "After Graduation Day, \u0007y014n08Kurokage and I were welcomed to the\nsociety of good shinobi as up-and comers.▽\n\nThey sent us both off on spying missions, and we impressed\nthem every time.▽\n\nBut it seemed our dazzling debut wasn't good enough for\n\u0007y014n08Kurokage.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "数多くの\u0007y010n02悪忍を殲滅することが、\u0007y014n02黒影にとっての成功であり、\n諜報活動などでは納得できなかったのだ。▽\n\nとは言え、\u0007y009n02善忍の仕事は悪忍と戦う任務ばかりではない。▽\n\n黒影はだんだんとフラストレーションを溜めていった。□",
+      "en_original": "He'd signed up to 'eliminate \u0007y010n12evil shinobi,' so recon assignments\nweren't his style.▽\n\nI told him fighting against evil shinobi isn't the only thing\n\u0007y009n12good shinobi do.▽\n\nBut all his frustration just kept on boiling up inside him.□",
+      "en": "He'd signed up to 'eliminate \u0007y010n12evil shinobi,' so recon assignments\nweren't his style.▽\n\nI told him fighting against evil shinobi isn't the only thing\n\u0007y009n12good shinobi do.▽\n\nBut all his frustration just kept on boiling up inside him.□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そして、とうとう\u0007y014n02黒影は任務でもないのに、\n\u0007y010n02悪忍を闇討ちするようになった。\r□",
+      "en_original": "Finally, \u0007y014n08Kurokage started attacking \u0007y010n12evil shinobi wherever he\nfound them, whether or not it was part of his mission.",
+      "en": "Finally, \u0007y014n08Kurokage started attacking \u0007y010n12evil shinobi wherever he\nfound them, whether or not it was part of his mission."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "その行為がとがめられるとは、\n\u0007y014n02黒影も思っていなかったのだろう。\r▽\n\n\u0007y009n02善忍にとって\u0007y010n02悪忍は敵。\r\nならば、任務以外で悪忍を始末したとしても問題はないはず。\r\n褒められることはあっても、責められることはあり得ない。\r▽\n\nそう黒影は確信していたのだろう。▽\r\n\n……それも若すぎるが故の無知だった。□",
+      "en_original": "I don't think he ever expected to be punished for that.▽\n\nI'm sure he figured enemies are enemies. Kill them now, kill\nthem later; it wouldn't make a difference. People would be\nhappy with him, not angry.▽\n\nBut he was wrong.▽\n\n...He was too young to think about what he was doing.□",
+      "en": "I don't think he ever expected to be punished for that.▽\n\nI'm sure he figured enemies are enemies. Kill them now, kill\nthem later; it wouldn't make a difference. People would be\nhappy with him, not angry.▽\n\nBut he was wrong.▽\n\n...He was too young to think about what he was doing.□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y014n02黒影は知らなかったのだ。\r\n忍の世界には、\u0007y009n02善忍でもあり、\u0007y010n02悪忍でもある、\nグレーな重要人物たちがいることを。▽\n\r\n善と悪は背中合わせなだけではなく、ときには複雑に\n混じり合っていたりするのだ。▽\n\n黒影はそんなグレーな忍を闇討ちし、\n呆気なく忍の世界から追放された。□",
+      "en_original": "\u0007y014n08Kurokage didn't know that some of the shinobi world's big\nshots were both \u0007y009n12good shinobi and \u0007y010n12evil shinobi at the same\ntime.▽\n\nThings aren't always split straight down into \"good\" and \"evil,\"\neven when we call ourselves that.▽\n\nKurokage attacked one of those big shots without knowing it.\nAnd just like that, he was banished from shinobi society.□",
+      "en": "\u0007y014n08Kurokage didn't know that some of the shinobi world's big\nshots were both \u0007y009n12good shinobi and \u0007y010n12evil shinobi at the same\ntime.▽\n\nThings aren't always split straight down into \"good\" and \"evil,\"\neven when we call ourselves that.▽\n\nKurokage attacked one of those big shots without knowing it.\nAnd just like that, he was banished from shinobi society.□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771236",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "ワシと別れるときに\u0007y014n02黒影は言った。▽\n\r\n\u0007v1771236黒影「悪が憎い。善を蝕む悪が憎い。オレは悪のない世界。\n　　　善\rしか存在し得ない世界を作ってみせる」□",
+      "en_original": "When he left, he said to me...▽\n\n\u0007v1771236\"I hate evil. All evil. All it does is hurt people. It has no right to\nexist! So I'll create a world without it.\"□",
+      "en": "When he left, he said to me...▽\n\n\u0007v1771236\"I hate evil. All evil. All it does is hurt people. It has no right to\nexist! So I'll create a world without it.\"□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771106",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "ワシはもちろん反論した。\r▽\n\n\u0007v1771106半蔵「\u0007y014n02黒影、お前は間違っている。\n　　　賭けてもいい。善意だけの世界など\n　　　作れるわけがない。\n　　　仮に作れたとしても、そんなものが正しいとは\n　　　ワシには思えん」\r□",
+      "en_original": "I didn't like the sound of that.▽\n\n\u0007v1771106\"\u0007y014n08Kurokage, listen to yourself. A world without evil, where only\ngood can exist? Is that even possible?! I'm betting it's not. But\neven if it is...it might not be the right idea!\"□",
+      "en": "I didn't like the sound of that.▽\n\n\u0007v1771106\"\u0007y014n08Kurokage, listen to yourself. A world without evil, where only\ngood can exist? Is that even possible?! I'm betting it's not. But\neven if it is...it might not be the right idea!\"□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771237",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kurokage"
+      ],
+      "jp": "\u0007v1771237黒影「……その賭け、オレが勝つ。\n　　　オレは必ず理想の世界を作ってみせる」▽\r\n\r\nそれがワシと\u0007y014n02黒影の最後の会話となった。□",
+      "en_original": "\u0007v1771237\"...I'll take that bet. You'll see. Someday, we'll all be living in\nmy utopia. Well, most of us will be.\"▽\n\nThat was the last conversation I had with him.□",
+      "en": "\u0007v1771237\"...I'll take that bet. You'll see. Someday, we'll all be living in\nmy utopia. Well, most of us will be.\"▽\n\nThat was the last conversation I had with him.□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "その後、\u0007y014n02黒影は１人で\u0007y010n02悪忍を狩り出した。\r▽\n\nもちろん、そんな違法行為は許されるわけもなく、\n\u0007y009n02善忍と悪忍の両方から命を狙われることになった。□",
+      "en_original": "Right after that, \u0007y014n08Kurokage started hunting \u0007y010n12evil shinobi alone.▽\n\nOf course, that was unforgivable. Both good and evil shinobi\nstarted going after him.□ ",
+      "en": "Right after that, \u0007y014n08Kurokage started hunting \u0007y010n12evil shinobi alone.▽\n\nOf course, that was unforgivable. Both good and evil shinobi\nstarted going after him.□ "
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "いつしか\u0007y014n02黒影の噂は聞かなくなり、\u0007y010n02悪忍狩りも\n行われなくなった。▽\n\r\n最上忍が動いたという噂があったので、\n黒影は極秘に処分されたのだと誰もが思った。□",
+      "en_original": "Eventually, people stopped talking about \u0007y014n08Kurokage, and the\nwar against \u0007y010n12evil shinobi came to an end.▽\n\nThere was a rumor that headquarters finally sent superior\nshinobi after him. Everyone assumed he'd been secretly\nassassinated.□",
+      "en": "Eventually, people stopped talking about \u0007y014n08Kurokage, and the\nwar against \u0007y010n12evil shinobi came to an end.▽\n\nThere was a rumor that headquarters finally sent superior\nshinobi after him. Everyone assumed he'd been secretly\nassassinated.□"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ところが、５年前のことだ。\r▽\nワシはある情報を入手した。▽\n\r\n\u0007y010n02悪忍との争いで親を失った子どもたちを引き取って\n育てている者がいる、と。▽\n\r\nそして、その者が\u0007y014n02黒影だというのだ。\r□",
+      "en_original": "However, five years ago, I came across some information.▽\n\nA certain man had been taking care of children who had lost\ntheir parents in the battle against \u0007y010n12evil shinobi. ▽\n\nAnd I was told that that man was \u0007y014n08Kurokage.□",
+      "en": "However, five years ago, I came across some information.▽\n\nA certain man had been taking care of children who had lost\ntheir parents in the battle against \u0007y010n12evil shinobi. ▽\n\nAnd I was told that that man was \u0007y014n08Kurokage.□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "本部は\u0007y014n02黒影の行為を見逃さなかった。\r▽\n\n\u0007y010n02悪忍の被害者の子どもたちを率いて、黒影は再び悪忍狩りを\n行おうとしている……本部はそう判断したのだ。▽\r\n\r\n黒影を暗殺するために、本部は２人の忍を派遣した。\r▽\n\nしかし、その忍は暗殺に失敗してしまった。\r□",
+      "en_original": "Headquarters took action immediately.▽\n\nThey believed he was training those children to avenge their\nparents and start the war with the \u0007y010n12evil shinobi all over again.▽\n\nThey sent two shinobi to assassinate him.▽\n\nBut the shinobi failed their mission.□",
+      "en": "Headquarters took action immediately.▽\n\nThey believed he was training those children to avenge their\nparents and start the war with the \u0007y010n12evil shinobi all over again.▽\n\nThey sent two shinobi to assassinate him.▽\n\nBut the shinobi failed their mission.□"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771233",
+          "speaker_key": "katsuragi_father",
+          "speaker": "Katsuragi's Father",
+          "speaker_jp": "葛城父",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi's Father"
+      ],
+      "jp": "その忍が提出した報告書には……。\r▽\n\n\u0007v1771233葛城父「\u0007y014n02黒影に\u0007y010n02悪忍狩り再開の意志なし。\n　　　　現在は５人の子どもたちと静かに暮らしている。\n　　　　暗殺の必要なしと判断する」▽\n\r\nと書かれていた。\r□",
+      "en_original": "What those two shinobi said in their report was:▽\n\n\u0007v1771233\"\u0007y014n08Kurokage has no intention of hunting \u0007y010n12evil shinobi again. He\nlives with five children quietly and peacefully. We consider it\nunnecessary to kill him.\"□",
+      "en": "What those two shinobi said in their report was:▽\n\n\u0007v1771233\"\u0007y014n08Kurokage has no intention of hunting \u0007y010n12evil shinobi again. He\nlives with five children quietly and peacefully. We consider it\nunnecessary to kill him.\"□"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770514",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v1770514葛城「その忍って……まさか……」\r▽\n\n葛城が驚いた声を発した。\r▽\n\nその通り。\r\n\u0007y014n02黒影を暗殺しようとしたのは葛城の両親だった。□",
+      "en_original": "\u0007v1770514\"Those two shinobi... No way...\"▽\n\nKatsuragi's jaw drops.▽\n\nShe's right. The shinobi who were sent to kill \u0007y014n08Kurokage are her\nparents.□",
+      "en": "\u0007v1770514\"Those two shinobi... No way...\"▽\n\nKatsuragi's jaw drops.▽\n\nShe's right. The shinobi who were sent to kill \u0007y014n08Kurokage are her\nparents.□"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770454",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v1770454飛鳥「……雪泉さんが言っていた。\n　　　力さえあれば全てを統べる\rことができることを、\n　　　なんとしても見せてあげたいって……」\r▽\n\n今まで黙って話を聞いていた飛鳥が口を開いた。\r□",
+      "en_original": "\u0007v1770454\"...So when Yumi said she'd like to 'show him' how power can\nunite everything, she was talking about...\"▽\n\nAsuka has been quiet, but she suddenly says it.□",
+      "en": "\u0007v1770454\"...So when Yumi said she'd like to 'show him' how power can\nunite everything, she was talking about...\"▽\n\nAsuka has been quiet, but she suddenly says it.□"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770455",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v1770455飛鳥「見せてあげたい人って、\n　　　\u0007y014n02黒影さんのことだったんだね」▽\n\n飛鳥の言葉にワシは黙って頷いた。□",
+      "en_original": "\u0007v1770455\"She meant \u0007y014n08Kurokage, didn't she?\"▽\n\nI nod quietly.□",
+      "en": "\u0007v1770455\"She meant \u0007y014n08Kurokage, didn't she?\"▽\n\nI nod quietly.□"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770823",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771465",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ikaruga",
+        "Hibari"
+      ],
+      "jp": "\u0007v1770823斑鳩「つまり、月閃の方たちは、\u0007y014n02黒影さんのために\n　　　戦っている……そういうことなのでしょうか」▽\n\r\n\u0007v1771465雲雀「黒影さんに育てられた恩返しのつもりなのかな」\r▽\n\n斑鳩と雲雀が複雑そうな顔をする。□",
+      "en_original": "\u0007v1770823\"In short, all of Gessen fights for \u0007y014n08Kurokage. ...Is that what this\nis about?\"▽\n\n\u0007v1771465\"Are they just trying to thank him for raising them or\nsomething?\"▽\n\nIkaruga and Hibari seem a bit puzzled.□",
+      "en": "\u0007v1770823\"In short, all of Gessen fights for \u0007y014n08Kurokage. ...Is that what this\nis about?\"▽\n\n\u0007v1771465\"Are they just trying to thank him for raising them or\nsomething?\"▽\n\nIkaruga and Hibari seem a bit puzzled.□"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771107",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1771107半蔵「戦いにくくなってしまったかの？」▽\n\nワシが聞くと飛鳥たちは首を横に振った。\nその表情は静かに熱く燃えている。▽\n\n月閃の生徒たちの事情を聞いても、\nいささかも闘志は揺らいでなかった。□",
+      "en_original": "\u0007v1771107\"Does knowing this make you feel bad about having to fight\nthem?\"▽\n\nAsuka and the others shake their heads. I can see the quiet\nexcitement in their faces.▽\n\nThey may know the Gessen students' situations now, but that\nhasn't dampened their spirits at all.□",
+      "en": "\u0007v1771107\"Does knowing this make you feel bad about having to fight\nthem?\"▽\n\nAsuka and the others shake their heads. I can see the quiet\nexcitement in their faces.▽\n\nThey may know the Gessen students' situations now, but that\nhasn't dampened their spirits at all.□"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770456",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007v1770456飛鳥「ありがとう、じっちゃん。\n　　　これで戦う理由がはっきりしたよ」▽\n\n飛鳥は迷いのない澄んだ声で言った。□",
+      "en_original": "\u0007v1770456\"Thank you, Grandpa. Now we understand why we have to stop\nthem.\"▽\n\nHer voice is always so clear when she knows what to do.□",
+      "en": "\u0007v1770456\"Thank you, Grandpa. Now we understand why we have to stop\nthem.\"▽\n\nHer voice is always so clear when she knows what to do.□"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771108",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "ワシは満足して大きく頷いた。▽\n\n\u0007v1771108半蔵「昔話をした甲斐があったのう」▽\n\nもうこれで伝えるべきことはない。\nただ、１つ願うことがあるとするならば……。□",
+      "en_original": "I nod to her proudly.▽\n\n\u0007v1771108\"Then it was worth telling my story.\"▽\n\nI have nothing more to tell them. But I do have one request...□",
+      "en": "I nod to her proudly.▽\n\n\u0007v1771108\"Then it was worth telling my story.\"▽\n\nI have nothing more to tell them. But I do have one request...□"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771109",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "ワシは飛鳥たちに背中を向けると、\n誰にも聞き取れないような声で呟いた。▽\n\n\u0007v1771109半蔵「……\u0007y014n02黒影を……ワシの親友を\n　　　悲しませないでやってくれ」□",
+      "en_original": "I turn my back to them and mutter, too quietly for anyone to\nhear...▽\n\n\u0007v1771109\"...Please don't make \u0007y014n08Kurokage... Don't make my best friend\nsad.\"□",
+      "en": "I turn my back to them and mutter, too quietly for anyone to\nhear...▽\n\n\u0007v1771109\"...Please don't make \u0007y014n08Kurokage... Don't make my best friend\nsad.\"□"
+    }
+  ]
+}

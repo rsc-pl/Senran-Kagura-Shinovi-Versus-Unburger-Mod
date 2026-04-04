@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0012_In00C01No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0012_In00C01No04.bin/payload.json",
+    "en_sha256": "4342d83dd50b0cf7bdf98e9811504cc78124f667e90ad9c3fee0917bfe121d17",
+    "jp_sha256": "6a6a7ce0f08006871f3817a2eaf55500b69760679132797a72a3ae0d5928f581",
+    "archive": "script_inter_00.cat",
+    "entry": "0012_In00C01No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "たとえ相手に恨まれていようとも、\nこれは忍の正式な勝負です。",
+      "en_original": "Whatever my opponent's personal feelings are, this is an\nofficial battle between shinobi.",
+      "en": "Whatever my opponent's personal feelings are, this is an\nofficial battle between shinobi."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "そこに私怨は関係ありません。",
+      "en_original": "There's no room for personal grudges.",
+      "en": "There's no room for personal grudges."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "わたくしにできることは、\nただ真剣にぶつかるのみ。",
+      "en_original": "All I can do is fight her with all my strength.",
+      "en": "All I can do is fight her with all my strength."
+    }
+  ]
+}

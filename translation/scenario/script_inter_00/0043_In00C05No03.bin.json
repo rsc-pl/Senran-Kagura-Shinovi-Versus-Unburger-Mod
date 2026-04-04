@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0043_In00C05No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0043_In00C05No03.bin/payload.json",
+    "en_sha256": "eb24ffd20dc285d3aa67f13b8de09ece2e722ac1aa068e9375b80d70bde9750a",
+    "jp_sha256": "387f93b0c60fbf3f8cad1de7f89e6ed63e54b2fc726db2257a02291e4751ca50",
+    "archive": "script_inter_00.cat",
+    "entry": "0043_In00C05No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "よき友はよき力を育む。",
+      "en_original": "Good friends help one another grow.",
+      "en": "Good friends help one another grow."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "あやつらがうぬらの本当の友だと言うのであれば、\nきっといい風向きになるだろう。",
+      "en_original": "If they are true friends, they will be your strength when\nyou need them to be.",
+      "en": "If they are true friends, they will be your strength when\nyou need them to be."
+    }
+  ]
+}

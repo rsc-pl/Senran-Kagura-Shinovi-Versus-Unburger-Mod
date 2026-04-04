@@ -1,0 +1,764 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_sample.cat.d/entries/0017_script_sample_hebi_adv_05_02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_sample.cat.d/entries/0017_script_sample_hebi_adv_05_02.bin/payload.json",
+    "en_sha256": "2d6f89d81fac6244419ead712b4031d2f5f10a14064a8b80f7ae99f62a494023",
+    "jp_sha256": "2d6f89d81fac6244419ead712b4031d2f5f10a14064a8b80f7ae99f62a494023",
+    "archive": "script_sample.cat",
+    "entry": "0017_script_sample_hebi_adv_05_02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "はい。勝ちました～。\r\nこれでテストには絶対合格ですね。",
+      "en_original": "はい。勝ちました～。\r\nこれでテストには絶対合格ですね。",
+      "en": "はい。勝ちました～。\r\nこれでテストには絶対合格ですね。"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "うむ。いいだろう。力は申し分ない。",
+      "en_original": "うむ。いいだろう。力は申し分ない。",
+      "en": "うむ。いいだろう。力は申し分ない。"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "じゃあ、これで両奈ちゃんも仲間だね～。\r\nみんな、絶対仲良くしてね～。",
+      "en_original": "じゃあ、これで両奈ちゃんも仲間だね～。\r\nみんな、絶対仲良くしてね～。",
+      "en": "じゃあ、これで両奈ちゃんも仲間だね～。\r\nみんな、絶対仲良くしてね～。"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "ああ。\r\nその力、歓迎しよう。",
+      "en_original": "ああ。\r\nその力、歓迎しよう。",
+      "en": "ああ。\r\nその力、歓迎しよう。"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "なんだか納得できないけど、これでメンバーは５人だ。\r\n戦力は揃ってきたみたいだね。",
+      "en_original": "なんだか納得できないけど、これでメンバーは５人だ。\r\n戦力は揃ってきたみたいだね。",
+      "en": "なんだか納得できないけど、これでメンバーは５人だ。\r\n戦力は揃ってきたみたいだね。"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "だから、忠犬は黙って従っていればいいのよ。",
+      "en_original": "だから、忠犬は黙って従っていればいいのよ。",
+      "en": "だから、忠犬は黙って従っていればいいのよ。"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "また忠犬と言ったな！",
+      "en_original": "また忠犬と言ったな！",
+      "en": "また忠犬と言ったな！"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "だって、あなたと雅緋って、\n飼い犬と飼い主の関係にしか見えないから。",
+      "en_original": "だって、あなたと雅緋って、\n飼い犬と飼い主の関係にしか見えないから。",
+      "en": "だって、あなたと雅緋って、\n飼い犬と飼い主の関係にしか見えないから。"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ふざけるな！\r\nボクと雅緋は幼なじみだ！",
+      "en_original": "ふざけるな！\r\nボクと雅緋は幼なじみだ！",
+      "en": "ふざけるな！\r\nボクと雅緋は幼なじみだ！"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "幼なじみ？",
+      "en_original": "幼なじみ？",
+      "en": "幼なじみ？"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "そうだ！\r\nお互いに両親が忍で、子供の頃からよく遊んでいた！",
+      "en_original": "そうだ！\r\nお互いに両親が忍で、子供の頃からよく遊んでいた！",
+      "en": "そうだ！\r\nお互いに両親が忍で、子供の頃からよく遊んでいた！"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "今度、飼い犬と飼い主なんて言ってみろ！\r\nそのときはお前を……。",
+      "en_original": "今度、飼い犬と飼い主なんて言ってみろ！\r\nそのときはお前を……。",
+      "en": "今度、飼い犬と飼い主なんて言ってみろ！\r\nそのときはお前を……。"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……お姉ちゃん、大きな声は怖いです。",
+      "en_original": "……お姉ちゃん、大きな声は怖いです。",
+      "en": "……お姉ちゃん、大きな声は怖いです。"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "わっ？\r\nな、何、あなた？",
+      "en_original": "わっ？\r\nな、何、あなた？",
+      "en": "わっ？\r\nな、何、あなた？"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "いつからそこにいたの？\r\nっていうか、誰なの？",
+      "en_original": "いつからそこにいたの？\r\nっていうか、誰なの？",
+      "en": "いつからそこにいたの？\r\nっていうか、誰なの？"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "そいつは紫。私たちの仲間だ。",
+      "en_original": "そいつは紫。私たちの仲間だ。",
+      "en": "そいつは紫。私たちの仲間だ。"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "へ～。",
+      "en_original": "へ～。",
+      "en": "へ～。"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "よろしくね、紫ちゃん。\r\nおっぱい見たいなら見せてあげるよ。",
+      "en_original": "よろしくね、紫ちゃん。\r\nおっぱい見たいなら見せてあげるよ。",
+      "en": "よろしくね、紫ちゃん。\r\nおっぱい見たいなら見せてあげるよ。"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "えっ？　ええっ？\r\nけ、け、け、け、結構です。",
+      "en_original": "えっ？　ええっ？\r\nけ、け、け、け、結構です。",
+      "en": "えっ？　ええっ？\r\nけ、け、け、け、結構です。"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "そんな遠慮しないで、ほれ、ほれ、ほれ、ほれ～。",
+      "en_original": "そんな遠慮しないで、ほれ、ほれ、ほれ、ほれ～。",
+      "en": "そんな遠慮しないで、ほれ、ほれ、ほれ、ほれ～。"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "た、助けて。お、お姉ちゃーん！",
+      "en_original": "た、助けて。お、お姉ちゃーん！",
+      "en": "た、助けて。お、お姉ちゃーん！"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "へぇ～。忌夢ちゃんと紫ちゃんは姉妹なんだ。\r\n両奈ちゃんと両備ちゃんと同じだね～。",
+      "en_original": "へぇ～。忌夢ちゃんと紫ちゃんは姉妹なんだ。\r\n両奈ちゃんと両備ちゃんと同じだね～。",
+      "en": "へぇ～。忌夢ちゃんと紫ちゃんは姉妹なんだ。\r\n両奈ちゃんと両備ちゃんと同じだね～。"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……雅緋。\r\n本当にいいのか？　この５人のメンバーで。",
+      "en_original": "……雅緋。\r\n本当にいいのか？　この５人のメンバーで。",
+      "en": "……雅緋。\r\n本当にいいのか？　この５人のメンバーで。"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "ああ。\r\n実力が確かなら性格などなんでもいい。",
+      "en_original": "ああ。\r\n実力が確かなら性格などなんでもいい。",
+      "en": "ああ。\r\n実力が確かなら性格などなんでもいい。"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "蛇女の復権を成し遂げるにはやるべきことが山積みだ。",
+      "en_original": "蛇女の復権を成し遂げるにはやるべきことが山積みだ。",
+      "en": "蛇女の復権を成し遂げるにはやるべきことが山積みだ。"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "それじゃ、とりあえずどこから手をつける？",
+      "en_original": "それじゃ、とりあえずどこから手をつける？",
+      "en": "それじゃ、とりあえずどこから手をつける？"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "まだ抜忍の足取りが掴めていない以上、\n先に半蔵の連中に借りを返すことにしよう。",
+      "en_original": "まだ抜忍の足取りが掴めていない以上、\n先に半蔵の連中に借りを返すことにしよう。",
+      "en": "まだ抜忍の足取りが掴めていない以上、\n先に半蔵の連中に借りを返すことにしよう。"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "確かに。\r\n校舎の城を失ったのも、元はといえば半蔵のせいだしね。",
+      "en_original": "確かに。\r\n校舎の城を失ったのも、元はといえば半蔵のせいだしね。",
+      "en": "確かに。\r\n校舎の城を失ったのも、元はといえば半蔵のせいだしね。"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "さあ、いよいよ戦いの始まりだ！\r\n蛇女の誇りを取り戻し、再び高く掲げるぞ！",
+      "en_original": "さあ、いよいよ戦いの始まりだ！\r\n蛇女の誇りを取り戻し、再び高く掲げるぞ！",
+      "en": "さあ、いよいよ戦いの始まりだ！\r\n蛇女の誇りを取り戻し、再び高く掲げるぞ！"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "おう！",
+      "en_original": "おう！",
+      "en": "おう！"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "お～！",
+      "en_original": "お～！",
+      "en": "お～！"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "はいはい。",
+      "en_original": "はいはい。",
+      "en": "はいはい。"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……ん\r\n……くん。くんくん。",
+      "en_original": "……ん\r\n……くん。くんくん。",
+      "en": "……ん\r\n……くん。くんくん。"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "なんなの。これ。\r\n転入生２人の匂い……これって……。",
+      "en_original": "なんなの。これ。\r\n転入生２人の匂い……これって……。",
+      "en": "なんなの。これ。\r\n転入生２人の匂い……これって……。"
+    }
+  ]
+}

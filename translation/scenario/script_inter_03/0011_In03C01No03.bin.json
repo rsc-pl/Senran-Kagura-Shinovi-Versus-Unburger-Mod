@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0011_In03C01No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0011_In03C01No03.bin/payload.json",
+    "en_sha256": "c7440291cc45fedf97e7b63c4c4c5fb05f8b73b842e882810fb853d318ff5a8e",
+    "jp_sha256": "d267a6626de39cd3cae5c4d98a542f88bd93accfba0d07e691788a11f6c73a86",
+    "archive": "script_inter_03.cat",
+    "entry": "0011_In03C01No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "善忍の肩持ちをするなど\nおかしいとお思いでしょうか？",
+      "en_original": "Do you think it's weird to help out good shinobi?",
+      "en": "Do you think it's weird to help out good shinobi?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "いいえ、でもわたくしたちはもう抜忍の身。",
+      "en_original": "No, right? Because we're renegades now.",
+      "en": "No, right? Because we're renegades now."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "悪にも善にも縛られない\n自由な身でございますわ。",
+      "en_original": "We're neither good nor evil. We're free.",
+      "en": "We're neither good nor evil. We're free."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "どちらの肩を持とうが、\nもう気にすることはないのです。",
+      "en_original": "We do what we want, and nobody can stop us!",
+      "en": "We do what we want, and nobody can stop us!"
+    }
+  ]
+}

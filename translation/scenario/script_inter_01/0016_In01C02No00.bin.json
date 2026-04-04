@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0016_In01C02No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0016_In01C02No00.bin/payload.json",
+    "en_sha256": "4e9eb88dae86960c510ad78a16ec40637bab54cf6567cb3c880eba5844dee110",
+    "jp_sha256": "b4368eca3fc0588f88301ae0c385ff3675376151b551ae21da0a082d9782f56e",
+    "archive": "script_inter_01.cat",
+    "entry": "0016_In01C02No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "半蔵……。\n不純な老人め……。\n善忍の風上にも置けません！",
+      "en_original": "Hanzō... That nasty old scumbag doesn't even deserve to\nbe called a good shinobi!",
+      "en": "Hanzō... That nasty old scumbag doesn't even deserve to\nbe called a good shinobi!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "破廉恥な蛮行の報いはわしの拳で必ず……。",
+      "en_original": "He's gonna get two fists for every grope...",
+      "en": "He's gonna get two fists for every grope..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 12,
+        "speaker_key": "yozakura",
+        "speaker": "Yozakura",
+        "speaker_jp": "夜桜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yozakura"
+      ],
+      "jp": "まずは手始めに蛇女子学園に\n学炎祭を仕掛けましょう。",
+      "en_original": "AFTER we burn down his nice little school!",
+      "en": "AFTER we burn down his nice little school!"
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0058_script_sto_02_221_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0058_script_sto_02_221_d_no_00_demo.bin/payload.json",
+    "en_sha256": "49adf8eb5a0b947a2337297b3e88639ecd1f4421b142c91e7a995eac21cb4753",
+    "jp_sha256": "529b7e684c53704ac75c2eb2dfac35e20fefe58a2a4261ec9056e7c3868e4798",
+    "archive": "script_story_02.cat",
+    "entry": "0058_script_sto_02_221_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雅緋は裏庭の広場で１人佇んでいた。\r\n学園長を装っての呼び出しに、まんまと引っかかったのだ。▽\n\r\n両備は樹林に寝転んで、\u0007s3670045スナイパーライフルを構えた。□",
+      "en_original": "Miyabi stands in the back field by herself. She'd been told the\nprincipal wanted her to wait there.▽\n\nI lay in a tree branch and \u0007s3670045take aim with my rifle.□",
+      "en": "Miyabi stands in the back field by herself. She'd been told the\nprincipal wanted her to wait there.▽\n\nI lay in a tree branch and \u0007s3670045take aim with my rifle.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902028",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "\u0007v1902028両備「距離３４３０メートル。風なし、見晴らしよし」▽\n\n照準の中に雅緋のこめかみが映し出されている。□",
+      "en_original": "\u0007v1902028\"Distance: 3,430 meters. No wind. Clear line of sight.\"▽\n\nMy scope zeroes in on Miyabi's temple.□",
+      "en": "\u0007v1902028\"Distance: 3,430 meters. No wind. Clear line of sight.\"▽\n\nMy scope zeroes in on Miyabi's temple.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "当たる。\r▽\n\n確実に頭を撃ち抜ける。\r▽\n\n両備は、ごくりと、息を飲んだ。\r□",
+      "en_original": "I can't miss.▽\n\nThe bullet will drill clean through her skull.▽\n\nI gulp and take a deep breath.□",
+      "en": "I can't miss.▽\n\nThe bullet will drill clean through her skull.▽\n\nI gulp and take a deep breath.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "無防備な雅緋を見ると心が揺れる。\r▽\n\n月閃、半蔵、抜忍狩り……\n信用を得るための作戦だったとは言え、\n一緒に戦い抜いた日々に偽りはなかった。▽\n\r\n両備にとって雅緋は戦友だ。\r\nそれは間違いない。\r□",
+      "en_original": "She's defenseless. I have her at my mercy. I should be\nsalivating...but instead, I start to feel queasy.▽\n\nGessen, Hanzō, the renegades... We'd fought side by side to\nbeat them all. Only to gain her trust, but still — we'd trusted\neach other and watched each other's backs.▽\n\nWhether I like it or not, we're comrades now.□",
+      "en": "She's defenseless. I have her at my mercy. I should be\nsalivating...but instead, I start to feel queasy.▽\n\nGessen, Hanzō, the renegades... We'd fought side by side to\nbeat them all. Only to gain her trust, but still — we'd trusted\neach other and watched each other's backs.▽\n\nWhether I like it or not, we're comrades now.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "けれども、今更、\n生き方を変えるわけにもいかないのだ。▽\n\r\nだから、鈴音先生の話を両備は信じない。\r▽\n\n姉さんを殺したのは\u0007y011n02妖魔じゃない。\n雅緋なのだ。\r\nそう思い込むしかない。\r□",
+      "en_original": "But I can't change what I've lived for all this time.▽\n\nThat's why I block out what I heard from Master Suzune.▽\n\nNo \u0007y011n04yōma killed our sister. It was Miyabi. I repeat that to myself\nover and over.□",
+      "en": "But I can't change what I've lived for all this time.▽\n\nThat's why I block out what I heard from Master Suzune.▽\n\nNo \u0007y011n04yōma killed our sister. It was Miyabi. I repeat that to myself\nover and over.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "復讐心があったからこそ、両備と両奈は\n今日まで生き抜いてこ\rれた。▽\n\r\nどんなに辛くても、どんなに悲しくても、どんなに惨めでも、\r\n復讐を実現するためなら我慢できた。\r▽\n\n今、復讐をやめることは、\n今までの生き方の否定になる。□",
+      "en_original": "Ryōna and I...for years now, revenge has been our lifeblood.\nWe've eaten it. We've breathed it. It's nourished us and made\nus grow.▽\n\nNo matter how hurt, how sad, or how overwhelmed we've\nbeen, we've pushed through it all for this one moment. This\nmoment in my hands, right now...▽\n\nAnd if I let it slip, we'll have lived all these years for nothing.□",
+      "en": "Ryōna and I...for years now, revenge has been our lifeblood.\nWe've eaten it. We've breathed it. It's nourished us and made\nus grow.▽\n\nNo matter how hurt, how sad, or how overwhelmed we've\nbeen, we've pushed through it all for this one moment. This\nmoment in my hands, right now...▽\n\nAnd if I let it slip, we'll have lived all these years for nothing.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902029",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "両備は大きく息をして呼吸を整える。\r▽\n\n気持ちを切り替え、引き金に人差し指を掛けた。\r▽\n\n\u0007v1902029両備「……これをやり遂げなきゃ……\n　　　両備たちは前に進めないんだ」□",
+      "en_original": "I steady my nerves with a deep breath.▽\n\nMy doubts creep away. My finger slides over the trigger.▽\n\n\u0007v1902029\"...I have to do this...or we'll never move on.\"□",
+      "en": "I steady my nerves with a deep breath.▽\n\nMy doubts creep away. My finger slides over the trigger.▽\n\n\u0007v1902029\"...I have to do this...or we'll never move on.\"□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "両備は気持ちを鼓舞するために、\n姉さんとの日々を思い出した。▽\n\n昼間は中学に通い、家に帰ると妹たちの世話、\nそして、夜には知り合いのつてでアルバイト……。▽\n\r\n寝る暇なんてほとんどなかっただろう。\r□",
+      "en_original": "I remind myself of the times we spent with Sis.▽\n\nShe spent all day at school, took care of us in the evening,\nthen went to work at her friend's place at night...▽\n\nI bet she didn't have much time to sleep.□",
+      "en": "I remind myself of the times we spent with Sis.▽\n\nShe spent all day at school, took care of us in the evening,\nthen went to work at her friend's place at night...▽\n\nI bet she didn't have much time to sleep.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "姉さんは両備に教えてくれた。\r\n人として美しい生き方を。\r▽\n\nそれは愚直に生きるということ。▽\r\n\r\nだから、両備も愚かに真っ直ぐ行動する。\r□",
+      "en_original": "She taught us how to live life graciously.▽\n\nHow to treat others with honesty and respect.▽\n\nI'm ashamed to say it didn't always take.□",
+      "en": "She taught us how to live life graciously.▽\n\nHow to treat others with honesty and respect.▽\n\nI'm ashamed to say it didn't always take.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902030",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "人差し指に意識を集中し、一発の弾丸に全てを込める。\r\nもう一度、雅緋の頭にしっかりと照準を合わせた。\r▽\n\n\u0007v1902030両備「よし……」\r□",
+      "en_original": "I pour all my willpower into this one bullet.▽\n\n\u0007v1902030\"All right...\"□",
+      "en": "I pour all my willpower into this one bullet.▽\n\n\u0007v1902030\"All right...\"□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902031",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "ところがそのとき、照準に別の人物が映った。▽\n\n忌夢だった。▽\n\n\u0007v1902031両備「両奈……何をやっているんだ」□",
+      "en_original": "Suddenly, someone else steps into view of the scope.▽\n\nIt's Imu.▽\n\n\u0007v1902031\"Ryōna...why didn't you stop her?\"□",
+      "en": "Suddenly, someone else steps into view of the scope.▽\n\nIt's Imu.▽\n\n\u0007v1902031\"Ryōna...why didn't you stop her?\"□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902032",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "忌夢は雅緋の手を取ると、\nどこかに連れていこうとしている。\r▽\n\n\u0007v1902032両備「くそ！」\r▽\n\n早くしないと逃げられてしまう。\r\nもはやグズグズしている暇はない。\r▽\n\n忌夢の肩口に雅緋の顔が見えた。\r□",
+      "en_original": "Imu grabs Miyabi's hand and tries to take her somewhere.▽\n\n\u0007v1902032\"Shit!\"▽\n\nIf I don't act now, she'll get away. There's no more time to\nwaste.▽\n\nOver Imu's shoulder, I can still see Miyabi's face.□",
+      "en": "Imu grabs Miyabi's hand and tries to take her somewhere.▽\n\n\u0007v1902032\"Shit!\"▽\n\nIf I don't act now, she'll get away. There's no more time to\nwaste.▽\n\nOver Imu's shoulder, I can still see Miyabi's face.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902033",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "\u0007v1902033両備「今だ！」▽\n\n両備は引き金を引いた。□",
+      "en_original": "\u0007v1902033\"Now!\"▽\n\nI pull the trigger.□",
+      "en": "\u0007v1902033\"Now!\"▽\n\nI pull the trigger.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "その瞬間、照準を人影が遮った。\r□",
+      "en_original": "At that moment, a shadow steps into the line of sight.□",
+      "en": "At that moment, a shadow steps into the line of sight.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901459",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "\u0007v1901459紫「あっ！」□",
+      "en_original": "\u0007v1901459\"AHH!\"□",
+      "en": "\u0007v1901459\"AHH!\"□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "その人影は紫だった。□",
+      "en_original": "That shadow is Murasaki.□",
+      "en": "That shadow is Murasaki.□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1902034",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "渾身の一発は雅緋でなく、紫の背中を貫いていた。▽\n\n突然、紫が割って入ったのだ。▽\n\n\u0007v1902034両備「……紫！？　どうして！？」□",
+      "en_original": "The bullet flies from the barrel. It spins through the air until it\nhits Murasaki in the back. The only thing that hits Miyabi is\nMurasaki's blood.▽\n\nMurasaki stands frozen for a moment, then falls to the ground.▽\n\n\u0007v1902034\"...Murasaki?! Why?!\"□",
+      "en": "The bullet flies from the barrel. It spins through the air until it\nhits Murasaki in the back. The only thing that hits Miyabi is\nMurasaki's blood.▽\n\nMurasaki stands frozen for a moment, then falls to the ground.▽\n\n\u0007v1902034\"...Murasaki?! Why?!\"□"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0033_script_sto_01_112_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0033_script_sto_01_112_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "3ceb9b914285d38ebdc1a470aeb4acab6bdba046155a7bcd255fd5d7ec63dfcc",
+    "jp_sha256": "ae836c39742f1004390ef00b0c32479b50aa3d92eb794d40604b3944611a7e3a",
+    "archive": "script_story_01.cat",
+    "entry": "0033_script_sto_01_112_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "楽しかったー！\r\nまんぞくまんぞく！",
+      "en_original": "Woo! That was fun! Ooh, I feel great...",
+      "en": "Woo! That was fun! Ooh, I feel great..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "……ううう。\r\n……痛い。",
+      "en_original": "Ow, that hurt...",
+      "en": "Ow, that hurt..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "早くおうちに帰りたい……。",
+      "en_original": "I really just wanna go home now...",
+      "en": "I really just wanna go home now..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "あっ、もう帰っていいよ。\r\nみのり、いっぱい遊んだから。",
+      "en_original": "Sure, go ahead! We played a lot!",
+      "en": "Sure, go ahead! We played a lot!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "よ、よかった\r…。\nこれでようやくおうちに帰れる。",
+      "en_original": "Thank goodness... Finally, I can go home...",
+      "en": "Thank goodness... Finally, I can go home..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ねーねー。\r\n\u0007y010n02悪忍のおうちってどんなところなの？",
+      "en_original": "Hey, what does an \u0007y010n12evil shinobi's house look like, anyway?",
+      "en": "Hey, what does an \u0007y010n12evil shinobi's house look like, anyway?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "やっぱり下水道の中の秘密基地？\r\nそれともジメジメした洞窟とか？",
+      "en_original": "Like a secret hideout in a sewer tunnel? Or a stinky cave?",
+      "en": "Like a secret hideout in a sewer tunnel? Or a stinky cave?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "普通の……おうちです。",
+      "en_original": "It's just...a regular house.",
+      "en": "It's just...a regular house."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "え！？\r\n\u0007y010n02悪忍が普通のおうちに住んでるの？",
+      "en_original": "No way! \u0007y010n12Evil shinobi live in regular houses?",
+      "en": "No way! \u0007y010n12Evil shinobi live in regular houses?"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "なんで？\r\n\u0007y010n02悪忍なのに！？",
+      "en_original": "But...but you're an \u0007y010n12evil shinobi!",
+      "en": "But...but you're an \u0007y010n12evil shinobi!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "早く……おうちでほっこりしたい……。\r\nお茶を飲んで……ホっと一息つきたい……。",
+      "en_original": "I...just wanna go home now... I want to drink tea...and\nrelax...",
+      "en": "I...just wanna go home now... I want to drink tea...and\nrelax..."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "……みのりと一緒だ。\r\nみのりも遊んだあとのおうちが好きだった。",
+      "en_original": "...She's the same as me. I like going home after playing too.",
+      "en": "...She's the same as me. I like going home after playing too."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "もしかして……。\r\n\u0007y010n02悪忍もみのりと同じなの？",
+      "en_original": "But how can an \u0007y010n12evil shinobi be the same as me?",
+      "en": "But how can an \u0007y010n12evil shinobi be the same as me?"
+    }
+  ]
+}

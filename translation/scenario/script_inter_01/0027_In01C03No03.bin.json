@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0027_In01C03No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0027_In01C03No03.bin/payload.json",
+    "en_sha256": "422ae386c404aa473f6470c9cb63c1baaf24c210629e82ce699407c9cf965c12",
+    "jp_sha256": "e5f588330337d949deb74b71d3b5cd7d4b45708b3d12a04ca5db94859c3dc5c0",
+    "archive": "script_inter_01.cat",
+    "entry": "0027_In01C03No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "悪忍にも守りたい人がいるなんて……。",
+      "en_original": "...Okay, so wait. There's, like, evil shinobi who protect\npeople and stuff?",
+      "en": "...Okay, so wait. There's, like, evil shinobi who protect\npeople and stuff?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "まさか、そんなはずないよね……。",
+      "en_original": "As if! They're totally lying, right?",
+      "en": "As if! They're totally lying, right?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "だって悪忍はサイテーだもん。\nあたし、騙されないから。",
+      "en_original": "They're not gonna fool me. I mean, hello? Evil!",
+      "en": "They're not gonna fool me. I mean, hello? Evil!"
+    }
+  ]
+}

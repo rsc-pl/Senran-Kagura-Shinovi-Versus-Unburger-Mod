@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0029_In01C03No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0029_In01C03No05.bin/payload.json",
+    "en_sha256": "3c261d2380841195d198332ae7e4a1de62bd4bb6c55e991df0aa9be1fc2c17d8",
+    "jp_sha256": "06a5dc9624a438ddcf8277fab61c741dd75da9606aa5c2f5f070a6a60b2e4239",
+    "archive": "script_inter_01.cat",
+    "entry": "0029_In01C03No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あたしブログやってんだけどさ、\n忍学生でもブログやってる子って\n結構いるんだよね。",
+      "en_original": "Y'know, I'm on my blog a lot, and I guess a lot of other\nshinobi students have blogs too.",
+      "en": "Y'know, I'm on my blog a lot, and I guess a lot of other\nshinobi students have blogs too."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "でさ、たまに頭の弱い子が\n任務とか訓練の事をブログに\n書いちゃうんだよね～！",
+      "en_original": "But then, like, some of them are really stupid, and they\nblog all about their training and their secret missions...",
+      "en": "But then, like, some of them are really stupid, and they\nblog all about their training and their secret missions..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "まぁ、当然炎上するんだけど～、\n忍の世界の場合、言葉の通り\n本人が物理的に炎上しちゃうの！",
+      "en_original": "And that starts flame wars. I mean, like, shinobi flame\nwars, with actual fire and stuff.",
+      "en": "And that starts flame wars. I mean, like, shinobi flame\nwars, with actual fire and stuff."
+    }
+  ]
+}

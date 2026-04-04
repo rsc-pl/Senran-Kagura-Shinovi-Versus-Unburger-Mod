@@ -1,0 +1,324 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0005_script_sto_03_302_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0005_script_sto_03_302_a_st_00_demo.bin/payload.json",
+    "en_sha256": "22708a1ad1045672bf83b30f6219108c85f23e1dd3a87a9f4f8d6d58308de4da",
+    "jp_sha256": "9805ed862aa8a713f35709223c7a8c48689060a896f357214848dc7e6c5e65cd",
+    "archive": "script_story_03.cat",
+    "entry": "0005_script_sto_03_302_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "ふふふ。\r\n未来ちゃんのお宝写真ゲットしちゃった。",
+      "en_original": "Hee hee. Just got me a prize-winning shot of Mirai!",
+      "en": "Hee hee. Just got me a prize-winning shot of Mirai!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "は、春花様！",
+      "en_original": "M-Mistress Haruka!",
+      "en": "M-Mistress Haruka!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "今の、あたしのアレ……見てたの！？",
+      "en_original": "H-How... How much did you...see...?",
+      "en": "H-How... How much did you...see...?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "安心して。\r\nばっちりカメラで撮ったわよ。",
+      "en_original": "Oh, everything. And I've preserved it all for posterity!",
+      "en": "Oh, everything. And I've preserved it all for posterity!"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "いやああああああ！",
+      "en_original": "NOOOOOOOOO!!",
+      "en": "NOOOOOOOOO!!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "返して返して返して返して！",
+      "en_original": "GIVE IT BACK! GIVE IT BACK! GIIIIVE IIIIT BAAAACK!!",
+      "en": "GIVE IT BACK! GIVE IT BACK! GIIIIVE IIIIT BAAAACK!!"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "やーね、未来ちゃん。\r\n返しても何もこのカメラはわたしのよ？",
+      "en_original": "Give what back? This is my camera, you know!",
+      "en": "Give what back? This is my camera, you know!"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "違うの！　中身！\r\n中身をちょうだい！",
+      "en_original": "I'm not talking about the camera! You know I'm not! I'm\ntalking about what's on it!",
+      "en": "I'm not talking about the camera! You know I'm not! I'm\ntalking about what's on it!"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "はいはい。\r\nちゃんとプリントしてあげるわよ。",
+      "en_original": "Yes, yes. I'll make sure I print a copy for you as well. No\nneed to worry.",
+      "en": "Yes, yes. I'll make sure I print a copy for you as well. No\nneed to worry."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "違う違う違う！\r\nプリントなんてしちゃダメ！",
+      "en_original": "No! No! NO! Don't you dare print any of what you just saw!",
+      "en": "No! No! NO! Don't you dare print any of what you just saw!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "そんなのが人目に触れでもしたら……！\r\nあたし、生きていけない！",
+      "en_original": "No living soul must ever know! I'd never be able to look\nthem in the face again, as long as I live!",
+      "en": "No living soul must ever know! I'd never be able to look\nthem in the face again, as long as I live!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "大丈夫よ、未来ちゃんは強い子だから。\r\nもっと自分に自信を持って。",
+      "en_original": "You worry too much, Mirai. You're a tough girl. You can\nget through this.",
+      "en": "You worry too much, Mirai. You're a tough girl. You can\nget through this."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "ひ、ひ、ひ、ひ～ん！\r\n春花様のいじわる～！",
+      "en_original": "AAAAAAAGH! Why would you do this to me, Mistress\nHaruka?!",
+      "en": "AAAAAAAGH! Why would you do this to me, Mistress\nHaruka?!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "こうなったら力づくで奪い取るしかない！\r\n覚悟して、春花様！",
+      "en_original": "Guess I'll just have to take it by force! Prepare yourself!",
+      "en": "Guess I'll just have to take it by force! Prepare yourself!"
+    }
+  ]
+}

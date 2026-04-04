@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0003_In01C00No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0003_In01C00No03.bin/payload.json",
+    "en_sha256": "9597a4c6f535a1ed5d6e5f53e8647aca233a348d440dd5fef44f29100726eed4",
+    "jp_sha256": "89d40dc46502cf7ce915238a91f69514e0c5332caa60dc44bcc2cf0adf6f0ec0",
+    "archive": "script_inter_01.cat",
+    "entry": "0003_In01C00No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "悪を滅ぼすことが善の道。",
+      "en_original": "Good exists to oppose and destroy evil.",
+      "en": "Good exists to oppose and destroy evil."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "おじい様から教わった、私の生きる道。",
+      "en_original": "That is what I learned from Grandfather, and I will always\nlive by it.",
+      "en": "That is what I learned from Grandfather, and I will always\nlive by it."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 10,
+        "speaker_key": "yumi",
+        "speaker": "Yumi",
+        "speaker_jp": "雪泉",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yumi"
+      ],
+      "jp": "悪を許容することは私の……\nおじい様の生き方を否定することになります……。",
+      "en_original": "If I were to accept evil, it would deny my...my\ngrandfather's way of life.",
+      "en": "If I were to accept evil, it would deny my...my\ngrandfather's way of life."
+    }
+  ]
+}

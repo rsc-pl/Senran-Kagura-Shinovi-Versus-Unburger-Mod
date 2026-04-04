@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0009_In03C01No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0009_In03C01No01.bin/payload.json",
+    "en_sha256": "a55f75f50b1e51c38001b15824ad615978849ab1c8622987a6896ef41c2fe111",
+    "jp_sha256": "ab9abd664c83ec8205865c85351cc306e395c80750a9eafc7b155217967750b4",
+    "archive": "script_inter_03.cat",
+    "entry": "0009_In03C01No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "わたくしたちの存在、\nついに蛇女にバレてしまいましたね。",
+      "en_original": "Well, Hebijo's finally found us...",
+      "en": "Well, Hebijo's finally found us..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "でも、だから何だと言うのです？\n狙われたら、返り討ちにするまでのこと……。",
+      "en_original": "But so what? When they come after us, we'll just beat\nthem up and send them packing.",
+      "en": "But so what? When they come after us, we'll just beat\nthem up and send them packing."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "わたくしたちはわたくしたちの\n生活を続ける以外、するべきことはありませんわ。",
+      "en_original": "What else can we do but carry on?",
+      "en": "What else can we do but carry on?"
+    }
+  ]
+}

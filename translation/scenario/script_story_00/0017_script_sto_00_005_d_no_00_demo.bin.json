@@ -1,0 +1,1398 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0017_script_sto_00_005_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0017_script_sto_00_005_d_no_00_demo.bin/payload.json",
+    "en_sha256": "40ab74149abbed9405a4a7236a192f35dcdabd02717ec8fb91b9ad6f1a57e480",
+    "jp_sha256": "157c02ce95cf234a4ade270cfcdc56e0a46720824836085a2bc8683717f079cd",
+    "archive": "script_story_00.cat",
+    "entry": "0017_script_sto_00_005_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770488",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v1770488葛城「はあ！　はあ！」\r▽\n\n沈みかけた夕陽が汗で滲んで見える。\r▽\n\nとっくに肉体の限界は超えていた。\r□",
+      "en_original": "\u0007v1770488*pant* *pant*▽\n\nThe sweat in my eyes makes the sunset blurry.▽\n\nMy body won't take another step.□",
+      "en": "\u0007v1770488*pant* *pant*▽\n\nThe sweat in my eyes makes the sunset blurry.▽\n\nMy body won't take another step.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770489",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v1770489葛城「はあ！　はあ！」▽\n\n５０キロの山道マラソンを終えて、\nアタイは地面にへたり込んだ。□",
+      "en_original": "\u0007v1770489*pant* *pant*▽\n\nMy 30-mile marathon through the mountains is done.\nI collapse.□",
+      "en": "\u0007v1770489*pant* *pant*▽\n\nMy 30-mile marathon through the mountains is done.\nI collapse.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770490",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v1770490葛城「どうした、葛城。アタイの力はこんなもんか」\r▽\n\nなんとか体を起こして額の汗を拭く。\r\n月閃との\u0007y007n03学炎祭は明日に迫っていた。\r□",
+      "en_original": "\u0007v1770490\"Come on, Kat. What're you, a wuss?\"▽\n\nI manage to get up and wipe the sweat off my forehead. The\n\u0007y007n21Shinobi Battle Royale against Gessen is just a day away.□",
+      "en": "\u0007v1770490\"Come on, Kat. What're you, a wuss?\"▽\n\nI manage to get up and wipe the sweat off my forehead. The\n\u0007y007n21Shinobi Battle Royale against Gessen is just a day away.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "オーバーワークになるとわかっていても、\nアタイは自分を追い込まずにはいられなかった。▽\n\n\u0007y007n03学炎祭を勝ち抜かなければ、最終試験を迎えることはできない。\nアタイにとってそれは大問題だ。□",
+      "en_original": "I know I'm overexerting myself, but I can't afford not to.▽\n\nIf we lose the \u0007y007n21Shinobi Battle Royale, I can't take the final\nexam. I know how that sounds, but for me, it's a major\nproblem.□",
+      "en": "I know I'm overexerting myself, but I can't afford not to.▽\n\nIf we lose the \u0007y007n21Shinobi Battle Royale, I can't take the final\nexam. I know how that sounds, but for me, it's a major\nproblem.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "学校を卒業して忍になる。\nそして、現場で活躍して、優秀な忍と認められる。▽\n\nアタイがそれを成し遂げれば……。□",
+      "en_original": "To graduate, to become a real shinobi, to be recognized as one\nof the best...▽\n\nI'm here because I need to do all that.□",
+      "en": "To graduate, to become a real shinobi, to be recognized as one\nof the best...▽\n\nI'm here because I need to do all that.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770491",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v1770491葛城「……お父さん、お母さんと一緒に暮らせるんだ」□",
+      "en_original": "\u0007v1770491\"...And if you make it, you can live with your parents again...\"□",
+      "en": "\u0007v1770491\"...And if you make it, you can live with your parents again...\"□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "犬の鳴き声が聞こえて、アタイは顔を上げた。\r▽\n\n今の声はチョコだ。\r\nアタイの家族、チョコの鳴き声だ。\r▽\n\n疲れを忘れて立ち上がると、アタイはチョコの声がした方へと\r\n駆けだした。□",
+      "en_original": "Suddenly, I hear a bark and look up.▽\n\nSomewhere close by is Choco, the family pet. I'd know his bark\nanywhere.▽\n\nTired as I am, I make myself get up and start following the\nsound. I run.□",
+      "en": "Suddenly, I hear a bark and look up.▽\n\nSomewhere close by is Choco, the family pet. I'd know his bark\nanywhere.▽\n\nTired as I am, I make myself get up and start following the\nsound. I run.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "チョコは以前にもアタイの前に現れ、両親の元へと\n連れていっ\rてくれた。▽\n\r\nあのとき、アタイは両親が健康そうに暮らしているのだけを\n確\r認した。\r▽\n\n話しかけることなく帰った理由ははっきりしている。\r▽\n\n今はまだ会えない。\r\n会ってはいけないと思ったからだ。\r□",
+      "en_original": "The last time I saw Choco, he took me to my parents.▽\n\nNot to talk to them. Just to look on from a distance and make\nsure they were okay.▽\n\nI'm not trying to be a stranger to them.▽\n\nBut I have to keep my distance. For a little while longer, at\nleast.□\n",
+      "en": "The last time I saw Choco, he took me to my parents.▽\n\nNot to talk to them. Just to look on from a distance and make\nsure they were okay.▽\n\nI'm not trying to be a stranger to them.▽\n\nBut I have to keep my distance. For a little while longer, at\nleast.□\n"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770492",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v1770492葛城「チョコ！　チョコ！」\r▽\n\n山道を走っていると、草むらからふわふわの物体が\n飛びかかっ\rてきた。▽\n\r\nまんまるい体に、くりっとしたつぶらな瞳。\r\nやはりチョコだった。\r□",
+      "en_original": "\u0007v1770492\"Choco! Choco!\"▽\n\nAs I run up the mountain trail, something fluffy pounces out\nfrom a bush.▽\n\nA rounded body and big round eyes. It's Choco.□",
+      "en": "\u0007v1770492\"Choco! Choco!\"▽\n\nAs I run up the mountain trail, something fluffy pounces out\nfrom a bush.▽\n\nA rounded body and big round eyes. It's Choco.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770493",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v1770493葛城「チョコ！」▽\n\nアタイは思い切り強く抱きしめた。\nチョコも嬉しそうにしっぽを振る。□",
+      "en_original": "\u0007v1770493\"Choco!\"▽\n\nI hug him tightly. He happily wags his tail.□",
+      "en": "\u0007v1770493\"Choco!\"▽\n\nI hug him tightly. He happily wags his tail.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770494",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "突然、チョコは腕からすり抜けると走り出した。\r▽\n\n\u0007v1770494葛城「チョコ、どうしたんだ？」\r▽\n\nチョコの走っていった方角には、\nアタイの両親が隠れ住む集落\rがある。▽\n\r\nなんだか嫌な胸騒ぎがして、\nアタイはチョコを追いかけた。\r□",
+      "en_original": "Suddenly, he escapes from my arms and runs.▽\n\n\u0007v1770494\"Choco, what's wrong?\"▽\n\nHe takes off. I know where he's going: Toward the village\nwhere my parents are hiding.▽\n\nSomething feels wrong. I follow him.□",
+      "en": "Suddenly, he escapes from my arms and runs.▽\n\n\u0007v1770494\"Choco, what's wrong?\"▽\n\nHe takes off. I know where he's going: Toward the village\nwhere my parents are hiding.▽\n\nSomething feels wrong. I follow him.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770495",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "山を越え、谷をくだり、川を渡る。\r\nいつの間にか陽は落ちてしまった。▽\n\r\n月明かりを頼りに走り続けると、\nふいにチョコの姿を見失っ\rた。\r▽\n\n\u0007v1770495葛城「……チョコ？」\r▽\n\nアタイが周りを見渡したときだった。\r□",
+      "en_original": "It's a long trek, up and down slopes and across a river. By the\ntime I get there, the sun's gone down.▽\n\nCounting on the moonlight, I keep running, but I lose sight of\nChoco.▽\n\n\u0007v1770495\"...Choco?\"▽\n\nI look around and feel something.□",
+      "en": "It's a long trek, up and down slopes and across a river. By the\ntime I get there, the sun's gone down.▽\n\nCounting on the moonlight, I keep running, but I lose sight of\nChoco.▽\n\n\u0007v1770495\"...Choco?\"▽\n\nI look around and feel something.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "忍の気配が２つ。\r▽\n\n月閃かと思ったが、そうではない。\r\n学生レベルではない。\r▽\n\n大人の忍の気配だ。\r\nアタイは思わず身構える。□",
+      "en_original": "I feel two shinobi watching me.▽\n\nAre they from Gessen? No. They're not students. They're older\nthan that.▽\n\nThese are adult shinobi. I take on a battle stance.□",
+      "en": "I feel two shinobi watching me.▽\n\nAre they from Gessen? No. They're not students. They're older\nthan that.▽\n\nThese are adult shinobi. I take on a battle stance.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771226",
+          "speaker_key": "katsuragi_father",
+          "speaker": "Katsuragi's Father",
+          "speaker_jp": "葛城父",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi's Father"
+      ],
+      "jp": "\u0007v1771226葛城父「……どうして、ここにいる」\r□",
+      "en_original": "\u0007v1771226\"...Why are you here?\"□",
+      "en": "\u0007v1771226\"...Why are you here?\"□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "目の前の茂みから、お父さんが姿を見せた。\r\nその後ろにはお母さんもいた。\r▽\n\n２人とも少しだけしわが増えたけど、\nアタイの記憶の中の両親そのものだった。\r□",
+      "en_original": "My dad comes out of the brush in front of me. There's my\nmother behind him, too.▽\n\nThey're just as I remember them, except maybe a bit older.□",
+      "en": "My dad comes out of the brush in front of me. There's my\nmother behind him, too.▽\n\nThey're just as I remember them, except maybe a bit older.□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770496",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v1770496葛城「お父さん……お母さん……」\r▽\n\nお母さんが１歩２歩と近づいてくる。\r▽\n\nアタイは残りの距離を一気に縮めて抱きしめた。\r\nお母さんの懐かしい匂いがする。▽\r\n\r\n肩越しにお父さんの顔が見えた。\r\n強ばった表情からは戸惑いが感じられた。□",
+      "en_original": "\u0007v1770496\"Dad... Mom...\"▽\n\nMy mother walks to me slowly, step by step.▽\n\nI run up and throw my arms around her. I haven't felt her\nwarmth in a long time.▽\n\nI see Dad's face over her shoulder. He looks nervous.□",
+      "en": "\u0007v1770496\"Dad... Mom...\"▽\n\nMy mother walks to me slowly, step by step.▽\n\nI run up and throw my arms around her. I haven't felt her\nwarmth in a long time.▽\n\nI see Dad's face over her shoulder. He looks nervous.□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "お父さんの気配を察したように、\nお母さんがアタイの体を静かに離す。▽\n\n３人の間に言葉は生まれない。▽\n\nやはり、完璧な感動の再会とはならなかった。▽\n\n考えてみればそれもそうだ。\nアタイと両親が泣いて抱き合うのはまだ早いのだ。□",
+      "en_original": "Mom sees Dad's face and pulls away from me.▽\n\nNone of us say anything.▽\n\nAnother awkward family reunion.▽\n\nAt least I haven't started crying yet. I figure that'll come later.□",
+      "en": "Mom sees Dad's face and pulls away from me.▽\n\nNone of us say anything.▽\n\nAnother awkward family reunion.▽\n\nAt least I haven't started crying yet. I figure that'll come later.□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771227",
+          "speaker_key": "katsuragi_father",
+          "speaker": "Katsuragi's Father",
+          "speaker_jp": "葛城父",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi's Father"
+      ],
+      "jp": "\u0007v1771227葛城父「……ついてこい」□",
+      "en_original": "\u0007v1771227\"...Follow me.\"□",
+      "en": "\u0007v1771227\"...Follow me.\"□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "両親のあとをついて歩き、小さな集落へとやってきた。▽\n\n田んぼと畑ばかりで他には何もない。\n隠れ家にするにはちょうどいい場所に思えた。□",
+      "en_original": "I follow them to the tiny village.▽\n\nThere's nothing here but rice paddies and fields. No better\nplace to hide.□",
+      "en": "I follow them to the tiny village.▽\n\nThere's nothing here but rice paddies and fields. No better\nplace to hide.□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771228",
+          "speaker_key": "katsuragi_father",
+          "speaker": "Katsuragi's Father",
+          "speaker_jp": "葛城父",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi's Father"
+      ],
+      "jp": "小さなわらぶき屋根の家までくると、\nお父さんは黙って戸を開いた。▽\n\n\u0007v1771228葛城父「……入れ」□",
+      "en_original": "With a somber look on his face, Dad leads us to a straw hut and\nopens the door.▽\n\n\u0007v1771228\"...Come in.\"□",
+      "en": "With a somber look on his face, Dad leads us to a straw hut and\nopens the door.▽\n\n\u0007v1771228\"...Come in.\"□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "家の中に入っていろりを囲む。\r\nお父さんとお母さんの顔がオレンジ色に照らされる。\r▽\n\n気まずい沈黙が流れ、パチパチと炎の音だけが響く。\r\nアタイは家に入ってしまったことを、少し後悔していた。□",
+      "en_original": "We all sit around a brazier. My parents' faces flicker with the\norange light.▽\n\nI can almost feel the weight of the awkward silence. All I hear\nis the crackle of the fire. I start to think maybe I shouldn't\nhave come.□",
+      "en": "We all sit around a brazier. My parents' faces flicker with the\norange light.▽\n\nI can almost feel the weight of the awkward silence. All I hear\nis the crackle of the fire. I start to think maybe I shouldn't\nhave come.□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771229",
+          "speaker_key": "katsuragi_father",
+          "speaker": "Katsuragi's Father",
+          "speaker_jp": "葛城父",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi's Father"
+      ],
+      "jp": "\u0007v1771229葛城父「どうして私たちがお前の前から消えたのか……\n　　　　その理由を話そう」▽\n\nお父さんの言葉にアタイは小さく頷いた。□",
+      "en_original": "\u0007v1771229\"You deserve to know why we disappeared. Why we left you\nalone.\"▽\n\nI give my dad a short nod.□",
+      "en": "\u0007v1771229\"You deserve to know why we disappeared. Why we left you\nalone.\"▽\n\nI give my dad a short nod.□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "５年前のことだ。\r\n幹部クラスの\u0007y009n02善忍だったお父さんとお母さんに\n重要な任務が下\rされた。▽\n\r\nその任務とは、ある年老いた忍の暗殺であった。\r▽\n\n元は凄腕の\u0007y009n02善忍であったのだが、\n危険思想を持っていたために、本部から\n追放されたのだという。\r□",
+      "en_original": "It was five years ago. My parents were two of the top \u0007y009n04good\n\u0007y009n07shinobi, and they received an important mission:▽\n\nTo assassinate an old shinobi.▽\n\nHe was one of the best \u0007y009n12good shinobi alive, but since he'd had\n\"dangerous thoughts,\" he'd been banished from headquarters.□\n",
+      "en": "It was five years ago. My parents were two of the top \u0007y009n04good\n\u0007y009n07shinobi, and they received an important mission:▽\n\nTo assassinate an old shinobi.▽\n\nHe was one of the best \u0007y009n12good shinobi alive, but since he'd had\n\"dangerous thoughts,\" he'd been banished from headquarters.□\n"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770497",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771230",
+          "speaker_key": "katsuragi_father",
+          "speaker": "Katsuragi's Father",
+          "speaker_jp": "葛城父",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi",
+        "Katsuragi's Father"
+      ],
+      "jp": "\u0007v1770497葛城「暗殺って……なんで、そんなおじいさんを？」\r▽\n\n\u0007v1771230葛城父「その老人は忍の世界に革命を起こそうと\n　　　　していたんだ」\r□",
+      "en_original": "\u0007v1770497\"Assassination...? Why would they need you to kill an old man?\"▽\n\n\u0007v1771230\"He was trying to revolutionize the world of shinobi.\"□",
+      "en": "\u0007v1770497\"Assassination...? Why would they need you to kill an old man?\"▽\n\n\u0007v1771230\"He was trying to revolutionize the world of shinobi.\"□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "お父さんとお母さんは与えられた任務は必ず成功させる\n忍だっ\rた。\r▽\n\n相手が凄腕の忍だったとしても、\n老人相手なら負ける要素は全\rくない。□",
+      "en_original": "Mom and Dad were professionals. They carried out every\nmission perfectly.▽\n\nThe old man might've been dangerous once, but not at his age.\nHe didn't stand a chance.□",
+      "en": "Mom and Dad were professionals. They carried out every\nmission perfectly.▽\n\nThe old man might've been dangerous once, but not at his age.\nHe didn't stand a chance.□"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "暗殺対象の老いた忍は、身寄りのない子供たちを\n引き取って育\rてていた。\r\r□",
+      "en_original": "My parents scouted his house — and found that he was taking\ncare of orphans.□",
+      "en": "My parents scouted his house — and found that he was taking\ncare of orphans.□"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "子供たちは老いた忍を信頼しきっていた。\nそこには明るい笑顔があった。▽\n\n身寄りはなくても幸せがあった。▽\n\nしかし、この老いた忍を殺してしまえば、\n子供たちの拠り所がなくなってしまう。□",
+      "en_original": "The children trusted the old shinobi completely. They always\nsmiled around him.▽\n\nEven without any parents of their own, they were happy.▽\n\nMom and Dad knew that if they killed the old man, the children\nwould lose their only home.□",
+      "en": "The children trusted the old shinobi completely. They always\nsmiled around him.▽\n\nEven without any parents of their own, they were happy.▽\n\nMom and Dad knew that if they killed the old man, the children\nwould lose their only home.□"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "２人は忍になって初めて任務の遂行を迷った。▽\n\nそれでも心を鬼にして、暗殺を実行しようとしたときだった。\r□",
+      "en_original": "For the first time in either of their careers, they hesitated.▽\n\nBut then they found their nerve and made their move.□",
+      "en": "For the first time in either of their careers, they hesitated.▽\n\nBut then they found their nerve and made their move.□"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771043",
+          "speaker_key": "girl",
+          "speaker": "Girl",
+          "speaker_jp": "少女",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Girl"
+      ],
+      "jp": "\u0007v1771043少女「やめてくれー。お願いいたします」\r□",
+      "en_original": "\u0007v1771043\"Don't do it! I'm begging ya!\"□",
+      "en": "\u0007v1771043\"Don't do it! I'm begging ya!\"□"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "２人は老いた忍が育てている少女に見つかってしまったのだ。\r□",
+      "en_original": "One of the little girls had spotted them. Sloppy.□",
+      "en": "One of the little girls had spotted them. Sloppy.□"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771044",
+          "speaker_key": "girl",
+          "speaker": "Girl",
+          "speaker_jp": "少女",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Girl"
+      ],
+      "jp": "\u0007v1771044少女「おじいちゃんを殺さないで。\n　　　おじいちゃんがいなくなったら、\n　　　ここにいるみんなは生きていけん」□",
+      "en_original": "\u0007v1771044\"Please don't kill our grandpa! We can't live here without him!\"□",
+      "en": "\u0007v1771044\"Please don't kill our grandpa! We can't live here without him!\"□"
+    },
+    {
+      "index": 31,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771231",
+          "speaker_key": "katsuragi_father",
+          "speaker": "Katsuragi's Father",
+          "speaker_jp": "葛城父",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi's Father"
+      ],
+      "jp": "\u0007v1771231葛城父「少女を見て、お前の顔が思い浮かんだ。\n　　　　私の中の真実\rとは、子供が悲しむような真似は\n　　　　してはならないということだ。\n　　　　そう思ったら、もう暗殺はできなかった」\r□",
+      "en_original": "\u0007v1771231\"When I saw the little girl, I thought about you. My own creed\nas a shinobi is not to do anything that would make a child cry.\nSo your mother and I left the man alive.\"□",
+      "en": "\u0007v1771231\"When I saw the little girl, I thought about you. My own creed\nas a shinobi is not to do anything that would make a child cry.\nSo your mother and I left the man alive.\"□"
+    },
+    {
+      "index": 32,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "忍は重要な任務に失敗すると、\n命で責任を取らなければならな\rい。\r▽\n\nしかし、お父さんとお母さんは自害を選ばずに逃げた。\r\nいわゆる抜忍の道を選んだのだ。\r□",
+      "en_original": "Shinobi who fail their missions must pay with their own lives.▽\n\nBut Mom and Dad ran away instead of killing themselves. In\nshort, they chose to be renegades.□",
+      "en": "Shinobi who fail their missions must pay with their own lives.▽\n\nBut Mom and Dad ran away instead of killing themselves. In\nshort, they chose to be renegades.□"
+    },
+    {
+      "index": 33,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771232",
+          "speaker_key": "katsuragi_father",
+          "speaker": "Katsuragi's Father",
+          "speaker_jp": "葛城父",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi's Father"
+      ],
+      "jp": "\u0007v1771232葛城父「黙って消えてしまって、お前には悪かったと\n　　　　思っている。しかし、忍の掟からお前を守るには、\n　　　　そうするしかなかっ\rたのだ」▽\n\r\nアタシは黙って首を横に振った。\r▽\n\nお父さんとお母さんの詳しい事情は、\n\u0007y000n04半蔵学院に入った後で、飛鳥のおじいちゃんから\n教えてもらった。\r□",
+      "en_original": "\u0007v1771232\"We're so sorry we disappeared without saying anything. It was\nthe only way to protect you from the law of the shinobi.\"▽\n\nI don't say anything. I just shake my head.▽\n\nAsuka's grandpa had told me a bit about my parents after I\nentered \u0007y000n22Hanzō National Academy.□",
+      "en": "\u0007v1771232\"We're so sorry we disappeared without saying anything. It was\nthe only way to protect you from the law of the shinobi.\"▽\n\nI don't say anything. I just shake my head.▽\n\nAsuka's grandpa had told me a bit about my parents after I\nentered \u0007y000n22Hanzō National Academy.□"
+    },
+    {
+      "index": 34,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770498",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v1770498葛城「……アタイからも話があるんだ」▽\n\nアタイは\u0007y000n04半蔵学院を卒業することを話そうとしたが、\n急に思い直して口を閉ざした。□",
+      "en_original": "\"\u0007v1770498...There's something I should tell you, too.\"\n\nI try to tell them I'm about to graduate, but I have second\nthoughts and shut my mouth.□",
+      "en": "\"\u0007v1770498...There's something I should tell you, too.\"\n\nI try to tell them I'm about to graduate, but I have second\nthoughts and shut my mouth.□"
+    },
+    {
+      "index": 35,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770499",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v1770499葛城「……ううん。いいや。なんでもない」▽\n\n両親はアタイが\u0007y000n04半蔵学院に入学したことなどしらない。▽\n\nやっぱり全てを話すのは、アタイが一流の忍になってからだ。□",
+      "en_original": "\"\u0007v1770499...No. Nothing. Never mind.\"▽\n\nMy parents never heard that I enrolled at \u0007y000n14Hanzō National\n\u0007y000n07Academy.▽\n\nI'll tell them everything when I become a top-class shinobi.□",
+      "en": "\"\u0007v1770499...No. Nothing. Never mind.\"▽\n\nMy parents never heard that I enrolled at \u0007y000n14Hanzō National\n\u0007y000n07Academy.▽\n\nI'll tell them everything when I become a top-class shinobi.□"
+    },
+    {
+      "index": 36,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "アタイが一流の忍になれば、両親の失敗と逃亡も\n許してもらえ\rる可能性が高い。\r▽\n\nだから、アタイは\u0007y000n04半蔵学院を選んで進学したのだ。\r□",
+      "en_original": "If I do become one, there's a very good chance that my honor\nwill cancel out their shame, and they'll be forgiven.▽\n\nThat's why I first chose to enroll.□",
+      "en": "If I do become one, there's a very good chance that my honor\nwill cancel out their shame, and they'll be forgiven.▽\n\nThat's why I first chose to enroll.□"
+    },
+    {
+      "index": 37,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770500",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "部屋の隅で寝ていたチョコがふいに起き上がった。\r\n外に向かって低い唸り声を上げる。\r▽\n\n\u0007v1770500葛城「どうした、チョコ」\r▽\n\nアタイがチョコを抱き上げようとしたときだ。□",
+      "en_original": "Choco, who's been sleeping in the corner, gets up and growls\nat the door.▽\n\n\u0007v1770500\"What's wrong, Choco?\"▽\n\nI try to hold him up.□",
+      "en": "Choco, who's been sleeping in the corner, gets up and growls\nat the door.▽\n\n\u0007v1770500\"What's wrong, Choco?\"▽\n\nI try to hold him up.□"
+    },
+    {
+      "index": 38,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "何人もの忍が家の中へと入ってきた。▽\n\n\u0007y005n03忍学生ではない。\r\n一般の忍……しかも上忍だ。\r▽\n\nまさか……アタイのあとをつけてきたのか。\r□",
+      "en_original": "Suddenly, many shinobi storm the house.▽\n\nThey're not \u0007y005n16shinobi students. They graduated long ago. They're\ngreater shinobi now.▽\n\nOh, no... They followed me here.□",
+      "en": "Suddenly, many shinobi storm the house.▽\n\nThey're not \u0007y005n16shinobi students. They graduated long ago. They're\ngreater shinobi now.▽\n\nOh, no... They followed me here.□"
+    },
+    {
+      "index": 39,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770501",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771241",
+          "speaker_key": "jounin",
+          "speaker": "Jounin",
+          "speaker_jp": "上忍",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi",
+        "Jounin"
+      ],
+      "jp": "\u0007v1770501葛城「……なんの用だ」\r▽\n\n\u0007v1771241上忍「答えるまでもなかろう」\r▽\n\n無抵抗な両親を上忍たちが取り押さえる。□",
+      "en_original": "\u0007v1770501\"...What do you want?\"▽\n\n\u0007v1771241\"You know the answer to that.\"▽\n\nMy parents don't resist, but the shinobi seize them anyway.□",
+      "en": "\u0007v1770501\"...What do you want?\"▽\n\n\u0007v1771241\"You know the answer to that.\"▽\n\nMy parents don't resist, but the shinobi seize them anyway.□"
+    },
+    {
+      "index": 40,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770502",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v1770502葛城「ま、待ってくれ！」▽\n\n両親たちに駆け寄ろうとすると、アタイも背後から\n上忍に押さえられた。▽\n\n首と腕を同時に締められて、全く身動きがとれない。□",
+      "en_original": "\u0007v1770502\"W-wait! Please!\"▽\n\nI try to reach my parents, but one greater shinobi holds me\nfrom behind.▽\n\nShe uses a grip I've only read about. I can't move at all.□",
+      "en": "\u0007v1770502\"W-wait! Please!\"▽\n\nI try to reach my parents, but one greater shinobi holds me\nfrom behind.▽\n\nShe uses a grip I've only read about. I can't move at all.□"
+    },
+    {
+      "index": 41,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770503",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "\u0007v1770503葛城「くそっ！　離せ！　離せってんだ！」▽\n\nとうとうアタイの両親は家の外へと連行されてしまった。\r□",
+      "en_original": "\u0007v1770503\"Damn it! Let me go! I said let me go!\"▽\n\nMy parents are taken outside the house.□",
+      "en": "\u0007v1770503\"Damn it! Let me go! I said let me go!\"▽\n\nMy parents are taken outside the house.□"
+    },
+    {
+      "index": 42,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770504",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771242",
+          "speaker_key": "jounin",
+          "speaker": "Jounin",
+          "speaker_jp": "上忍",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1770505",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi",
+        "Jounin"
+      ],
+      "jp": "\u0007v1770504葛城「お父さん！　お母さん！」▽\n\nアタイが激しく暴れると、隊長らしい上忍から一喝された。\r▽\n\n\u0007v1771242上忍「暴れるな！　お前は明日、\u0007y007n03学炎祭を控えた身のはず！」\r▽\n\n\u0007v1770505葛城「そうだよ！\n　　　アタイが頑張らなきゃ、\u0007y000n04半蔵学院は燃えちまうんだぞ！　\n　　　いいのか！　アタイがその気にならなくて！」▽\n\r\nアタイが必死に叫ぶと上忍は手をほどいた。\r□",
+      "en_original": "\u0007v1770504\"Dad! Mom!\"▽\n\nWhen I try to wrench myself away, a shinobi who looks like\ntheir leader shouts at me.▽\n\n\u0007v1771242\"Stand down! You should be resting for the \u0007y007n14Shinobi Battle\n\u0007y007n06Royale tomorrow!\"▽\n\n\u0007v1770505\"That's right! And if I don't win, \u0007y000n22Hanzō National Academy'll get\nburned down! Are you okay with that?!\"▽\n\nI scream desperately. Finally, the greater shinobi lets me go.□",
+      "en": "\u0007v1770504\"Dad! Mom!\"▽\n\nWhen I try to wrench myself away, a shinobi who looks like\ntheir leader shouts at me.▽\n\n\u0007v1771242\"Stand down! You should be resting for the \u0007y007n14Shinobi Battle\n\u0007y007n06Royale tomorrow!\"▽\n\n\u0007v1770505\"That's right! And if I don't win, \u0007y000n22Hanzō National Academy'll get\nburned down! Are you okay with that?!\"▽\n\nI scream desperately. Finally, the greater shinobi lets me go.□"
+    },
+    {
+      "index": 43,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770506",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771243",
+          "speaker_key": "jounin",
+          "speaker": "Jounin",
+          "speaker_jp": "上忍",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1770507",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi",
+        "Jounin"
+      ],
+      "jp": "\u0007v1770506葛城「取り引きだ！　アタイは必ず\u0007y007n03学炎祭で勝つ。\n　　　その代わり\rにアタイの両親を許してくれ！」▽\n\r\n上忍は黙ってじっとアタイの顔を見つめた。\r▽\n\n\u0007v1771243上忍「\u0007y007n03学炎祭を最後まで勝ち抜けば、本部と交渉する\n　　　余地も生\rまれるだろう」▽\n\r\n\u0007v1770507葛城「ほ、本当か！」\r▽\n\nアタイの問いに上忍は小さく頷いた。\r□",
+      "en_original": "\u0007v1770506\"How about this?! I win the \u0007y007n21Shinobi Battle Royale for sure and\nin exchange, let my parents go!\"▽\n\nA greater shinobi stares at me quietly.▽\n\n\u0007v1771243\"Make it through the entire \u0007y007n21Shinobi Battle Royale, and HQ\nmight be open to negotiations.\"▽\n\n\u0007v1770507\"R-really?!\"▽\n\nThe greater shinobi gives a small nod.□",
+      "en": "\u0007v1770506\"How about this?! I win the \u0007y007n21Shinobi Battle Royale for sure and\nin exchange, let my parents go!\"▽\n\nA greater shinobi stares at me quietly.▽\n\n\u0007v1771243\"Make it through the entire \u0007y007n21Shinobi Battle Royale, and HQ\nmight be open to negotiations.\"▽\n\n\u0007v1770507\"R-really?!\"▽\n\nThe greater shinobi gives a small nod.□"
+    },
+    {
+      "index": 44,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771244",
+          "speaker_key": "jounin",
+          "speaker": "Jounin",
+          "speaker_jp": "上忍",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Jounin"
+      ],
+      "jp": "\u0007v1771244上忍「ただし、\u0007y007n03学炎祭に敗れた場合は、\n　　　お前の両親は抜忍の掟に従って処刑だ」\r▽\n\nそう言うと上忍は家から出て行った。\r□",
+      "en_original": "\"\u0007v1771244But if you lose, your parents will suffer the fate of all\nrenegades.\"▽\n\nWith that, the greater shinobi leaves the house.□",
+      "en": "\"\u0007v1771244But if you lose, your parents will suffer the fate of all\nrenegades.\"▽\n\nWith that, the greater shinobi leaves the house.□"
+    },
+    {
+      "index": 45,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770508",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "部屋にいるのがアタイだけになると、\nチョコが駆け寄ってきた。▽\n\nアタイは怯えた感じのチョコを抱き上げた。▽\n\n\u0007v1770508葛城「大丈夫。心配ないよ。\n　　　お父さんもお母さんもアタイが助けるから。\n　　　\u0007y007n03学炎祭に勝って」▽\n\n自分に言い聞かせるようにアタイは呟いた。□",
+      "en_original": "I'm the only one still inside, save for Choco. He runs toward\nme.▽\n\nHe's shaking like a leaf. I pick him up and hold him close.▽\n\n\u0007v1770508\"It's okay. There's nothing to worry about. I'll win the \u0007y007n07Shinobi\n\u0007y007n13Battle Royale and save Mom and Dad!\"▽\n\nI continue whispering this to myself, as if trying to convince\nmyself it's true.□",
+      "en": "I'm the only one still inside, save for Choco. He runs toward\nme.▽\n\nHe's shaking like a leaf. I pick him up and hold him close.▽\n\n\u0007v1770508\"It's okay. There's nothing to worry about. I'll win the \u0007y007n07Shinobi\n\u0007y007n13Battle Royale and save Mom and Dad!\"▽\n\nI continue whispering this to myself, as if trying to convince\nmyself it's true.□"
+    },
+    {
+      "index": 46,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1770509",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "これはもうただの戦いじゃない。\r\nアタイにとって\u0007y007n03学炎祭は、両親の命が懸かった戦いなのだ。\r\n絶対に負けるわけにはいかない。\r▽\n\nアタイはチョコを抱きながら、きつく奥歯を噛み締めた。\r▽\n\n\u0007v1770509葛城「……誰が相手でもアタイは勝つ！」□",
+      "en_original": "This is no mere contest between the schools. It's the battle to\nsave my parents' lives. I can't lose.▽\n\nWith Choco still in my arms, I clench my teeth.▽\n\n\u0007v1770509\"...No matter who I'm up against, I WILL win!\"□",
+      "en": "This is no mere contest between the schools. It's the battle to\nsave my parents' lives. I can't lose.▽\n\nWith Choco still in my arms, I clench my teeth.▽\n\n\u0007v1770509\"...No matter who I'm up against, I WILL win!\"□"
+    }
+  ]
+}

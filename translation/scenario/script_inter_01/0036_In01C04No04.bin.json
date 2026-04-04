@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0036_In01C04No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0036_In01C04No04.bin/payload.json",
+    "en_sha256": "d569e15d6d1fca82e166cfe67c6d5fa26b8dce504b671177e4f754e74e3921e4",
+    "jp_sha256": "9e6f1e12c3fac99e787f8970b64ea0490b9d39e16ab385eebbefcd2666148cae",
+    "archive": "script_inter_01.cat",
+    "entry": "0036_In01C04No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "ひかげちゃんは悪忍。\n悪忍は……悪い人。",
+      "en_original": "Hikage's an evil shinobi. That means she's bad.",
+      "en": "Hikage's an evil shinobi. That means she's bad."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "でも、ひかげちゃんはみのりと遊んでくれる……。",
+      "en_original": "But she's nice, and she plays with me...",
+      "en": "But she's nice, and she plays with me..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "悪い人と遊んだら……\nおじいちゃんに怒られちゃうかな？\nどうしよう……。",
+      "en_original": "Will Grandpa get mad if I play with a bad person? What\nshould I do...?",
+      "en": "Will Grandpa get mad if I play with a bad person? What\nshould I do...?"
+    }
+  ]
+}

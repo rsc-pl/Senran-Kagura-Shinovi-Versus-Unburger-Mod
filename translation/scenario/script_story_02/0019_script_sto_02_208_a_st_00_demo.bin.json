@@ -1,0 +1,478 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0019_script_sto_02_208_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0019_script_sto_02_208_a_st_00_demo.bin/payload.json",
+    "en_sha256": "3bafb453c5f121bfe07bfc47f6320ff0bac266fb4c056ecc3ea26dc3e6c223d2",
+    "jp_sha256": "201b4d19acc8b8422bd09d6d7726b566b598c6ace120b4d1f0a17532db8f6a32",
+    "archive": "script_story_02.cat",
+    "entry": "0019_script_sto_02_208_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "……くそっ。\r\n月閃の連中、かなり手強かったな。",
+      "en_original": "...Damn. Those Gessen girls were tough.",
+      "en": "...Damn. Those Gessen girls were tough."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "あの攻撃は\u0007y007n03学炎祭の前夜祭なんてもんじゃなかったぜ。",
+      "en_original": "Certainly not what we needed right before the\nwhole \u0007y007n21Shinobi Battle Royale thing...",
+      "en": "Certainly not what we needed right before the\nwhole \u0007y007n21Shinobi Battle Royale thing..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "お疲れのようだな。",
+      "en_original": "You seem a little worn out.",
+      "en": "You seem a little worn out."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "お前、誰だ？",
+      "en_original": "Who are you?",
+      "en": "Who are you?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007y001n07秘立蛇女子学園三年、忌夢。",
+      "en_original": "Imu, third-year from \u0007y001n33Hebijo Clandestine Girls' Academy.",
+      "en": "Imu, third-year from \u0007y001n33Hebijo Clandestine Girls' Academy."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "蛇女？\r\n日影たちと同じ学校か。",
+      "en_original": "Hebijo? So you're from the same school as Hikage and the\nothers.",
+      "en": "Hebijo? So you're from the same school as Hikage and the\nothers."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "日影？\r\nあんな負け犬たちと一緒にしないでもらおうか。",
+      "en_original": "Hikage? Don't lump me in with any of those losers. Her,\nespecially.",
+      "en": "Hikage? Don't lump me in with any of those losers. Her,\nespecially."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "ふーん。\r\nで、あんたはアタイとやるのかい？",
+      "en_original": "Oh-ho. Guess you're here to fight me, then?",
+      "en": "Oh-ho. Guess you're here to fight me, then?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ああ。\r\n\u0007y000n04半蔵学院は今日で地獄に落ちる。",
+      "en_original": "That, and burn \u0007y000n22Hanzō National Academy in the fires of\nhell.",
+      "en": "That, and burn \u0007y000n22Hanzō National Academy in the fires of\nhell."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "それじゃ、アタイはお前をもみもみ地獄に\n落としてやる！",
+      "en_original": "Well, you're going to need some heat for that, so how\nabout we add a little friction? Just a squeeze and tease...",
+      "en": "Well, you're going to need some heat for that, so how\nabout we add a little friction? Just a squeeze and tease..."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "な、なんだ！　その手つきは！",
+      "en_original": "Wh-what the—?! What's with those hand gestures?!",
+      "en": "Wh-what the—?! What's with those hand gestures?!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "なんだって、もみもみだよ。",
+      "en_original": "It's how I massage. Just relax...",
+      "en": "It's how I massage. Just relax..."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "やめろ！\r\nいやらしいことはやめるんだ！",
+      "en_original": "Cut it out! Don't be a pervert! Hey!",
+      "en": "Cut it out! Don't be a pervert! Hey!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "ありゃ。\nそんなに恥ずかしそうな顔しちゃってまあ……。\nなかなかそそるじゃないか。",
+      "en_original": "You know, it turns me on more when you get all red and\nblushy like that...",
+      "en": "You know, it turns me on more when you get all red and\nblushy like that..."
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "もみもみ……もみもみもみ。",
+      "en_original": "Squeeze and tease... Squeezy squeeze!",
+      "en": "Squeeze and tease... Squeezy squeeze!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "や、やめろ！\r\nやめろ！　やめろと言っているだろ！",
+      "en_original": "S-stop! Stop! I told you to stop!",
+      "en": "S-stop! Stop! I told you to stop!"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "いいねえ。いいねえ。\r\nほれほれ。もっと自分をさらけ出して。",
+      "en_original": "Well, why not keep it up? Here, if you just let me in a\nlittle bit, I can...",
+      "en": "Well, why not keep it up? Here, if you just let me in a\nlittle bit, I can..."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "くっ、この破廉恥女！\r\nどうしてもやめないのなら屍にするのみ！",
+      "en_original": "STOP or I'll END you, you shameless... G'ahh!",
+      "en": "STOP or I'll END you, you shameless... G'ahh!"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "それじゃあアタイもおふざけはここまでにしとくよ。\r\n今回ばかりは絶対に負けることはできないんでね。",
+      "en_original": "All right, I guess playtime's over. Just so you know, I HAVE\nto win this one.",
+      "en": "All right, I guess playtime's over. Just so you know, I HAVE\nto win this one."
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 2,
+        "speaker_key": "katsuragi",
+        "speaker": "Katsuragi",
+        "speaker_jp": "葛城",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Katsuragi"
+      ],
+      "jp": "……マジでいかせてもらうよ。",
+      "en_original": "So I'm going to give it everything I got.",
+      "en": "So I'm going to give it everything I got."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ようやく本気になったか。なれば、ボクも……。\r\n忌夢、悪の誇りを舞い掲げよう！",
+      "en_original": "You're finally taking this seriously? In that case...I dance\nfor the honor of evil!",
+      "en": "You're finally taking this seriously? In that case...I dance\nfor the honor of evil!"
+    }
+  ]
+}

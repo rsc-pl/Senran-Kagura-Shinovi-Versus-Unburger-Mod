@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0040_In02C05No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0040_In02C05No00.bin/payload.json",
+    "en_sha256": "177154b96a0e1faa0861f4cd8374db206081a945238d22bdd79b46b1533de9a5",
+    "jp_sha256": "43f64262a23c298e19d3935c00cd7beb7aeaae9b1644913910b672423d04f960",
+    "archive": "script_inter_02.cat",
+    "entry": "0040_In02C05No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "訓練用の傀儡だが、\n最近改良版が発売されたようだ。",
+      "en_original": "They came out with some new, improved training dummies\nnot too long ago.",
+      "en": "They came out with some new, improved training dummies\nnot too long ago."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "蛇女でも教材として購入したが、\nやはり対人戦に勝る訓練は無いと\n私個人は考えている。",
+      "en_original": "We bought some, of course. But I say you learn a lot more\nfrom fighting your fellow students.",
+      "en": "We bought some, of course. But I say you learn a lot more\nfrom fighting your fellow students."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "生徒同士で戦ったほうが、\n実戦の勘も養えるからな。",
+      "en_original": "Much more like a real battle that way.",
+      "en": "Much more like a real battle that way."
+    }
+  ]
+}

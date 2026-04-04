@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0023_In02C02No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0023_In02C02No07.bin/payload.json",
+    "en_sha256": "ac03638ec706562cd4446534022af2c4eda416eb9fabb6571cd233151596868c",
+    "jp_sha256": "b0a5288f82866d25100a19bf05547634cec71d24ccb6570c4016056c80a8261d",
+    "archive": "script_inter_02.cat",
+    "entry": "0023_In02C02No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "校内で雅緋に熱を上げている女子が\n増えているらしいな……。\nだが、誰もボクに敵う者はいない！",
+      "en_original": "Here in Hebijo, more and more girls keep crushing on\nMiyabi...but I've got all of them beaten hands-down!",
+      "en": "Here in Hebijo, more and more girls keep crushing on\nMiyabi...but I've got all of them beaten hands-down!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "なんせボクは、意識がない時も、\nずっと雅緋の世話をしていたんだからな！",
+      "en_original": "Know why? Because I'm the one who took care of her\nwhen she was out of it at the hospital!",
+      "en": "Know why? Because I'm the one who took care of her\nwhen she was out of it at the hospital!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "だから雅緋の全てを知っている！",
+      "en_original": "So I know everything about her! Literally everything!",
+      "en": "So I know everything about her! Literally everything!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "思い出したら、\nは、鼻血が……。",
+      "en_original": "...Oh, dear, I got a bloody nose just thinking about the\nthings I know...",
+      "en": "...Oh, dear, I got a bloody nose just thinking about the\nthings I know..."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0006_In02C00No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0006_In02C00No06.bin/payload.json",
+    "en_sha256": "b75839e1b08f56b812504972f224355367fb178b87012ee0ca1c88c10b78f5ac",
+    "jp_sha256": "20172a549a2a1a033a875b08ad5c3f1c025be874e4d7807183298b893af77060",
+    "archive": "script_inter_02.cat",
+    "entry": "0006_In02C00No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "はあ……毎日毎日、\n更衣室のロッカーを開ける度に、\n大量の恋文とは……私は女だぞ！",
+      "en_original": "*sigh* ...Every time I open my locker, I find piles of love\nletters. From girls. I'M a girl!",
+      "en": "*sigh* ...Every time I open my locker, I find piles of love\nletters. From girls. I'M a girl!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "くそっ……！　堕落している！\nまずは選抜メンバーで校内の精神を叩き直すぞ！……ん？",
+      "en_original": "What's happened to Hebijo since I've been gone? We Elites\nneed to lay down the law! We... Hmm?",
+      "en": "What's happened to Hebijo since I've been gone? We Elites\nneed to lay down the law! We... Hmm?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "これは……！",
+      "en_original": "This letter, it's...!",
+      "en": "This letter, it's...!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "忌夢からのだ……。",
+      "en_original": "It's from Imu...",
+      "en": "It's from Imu..."
+    }
+  ]
+}

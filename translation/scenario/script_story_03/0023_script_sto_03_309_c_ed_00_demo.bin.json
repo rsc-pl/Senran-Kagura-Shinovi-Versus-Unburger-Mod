@@ -1,0 +1,324 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0023_script_sto_03_309_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0023_script_sto_03_309_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "52e733fb69180ecc8fb4a99b88fba49e0c8c580fe5e55729cdc2fe7d7608d093",
+    "jp_sha256": "d3011f65e1d4193c10e20c2277cb74dd7f85f27917d9c1469a65919f443cd70f",
+    "archive": "script_story_03.cat",
+    "entry": "0023_script_sto_03_309_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "……ちっ！",
+      "en_original": "...Tch!",
+      "en": "...Tch!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "よく聞け。\r\n道元は自分の利益のことしか考えていない男だ。",
+      "en_original": "Now listen closely. Dōgen's a man who only thinks about\nhimself.",
+      "en": "Now listen closely. Dōgen's a man who only thinks about\nhimself."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "風の噂によると、兵器やら戦争やら、物騒な話が蛇女の中\r\nで飛び交っているそうじゃないか。",
+      "en_original": "My sources tell me the people of Hebijo have been\ndiscussing weapons and wars and such.",
+      "en": "My sources tell me the people of Hebijo have been\ndiscussing weapons and wars and such."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "このままでは蛇女もお前もいいように使われて、必ず後悔\r\nすることになるぞ。",
+      "en_original": "Whatever it is he's planning, mark my words: You, and\nHebijo as a whole, will regret it if you follow through.",
+      "en": "Whatever it is he's planning, mark my words: You, and\nHebijo as a whole, will regret it if you follow through."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "蛇女を捨てた抜忍の言うことなど聞くと思うか？\r\nそもそも道元様を疑う余地などない。",
+      "en_original": "Why should I listen to a renegade who threw away the\nHebijo name? There is no cause to doubt Master Dōgen.\nAnd no place for those who do.",
+      "en": "Why should I listen to a renegade who threw away the\nHebijo name? There is no cause to doubt Master Dōgen.\nAnd no place for those who do."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "なるほど……。\r\nお前たちが洗脳されているというのは本当のようだ。",
+      "en_original": "Well...I guess that proves you really have been\nbrainwashed.",
+      "en": "Well...I guess that proves you really have been\nbrainwashed."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "行動や感情に変化はないが、道元の言うことには逆らえな\r\nい……といったところか。",
+      "en_original": "You still feel like yourself, you think you're still in\ncontrol, but you couldn't go against Dōgen if you wanted\nto.",
+      "en": "You still feel like yourself, you think you're still in\ncontrol, but you couldn't go against Dōgen if you wanted\nto."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "そんなウソまでついて蛇女を混乱させようとするとはな。\r\nお前の蛇女への憎しみは相当深いのだな。",
+      "en_original": "Spare me your trickery. You'll never get me to believe\nthose lies. You must really have it in for Hebijo.",
+      "en": "Spare me your trickery. You'll never get me to believe\nthose lies. You must really have it in for Hebijo."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "私が蛇女を憎む？\r\nそんな訳ない！",
+      "en_original": "What? No, just the opposite!",
+      "en": "What? No, just the opposite!"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……私にとって蛇女は母校だ。\r\nそれは今も変わりない。",
+      "en_original": "Hebijo is my alma mater. It holds a very special place in my\nheart, and nothing can change that.",
+      "en": "Hebijo is my alma mater. It holds a very special place in my\nheart, and nothing can change that."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "お前がどう思っていようと関係ない。\r\n蛇女は絶対にお前たちの存在を許しはしない。",
+      "en_original": "Your 'dedication' means nothing. We will never allow the\nlikes of you to exist.",
+      "en": "Your 'dedication' means nothing. We will never allow the\nlikes of you to exist."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "抜忍は殲滅するのみ！\r\n首を洗って待っているがいい！",
+      "en_original": "Just you wait till next we meet. Annihilation to all\nrenegades! ",
+      "en": "Just you wait till next we meet. Annihilation to all\nrenegades! "
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "話をしても無駄か。",
+      "en_original": "I guess reasoning with them is out of the question.",
+      "en": "I guess reasoning with them is out of the question."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "……しかし、道元をこのままにはしておけん。",
+      "en_original": "...But I can't let Dōgen get away with this...",
+      "en": "...But I can't let Dōgen get away with this..."
+    }
+  ]
+}

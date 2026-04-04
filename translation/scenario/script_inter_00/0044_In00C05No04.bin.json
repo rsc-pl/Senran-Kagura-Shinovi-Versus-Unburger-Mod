@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0044_In00C05No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0044_In00C05No04.bin/payload.json",
+    "en_sha256": "ee9e3fc14424728f005fc310292e771ba9c30946ebfac73d84033b03cc2c48e9",
+    "jp_sha256": "69a1ebdc7abad7923aacfdd49663605f842729e04f014a50419746eeada079e6",
+    "archive": "script_inter_00.cat",
+    "entry": "0044_In00C05No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "どんな技巧に優れた者も、\nどんな怪力を発揮する者も、\nまっすぐな心をもつ者には適わん。",
+      "en_original": "If your will is unbreakable, no opponent can truly defeat\nyou, no matter how powerful or skilled they are.",
+      "en": "If your will is unbreakable, no opponent can truly defeat\nyou, no matter how powerful or skilled they are."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "そんな信念を貫く心が何にも勝るのだ。\nうぬらにはそれがある。",
+      "en_original": "The courage of your convictions is stronger than\nanything, and I see that courage in all of you.",
+      "en": "The courage of your convictions is stronger than\nanything, and I see that courage in all of you."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "臆するな。\nさあ、行って来い！",
+      "en_original": "You have nothing to fear. Take the fight to the enemy!",
+      "en": "You have nothing to fear. Take the fight to the enemy!"
+    }
+  ]
+}

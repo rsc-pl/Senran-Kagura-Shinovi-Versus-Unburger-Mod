@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0013_In03C01No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0013_In03C01No05.bin/payload.json",
+    "en_sha256": "58415df226431d2828bb548af96223fc49dda10dfd335c62b2e414e858922cb9",
+    "jp_sha256": "2de58328432cda089e31106e8e711cde19fa9c24149757f734f4f9b325fa9f8f",
+    "archive": "script_inter_03.cat",
+    "entry": "0013_In03C01No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "ポケットを叩くと、ビスケットが２つ♪",
+      "en_original": "Biscuit in my pocket, give it one good hit! ♪",
+      "en": "Biscuit in my pocket, give it one good hit! ♪"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "もひとつ叩くと、ビスケットが４つ♪",
+      "en_original": "Two half biscuits, make them split! ♪",
+      "en": "Two half biscuits, make them split! ♪"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "いっぱい叩くとビスケットがこ～なごな♪",
+      "en_original": "Four quarter biscuits, mash 'em into bits! ♪",
+      "en": "Four quarter biscuits, mash 'em into bits! ♪"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 6,
+        "speaker_key": "yomi",
+        "speaker": "Yomi",
+        "speaker_jp": "詠",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "粉々のビスケットはなかなかお腹に溜まりますわ。",
+      "en_original": "Then down the hatch they go! Mmm, mmm, delitz! ♪",
+      "en": "Then down the hatch they go! Mmm, mmm, delitz! ♪"
+    }
+  ]
+}

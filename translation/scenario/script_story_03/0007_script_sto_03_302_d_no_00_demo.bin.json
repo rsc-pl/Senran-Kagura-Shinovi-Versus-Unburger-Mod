@@ -1,0 +1,285 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0007_script_sto_03_302_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0007_script_sto_03_302_d_no_00_demo.bin/payload.json",
+    "en_sha256": "f753f6255751cd5a5b6234901adb1e338254bb8f27bd5a56d948aa61ece8670c",
+    "jp_sha256": "f760d0fbb9a233710afb667fe8b7b587f08de7fb8f12dc7f964138de3479b6fc",
+    "archive": "script_story_03.cat",
+    "entry": "0007_script_sto_03_302_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967064",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "川の水面が洗剤の泡でキラキラと輝いている。\r▽\n\n\u0007s3670034みんなの靴下や下着を、あたしはジャブジャブと洗う。\r▽\n\n\u0007v1967064未来「う～。手が痛い」\r□",
+      "en_original": "The river surface sparkles as the sun strikes the frothy soap\nresidue.▽\n\n\u0007s3670034I wash everyone's clothes here, from their socks to their\nunderwear and everything in between.▽\n\n\u0007v1967064\"Ow... My hand hurts...\"□",
+      "en": "The river surface sparkles as the sun strikes the frothy soap\nresidue.▽\n\n\u0007s3670034I wash everyone's clothes here, from their socks to their\nunderwear and everything in between.▽\n\n\u0007v1967064\"Ow... My hand hurts...\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967065",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "真冬の川の水は手を切るようだ。\r\n冷たいというより痛い。\r▽\n\n\u0007v1967065未来「あたし、頑張れ。未来ならできる」\r▽\n\n\u0007s3670034痛みを通り越すと感覚が麻痺してくる。\r▽\n正直、くじ引きで洗濯係になったときは、自分の運のなさを\n呪\rったものだ。\r□",
+      "en_original": "The sting of the mid-winter river cuts through my skin like a\nknife. It's less cold than it is sheer pain.▽\n\n\u0007v1967065\"Come on, Mirai... You can do this.\"▽\n\n\u0007s3670034Endure enough pain, and all that remains is numbness.▽\n\nI loathed my misfortune when I was the one chosen for laundry\nduty.□",
+      "en": "The sting of the mid-winter river cuts through my skin like a\nknife. It's less cold than it is sheer pain.▽\n\n\u0007v1967065\"Come on, Mirai... You can do this.\"▽\n\n\u0007s3670034Endure enough pain, and all that remains is numbness.▽\n\nI loathed my misfortune when I was the one chosen for laundry\nduty.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも、この洗濯ならではの楽しみもある。\r▽\n\nだから、どんなに水が冷たくても耐えることができる。\r□",
+      "en_original": "But there is a silver lining here. Something I'm genuinely\nlooking forward to.▽\n\nThat's why no matter how dreadfully cold the water may be, I\nknow I can handle it.□",
+      "en": "But there is a silver lining here. Something I'm genuinely\nlooking forward to.▽\n\nThat's why no matter how dreadfully cold the water may be, I\nknow I can handle it.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007s3670034あたしは興味をそそられないものからどんどん洗っていく。▽\n自分の洗濯もの、それから焔のサラシ、あとは詠お姉ちゃんの\nガーリーな服とか……。\r▽\n\nその辺の洗濯をさっさと済ませると、残るは日影と春花様の\nものだけになる。\r□",
+      "en_original": "\u0007s3670034Dutifully, I work my way through all the uninteresting pieces\nof laundry.▽\n\nMy own daily wear, Homura's chest wrappings, Yomi's girly\nclothes...▽\n\nI get all of those out of the way as quickly as I can, leaving\nonly the piles of dirty laundry from Hikage and Mistress\nHaruka.□",
+      "en": "\u0007s3670034Dutifully, I work my way through all the uninteresting pieces\nof laundry.▽\n\nMy own daily wear, Homura's chest wrappings, Yomi's girly\nclothes...▽\n\nI get all of those out of the way as quickly as I can, leaving\nonly the piles of dirty laundry from Hikage and Mistress\nHaruka.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ここからがお楽しみタイムだ。\r□",
+      "en_original": "Now comes the fun part.□",
+      "en": "Now comes the fun part.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あたしはおもむろに春花様の大人っぽいブラとパンツを\n手に取\rり、自分にあてがってみる。\r▽\nその姿を水面に映して、いろんな角度から眺めるのだ。▽\r\n\r\nこのときの心臓の高鳴りったらない。\r▽\n洗濯係という甘美な仕事に乾杯だ。□",
+      "en_original": "I hesitantly, almost reverently grab Mistress Haruka's adult-\nsized bra and panties...and I try them on.▽\n\nUsing the water's surface as a mirror, I gaze at myself from as\nmany angles as I can manage.▽\n\nMy heart is throbbing and won't slow down for even a\nmoment.▽\n\nA sweet reward for laundry duty.□",
+      "en": "I hesitantly, almost reverently grab Mistress Haruka's adult-\nsized bra and panties...and I try them on.▽\n\nUsing the water's surface as a mirror, I gaze at myself from as\nmany angles as I can manage.▽\n\nMy heart is throbbing and won't slow down for even a\nmoment.▽\n\nA sweet reward for laundry duty.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967066",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967067",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "\u0007v1967066未来「ちょっと……きわどすぎるかな」\r▽\n\n春花様の面積の少なすぎる下着を置き、今度は日影の\nヒョウ柄\rのブラとパンツをあてがってみる。\r▽\n水面の鏡に映し出された姿を見ながら、あたしは１人で悦に\n入\rった。\r▽\n\n挑戦的な下着が日を追うごとに似合ってきている感じもする。\r▽\n\n\u0007v1967067未来「うん……なんかいい感じ」\r□",
+      "en_original": "\u0007v1967066\"...Little too risque for my tastes.\"▽\n\nI unfasten and remove Mistress Haruka's skimpy lingerie and\nturn my focus instead upon Hikage's leopard-print bra and\npanties.▽\n\nOnce again staring into my makeshift, soapy mirror, I find\nmyself much happier with what I see this time.▽\n\nThe day I'm able to sport underwear like this for real grows\never nearer!▽\n\n\u0007v1967067\"Yeah...these look pretty good.\"□",
+      "en": "\u0007v1967066\"...Little too risque for my tastes.\"▽\n\nI unfasten and remove Mistress Haruka's skimpy lingerie and\nturn my focus instead upon Hikage's leopard-print bra and\npanties.▽\n\nOnce again staring into my makeshift, soapy mirror, I find\nmyself much happier with what I see this time.▽\n\nThe day I'm able to sport underwear like this for real grows\never nearer!▽\n\n\u0007v1967067\"Yeah...these look pretty good.\"□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967068",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "\u0007v1967068未来「えっ？」\r▽\n\n私の耳に小さなシャッター音が響いた。\r▽\n途端に全身から汗が噴き出す。▽\r\n\r\n誰かに写真を撮られた？\r□",
+      "en_original": "\u0007v1967068\"Huh?!\"▽\n\nThe unmistakable sound of a camera shutter reaches my ear.▽\n\nInstantly, nervous sweat begins to bead upon every inch of my\nbody.▽\n\nDid someone take a photo of me...in Hikage's underwear...?□",
+      "en": "\u0007v1967068\"Huh?!\"▽\n\nThe unmistakable sound of a camera shutter reaches my ear.▽\n\nInstantly, nervous sweat begins to bead upon every inch of my\nbody.▽\n\nDid someone take a photo of me...in Hikage's underwear...?□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あたしは恐る恐るシャッター音がした方を向いた。\r▽\n\n\nそこに立っていたのは……カメラを構えた春花様だった。\r□",
+      "en_original": "Slowly, I turn my head to look in the direction of the sound.▽\n\nAnd there...grinning at me with one eye behind a camera and\none finger on the button...stands Mistress Haruka.□",
+      "en": "Slowly, I turn my head to look in the direction of the sound.▽\n\nAnd there...grinning at me with one eye behind a camera and\none finger on the button...stands Mistress Haruka.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あまりに絶望的な光景に、あたしは卒倒しそうになった。□",
+      "en_original": "Somebody...\n...kill me...□",
+      "en": "Somebody...\n...kill me...□"
+    }
+  ]
+}

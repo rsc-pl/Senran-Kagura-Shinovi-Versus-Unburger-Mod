@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0009_In02C01No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0009_In02C01No01.bin/payload.json",
+    "en_sha256": "1b43069b7d699493c8ff90966ec081ed689a8ca7711ea0e84fe4cfd710234ba1",
+    "jp_sha256": "9e3276d299a70bc9983e7b3e1101f2a6d31b0ede278c57754c393f0fcc9cdcc6",
+    "archive": "script_inter_02.cat",
+    "entry": "0009_In02C01No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "あの時感じたニオイ……。\nあ、あれってどういうことなのかな……。",
+      "en_original": "That smell I caught the other day... What does it mean...?",
+      "en": "That smell I caught the other day... What does it mean...?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "お姉ちゃんに言った方がいいのかな……。\nあ、でも今は半蔵との戦いのこと考えなくちゃ……。",
+      "en_original": "Should I tell Sis about it...? But we need to focus on\nfighting Hanzō...",
+      "en": "Should I tell Sis about it...? But we need to focus on\nfighting Hanzō..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "はぅ……他校との実戦なんて初めて……。",
+      "en_original": "Mm... I've never fought against other shinobi schools...",
+      "en": "Mm... I've never fought against other shinobi schools..."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "嫌だな……。",
+      "en_original": "I...I don't think I want to...",
+      "en": "I...I don't think I want to..."
+    }
+  ]
+}

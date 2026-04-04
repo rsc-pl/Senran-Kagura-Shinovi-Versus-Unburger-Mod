@@ -1,0 +1,216 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0006_script_aca_03_015_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0006_script_aca_03_015_a_st_00_demo.bin/payload.json",
+    "en_sha256": "bd96ef6706268c8caffa4a8db0e10b531ad622fb25cab4be9bfb9838080d6d5e",
+    "jp_sha256": "c52e645dcc4e43e84ed839ea8b15af94a88520f3834a7bffb239b485153e8b50",
+    "archive": "script_arcade.cat",
+    "entry": "0006_script_aca_03_015_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031744",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031745",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "\u0007v2031744柳生「ひばり！　ひばりどこだ！」\r▽\n\nオレは叫びながら山中を駆け回っていた。\r▽\n\n\u0007v2031745柳生「ひばり！　オレが悪かった！　戻ってきてくれ！」\r▽\n\nしかし、一向に返事はない。\r▽\nひばりを呼ぶ声だけが木霊となって響いた。\r□",
+      "en_original": "\u0007v2031744\"Hibari, where are you?!\"▽\n\nI run through the mountain terrain, shouting at the top of my\nlungs.▽\n\n\u0007v2031745\"Hibari. I'm sorry! Please come back to me!\"▽\n\nBut the only answer is the echo of my own desperate plea.□",
+      "en": "\u0007v2031744\"Hibari, where are you?!\"▽\n\nI run through the mountain terrain, shouting at the top of my\nlungs.▽\n\n\u0007v2031745\"Hibari. I'm sorry! Please come back to me!\"▽\n\nBut the only answer is the echo of my own desperate plea.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "つい先刻のことだ。□",
+      "en_original": "It began a short while ago.□",
+      "en": "It began a short while ago.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031746",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "ひばりとの２人っきりの修行中に事件は起きた。\r▽\n\nもっと強くなって欲しいという思いが、\n少し強めの言葉になっ\rて出てしまった。\r▽\n\n\u0007v2031746柳生「手を抜くんじゃない、ひばり！」\r□",
+      "en_original": "I was practicing with Hibari alone when it happened.▽\n\nI wanted to see her grow stronger, and I told her that too\nharshly.▽\n\n\u0007v2031746\"Hibari, quit slacking off!\"□",
+      "en": "I was practicing with Hibari alone when it happened.▽\n\nI wanted to see her grow stronger, and I told her that too\nharshly.▽\n\n\u0007v2031746\"Hibari, quit slacking off!\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031853",
+          "speaker_key": "hibari",
+          "speaker": "Hibari",
+          "speaker_jp": "雲雀",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "ひばりは少し驚いた顔をすると……。\r▽\n\n\u0007v2031853雲雀「……う、うえーん！　柳生ちゃんのばかー！」\r▽\n\n泣きながらどこかへ走り去ってしまった。\r\nオレはすぐに後を追ったが、ひばりの姿はどこにもなかった。\r□",
+      "en_original": "I saw her eyes go wide and her lips tremble.▽\n\n\u0007v2031853\"...W-waaahhh! I hate you, Yagyū!\"▽\n\nShe ran away crying. I went after her immediately, but she was\nalready gone.□",
+      "en": "I saw her eyes go wide and her lips tremble.▽\n\n\u0007v2031853\"...W-waaahhh! I hate you, Yagyū!\"▽\n\nShe ran away crying. I went after her immediately, but she was\nalready gone.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031747",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "後悔先に立たずとはこのことだ。\r\nオレは自分の頭を拳で何度も殴った。\r▽\n\n\u0007v2031747柳生「……なんてことだ……今日はひばりの誕生日だと\n　　　いうの\rに……」\r□",
+      "en_original": "I shout that I'm sorry, but even if she were there to hear me, it\nwould be too late. I punch myself repeatedly in the head.▽\n\n\u0007v2031747\"...What have I done...? I made Hibari cry on her birthday...\"□",
+      "en": "I shout that I'm sorry, but even if she were there to hear me, it\nwould be too late. I punch myself repeatedly in the head.▽\n\n\u0007v2031747\"...What have I done...? I made Hibari cry on her birthday...\"□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031748",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031749",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "すでにオレの頭の中では、最高に楽しいバースデイパーティーが\r\nシミュレーションされていた。\r▽\n\n\u0007v2031748柳生「くっ……ケンカをしたままでは、\n　　　らぶらぶバースデイが\r台無しだ」▽\n\r\nなんとしてもひばりを探し出して、\n機嫌を直してもらうしかない。\r▽\n\n\n\u0007v2031749柳生「そのためなら……オレは鬼になる！」□",
+      "en_original": "I'd spent so long planning how the two of us would spend her\nhappiest birthday ever...▽\n\n\u0007v2031748\"Ugh... I have to find her while there's still time to salvage the\nparty.\"▽\n\nI swear to find Hibari and make amends with her.▽\n\n\u0007v2031749\"...And if anyone gets in my way, they'll face my wrath!\"□",
+      "en": "I'd spent so long planning how the two of us would spend her\nhappiest birthday ever...▽\n\n\u0007v2031748\"Ugh... I have to find her while there's still time to salvage the\nparty.\"▽\n\nI swear to find Hibari and make amends with her.▽\n\n\u0007v2031749\"...And if anyone gets in my way, they'll face my wrath!\"□"
+    }
+  ]
+}

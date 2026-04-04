@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0025_In00C03No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0025_In00C03No01.bin/payload.json",
+    "en_sha256": "7e16ba05d8a569b76cc0a6d82c4377124e3774fbfdadedf564cebc5d7fff3086",
+    "jp_sha256": "fcc1cd270826eb8d7f94bf3791d679ff99a873f01f50088ab6f1ac836f07c2a9",
+    "archive": "script_inter_00.cat",
+    "entry": "0025_In00C03No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "学校同士の勢力争いだとか\nカグラの地位だとか……。\nそんなものに興味はないが……。",
+      "en_original": "I'm not interested in school rivalries or becoming a\nKagura...",
+      "en": "I'm not interested in school rivalries or becoming a\nKagura..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "だが、オレは学校が燃やされて\n悲しむ仲間の顔を見たくない。",
+      "en_original": "But if we are defeated, our school will burn down, and my\nfriends will be heartbroken. I don't want to see that.",
+      "en": "But if we are defeated, our school will burn down, and my\nfriends will be heartbroken. I don't want to see that."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "こうなった以上、完膚なきまでに討つ！",
+      "en_original": "So any Gessen student I face WILL fall!",
+      "en": "So any Gessen student I face WILL fall!"
+    }
+  ]
+}

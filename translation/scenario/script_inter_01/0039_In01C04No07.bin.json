@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0039_In01C04No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0039_In01C04No07.bin/payload.json",
+    "en_sha256": "5c5b7457d3a25144b783b2c38f553c8a5887ff2b100fe9e1181cb9f02a403167",
+    "jp_sha256": "9cc38aa719c3fa11fca38f2628ad969aec01213429c6375978a560f64b7bd851",
+    "archive": "script_inter_01.cat",
+    "entry": "0039_In01C04No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "みのりのパンケーキ作る秘伝忍法って、\nたま～に失敗しちゃうんだよね。",
+      "en_original": "I know the Secret Ninja Art of Giant Pancakes, but it\ndoesn't always work.",
+      "en": "I know the Secret Ninja Art of Giant Pancakes, but it\ndoesn't always work."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "パンケーキ作ってたはずなのに\nたま～にでっかい重りが\nド～ンッ！　って降ってくるの！",
+      "en_original": "Sometimes, instead of a pancake, this ginormous weight\nfalls out of the sky!",
+      "en": "Sometimes, instead of a pancake, this ginormous weight\nfalls out of the sky!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "まぁ、攻撃になってるからいいんだけどね。",
+      "en_original": "And then that turns the bad guys into pancakes. So...I\nguess it works either way! Yaaaay!",
+      "en": "And then that turns the bad guys into pancakes. So...I\nguess it works either way! Yaaaay!"
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0011_script_sto_00_003_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0011_script_sto_00_003_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "0a564e557679bf8a9cbb15286b398f45da393026a96bfab7672f8a56840d6109",
+    "jp_sha256": "a390687cc4a8d54cf20118513b5f2d00c405a5be5982d3aea6310290cfcf0807",
+    "archive": "script_story_00.cat",
+    "entry": "0011_script_sto_00_003_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "きゃっ！",
+      "en_original": "Ahh!",
+      "en": "Ahh!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "あ、あなたは。",
+      "en_original": "...I know you!",
+      "en": "...I know you!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "み、見ないでください！　\n恥ずかしい顔でごめんなさい！\r\nごめんなさいったらごめんなさい。",
+      "en_original": "D-don't look at me! I'm so s-s-sorry I'm so hideous!",
+      "en": "D-don't look at me! I'm so s-s-sorry I'm so hideous!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "え？",
+      "en_original": "Huh?",
+      "en": "Huh?"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "我の顔なんて見たってなんの得にもなりません！\r\nなりませんたらなりません。",
+      "en_original": "My face! It's repulsive! Just please stop looking!",
+      "en": "My face! It's repulsive! Just please stop looking!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "あなたは……大狼財閥のご令嬢ですね。\r\nだからわたくしのことを知っていたのですね？",
+      "en_original": "You're...of the Tairō family corporation, aren't you? That's\nhow you know me.",
+      "en": "You're...of the Tairō family corporation, aren't you? That's\nhow you know me."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "やっぱりバレてしまいましたか……。\r\nそうですよね。バレバレでしたよね。ですよね。",
+      "en_original": "Well, looks like you found me out. How could you not? It's\nso obvious. I knew this was going to happen...",
+      "en": "Well, looks like you found me out. How could you not? It's\nso obvious. I knew this was going to happen..."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "でも仕方ないです。はい。仕方ないと思います。\r\nこんな不細工な顔、一度見たら忘れないですから。",
+      "en_original": "I mean, come on. It's natural. You wouldn't forget a face\nthis ugly. Nobody could!",
+      "en": "I mean, come on. It's natural. You wouldn't forget a face\nthis ugly. Nobody could!"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "い、いえ。そんなことは……。\r\n叢さんとは財閥のパーティーでお会いしたので……。",
+      "en_original": "No, that's not what I'm saying. I... I saw you once at a\ncompany ball, that's all.",
+      "en": "No, that's not what I'm saying. I... I saw you once at a\ncompany ball, that's all."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "いいんです、いいんです。お気遣いは無用です。\n自分でわかってますから。\nええ、わかっていることですから。",
+      "en_original": "Don't worry. You... You don't have to be nice. I kn-kn-\nknow how I look, all right? I get it!",
+      "en": "Don't worry. You... You don't have to be nice. I kn-kn-\nknow how I look, all right? I get it!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "それにしても優しい。優しすぎますよ。斑鳩さん。\r\nでも、その優しさは私なんかに向けたらもったいないで\rす。",
+      "en_original": "So don't be nice! Quit it! You shouldn't waste your\nkindness on someone like me.",
+      "en": "So don't be nice! Quit it! You shouldn't waste your\nkindness on someone like me."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "あ、あの、わたくしは別に……。",
+      "en_original": "You don't have to be so hard on yourself...",
+      "en": "You don't have to be so hard on yourself..."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "いえいえ。お願いですからそんなにじっくり顔を\n見ないでください。\nそんなに見られたら恥ずかしくて困ります……。",
+      "en_original": "Stop STARING at me! What am I even supposed to do? I\ncan't change the way I look...",
+      "en": "Stop STARING at me! What am I even supposed to do? I\ncan't change the way I look..."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "あ、あのう……。\r\nもしや、お面がないと性格が変わるのですか？",
+      "en_original": "...P-pardon me if I'm making the wrong assumption,\nbut...your personality seems a little different without\nyour mask. ",
+      "en": "...P-pardon me if I'm making the wrong assumption,\nbut...your personality seems a little different without\nyour mask. "
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "ごめんなさい、ごめんなさい、ごめんなさいったら、\nごめんなさい。\n我はずっとお面をつけてろってことですね。",
+      "en_original": "I'm sorry. I'm very sorry. I'm terribly sorry. And when I say\nI'm sorry, I mean that I'm REALLY sorry. I know I should\nkeep my mask on at all times!",
+      "en": "I'm sorry. I'm very sorry. I'm terribly sorry. And when I say\nI'm sorry, I mean that I'm REALLY sorry. I know I should\nkeep my mask on at all times!"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "い、いえ、そんな意味で言ったのでは……。",
+      "en_original": "N-no, that's not what I meant...",
+      "en": "N-no, that's not what I meant..."
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "ちょっとお待ちください。\n今、お面をつけますので。",
+      "en_original": "Wait a second. I'll put it on right now.",
+      "en": "Wait a second. I'll put it on right now."
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……。\r\n……。",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "えっ？",
+      "en_original": "Huh?",
+      "en": "Huh?"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……鳳凰財閥……許すまじ。\r\n必ず潰す……完膚なきまでに潰す。",
+      "en_original": "To be a daughter of the Houou family organization...\nSimply unforgivable. I will destroy you...completely.",
+      "en": "To be a daughter of the Houou family organization...\nSimply unforgivable. I will destroy you...completely."
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 11,
+        "speaker_key": "murakumo",
+        "speaker": "Murakumo",
+        "speaker_jp": "叢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murakumo"
+      ],
+      "jp": "……さらば。",
+      "en_original": "Say your prayers.",
+      "en": "Say your prayers."
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "……叢さん。\r\n大狼財閥のご令嬢がどうして？",
+      "en_original": "...Murakumo. Tairō Corporation's daughter. What\nhappened to you?",
+      "en": "...Murakumo. Tairō Corporation's daughter. What\nhappened to you?"
+    }
+  ]
+}

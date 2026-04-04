@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0015_In02C01No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0015_In02C01No07.bin/payload.json",
+    "en_sha256": "cdf0ac3783cf354b1ad893c9d0b13c2b0966a7df468dd8b1a02747b7a2aaf5d6",
+    "jp_sha256": "e2f01a462ffbb1e52a3a1dd1ad5c187990e8b08334f30fa394179b176b4437ef",
+    "archive": "script_inter_02.cat",
+    "entry": "0015_In02C01No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "忍部屋で着替えてる時……\n誰かのニオイ感じる……。",
+      "en_original": "Every time I change my clothes in the Ninja Room... I smell\nsomebody else close by...",
+      "en": "Every time I change my clothes in the Ninja Room... I smell\nsomebody else close by..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "すごく……いやらしいこと考えてるニオイ……。",
+      "en_original": "Whoever it is, it smells like they're thinking something\nreally...really nasty...",
+      "en": "Whoever it is, it smells like they're thinking something\nreally...really nasty..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "怖い……怖いよぅ……。",
+      "en_original": "I'm scared... I'm so scared...",
+      "en": "I'm scared... I'm so scared..."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0034_script_aca_17_085_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0034_script_aca_17_085_a_st_00_demo.bin/payload.json",
+    "en_sha256": "ab4289073d64ba0393a5cb341ff7b1124e87d9900fefffa3039a652336a05b14",
+    "jp_sha256": "9cd83e3dc4e36f17af11f34f94523025cfafd9974505fb69b63bdee59fd64903",
+    "archive": "script_arcade.cat",
+    "entry": "0034_script_aca_17_085_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031918",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v2031918忌夢「やあ、雅緋。ボクだ、忌夢だよ。\n　　　どうだい？　今日のボ\rクは？\n　　　君のためにオシャレをしたんだ」□",
+      "en_original": "\u0007v2031918\"Hi, Miyabi. It's me, Imu! Look, I dressed up for you. See\nanything you like?\"□",
+      "en": "\u0007v2031918\"Hi, Miyabi. It's me, Imu! Look, I dressed up for you. See\nanything you like?\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "自分のものとは思えない、妖艶な声が忍部屋の中に響く。\r▽\n\nボクは鏡に映る自分を眺めた。\r▽\n\nはにかんでみたり、帽子を取ったり、めがねを外してみたり。\r\nいろんな表情を作っては、ため息ばかり出る。\r□",
+      "en_original": "A seductive voice, almost unrecognizable as mine, echoes\nthrough the Ninja Room.▽\n\nI look at myself in a mirror.▽\n\nI practice various gestures. The shy glance. The soft sigh.\nSlowly taking off my hat, then again with my glasses.□\n",
+      "en": "A seductive voice, almost unrecognizable as mine, echoes\nthrough the Ninja Room.▽\n\nI look at myself in a mirror.▽\n\nI practice various gestures. The shy glance. The soft sigh.\nSlowly taking off my hat, then again with my glasses.□\n"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "最近、雅緋のことばかり、ボクは考えていた。\r▽\n\n雅緋は幼なじみで無二の親友だ。\r▽\n\nでも、それ以上の関係になりたいと思っている自分がいる。\r▽\n雅緋の前に立つと無意識のうちに、何気なくボディタッチを\nしたりしてしまうほどだ。\r□",
+      "en_original": "These days, I've been thinking about Miyabi all the time.▽\n\nSince we were kids, she's always been my very best friend.▽\n\nBut a part of me wants her to be more than that.▽\n\nWhenever she's near me, all I want to do is touch her body.□",
+      "en": "These days, I've been thinking about Miyabi all the time.▽\n\nSince we were kids, she's always been my very best friend.▽\n\nBut a part of me wants her to be more than that.▽\n\nWhenever she's near me, all I want to do is touch her body.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、どうすれば雅緋の心を掴めるのだろう。▽\n\nいろいろと考えた結果、辿り着いた答えが……▽\n\n\nボクの女子力ア\rップという作戦だ。\r▽\n\n要は雅緋にもボクと同じ気持ちになってもらえばいいのだ。\r□",
+      "en_original": "But what's the best way to approach her?▽\n\nI give it a lot of thought, and finally, I figure it out...▽\n\nI need to work on improving my feminine wiles.▽\n\nBasically, I need to attract her to me as much as I'm attracted\nto her.□",
+      "en": "But what's the best way to approach her?▽\n\nI give it a lot of thought, and finally, I figure it out...▽\n\nI need to work on improving my feminine wiles.▽\n\nBasically, I need to attract her to me as much as I'm attracted\nto her.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、どうすれば女子力がアップして、雅緋をメロメロに\nできるのだろう。\r▽\n\nファッションは重要だと思うが、それだけでは雅緋の心は\n動か\rないはずだ。\r□",
+      "en_original": "Of course, that's easier said than done. Miyabi's heart is a\nfortress.▽\n\nDressing up is all well and good, but it won't be enough by a\nlong shot.□",
+      "en": "Of course, that's easier said than done. Miyabi's heart is a\nfortress.▽\n\nDressing up is all well and good, but it won't be enough by a\nlong shot.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031919",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "仕方がない。\r▽\n\n幸いなことにボクの周りには女子力の高い連中がいる。\r▽\nここは彼女たちに相談して力になってもらおう。\r▽\n\n\n\u0007v2031919忌夢「ボクと雅緋の幸せのために！」□",
+      "en_original": "So it looks like my work's cut out for me.▽\n\nFortunately, I know plenty of girls with a better grasp of\nfeminine wiles than myself.▽\n\nI should ask them for help.▽\n\n\u0007v2031919\"For my happiness together with Miyabi!\"□",
+      "en": "So it looks like my work's cut out for me.▽\n\nFortunately, I know plenty of girls with a better grasp of\nfeminine wiles than myself.▽\n\nI should ask them for help.▽\n\n\u0007v2031919\"For my happiness together with Miyabi!\"□"
+    }
+  ]
+}

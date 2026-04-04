@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0040_In00C05No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0040_In00C05No00.bin/payload.json",
+    "en_sha256": "d98dcb0451237edf63b4564d913b976a96a86aeb307bbd85489928b9383adcf7",
+    "jp_sha256": "ca35b81777f47346c3201ddd96f40c7cd2b787e7b3bfeba6a6b1f6795258f4e7",
+    "archive": "script_inter_00.cat",
+    "entry": "0040_In00C05No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "今年も、もう１年度が終わるのだな……。",
+      "en_original": "The school year is almost over...",
+      "en": "The school year is almost over..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "何年目になるのか……。",
+      "en_original": "How many school years have I spent like this...?",
+      "en": "How many school years have I spent like this...?"
+    }
+  ]
+}

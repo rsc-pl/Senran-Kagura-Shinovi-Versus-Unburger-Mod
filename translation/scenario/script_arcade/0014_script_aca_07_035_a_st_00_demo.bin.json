@@ -1,0 +1,205 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0014_script_aca_07_035_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0014_script_aca_07_035_a_st_00_demo.bin/payload.json",
+    "en_sha256": "614929cc28ca88a3f3466cee576d823ac9130a0bd8af19ba6c7cf661f6da303c",
+    "jp_sha256": "48d822f4e58b8b7e6e0417285c48c7d6119d046c3d519f0da1aeb2643bf27837",
+    "archive": "script_arcade.cat",
+    "entry": "0014_script_aca_07_035_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031785",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "\n\n\n\n\n\n\n　　　　\u0007v2031785日影「わし……トキメキを探しに行くわ」\r□",
+      "en_original": "            \u0007v2031785\"I need to...go find some excitement.\"□",
+      "en": "            \u0007v2031785\"I need to...go find some excitement.\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031897",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031786",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031898",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka",
+        "Hikage"
+      ],
+      "jp": "わしがそう思った発端は、春花さんとだらだら喋ってたときの\n\rことやった。\r▽\n\n\u0007v2031897春花「ときめきっていうのはね、ドキドキして\n　　　きゅんきゅんし\rて、とっても素敵な感情なのよ」\r▽\n\n\u0007v2031786日影「ほー。そんなにええものなん？　そのときめきっちゅう\n　　　もんは」\r▽\n\n\u0007v2031898春花「ええ。いつまでも忘れたくない感情ね」\r□",
+      "en_original": "Something Haruka said made me want to do that.▽\n\n\u0007v2031897\"Excitement sets your heart aflame and drives your blood into\na mad dash all throughout your body. It's so...so incredible!\"▽\n\n\u0007v2031786\"Oh, really? Excitement's that great, huh?\"▽\n\n\u0007v2031898\"Oh, yes it is. I'll never get enough of it. Not even when I'm old\nand gray.\"□",
+      "en": "Something Haruka said made me want to do that.▽\n\n\u0007v2031897\"Excitement sets your heart aflame and drives your blood into\na mad dash all throughout your body. It's so...so incredible!\"▽\n\n\u0007v2031786\"Oh, really? Excitement's that great, huh?\"▽\n\n\u0007v2031898\"Oh, yes it is. I'll never get enough of it. Not even when I'm old\nand gray.\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "世の中にそんなに大層な感情があったとは知らんかった。\r▽\n\nわしには感情っちゅうものがない。\r▽\n\nけれども、仲間と付き合っているうちに、感情っちゅうものに\r\n興味が湧いてきたんや。\r▽\n\nきっと、感情があれば、みんなともっと楽しく過ごせるんじゃ\r\nなかろうか。\r□",
+      "en_original": "I don't really understand much about feelings.▽\n\nBecause I don't have any.▽\n\nBut hanging out with friends, and seeing how they express\ntheir feelings, makes me wonder...▽\n\nMaybe if I learn how to feel, I can relate to my friends more.□",
+      "en": "I don't really understand much about feelings.▽\n\nBecause I don't have any.▽\n\nBut hanging out with friends, and seeing how they express\ntheir feelings, makes me wonder...▽\n\nMaybe if I learn how to feel, I can relate to my friends more.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031787",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031899",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hikage",
+        "Haruka"
+      ],
+      "jp": "\u0007v2031787日影「それで、ときめきっちゅうのは、どうやったら\n　　　手に入る\rんやろか？」\r▽\n\n\u0007v2031899春花「……そうね。ときめきってのは、\n　　　いろんなところに転が\rってるものよ」\r□",
+      "en_original": "\u0007v2031787\"So where do I go to find excitement?\"▽\n\n\u0007v2031899\"...Well, wherever you like, really. It's everywhere, if you\nknow what you're looking for.\"□",
+      "en": "\u0007v2031787\"So where do I go to find excitement?\"▽\n\n\u0007v2031899\"...Well, wherever you like, really. It's everywhere, if you\nknow what you're looking for.\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031900",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031788",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Haruka",
+        "Hikage"
+      ],
+      "jp": "ふむ。\r▽\n\nなんだかようわからんが、いろんなとこにあるんやったら、\n探\rしに行ってみることにしよか。\r▽\n\n\u0007v2031900春花「頑張ってね、日影ちゃん。\n　　　ときめきをメモリアルしてく\rるのよ」▽\r\n\n\n\u0007v2031788日影「まあ、わしなりに頑張ってみるわ」□",
+      "en_original": "Hm.▽\n\nI don't really understand what she means, but if it's that easy\nto find, I'm sure I'll come across it if I walk around.▽\n\n\u0007v2031900\"You can do it, Hikage! Go out and make some memories.\"▽\n\n\u0007v2031788\"Sure, I'll give it a shot.\"□",
+      "en": "Hm.▽\n\nI don't really understand what she means, but if it's that easy\nto find, I'm sure I'll come across it if I walk around.▽\n\n\u0007v2031900\"You can do it, Hikage! Go out and make some memories.\"▽\n\n\u0007v2031788\"Sure, I'll give it a shot.\"□"
+    }
+  ]
+}

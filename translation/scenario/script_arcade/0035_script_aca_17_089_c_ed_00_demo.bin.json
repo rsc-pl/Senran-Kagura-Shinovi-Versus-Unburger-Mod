@@ -1,0 +1,385 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0035_script_aca_17_089_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0035_script_aca_17_089_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "7a44fca8552f824ac85cca84f57c60e407ed43a4beed12acd23541e381246c40",
+    "jp_sha256": "fb319601c829f6ef69a4678d1462998cb8904f4c1ef51ae422a0ee79bba817c8",
+    "archive": "script_arcade.cat",
+    "entry": "0035_script_aca_17_089_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031760",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031920",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031761",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu",
+        "Imu"
+      ],
+      "jp": "\u0007v2031760柳生「……わかった。そこまで言うのならオレが\n　　　可愛くし\rてやろう」\r▽\n\n\u0007v2031920忌夢「ああ、頼む」\r▽\n\n\u0007v2031761柳生「しかし、かなり可愛くなってしまうが……\n　　　覚悟はいい\rか？」□",
+      "en_original": "\u0007v2031760\"...All right. I'll make you cute if you insist.\"▽\n\n\u0007v2031920\"Yes, please!\"▽\n\n\u0007v2031761\"Be careful what you wish for, though. Are you ready?\"□",
+      "en": "\u0007v2031760\"...All right. I'll make you cute if you insist.\"▽\n\n\u0007v2031920\"Yes, please!\"▽\n\n\u0007v2031761\"Be careful what you wish for, though. Are you ready?\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031921",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031762",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu",
+        "Yagyuu"
+      ],
+      "jp": "ボクは深く頷いて答えた。\r▽\n\n\u0007v2031921忌夢「ああ！　可愛くなるためなら、命を捨てる覚悟は\n　　　でき\rている！」▽\n\r\n\u0007v2031762柳生「その意気やよし！」\r▽\n\n柳生は秘伝忍法の構えをとった。\r▽\n可愛くするために秘伝忍法……本気だ。柳生は本気すぎる。\r□",
+      "en_original": "I give her a big nod and take a deep breath.▽\n\n\u0007v2031921\"Yes! I am prepared to sacrifice my life for cuteness if I must!\"▽\n\n\u0007v2031762\"Well said!\"▽\n\nYagyū takes a stance for a Secret Ninja Art.▽\n\nShe's going to use a Secret Ninja Art just to make me cute.\n...She's even more serious about this than I am.□",
+      "en": "I give her a big nod and take a deep breath.▽\n\n\u0007v2031921\"Yes! I am prepared to sacrifice my life for cuteness if I must!\"▽\n\n\u0007v2031762\"Well said!\"▽\n\nYagyū takes a stance for a Secret Ninja Art.▽\n\nShe's going to use a Secret Ninja Art just to make me cute.\n...She's even more serious about this than I am.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031763",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031764",
+          "speaker_key": "yagyuu",
+          "speaker": "Yagyuu",
+          "speaker_jp": "柳生",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "\u0007v2031763柳生「秘伝忍法！　イカした麗しの君！」▽\n\n柳生は高速で動いて、ボクを一瞬で着替えさせた。\r▽\n\n\u0007v2031764柳生「よしこれでお前は可愛くなった。あとは健闘を祈る」\r▽\n\n\nトータルコーディネートしてくれた柳生と別れ、ボクは１人で\r\n蛇女の門をくぐった。\r□",
+      "en_original": "\u0007v2031763\"Secret Ninja Art! Cutelfish!\"▽\n\nYagyū moves quickly and changes my clothes in a flash.▽\n\n\u0007v2031764\"It is done. You are now officially cute. I pray for luck in your\nendeavors.\"▽\n\nI part with Yagyū, who has coordinated my clothes entirely,\nand I pass through Hebijo's gate.□",
+      "en": "\u0007v2031763\"Secret Ninja Art! Cutelfish!\"▽\n\nYagyū moves quickly and changes my clothes in a flash.▽\n\n\u0007v2031764\"It is done. You are now officially cute. I pray for luck in your\nendeavors.\"▽\n\nI part with Yagyū, who has coordinated my clothes entirely,\nand I pass through Hebijo's gate.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031922",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v2031922忌夢「秘伝忍法、イカした麗しの君か……どれだけの術か」\r▽\n\nお堀の水面に自分の姿を映し出してみる。\r▽\n\n\n髪の毛はピンクに染まり、そこにブルーのリボンが３つ。\r▽\n上は淡いピンクの体操着で、下は大胆にブルマだけだった。\r□",
+      "en_original": "\u0007v2031922\"Secret Ninja Art Cutelfish, huh...? So what do I look like\nnow?\"▽\n\nI see my reflection in the castle moat.▽\n\nMy hair is dyed pink and decorated with three blue ribbons.▽\n\nAnd I'm wearing a light pink jersey and gym shorts.□",
+      "en": "\u0007v2031922\"Secret Ninja Art Cutelfish, huh...? So what do I look like\nnow?\"▽\n\nI see my reflection in the castle moat.▽\n\nMy hair is dyed pink and decorated with three blue ribbons.▽\n\nAnd I'm wearing a light pink jersey and gym shorts.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031923",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "\u0007v2031923忌夢「……こ、これは！」\r▽\n\n\n冷静に改めて見て、はっきりとわかった。\r□",
+      "en_original": "\u0007v2031923\"...W-wait a...!\"▽\n\nIt's plain to see what I've become.□",
+      "en": "\u0007v2031923\"...W-wait a...!\"▽\n\nIt's plain to see what I've become.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "この格好は雲雀のコスプレだ。\r▽\n\n柳生に任せたのが失敗だった。\r▽\nこんな格好、まるで可愛くない。\r\nただ、滑稽なだけだ。\r□",
+      "en_original": "I'm all dressed up like Hibari.▽\n\nWhy was I stupid enough to trust Yagyū?▽\n\nThis isn't cute at all. It's just ridiculous.□",
+      "en": "I'm all dressed up like Hibari.▽\n\nWhy was I stupid enough to trust Yagyū?▽\n\nThis isn't cute at all. It's just ridiculous.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私は頭にきて服を脱ごうとした。\r▽\n\n\n……すると。\r□",
+      "en_original": "I get mad and start pulling at the outfit, trying to take it off.▽\n\nBut at that moment...□",
+      "en": "I get mad and start pulling at the outfit, trying to take it off.▽\n\nBut at that moment...□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031813",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "\u0007v2031813雅緋「な、なかなか……いいじゃないか」\r□",
+      "en_original": "\"Th-that's...not a bad look on you.\"□",
+      "en": "\"Th-that's...not a bad look on you.\"□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031924",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031814",
+          "speaker_key": "miyabi",
+          "speaker": "Miyabi",
+          "speaker_jp": "雅緋",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031925",
+          "speaker_key": "imu",
+          "speaker": "Imu",
+          "speaker_jp": "忌夢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Imu",
+        "Miyabi"
+      ],
+      "jp": "私が慌てて振り返ると、頬を赤らめた雅緋がいた。▽\n\n\u0007v2031924忌夢「み、雅緋！？」\r▽\n\n\u0007v2031814雅緋「そ、その格好、かなり可愛いじゃないか。\n　　　はっきり言\rって私の好みだ。頼むからお姫様抱っこを\n　　　させてくれ」\r▽\n\n\u0007v2031925忌夢「えっ！？　ええっ！？」\r▽\n\n雅緋はそう言うと、無理矢理、抱え上げた。\r□",
+      "en_original": "...I spin around and find Miyabi checking me out. She's blushing.▽\n\n\u0007v2031924\"Mi-Miyabi?!\"▽\n\n\u0007v2031814\"Y-You really are adorable. My kind of girl, really. May I...carry\nyou?\"▽\n\n\u0007v2031925\"What?! Really?!\"▽\n\nBefore I can answer, Miyabi scoops me over her shoulder.□",
+      "en": "...I spin around and find Miyabi checking me out. She's blushing.▽\n\n\u0007v2031924\"Mi-Miyabi?!\"▽\n\n\u0007v2031814\"Y-You really are adorable. My kind of girl, really. May I...carry\nyou?\"▽\n\n\u0007v2031925\"What?! Really?!\"▽\n\nBefore I can answer, Miyabi scoops me over her shoulder.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "なんたる幸せ。\r▽\n\n昇天して失神しそうだ。□",
+      "en_original": "I've never felt happier.▽\n\nThe feeling welling within me borders on pure ecstasy. I'm at\nmy breaking point...my summit...□",
+      "en": "I've never felt happier.▽\n\nThe feeling welling within me borders on pure ecstasy. I'm at\nmy breaking point...my summit...□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\n\u0007mボクは決めた。\r▽\nこれから毎日、雲雀のようなブルマで過ごすことにしよう。□",
+      "en_original": "\u0007mIt's settled, then.▽\n\nFrom now on, I'll wear gym shorts like Hibari every day of my\nlife.□",
+      "en": "\u0007mIt's settled, then.▽\n\nFrom now on, I'll wear gym shorts like Hibari every day of my\nlife.□"
+    }
+  ]
+}

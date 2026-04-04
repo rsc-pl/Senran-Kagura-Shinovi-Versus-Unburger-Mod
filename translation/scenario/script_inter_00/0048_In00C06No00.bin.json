@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0048_In00C06No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0048_In00C06No00.bin/payload.json",
+    "en_sha256": "abf1ee8670f55dcca70c2f3e9f193c0773f1370c79a3c3cd6f8fb8f7e81f8952",
+    "jp_sha256": "a158ee8b186abc9536e991d243b517925e036e16e568c302c4869c8528b4b953",
+    "archive": "script_inter_00.cat",
+    "entry": "0048_In00C06No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "年度末か……。\n３年生の卒業試験に新入生の受け入れ……。",
+      "en_original": "It's the end of the school year already... The graduation\ntest for the seniors and the orientation for freshmen...",
+      "en": "It's the end of the school year already... The graduation\ntest for the seniors and the orientation for freshmen..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "級友との別れと新しい出会いの時期だが、\n感傷に浸っている暇は無いぞ。",
+      "en_original": "Old friends leave, new friends arrive...but shinobi don't\nget to be sentimental.",
+      "en": "Old friends leave, new friends arrive...but shinobi don't\nget to be sentimental."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 23,
+        "speaker_key": "kiriya",
+        "speaker": "Kiriya",
+        "speaker_jp": "霧夜",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "日々の訓練を怠るなよ。",
+      "en_original": "Stay sharp, and don't neglect your training.",
+      "en": "Stay sharp, and don't neglect your training."
+    }
+  ]
+}

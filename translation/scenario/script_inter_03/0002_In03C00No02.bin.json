@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0002_In03C00No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0002_In03C00No02.bin/payload.json",
+    "en_sha256": "dbdbd1f3f6da89de14511f3954edd84d1c3c177643f81592a21d58e423b5084f",
+    "jp_sha256": "03770e153a57928d2fbdc0f7b2ddc2b94dc89fffc2bcbd2356af5c443bc17bff",
+    "archive": "script_inter_03.cat",
+    "entry": "0002_In03C00No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "悪は善よりも寛容である……。\n善では救うことのできぬ者も\n悪ならば容易に救える。",
+      "en_original": "When people fall off the straight and narrow, evil's there\nto catch them.",
+      "en": "When people fall off the straight and narrow, evil's there\nto catch them."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "私はかつてそんな蛇女に\n生きる道を繋いでもらったんだ。",
+      "en_original": "A long time ago, when I lost everything I thought I had,\nHebijo saved me.",
+      "en": "A long time ago, when I lost everything I thought I had,\nHebijo saved me."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "裏切ってしまった形だが母校への感謝と誇りは、\n今でも捨ててはいない……。",
+      "en_original": "Even if they call me a traitor now, I haven't forgotten\nwhat they did for me.",
+      "en": "Even if they call me a traitor now, I haven't forgotten\nwhat they did for me."
+    }
+  ]
+}

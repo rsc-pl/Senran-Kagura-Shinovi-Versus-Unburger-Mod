@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0006_In00C00No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0006_In00C00No06.bin/payload.json",
+    "en_sha256": "bfa235d444c45c3114472366874430c17274806786afaeec12fde7b0e1e50c87",
+    "jp_sha256": "5d5140a18e581830f33f3902c53cbdab6880687ca3db8393841c52aa7b21b9f7",
+    "archive": "script_inter_00.cat",
+    "entry": "0006_In00C00No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "この前、校門のところで「がくえんさい」について\n他の生徒が話し合ってたの。",
+      "en_original": "The other day, I happened to hear some regular students\ntalking about a 'battle royale.'",
+      "en": "The other day, I happened to hear some regular students\ntalking about a 'battle royale.'"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "思わずドキッとしちゃったけど、\nよく聞いたらただの学園祭の話だったんだ。",
+      "en_original": "I got startled, but when I listened in, it turned out they\nwere talking about some wrestling match.",
+      "en": "I got startled, but when I listened in, it turned out they\nwere talking about some wrestling match."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "普通の学生ならそうだよねぇ……。",
+      "en_original": "Sometimes I miss the days when I didn't know all these\nthings...",
+      "en": "Sometimes I miss the days when I didn't know all these\nthings..."
+    }
+  ]
+}

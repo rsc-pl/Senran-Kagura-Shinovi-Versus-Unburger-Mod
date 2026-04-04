@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0038_In02C04No06.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0038_In02C04No06.bin/payload.json",
+    "en_sha256": "533cb026955d9c04f0d2130c1a890c0fdaf99f7c5da253fba597e1993cea5315",
+    "jp_sha256": "e21c7501ac420bee58701344631febdea6d7931f969939c9afaf7daa0fffa686",
+    "archive": "script_inter_02.cat",
+    "entry": "0038_In02C04No06.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "ねぇねぇ！\n今日はどんなことして\n両奈ちゃんをイジメてくれるの？",
+      "en_original": "Hi there! How are you gonna torment me today?",
+      "en": "Hi there! How are you gonna torment me today?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "……え？\n何もしないってどういうこと～？\nもう、つまんないなあ……。",
+      "en_original": "...What? What do you mean, \"you're not\"? Boo, you're\nboring...",
+      "en": "...What? What do you mean, \"you're not\"? Boo, you're\nboring..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "仕方ない……\nじゃあ、おっぱい見る？",
+      "en_original": "Okay... Then hey, you want to see my boobs?",
+      "en": "Okay... Then hey, you want to see my boobs?"
+    }
+  ]
+}

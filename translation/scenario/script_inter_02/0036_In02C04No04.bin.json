@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0036_In02C04No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0036_In02C04No04.bin/payload.json",
+    "en_sha256": "9c476ed5acfc041f5667716539c62c66ba73801ad7dea39999f8c38a5fa2bf92",
+    "jp_sha256": "648b1e50373acb7bcec1693d1dc4262657b60b686117136279dfdab0f19b5e4c",
+    "archive": "script_inter_02.cat",
+    "entry": "0036_In02C04No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "目的達成おめでと～う！\nねぇねぇ、今どんな気分？\nうれしい？　幸せ？　絶頂？",
+      "en_original": "Well now, look at you! You made it! Congrats! How do you\nfeel? Good? Happy? Excited?",
+      "en": "Well now, look at you! You made it! Congrats! How do you\nfeel? Good? Happy? Excited?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "絶対、幸せ～！\nって言ってくれなきゃ両奈ちゃんは納得できないよ！",
+      "en_original": "C'mon, you've gotta say you're sooo happy!",
+      "en": "C'mon, you've gotta say you're sooo happy!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "だってそれじゃ、両奈ちゃんが\n今まで頑張ってきた意味がなくなっちゃうもん！",
+      "en_original": "Cause if you don't, it's all been pointless!",
+      "en": "Cause if you don't, it's all been pointless!"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "ね！\n両備ちゃん？",
+      "en_original": "Right, Ryōbi?",
+      "en": "Right, Ryōbi?"
+    }
+  ]
+}

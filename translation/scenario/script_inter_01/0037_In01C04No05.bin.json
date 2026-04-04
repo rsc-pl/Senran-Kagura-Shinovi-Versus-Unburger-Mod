@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0037_In01C04No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0037_In01C04No05.bin/payload.json",
+    "en_sha256": "a4b8dcbe336a03b512fe9a0c446e29e7b392c00fee1736e1e1a2ac30e76d01c0",
+    "jp_sha256": "d5aae3773306a493e3a6f7a5a0acb9d9e7e838e2064e921b93826e11bbf8405c",
+    "archive": "script_inter_01.cat",
+    "entry": "0037_In01C04No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "最近、おんなじ様なお菓子ばっかり食べ過ぎて、\n飽きてきちゃった～！",
+      "en_original": "Ugh, every day, it's all the same old candy. Bo-riiing!",
+      "en": "Ugh, every day, it's all the same old candy. Bo-riiing!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "なんかもっとヘンテコなお菓子とか\nないのかなぁ～？",
+      "en_original": "There's gotta be some weird new candy I can try.",
+      "en": "There's gotta be some weird new candy I can try."
+    }
+  ]
+}

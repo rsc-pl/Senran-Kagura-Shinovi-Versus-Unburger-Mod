@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0016_In02C02No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0016_In02C02No00.bin/payload.json",
+    "en_sha256": "3095d3024f0e597f6bdc08f195c0a07a5114229f909def6aec718b8aaa9212e2",
+    "jp_sha256": "36562b98b5bd495aeae39950d7317f262febfdd611794afa5a2a8c7c041bf106",
+    "archive": "script_inter_02.cat",
+    "entry": "0016_In02C02No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "再び雅緋と共に戦える日が\n来るなんて……ボクは、ボクは……。",
+      "en_original": "I can't believe it's finally happening... You and me,\ntogether again... I'm... I'm so happy...",
+      "en": "I can't believe it's finally happening... You and me,\ntogether again... I'm... I'm so happy..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "わかってるよ、\n泣いている場合じゃない……。",
+      "en_original": "I know. Now's not the time to cry. ",
+      "en": "I know. Now's not the time to cry. "
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "早く仲間を５人集めなければ……。",
+      "en_original": "We need to rally our forces as soon as possible.",
+      "en": "We need to rally our forces as soon as possible."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ボクは雅緋のためなら、\nどんなことだってしてみせよう！",
+      "en_original": "I'll do anything I can if it means it'll help you, Miyabi! ",
+      "en": "I'll do anything I can if it means it'll help you, Miyabi! "
+    }
+  ]
+}

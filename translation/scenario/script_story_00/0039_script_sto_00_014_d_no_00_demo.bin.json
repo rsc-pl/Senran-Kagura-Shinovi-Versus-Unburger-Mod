@@ -1,0 +1,584 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_00.cat.d/entries/0039_script_sto_00_014_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_00.cat.d/entries/0039_script_sto_00_014_d_no_00_demo.bin/payload.json",
+    "en_sha256": "f07c2aae4ae395c4230804aa375b2fb4b858ab5ab6944343554d2090aaef9524",
+    "jp_sha256": "af8bdfb5f96623068a2d395fec70fa663c380ed3cd13bbf699b2bd5da8676465",
+    "archive": "script_story_00.cat",
+    "entry": "0039_script_sto_00_014_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771600",
+          "speaker_key": "daidouji",
+          "speaker": "Daidouji",
+          "speaker_jp": "大道寺",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "\u0007v1771600大道寺「霧夜よ、凛さんは必ず帰ってくる」\r▽\n\n凛……その名前を聞くたびに、\n俺の心は今でもかき乱される。□",
+      "en_original": "\u0007v1771600\"Kiriya, Rin will come back here. That is for certain.\"▽\n\nRin... The sound of her name still hits me like a fist every time.□",
+      "en": "\u0007v1771600\"Kiriya, Rin will come back here. That is for certain.\"▽\n\nRin... The sound of her name still hits me like a fist every time.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "凛は俺が教えた最初の生徒だった。\r\n年齢で言えば、大道寺の１年先輩となる。▽\r\n\r\n飛び抜けた才能は持っていなかったが、\nやる気と負けず嫌いが人一倍強く、夢はスーパーニンジャに\nなって世界を平和にすること……。\r▽\n\n明るくて元気の固まりのような女の子だった。\r□",
+      "en_original": "Rin was the first student I ever taught. She was one year\nabove Daidōji.▽\n\nShe was not particularly talented, but she was hardworking\nand competitive. Her dream was to use the shinobi arts for\nworld peace.▽\n\nShe was much like the sun, always warm and full of energy.□",
+      "en": "Rin was the first student I ever taught. She was one year\nabove Daidōji.▽\n\nShe was not particularly talented, but she was hardworking\nand competitive. Her dream was to use the shinobi arts for\nworld peace.▽\n\nShe was much like the sun, always warm and full of energy.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "放課後になると、凛と大道寺はよく組手をしていた。\r▽\n\n仲のいいネコがじゃれ合うかのように、雨の日も風の日も\n２人は拳を交わした。□",
+      "en_original": "After school, Rin and Daidōji would immediately go sparring.▽\n\nThey resembled two feline siblings roughhousing together,\nnever failing to fight one another every single day, rain or\nshine.□",
+      "en": "After school, Rin and Daidōji would immediately go sparring.▽\n\nThey resembled two feline siblings roughhousing together,\nnever failing to fight one another every single day, rain or\nshine.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "パワー、スピード、テクニック。▽\n\nあらゆる面で後輩の大道寺が圧倒していたが、\nいつもちゃんとした決着がつかないままだった。□",
+      "en_original": "I gauged their power, speed, technique...▽\n\nIn every aspect, Daidōji was clearly Rin's superior, but that was\nnever enough to settle their contest.□",
+      "en": "I gauged their power, speed, technique...▽\n\nIn every aspect, Daidōji was clearly Rin's superior, but that was\nnever enough to settle their contest.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "それは、なぜか。▽\n\n凛が「まいりました」と言わないからだ。▽\n\n大抵、大道寺が根負けをして組手は終わる。□",
+      "en_original": "And I know why.▽\n\nIt's simple. Rin never gave up.▽\n\nMost of the time, Daidōji gave in to her persistence.□",
+      "en": "And I know why.▽\n\nIt's simple. Rin never gave up.▽\n\nMost of the time, Daidōji gave in to her persistence.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771586",
+          "speaker_key": "rin",
+          "speaker": "Rin",
+          "speaker_jp": "凛",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Rin"
+      ],
+      "jp": "\u0007v1771586凛「大道寺さん、どうしました。もう終わりですか！」▽\n\nボロボロの凛が嬉しそうに言うと、\n汗だくの大道寺は苦笑を浮かべる。□",
+      "en_original": "\u0007v1771586\"What's up, Daidōji? Are you done already?!\"▽\n\nBattered as she always was, Rin said it proudly. And Daidōji\nwould always smile back.□",
+      "en": "\u0007v1771586\"What's up, Daidōji? Are you done already?!\"▽\n\nBattered as she always was, Rin said it proudly. And Daidōji\nwould always smile back.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771601",
+          "speaker_key": "daidouji",
+          "speaker": "Daidouji",
+          "speaker_jp": "大道寺",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "\u0007v1771601大道寺「しばし、休戦」▽\n\n互いの健闘をたたえ合うかのように、\n２人は肩を貸しあって立ち上がる。▽\n\nそんな夕暮れをオレは何度も目にした。□",
+      "en_original": "\u0007v1771601\"I say we call it a match for today.\"▽\n\nThey stood up and hobbled away, leaning on each other's\nshoulders.▽\n\nI witnessed that scenario numerous times.□\"",
+      "en": "\u0007v1771601\"I say we call it a match for today.\"▽\n\nThey stood up and hobbled away, leaning on each other's\nshoulders.▽\n\nI witnessed that scenario numerous times.□\""
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771602",
+          "speaker_key": "daidouji",
+          "speaker": "Daidouji",
+          "speaker_jp": "大道寺",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771587",
+          "speaker_key": "rin",
+          "speaker": "Rin",
+          "speaker_jp": "凛",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1771603",
+          "speaker_key": "daidouji",
+          "speaker": "Daidouji",
+          "speaker_jp": "大道寺",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Daidouji",
+        "Rin"
+      ],
+      "jp": "\u0007v1771602大道寺「いつかお前をまいったと言わせよう」▽\n\n\u0007v1771587凛「無理、無理。私をまいったさせるなんて、\n　　卒業試験より難しいんだから」▽\n\n\u0007v1771603大道寺「ならば、それを我の卒業試験としよう」□",
+      "en_original": "\u0007v1771602\"Someday, I'll make you give in.\"▽\n\n\u0007v1771587\"I should warn you, that's about ten times harder than the\ngraduation exam.\"▽\n\n\u0007v1771603\"Then that will be my graduation exam.\"□",
+      "en": "\u0007v1771602\"Someday, I'll make you give in.\"▽\n\n\u0007v1771587\"I should warn you, that's about ten times harder than the\ngraduation exam.\"▽\n\n\u0007v1771603\"Then that will be my graduation exam.\"□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "卒業試験は凛から「まいった」を言わせること。\r\n大道寺は自分の中でそんな目標を定めた。▽\r\n\r\nしかし、その卒業試験は実現しなかった。\r□",
+      "en_original": "Daidōji set a goal: If she could make Rin admit defeat, she'd\n\"graduate\" in her own eyes.▽\n\nBut she lost her chance.□",
+      "en": "Daidōji set a goal: If she could make Rin admit defeat, she'd\n\"graduate\" in her own eyes.▽\n\nBut she lost her chance.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y000n04半蔵学院を卒業後、凛はすぐに死亡した。\r▽\n\n危険な任務に自ら志願しての結果だった。\r□",
+      "en_original": "Right after Rin graduated from \u0007y000n22Hanzō National Academy, she\ndied.▽\n\nShe applied for a dangerous mission and lost her life.□",
+      "en": "Right after Rin graduated from \u0007y000n22Hanzō National Academy, she\ndied.▽\n\nShe applied for a dangerous mission and lost her life.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "本当なら凛は卒業試験を不合格になるはずだった。\r▽\n\nしかし、小さなミスが原因だったため、\n俺は凛を合格させて\rしまったのである。\r□",
+      "en_original": "Rin shouldn't have graduated. She'd actually failed the exam.▽\n\nBut since she'd only made one small mistake, I gave her a pass.□",
+      "en": "Rin shouldn't have graduated. She'd actually failed the exam.▽\n\nBut since she'd only made one small mistake, I gave her a pass.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "凛の死亡報告を受けて、俺は号泣するしかなかった。▽\n\nつまり、凛が死んだのは、俺のせいなのだ。\nオレが情に流されたせいで、凛は命を落としてしまったのだ。□",
+      "en_original": "When I was told that Rin had been killed, all I could do was cry.▽\n\nRin died because of me. Because of my foolishness.□",
+      "en": "When I was told that Rin had been killed, all I could do was cry.▽\n\nRin died because of me. Because of my foolishness.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "それから卒業試験が近付く時期になると、\n大道寺が校庭に仁王立ちするようになった。▽\n\r\nもちろん、凛との決着をつけるためである。□",
+      "en_original": "Since then, every year around graduation time, Daidōji comes\nback and stands proudly at the schoolyard.▽\n\nWaiting for her duel with Rin.□",
+      "en": "Since then, every year around graduation time, Daidōji comes\nback and stands proudly at the schoolyard.▽\n\nWaiting for her duel with Rin.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "花散らしの嵐の中、大道寺は凛を待つ。\nくるはずのない凛を何年も待ち続ける。▽\n\nだから、大道寺はいつまでたっても３年生のままだった。\r□",
+      "en_original": "Even in the fiercest storms, with the wind blowing flower\npetals all around her, she waits. Year after year.▽\n\nThat's why she's still a third-year student.□",
+      "en": "Even in the fiercest storms, with the wind blowing flower\npetals all around her, she waits. Year after year.▽\n\nThat's why she's still a third-year student.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771213",
+          "speaker_key": "kiriya",
+          "speaker": "Kiriya",
+          "speaker_jp": "霧夜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771604",
+          "speaker_key": "daidouji",
+          "speaker": "Daidouji",
+          "speaker_jp": "大道寺",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1771214",
+          "speaker_key": "kiriya",
+          "speaker": "Kiriya",
+          "speaker_jp": "霧夜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kiriya",
+        "Daidouji"
+      ],
+      "jp": "\u0007v1771213霧夜「大道寺」\r▽\n\n\u0007v1771604大道寺「なんだ」\r▽\n\n\u0007v1771214霧夜「俺はもう過ちを犯さない」▽\n\r\nオレはそう言うと、側にいた焔に面と向かった。□",
+      "en_original": "\u0007v1771213\"Daidōji.\"▽\n\n\u0007v1771604\"What?\"▽\n\n\u0007v1771214\"I won't make the same mistake again.\"▽\n\nWith those words, I turn to face Homura.□",
+      "en": "\u0007v1771213\"Daidōji.\"▽\n\n\u0007v1771604\"What?\"▽\n\n\u0007v1771214\"I won't make the same mistake again.\"▽\n\nWith those words, I turn to face Homura.□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771215",
+          "speaker_key": "kiriya",
+          "speaker": "Kiriya",
+          "speaker_jp": "霧夜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1771304",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kiriya",
+        "Homura"
+      ],
+      "jp": "\u0007v1771215霧夜「焔、頼みがある」▽\n\n\u0007v1771304焔「頼み？　半蔵の教師の頼みなど……」□",
+      "en_original": "\u0007v1771215\"Homura, I have a favor to ask.\"▽\n\n\u0007v1771304\"A favor? What am I now, Hanzō's bi—\"□",
+      "en": "\u0007v1771215\"Homura, I have a favor to ask.\"▽\n\n\u0007v1771304\"A favor? What am I now, Hanzō's bi—\"□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "オレは焔の言葉が終わる前に、両膝を地面につけていた。▽\n\nそして、掌と額も地面に押し当てる。□",
+      "en_original": "Before she finishes that sentence, I kneel before her.▽\n\nI put my hands and forehead on the ground.□",
+      "en": "Before she finishes that sentence, I kneel before her.▽\n\nI put my hands and forehead on the ground.□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771305",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\u0007v1771305焔「なんの真似だ。土下座なんて」▽\n\n焔の驚いた声が耳に届いた。□",
+      "en_original": "\u0007v1771305\"What's going on? Why are you kneeling?\"▽\n\nHer curiosity breaks through her cool facade.□",
+      "en": "\u0007v1771305\"What's going on? Why are you kneeling?\"▽\n\nHer curiosity breaks through her cool facade.□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1771216",
+          "speaker_key": "kiriya",
+          "speaker": "Kiriya",
+          "speaker_jp": "霧夜",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Kiriya"
+      ],
+      "jp": "\u0007v1771216霧夜「頼む！　飛鳥たちを鍛える修行に力を貸してくれ！」▽\n\nオレは額が擦り切れんばかりの土下座をした。□",
+      "en_original": "\u0007v1771216\"I beg of you! Please help me train Asuka and the others!\"▽\n\nI press my forehead harder against the ground.□",
+      "en": "\u0007v1771216\"I beg of you! Please help me train Asuka and the others!\"▽\n\nI press my forehead harder against the ground.□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "オレのプライドなんてどうでもよかった。\r\n何がなんでも飛鳥たちを死なせない。\r▽\n\nそのためには焔たちに協力してもらうしか手がなかった。□",
+      "en_original": "I don't care about my pride. I just don't want to let them die.▽\n\nAnd I have no choice but to ask Homura to save them.□",
+      "en": "I don't care about my pride. I just don't want to let them die.▽\n\nAnd I have no choice but to ask Homura to save them.□"
+    }
+  ]
+}

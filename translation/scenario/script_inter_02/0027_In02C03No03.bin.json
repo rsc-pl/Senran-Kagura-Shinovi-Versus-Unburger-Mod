@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0027_In02C03No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0027_In02C03No03.bin/payload.json",
+    "en_sha256": "7e4698f026ac478a0283af06a2bd7e0b58af6ad74b91fabae4c13ccb963a2be1",
+    "jp_sha256": "f550184dfbdcfd9e74331a943da4a674ff89efe06917d8ea8ef590043cdf9b23",
+    "archive": "script_inter_02.cat",
+    "entry": "0027_In02C03No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "元選抜メンバーのマヌケ面を拝む時が、\nいよいよ来たってわけね。",
+      "en_original": "Can't wait to see the looks on those idiot renegades'\nfaces.",
+      "en": "Can't wait to see the looks on those idiot renegades'\nfaces."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "この時を待ち望んだわ……！",
+      "en_original": "I've been waiting for this moment for years...!",
+      "en": "I've been waiting for this moment for years...!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "だって両備たちの目的は、\n常に蛇女の悲願と共にアリ、ですもの。",
+      "en_original": "Yeah, years. Ryōna and I have been rooting for Hebijo for\nthat long.",
+      "en": "Yeah, years. Ryōna and I have been rooting for Hebijo for\nthat long."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 18,
+        "speaker_key": "ryoubi",
+        "speaker": "Ryoubi",
+        "speaker_jp": "両備",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "あら、本当よ？\nこれは嘘偽りのない言葉だわ。\nさあ、とっとと向かいましょう。",
+      "en_original": "You don't think I'm serious? Watch me out there, and I'll\nprove it.",
+      "en": "You don't think I'm serious? Watch me out there, and I'll\nprove it."
+    }
+  ]
+}

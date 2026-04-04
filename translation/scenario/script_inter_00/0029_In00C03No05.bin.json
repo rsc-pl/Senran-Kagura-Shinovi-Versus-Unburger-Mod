@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0029_In00C03No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0029_In00C03No05.bin/payload.json",
+    "en_sha256": "65fa8e39a4d4b4ead01ec1c37095b615688c9bfbc8eb85b7a993bfe52f73601e",
+    "jp_sha256": "28715bd6990b48e574ec00fd13530d861c7281c090aa1e3456914b06fc5c89d3",
+    "archive": "script_inter_00.cat",
+    "entry": "0029_In00C03No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "ひばりが月閃の生徒と遊びに行くらしい……。",
+      "en_original": "Rumor has it Hibari is going out with one of the Gessen\nstudents...",
+      "en": "Rumor has it Hibari is going out with one of the Gessen\nstudents..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "ん？\n別に……妬いてなどいないぞ。",
+      "en_original": "Hm? I'm not...jealous at all.",
+      "en": "Hm? I'm not...jealous at all."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "プライベートのことだ、好きにすればいい……。",
+      "en_original": "It's her private time. She can do whatever she wants.",
+      "en": "It's her private time. She can do whatever she wants."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "け、決して尾行など考えてはいないぞ！",
+      "en_original": "I-I'm certainly not planning to follow her!",
+      "en": "I-I'm certainly not planning to follow her!"
+    }
+  ]
+}

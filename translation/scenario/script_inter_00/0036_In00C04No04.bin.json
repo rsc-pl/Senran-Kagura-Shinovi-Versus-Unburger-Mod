@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0036_In00C04No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0036_In00C04No04.bin/payload.json",
+    "en_sha256": "033ce0cb61db90a991d9530a14b2038d965e94f8f5a4d561ff469f5150fe75c2",
+    "jp_sha256": "c83cb14bcb498ef64b2fd3b26321d22c2bdd60c08698dda287890b774d4e1daa",
+    "archive": "script_inter_00.cat",
+    "entry": "0036_In00C04No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "目の力をうまく使えるかどうか\nそれが問題なんじゃなくて\n勝負に勝てるかが大事なんだ。",
+      "en_original": "It doesn't matter whether or not I'm good at this Mystic\nEye stuff. As long as I win, that's what's important.",
+      "en": "It doesn't matter whether or not I'm good at this Mystic\nEye stuff. As long as I win, that's what's important."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "だから、ひばりはひばりらしく、\n全力で戦うことにする！",
+      "en_original": "So I'll give it everything I've got, just like always!",
+      "en": "So I'll give it everything I've got, just like always!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "よーし、がんばるよ！",
+      "en_original": "Okay, I'm ready!",
+      "en": "Okay, I'm ready!"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0042_In03C05No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0042_In03C05No02.bin/payload.json",
+    "en_sha256": "13f45a2ddce66da6e0cb8046d17156559004badaf2529206a30ba323c514c448",
+    "jp_sha256": "9c6437a4b3b5072353f6b4a5308f02d7dfd6edaf10defb12ccac8439d593ba73",
+    "archive": "script_inter_03.cat",
+    "entry": "0042_In03C05No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "動物のような格好をした忍に\n遭遇したことは無いか？",
+      "en_original": "Ever seen a shinobi dressed up like an animal?",
+      "en": "Ever seen a shinobi dressed up like an animal?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "奴らは『隠密』と呼ばれる特殊な忍で、\nそれぞれ何かしら特化した忍術を習得している。",
+      "en_original": "Those are special shinobi called 'assassins,' and each type\nof them has some special Ninja Art.",
+      "en": "Those are special shinobi called 'assassins,' and each type\nof them has some special Ninja Art."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "地中から奇襲を行う『貉（むじな）』、\n空中から奇襲を行う『鴉（からす）』、\n集団行動を行う『狼（おおかみ）』等が居る。",
+      "en_original": "Tanuki Assassins attack from the ground, for example.\nCrow Assassins attack from the sky, and Wolf Assassins\nalways hunt in packs.",
+      "en": "Tanuki Assassins attack from the ground, for example.\nCrow Assassins attack from the sky, and Wolf Assassins\nalways hunt in packs."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "変わった格好をした忍に\n遭遇したら細心の注意を払え。\n奴らの一撃は命取りになるぞ。",
+      "en_original": "If you see shinobi in a strange outfit, be careful. They hit\nharder than regular shinobi do. Fatally, if you let them.",
+      "en": "If you see shinobi in a strange outfit, be careful. They hit\nharder than regular shinobi do. Fatally, if you let them."
+    }
+  ]
+}

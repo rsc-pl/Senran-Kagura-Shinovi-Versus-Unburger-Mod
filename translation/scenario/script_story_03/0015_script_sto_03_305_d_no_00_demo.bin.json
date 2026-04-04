@@ -1,0 +1,796 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0015_script_sto_03_305_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0015_script_sto_03_305_d_no_00_demo.bin/payload.json",
+    "en_sha256": "0a8acfdae61b1dfa25e3ab7db77235c1ccb28180d01834d212b3bffef603984f",
+    "jp_sha256": "019631edefe5beed68d50262a8f4f135f34e3152094d8d3889d42d294ac67a9e",
+    "archive": "script_story_03.cat",
+    "entry": "0015_script_sto_03_305_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "『あームカツク！』▽\r\n\r\n『大雨に打たれながら、ラプンツェルは言った。』▽\r\n\r\n『だって、あなたはあたしを愛しているんじゃない！』▽\r\n\r\n『スピリチュアルセミナーにどハマリしているあたしに、\n　同情\rしているだけ！』▽\r\n\r\n『あたしが全部ぶちまけると、彼はシュンとして去った。』\r□",
+      "en_original": "   'Oh, for crying out loud!'▽\n\n   Pelted by raindrops, Rapunzel spoke, with all the energy and\npassion she could muster.▽\n\n   'I know you don't love me!▽\n\n   You just sympathize with me because I love these spiritual\nseminars so much!'▽\n\n   With that out, he froze up, then walked away.□",
+      "en": "   'Oh, for crying out loud!'▽\n\n   Pelted by raindrops, Rapunzel spoke, with all the energy and\npassion she could muster.▽\n\n   'I know you don't love me!▽\n\n   You just sympathize with me because I love these spiritual\nseminars so much!'▽\n\n   With that out, he froze up, then walked away.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あたしは周囲に視線を走らせながら、パソコンのキーボードを\r\n静かに打つ。\r▽\n家電量販店のパソコン売り場は、平日の昼間ということも\nあっ\rて客はまばらだった。\r□",
+      "en_original": "I quietly punch away on the keyboard while running my eyes\nover all the people around me.▽\n\nIt's the computer department of a local electronics store on a\nweekday morning, so the number of customers isn't exactly\noverwhelming.□",
+      "en": "I quietly punch away on the keyboard while running my eyes\nover all the people around me.▽\n\nIt's the computer department of a local electronics store on a\nweekday morning, so the number of customers isn't exactly\noverwhelming.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967069",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967549",
+          "speaker_key": "clerk",
+          "speaker": "Clerk",
+          "speaker_jp": "店員",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1967070",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "1967550",
+          "speaker_key": "clerk",
+          "speaker": "Clerk",
+          "speaker_jp": "店員",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Mirai",
+        "Clerk"
+      ],
+      "jp": "\u0007v1967069未来「……あっ。きた」\r▽\n\nあたしは保存ボタンを押して、パソコンのブラウザを閉じた。\r\n店員が営業スマイルで近付いてくる。\r▽\n\n\u0007v1967549店員「あのー、よろしければー」\r▽\n\n\u0007v1967070未来「こ、これは最新型のパソコンよね。わかるわかる。\n　　　説明\rはいいわ。だいたいわかるから」\r▽\n\n\u0007v1967550店員「そうですか」\r▽\n\n去っていく店員の背中を、あたしは思い切り睨んだ。\r□",
+      "en_original": "\u0007v1967069\"Uh-oh, here she comes.\"▽\n\nI save my work and close the browser window. An employee\napproaches. She has an impossibly broad smile.▽\n\n\u0007v1967549\"Um... Do you need any help?\"▽\n\n\u0007v1967070\"O-oh, no. This is the newest model, right? I know all about it.\nYou don't need to sell me on anything!\"▽\n\n\u0007v1967550\"All right, then.\"▽\n\nI glare at the employee's back as she walks away. She has a\nsurprisingly deep voice for a woman.□",
+      "en": "\u0007v1967069\"Uh-oh, here she comes.\"▽\n\nI save my work and close the browser window. An employee\napproaches. She has an impossibly broad smile.▽\n\n\u0007v1967549\"Um... Do you need any help?\"▽\n\n\u0007v1967070\"O-oh, no. This is the newest model, right? I know all about it.\nYou don't need to sell me on anything!\"▽\n\n\u0007v1967550\"All right, then.\"▽\n\nI glare at the employee's back as she walks away. She has a\nsurprisingly deep voice for a woman.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967071",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "\u0007v1967071未来「はぁ……」\r▽\n\nノリノリになっていた気持ちが急にさめてしまった。\r▽\nやっぱり、家電量販店のパソコンで小説を書くのは少しムリが\r\nある。\r□",
+      "en_original": "\u0007v1967071*sigh*▽\n\nMy high spirits come crashing down.▽\n\nI can see that writing my novel on an electronics store\ncomputer won't be easy.□",
+      "en": "\u0007v1967071*sigh*▽\n\nMy high spirits come crashing down.▽\n\nI can see that writing my novel on an electronics store\ncomputer won't be easy.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "実はあたしには抜忍の他にもう１つ別の顔がある。\r▽\n\nネットで人気の小説家……ペンネーム「仏麗（ふつれ）」とは\r\nあたしのことだ。▽\r\nペンネームの由来は、あたしの名前「未来」を英語にして\n「Ｆ\rＵＴＵＲＥ」。\r\n\nそれをローマ字読みして、漢字をあてたのである。\r□",
+      "en_original": "See, I may be a renegade, but I have a secret identity as well.▽\n\nI'm a popular internet novelist. My handle is 'Futsure.'▽\n\nIt's a play on the word 'Future,' since that's what my name\nmeans in English.\n\nAll I did was write out the English word, then pronounce it as\nif it were Japanese. And it came out as \"foo-TSOO-reh.\"\nFutsure.□",
+      "en": "See, I may be a renegade, but I have a secret identity as well.▽\n\nI'm a popular internet novelist. My handle is 'Futsure.'▽\n\nIt's a play on the word 'Future,' since that's what my name\nmeans in English.\n\nAll I did was write out the English word, then pronounce it as\nif it were Japanese. And it came out as \"foo-TSOO-reh.\"\nFutsure.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "代表作は小説サイトで連載中の「忍の家のラプンツェル」だ。□",
+      "en_original": "My most popular story, \"Rapunzel the Shinobi,\" is currently\nbeing serialized on a novel site.□",
+      "en": "My most popular story, \"Rapunzel the Shinobi,\" is currently\nbeing serialized on a novel site.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "悪の忍者屋敷に閉じ込められた紫髪の少女が、\n何人もの\r王子様との恋愛を繰り広げるというストーリー……。▽\r\n\r\n……に、なるはずだった。\r□",
+      "en_original": "It's a story about a purple-haired girl locked away in an evil\nshinobi mansion who falls in love with several handsome\nprinces...▽\n\n...Or that's what it was SUPPOSED to be about, anyway.□",
+      "en": "It's a story about a purple-haired girl locked away in an evil\nshinobi mansion who falls in love with several handsome\nprinces...▽\n\n...Or that's what it was SUPPOSED to be about, anyway.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ところが話の続きを更新する度にファンが増え、刺激的なもの\r\nを求められるようになった。\r▽\n\nその結果、王子様たちは殺し合いを始め、\nラプンツェルは依存\r症の総合商社となり、\nストーリーは完全に収拾のつかない方向\rへと流れてしまった。\r▽\n\nしかし、このトンデモ展開がさらに人気を呼び、\n定期的に小説\rの更新をしないと、ファンが我慢できずに\n荒れ出すほどになっ\rた。\r□",
+      "en_original": "But I was gaining fans with every update, and they wanted\nmore.▽\n\nSomehow, my vision morphed into a story where the princes\nwere put through a deadly murder plot, and Rapunzel fell\nvictim to one alcohol and drug related problem after another.\nIf it existed, she had it. It was a complete 180 from what I\noriginally intended.▽\n\nBut no matter how over-the-top my writing gets, it's been an\ninstant hit with fans every time, and if I don't update on a\nregular basis...well, there could be riots!□",
+      "en": "But I was gaining fans with every update, and they wanted\nmore.▽\n\nSomehow, my vision morphed into a story where the princes\nwere put through a deadly murder plot, and Rapunzel fell\nvictim to one alcohol and drug related problem after another.\nIf it existed, she had it. It was a complete 180 from what I\noriginally intended.▽\n\nBut no matter how over-the-top my writing gets, it's been an\ninstant hit with fans every time, and if I don't update on a\nregular basis...well, there could be riots!□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そうは言っても、抜忍になってからは、\n元蛇女のみんなと一緒に洞窟の隠れ家で暮らしている。▽\n\n当然、みんなの前では恥ずかしくて執筆活動なんてできない。▽\n\r\nあたしは身分証明書を持っていないので、たぶんネットカフェ\rも\n利用できないだろう。▽\r\n\nそこで思いついたのが、家電量販店のパソコン売り場だった。□",
+      "en_original": "I still live with everybody in the cave, since I'm a renegade and\nall.▽\n\nAnd I'm much too embarrassed to reveal my work to them, so\nwriting from home is out of the question.▽\n\nI don't have any valid form of ID, either, so internet cafes\naren't an option.▽\n\nThat's why I started writing from the computer department at\nmy local electronics store.□",
+      "en": "I still live with everybody in the cave, since I'm a renegade and\nall.▽\n\nAnd I'm much too embarrassed to reveal my work to them, so\nwriting from home is out of the question.▽\n\nI don't have any valid form of ID, either, so internet cafes\naren't an option.▽\n\nThat's why I started writing from the computer department at\nmy local electronics store.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967072",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "\u0007v1967072未来「そろそろ……いいかしら」\r▽\n\n店員が去ったところで、あたしはブラウザを立ち上げた。\n展示されているパソコンのいくつかはネットに繋がっている。\r▽\n\n小説サイトにログインすると、執筆中の小説を書き足して\nい\rく。\r□",
+      "en_original": "\u0007v1967072\"Okay, I think I'm good now.\"▽\n\nOnce the employee is out of sight, I open the browser again.\nThankfully, a number of the display computers in the store are\nconnected to the internet.▽\n\nAfter logging back in to the novel site, I resume my story.□",
+      "en": "\u0007v1967072\"Okay, I think I'm good now.\"▽\n\nOnce the employee is out of sight, I open the browser again.\nThankfully, a number of the display computers in the store are\nconnected to the internet.▽\n\nAfter logging back in to the novel site, I resume my story.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "『次の瞬間だった。天から雷が打ち下ろされ、あたしの体を\n　貫\rいた。』▽\r\n\r\n『……ああっ！』▽\r\n\r\n『体中がしびれて痛む。死ぬかと思った。でも奇跡的に\n　あたし\rは生き延びた。』▽\r\n\r\n『雷に打たれて、はっきり自覚した。もしかして、あたしは\n　彼\rのことが気になっているのかも……って♪』▽\r\n\r\n『これって……神の啓示？』\r□",
+      "en_original": "   It was at that very moment that a bolt of lightning sizzled\ndown from the heavens, piercing my body effortlessly.▽\n\n   '...AAAHH!!'▽\n\n   I was wrought with pain. Absolutely paralyzed. I thought for\ncertain that this was the end...yet, miraculously, I survived.▽\n\n   After narrowly averting a grim, electric demise, it all became\nso clear to me. Maybe I did have some interest in him after all...▽\n\n   'Is this a sign from God?'□",
+      "en": "   It was at that very moment that a bolt of lightning sizzled\ndown from the heavens, piercing my body effortlessly.▽\n\n   '...AAAHH!!'▽\n\n   I was wrought with pain. Absolutely paralyzed. I thought for\ncertain that this was the end...yet, miraculously, I survived.▽\n\n   After narrowly averting a grim, electric demise, it all became\nso clear to me. Maybe I did have some interest in him after all...▽\n\n   'Is this a sign from God?'□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "『神の啓示なら仕方ない。納得しよっ♪』▽\r\n\r\n『この際、同情でもいい。本当の愛じゃなくてもいい。\n　あたし\rは彼に心を開き、昔から抱えているトラウマを\n　告白することに\rした。』▽\r\n\r\n『無視されるとキレるという、深刻なトラウマを……。』\r□",
+      "en_original": "   If it were God's will, who was I to argue?▽\n\n   At this point, I didn't care if he was just trying to make me\nfeel better about myself. I didn't care if it was true love. I'd\nmade up my mind: I was going to confess to him all the trauma\nof my being.▽\n\n   My darkest secret... The hurt and irritation I felt simply by\nbeing ignored.□",
+      "en": "   If it were God's will, who was I to argue?▽\n\n   At this point, I didn't care if he was just trying to make me\nfeel better about myself. I didn't care if it was true love. I'd\nmade up my mind: I was going to confess to him all the trauma\nof my being.▽\n\n   My darkest secret... The hurt and irritation I felt simply by\nbeing ignored.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "いい感じ。いい感じ。\r▽\n\n焦っているせいでちょっと突飛になっているけど、\nそもそもネ\rット小説ってこういう感じだしね。□",
+      "en_original": "That's it, that's it!▽\n\nI'm on a roll. I'm writing at a faster pace than ever. Which is, I\nguess, how online novels are supposed to work, right?□",
+      "en": "That's it, that's it!▽\n\nI'm on a roll. I'm writing at a faster pace than ever. Which is, I\nguess, how online novels are supposed to work, right?□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967551",
+          "speaker_key": "clerk",
+          "speaker": "Clerk",
+          "speaker_jp": "店員",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967073",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Clerk",
+        "Mirai"
+      ],
+      "jp": "\u0007v1967551店員「あのー……」▽\r\n\r\nいつの間にか店員の顔がすぐ側に迫っていた。\r▽\n\n執筆に集中しすぎてまったく気付かなかった。\r\nあたしは保存ボタンを押して、慌ててブラウザを閉じる。\r▽\n\n\u0007v1967073未来「こ、このパソコン、柔らかすぎるわね」\r▽\n\nわけのわからないことを言って、あたしはその場から離れた。\r□",
+      "en_original": "\u0007v1967551\"Um, excuse me...\"▽\n\nIt's the same employee from before. Except now, her face is\nright next to my own.▽\n\nI must have been so caught up in my work that I didn't notice\nher. I save the document and quickly close the browser\nwindow again.▽\n\n\u0007v1967073\"Uh...this computer...is too soft for me. Bye!\"▽\n\nIt's not until after I make my hasty retreat that I realize what I\njust said made absolutely no sense.□",
+      "en": "\u0007v1967551\"Um, excuse me...\"▽\n\nIt's the same employee from before. Except now, her face is\nright next to my own.▽\n\nI must have been so caught up in my work that I didn't notice\nher. I save the document and quickly close the browser\nwindow again.▽\n\n\u0007v1967073\"Uh...this computer...is too soft for me. Bye!\"▽\n\nIt's not until after I make my hasty retreat that I realize what I\njust said made absolutely no sense.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "とは言え、ここまできたら、最後まで書き上げてしまいたい。\r▽\n\nあたしは店を出るふりをしてから、またこっそりと戻ることに\r\nした。\r▽\n\n店員の死角を突くぐらい、忍のあたしには簡単だ。\r\nパソコンの前に戻ってくると、すぐに小説の続きを\n書き始め\rる。\r□",
+      "en_original": "I came all this way, though, so I'd really like to finish the story.▽\n\nI pretend to leave the store, but quietly and stealthily re-\nenter.▽\n\nI go into the employee's blind spot — an easy task for a\nshinobi. And then it's back to the computer to finish what I\nstarted.□",
+      "en": "I came all this way, though, so I'd really like to finish the story.▽\n\nI pretend to leave the store, but quietly and stealthily re-\nenter.▽\n\nI go into the employee's blind spot — an easy task for a\nshinobi. And then it's back to the computer to finish what I\nstarted.□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "『でもそんなトラウマなんか告白して大丈夫なのか。\n　あたしは\r超悩んだ。でも１秒で答えが出た。』▽\r\n\r\n『いいんです！　あたしのピュアなハートがうなずいた♪』▽\r\n\r\n『だってこのトラウマは、ただのトラウマじゃない。あたしの\r\n　眼帯の秘密とも関係しているのだから。大事なことなの。』▽\r\n\r\n『悲劇のヒロイン街道を爆走するあたし。』▽\r\n\r\n『もう、誰も止められない♪』\r□",
+      "en_original": "   Is it truly all right to confess such trauma? I stopped for a\nmoment and thought, but a moment is all it took — the answer\ncame to me immediately.▽\n\n   'Yes, of course it is! I can do this! My pure heart tells me so!'▽\n\n   It's all right because mine isn't one of an ordinary person. It\nrelates to the secret of my lovely eyepatch. It transcends\nsimple emotion.▽\n\n   I recklessly hurl myself down the path of the tragic heroine.▽\n\n   No one can stop me now.□",
+      "en": "   Is it truly all right to confess such trauma? I stopped for a\nmoment and thought, but a moment is all it took — the answer\ncame to me immediately.▽\n\n   'Yes, of course it is! I can do this! My pure heart tells me so!'▽\n\n   It's all right because mine isn't one of an ordinary person. It\nrelates to the secret of my lovely eyepatch. It transcends\nsimple emotion.▽\n\n   I recklessly hurl myself down the path of the tragic heroine.▽\n\n   No one can stop me now.□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そこまで書いて、送信ボタンを押した。\r\nこれで今月の更新は完了だ。▽\r\n\r\nしばらくモニターを眺めていると「いいね」のカウントが一気\r\nに１３０くらい伸びた。\r▽\n\nでも、あたしは知っている。\r\nこれは１３０人が押してくれた「いいね」じゃないことを。□",
+      "en_original": "That seems like a good place to stop for now. After one final\nlook around, I click the 'Send' button.▽\n\nAnd there, as I watch, my 'like' count soars up to 130.▽\n\nOf course, I know what's really going on. This isn't the result\nof 130 people pressing the 'like' button.□",
+      "en": "That seems like a good place to stop for now. After one final\nlook around, I click the 'Send' button.▽\n\nAnd there, as I watch, my 'like' count soars up to 130.▽\n\nOf course, I know what's really going on. This isn't the result\nof 130 people pressing the 'like' button.□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "アクセスログを見ればわかるんだけど、１人のコアなファンが\r\n連打してくれているだけなのだ。\r▽\n\n恐らくモニターの前であたしの小説が更新するのを待ち構えて\r\nいたのだろう。▽\r\n\r\n今度はコメント欄にその人からコメントがついた。\r□",
+      "en_original": "The site's access log confirms what I already know to be true:\nthat there's only one hardcore fan reading my story and\nhitting 'like' over and over again.▽\n\nThis person must've just been sitting there for who knows\nhow long, refreshing the page and waiting for an update.▽\n\nBut it seems the fan actually left me a comment this time\naround.□",
+      "en": "The site's access log confirms what I already know to be true:\nthat there's only one hardcore fan reading my story and\nhitting 'like' over and over again.▽\n\nThis person must've just been sitting there for who knows\nhow long, refreshing the page and waiting for an update.▽\n\nBut it seems the fan actually left me a comment this time\naround.□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ユーザーネーム：ｃｕｔｅ＿ｈｉｋｋｙ\nキャーっ！！！！！！！！！￥(∀￣￥(￣∀￣)／￣∀)／\nうｐ乙ですー！！！！！！！！！！！□",
+      "en_original": "Username: cute_shutin\nOMG thx for the up!!□",
+      "en": "Username: cute_shutin\nOMG thx for the up!!□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あたしは何もコメントしていないのにｃｕｔｅ＿ｈｉｋｋｙは\r\nどんどんコメントを足していく。□",
+      "en_original": "I decide not to reply, but it hardly seems to matter as\ncute_shutin continues to add more and more comments.□",
+      "en": "I decide not to reply, but it hardly seems to matter as\ncute_shutin continues to add more and more comments.□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ユーザーネーム：ｃｕｔｅ＿ｈｉｋｋｙ\r\nてか、最近ＩＰアドレス変わりました？\r□",
+      "en_original": "Username: cute_shutin\nBut did your ip address change recently?□",
+      "en": "Username: cute_shutin\nBut did your ip address change recently?□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ＩＰアドレスとはパソコン１台ごとに割り振られた住所の\nよう\rなものだ。\n契約しているプロバイダや、だいたいの住所までわかって\nしま\rう。\r▽\n\nこの子はあたしの投稿から、家電量販店のＩＰアドレスを\n割り\r出したらしい。\r▽\n\n……まるでストーカーみたいだが、あたしの熱心なファンな\nこ\rとに変わりはない。\r\nお礼の意味も含めて、あたしはコメントを返した。\r□",
+      "en_original": "A computer's IP address can be used to identify the internet\nservice provider and even the actual, physical location of the\nsystem from which it's reported.▽\n\nMost people don't pay much attention to IP addresses, but this\nfan must have noticed that the address at this electronics\nstore differs from my previous upload locations. Hell, they\nprobably even know what area I'm posting from!▽\n\n...When you think about it, it's actually kind of a stalkery thing\nto ask. But hey, a fan's a fan, right? I figure I'll throw this\nperson a bone and write back.□",
+      "en": "A computer's IP address can be used to identify the internet\nservice provider and even the actual, physical location of the\nsystem from which it's reported.▽\n\nMost people don't pay much attention to IP addresses, but this\nfan must have noticed that the address at this electronics\nstore differs from my previous upload locations. Hell, they\nprobably even know what area I'm posting from!▽\n\n...When you think about it, it's actually kind of a stalkery thing\nto ask. But hey, a fan's a fan, right? I figure I'll throw this\nperson a bone and write back.□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ユーザーネーム：仏麗\r\nいつもありがとう。\r\nこれからもがんばって執筆していきますね。\r□",
+      "en_original": "Username: Futsure\nThanks, as always. I hope I can continue writing great stories\nfor a long time to come.□",
+      "en": "Username: Futsure\nThanks, as always. I hope I can continue writing great stories\nfor a long time to come.□"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "するとすぐにｃｕｔｅ＿ｈｉｋｋｙからレスがついた。\r□",
+      "en_original": "Almost instantly, cute_shutin writes back again.□",
+      "en": "Almost instantly, cute_shutin writes back again.□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ユーザーネーム：ｃｕｔｅ＿ｈｉｋｋｙ\r\nキャーーーーーーーーーーーー！！！！！！！！！！！！\r\n直レスもらっちゃったぁぁぁぁぁぁぁぁぁぁぁぁ！！！！\r\nもう死んでもいい死んでもいいいつ死んでもいい。\r\nいやでもまだ死にたくないまだ死にたくないうれしいから。\r\nテンションアゲアゲーーーーーーーーーー！！！！！！！▽\r\n\r\nｃｕｔｅ＿ｈｉｋｋｙは異様なテンションで続々とコメントを\r\n足していく。\r□",
+      "en_original": "Username: cute_shutin\nOMG!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\nI got a direct reply!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\nI can just die, i can just die, i can just die!\nBut i dont want to die yet, im too happy!\nSO HYPE!!!!!!!!!!!!!!!!!!!!!!!!!!!▽\n\n...And that's just the tip of the iceberg. This 'cute_shutin'\nperson continues to write comment after comment.□",
+      "en": "Username: cute_shutin\nOMG!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\nI got a direct reply!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\nI can just die, i can just die, i can just die!\nBut i dont want to die yet, im too happy!\nSO HYPE!!!!!!!!!!!!!!!!!!!!!!!!!!!▽\n\n...And that's just the tip of the iceberg. This 'cute_shutin'\nperson continues to write comment after comment.□"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ユーザーネーム：ｃｕｔｅ＿ｈｉｋｋｙ\r\nてかわたし、その近辺に住んでいるんです！！！！！！！\r\nお会いできたら感激すぎるんですけど……。\r□",
+      "en_original": "Username: cute_shutin\nI live really close to that area!!!!!!\nIt would be so awesome to meet you!!!!!□",
+      "en": "Username: cute_shutin\nI live really close to that area!!!!!!\nIt would be so awesome to meet you!!!!!□"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "会う？\r▽\n\nファンの人と？\r▽\n\nなんかちょっと怖いけど、無視するのだけは嫌だった。\r□",
+      "en_original": "Meet?▽\n\nWith a fan?▽\n\nThat sounds kind of scary, but...I guess it couldn't hurt.□",
+      "en": "Meet?▽\n\nWith a fan?▽\n\nThat sounds kind of scary, but...I guess it couldn't hurt.□"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ユーザーネーム：仏麗\r\nわかりました。\r\nいいですよ。\r□",
+      "en_original": "Username: Futsure\nOkay. Let's meet.□",
+      "en": "Username: Futsure\nOkay. Let's meet.□"
+    },
+    {
+      "index": 28,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ユーザーネーム：ｃｕｔｅ＿ｈｉｋｋｙ\r\nキャーーーーーーーーーーーー！！！！！！！！！！！！\r\n待ち合わせは駅の側の空き地でお願いします！\r\n商店街とか人の多いところはムリなんで～～～～～～　ｏｒｚ□",
+      "en_original": "Username: cute_shutin\nOMG!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\nLets meet up at the open area next to the train station.\nI cant be around a lot of people like at the shopping district.\n(>_<)□",
+      "en": "Username: cute_shutin\nOMG!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\nLets meet up at the open area next to the train station.\nI cant be around a lot of people like at the shopping district.\n(>_<)□"
+    },
+    {
+      "index": 29,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967074",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "\u0007v1967074未来「空き地……か」\r▽\n\n書いている小説の中身からして、きっとあたしは大人の女性に\r\n思われているはずだ。\r▽\n\nそんなファンの夢を壊してはいけない。\r□",
+      "en_original": "\u0007v1967074\"Open area next to the station, huh?\"▽\n\nFrom my novel, this fan must assume I'm a female adult.▽\n\nAnd who am I to challenge that perception?□",
+      "en": "\u0007v1967074\"Open area next to the station, huh?\"▽\n\nFrom my novel, this fan must assume I'm a female adult.▽\n\nAnd who am I to challenge that perception?□"
+    },
+    {
+      "index": 30,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967075",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "わたしは春花様からもらった香水を全身にふりかけた。\r▽\n\n\u0007v1967075未来「……これで少しは大人っぽくなったかな」\r▽\n\n私は香水の匂いを振りまきながら、\nｃｕｔｅ＿ｈｉｋｋｙさん\rが待つ空き地へと向かった。□",
+      "en_original": "I douse myself in some perfume that I got from Mistress\nHaruka.▽\n\n\u0007v1967075\"...Yeah, that should do it. I feel at least a little more mature\nnow.\"▽\n\nReeking of artificial musk, I head for the open area by the\nstation to meet up with cute_shutin. I sure hope this isn't a\nmistake...□",
+      "en": "I douse myself in some perfume that I got from Mistress\nHaruka.▽\n\n\u0007v1967075\"...Yeah, that should do it. I feel at least a little more mature\nnow.\"▽\n\nReeking of artificial musk, I head for the open area by the\nstation to meet up with cute_shutin. I sure hope this isn't a\nmistake...□"
+    }
+  ]
+}

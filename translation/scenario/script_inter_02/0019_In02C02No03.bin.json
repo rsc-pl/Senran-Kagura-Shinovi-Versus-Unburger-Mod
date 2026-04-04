@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0019_In02C02No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0019_In02C02No03.bin/payload.json",
+    "en_sha256": "331f2d5340d542abb2e823d1d3bdb9a9ade0f6422b52ed4818fad9487d784acc",
+    "jp_sha256": "5d291e2c330c48c6c6aa96fe3f823cf2d19bf4103157cf4c5ed2aeac05a4f996",
+    "archive": "script_inter_02.cat",
+    "entry": "0019_In02C02No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ここまで来るのに、とても長い道のりだった……。",
+      "en_original": "We've been through a lot to get here...",
+      "en": "We've been through a lot to get here..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "これを終えれば、ようやく雅緋が\n理想としていた蛇女の姿が\n再びよみがえるんだ……。",
+      "en_original": "Miyabi... It's going to happen. After this, you'll finally\nhave the Hebijo you want...",
+      "en": "Miyabi... It's going to happen. After this, you'll finally\nhave the Hebijo you want..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ボクは、今までも\nこれからも雅緋に添い遂げてみせる！",
+      "en_original": "...And I'll always have your back, I guarantee it.",
+      "en": "...And I'll always have your back, I guarantee it."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "そのためにも、必ず勝利を捧げてみせよう！",
+      "en_original": "I'll win this battle and make your dream come true!",
+      "en": "I'll win this battle and make your dream come true!"
+    }
+  ]
+}

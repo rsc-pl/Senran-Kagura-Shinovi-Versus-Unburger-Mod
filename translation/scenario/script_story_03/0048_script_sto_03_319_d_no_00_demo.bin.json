@@ -1,0 +1,1016 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0048_script_sto_03_319_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0048_script_sto_03_319_d_no_00_demo.bin/payload.json",
+    "en_sha256": "6c4b6de6fd6ed34d5eabcdb0d9b6dcb7b8958d638058465f42c127d96a13e4e0",
+    "jp_sha256": "3c280ca1f133fb89f9ad15f1074a6424fc152db1465f8d7b47fe89f56b482159",
+    "archive": "script_story_03.cat",
+    "entry": "0048_script_sto_03_319_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967494",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967791",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1967495",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Homura"
+      ],
+      "jp": "私と飛鳥がしんみりとしたムードになったときだ。▽\n\n\u0007v1967494半蔵「ガーハッハッハ！！」\r▽\n\nいきなり懐かしい笑い声がした。\r\n私が振り返ると、巨大なおひつを両肩に担いだ\u0007y013n02半蔵が立って\nい\rた。\r▽\n\n\u0007v1967791焔「は、半蔵？」\r▽\n\n\u0007v1967495半蔵「焔、久し振りじゃの」\r□",
+      "en_original": "The mood seems to be getting a bit awkward between Asuka\nand I when, all of a sudden...▽\n\n\u0007v1967494\"AHA HA HA HA HA!!\"▽\n\nA boistrous, nostalgic laugh erupts from behind me. I turn\naround to see \u0007y013n05Hanzō standing there, carrying a large wooden\nrice box on his shoulders.▽\n\n\u0007v1967791\"H-Hanzō?\"▽\n\n\u0007v1967495\"Long time no see, Homura.\"□",
+      "en": "The mood seems to be getting a bit awkward between Asuka\nand I when, all of a sudden...▽\n\n\u0007v1967494\"AHA HA HA HA HA!!\"▽\n\nA boistrous, nostalgic laugh erupts from behind me. I turn\naround to see \u0007y013n05Hanzō standing there, carrying a large wooden\nrice box on his shoulders.▽\n\n\u0007v1967791\"H-Hanzō?\"▽\n\n\u0007v1967495\"Long time no see, Homura.\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1966858",
+          "speaker_key": "asuka",
+          "speaker": "Asuka",
+          "speaker_jp": "飛鳥",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967496",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Asuka",
+        "Hanzou"
+      ],
+      "jp": "\u0007v1966858飛鳥「じ、じっちゃん、どうしたの？」▽\n\n\u0007v1967496半蔵「どうしたもこうしたもあるか。ワシが現れたという\n　　　こと\rは、当然、寿司の出張サービスじゃ！」\r▽\n\n\u0007y013n02半蔵は大笑いしながら、\u0007s0065609ブルーシートを広げた。\nその上におひつを置いてフタを開けると、\n濃い湯気が立ち上っ\rてお酢のいい匂いが鼻をくすぐった。\r\r□",
+      "en_original": "\u0007v1966858\"G-grandpa, what are you doing here?!\"\n\n\u0007v1967496\"Why shouldn't I be here? I'm obviously just deliverin' sushi!\"▽\n\n\u0007y013n05Hanzō laughs and unfolds a \u0007s0065609blue tarp. On top of it, he places\nthe rice box and opens it. Warm steam dances out from inside\nand a delicious, vinegary aroma immediately tickles my senses.□",
+      "en": "\u0007v1966858\"G-grandpa, what are you doing here?!\"\n\n\u0007v1967496\"Why shouldn't I be here? I'm obviously just deliverin' sushi!\"▽\n\n\u0007y013n05Hanzō laughs and unfolds a \u0007s0065609blue tarp. On top of it, he places\nthe rice box and opens it. Warm steam dances out from inside\nand a delicious, vinegary aroma immediately tickles my senses.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967792",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967497",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura",
+        "Hanzou"
+      ],
+      "jp": "\u0007v1967792焔「なんだ、ここで食べるのか？」\r▽\n\n\u0007v1967497半蔵「冬空の下で寿司パーティーもおつなものじゃ」\r▽\n\n半蔵はさっそくお寿司を握り始めた。\r□",
+      "en_original": "\u0007v1967792\"What, we're eating here?\"▽\n\n\u0007v1967497\"Nothing wrong with having a sushi party under the winter\nsky, is there?\"▽\n\nHanzō begins rolling sushi from the raw ingredients in the box.□",
+      "en": "\u0007v1967792\"What, we're eating here?\"▽\n\n\u0007v1967497\"Nothing wrong with having a sushi party under the winter\nsky, is there?\"▽\n\nHanzō begins rolling sushi from the raw ingredients in the box.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967291",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1966822",
+          "speaker_key": "katsuragi",
+          "speaker": "Katsuragi",
+          "speaker_jp": "葛城",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1967979",
+          "speaker_key": "haruka",
+          "speaker": "Haruka",
+          "speaker_jp": "春花",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi",
+        "Katsuragi",
+        "Haruka"
+      ],
+      "jp": "\u0007v1967291詠「なんですの？」\r▽\n\n\u0007v1966822葛城「お、寿司パーティーか！？」\r▽\n\n\u0007v1967979春花「いや～ん、お寿司じゃないの～！」\r▽\n\n寿司の香りにつられて、みんなもぞろぞろ集まってきた。□",
+      "en_original": "\u0007v1967291\"What's going on out here?\"▽\n\n\u0007v1966822\"Oh, a sushi party?!\"▽\n\n\u0007v1967979\"Ooh, sushi!\"▽\n\nThe aroma of the sushi brings all the girls over in a flash.□",
+      "en": "\u0007v1967291\"What's going on out here?\"▽\n\n\u0007v1966822\"Oh, a sushi party?!\"▽\n\n\u0007v1967979\"Ooh, sushi!\"▽\n\nThe aroma of the sushi brings all the girls over in a flash.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967498",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967076",
+          "speaker_key": "mirai",
+          "speaker": "Mirai",
+          "speaker_jp": "未来",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1967499",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Mirai"
+      ],
+      "jp": "\u0007v1967498半蔵「さあ、遠慮はいらんぞ。ホッキにイシガレイ、黒まぐ\rろ。\n　　　\rさよりに氷見の寒ブリ。獲り立て新鮮なものばかりじゃ」\r▽\n\nみんなでシートに腰を下ろし、\u0007y013n02半蔵の寿司を頬張った。\r▽\n\n\u0007v1967076未来「う、うぅ～。こんなに立派な食べ物、久し振り……」\r▽\n\n未来が両手に寿司を持って涙を浮かべた。▽\n\n\u0007v1967499半蔵「泣くほど喜んでもらえるとは光栄じゃ。\n　　　さ、みんなジャ\rンジャン食べてくれ」\r□",
+      "en_original": "\u0007v1967498\"Dig in! I got shellfish, flounder, black tuna...hell, I've even got\nJapanese halfbeak and yellowtail! And all of the finest\nquality.\"▽\n\nEverybody sits down on the tarp and \u0007y013n05Hanzō lays out the full,\nmouthwatering spread.▽\n\n\u0007v1967076\"Mmm...it's been so long since I've eaten food like this...\"▽\n\nGlancing over at Mirai, I notice that she has tears welling in\nher eyes and a roll of sushi in each hand.▽\n\n\u0007v1967499\"I'm honored to see you this pleased. Now, there's enough for\neveryone! Go ahead and eat your fill!\"□",
+      "en": "\u0007v1967498\"Dig in! I got shellfish, flounder, black tuna...hell, I've even got\nJapanese halfbeak and yellowtail! And all of the finest\nquality.\"▽\n\nEverybody sits down on the tarp and \u0007y013n05Hanzō lays out the full,\nmouthwatering spread.▽\n\n\u0007v1967076\"Mmm...it's been so long since I've eaten food like this...\"▽\n\nGlancing over at Mirai, I notice that she has tears welling in\nher eyes and a roll of sushi in each hand.▽\n\n\u0007v1967499\"I'm honored to see you this pleased. Now, there's enough for\neveryone! Go ahead and eat your fill!\"□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私はまずまぐろを一貫頬張り、まだ飲み込まないうちに\n今度は\rカレイを頬張った。▽\r\n\r\n……うまい。\r▽\n寿司はこんなにうまい食い物だったのか。▽\n温かいシャリ、そして酢の力で、体中の血流がよくな\rっていく。\r\n体の内側からホカホカしてくるのが手に取るようにわかった。\r□",
+      "en_original": "I start with the tuna and reach for the flounder before I'm\neven done chewing.▽\n\n...It's exquisite.▽\n\nWas sushi always this amazing?▽\n\nThe light texture and the strength of the vinegar really gets\nmy blood flowing. I can feel its warmth emanating from inside\nme as I take yet another roll.□",
+      "en": "I start with the tuna and reach for the flounder before I'm\neven done chewing.▽\n\n...It's exquisite.▽\n\nWas sushi always this amazing?▽\n\nThe light texture and the strength of the vinegar really gets\nmy blood flowing. I can feel its warmth emanating from inside\nme as I take yet another roll.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967500",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967501",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1967500半蔵「……あ、そうじゃ」\r▽\n\n\u0007s3670016\u0007y013n02半蔵が額を叩いて言った。\r▽\n\n\u0007v1967501半蔵「正門のところに荷物があるんじゃ。\n　　　けっこう重いものじ\rゃから１人では持てんかもしれん。\n　　　焔、手伝ってくれんかの」\r□",
+      "en_original": "\u0007v1967500\"...Oh, almost forgot!\"▽\n\n\u0007s3670016\u0007y013n05Hanzō slaps his forehead in a somewhat exaggerated manner as\nhe says this.▽\n\n\u0007v1967501\"There's a package at the main gate. It's pretty heavy, so I can't\ncarry it on my own. Homura, would you help me out?\"□",
+      "en": "\u0007v1967500\"...Oh, almost forgot!\"▽\n\n\u0007s3670016\u0007y013n05Hanzō slaps his forehead in a somewhat exaggerated manner as\nhe says this.▽\n\n\u0007v1967501\"There's a package at the main gate. It's pretty heavy, so I can't\ncarry it on my own. Homura, would you help me out?\"□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967793",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\u0007v1967793焔「えっ？」\r▽\n\n急に半蔵に名指しされて戸惑ったが、こんなにうまい寿司を\nお\rごってもらったのだ。▽\n\n荷物の１つや２つ、喜んで運んでやろう。\r□",
+      "en_original": "\u0007v1967793\"Huh?\"▽\n\nThis sudden request from Hanzō seems awfully suspicious, but\nhe is feeding us all this great sushi...▽\n\nI see no reason I can't carry a package or two for him as a show\nof thanks.□",
+      "en": "\u0007v1967793\"Huh?\"▽\n\nThis sudden request from Hanzō seems awfully suspicious, but\nhe is feeding us all this great sushi...▽\n\nI see no reason I can't carry a package or two for him as a show\nof thanks.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967502",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967794",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Homura"
+      ],
+      "jp": "正門に向かって歩いていると、\u0007y013n02半蔵がふいに口を開いた。\r▽\n\n\u0007v1967502半蔵「……辛いじゃろ」\r▽\n\n\u0007v1967794焔「えっ？」\r▽\n\n意外な言葉をかけられ、私は半蔵の顔を眺めた。\r\n半蔵の優しげな瞳は、何もかもを見抜いているかの\nようだっ\rた。\r□",
+      "en_original": "On our way to the main gate, \u0007y013n05Hanzō breaks the silence with a\nquestion:▽\n\n\u0007v1967502\"It's tough, ain't it?\"▽\n\n\u0007v1967794\"Huh?\"▽\n\nI study Hanzō's face. Somehow, it feels as if he can see right\nthrough me.□",
+      "en": "On our way to the main gate, \u0007y013n05Hanzō breaks the silence with a\nquestion:▽\n\n\u0007v1967502\"It's tough, ain't it?\"▽\n\n\u0007v1967794\"Huh?\"▽\n\nI study Hanzō's face. Somehow, it feels as if he can see right\nthrough me.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967503",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1967503半蔵「抜忍の現実を思い知った……というところか」\r▽\n\n私は何も答えなかった。\r▽\n\n\nしかし、その通りだった。\r□",
+      "en_original": "\u0007v1967503\"Being a renegade. You finally got a taste of what it's like. And\nit ain't easy.\"▽\n\nI'm speechless.▽\n\nHe's not wrong.□",
+      "en": "\u0007v1967503\"Being a renegade. You finally got a taste of what it's like. And\nit ain't easy.\"▽\n\nI'm speechless.▽\n\nHe's not wrong.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "抜忍になれば嫌な命令に従う必要はない。▽\n\r\n忍として自由に好きなことができる。\r□",
+      "en_original": "When you're a renegade, you don't have anyone to report to.▽\n\nYou can just live freely as a shinobi.□",
+      "en": "When you're a renegade, you don't have anyone to report to.▽\n\nYou can just live freely as a shinobi.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……そんな開放的な気持ちになっていたのは最初だけだった。\r▽\nバイトで生活費を稼いでいる私たちは、果たして忍と言えるの\r\nだろうか。\r▽\n\nとは言え、忍養成学校を辞めてしまった者に、\n正規な忍の仕事\rがまわってくるわけがない。\r\n隠れ家も数か月おき、場合によっては数日で変えなくては\nなら\rない。\r▽\n\nかつての仲間に追われ、戦いになることもある。\r\n安住の地など夢のまた夢だ。\r□",
+      "en_original": "...But that's only at first. That near-euphoric feeling of\nindependence doesn't last long.▽\n\nHonestly, I'm not even sure we should still be called shinobi\nwhen we make our living off of part-time jobs.▽\n\nAnd on top of that, people who drop out of shinobi schools\nwill never get actual shinobi jobs. Not to mention the constant\nchange of venue — hideouts generally last a few months\nbefore they're compromised, but depending on the location,\nthey may have to be abandoned after only a few days.▽\n\nFormer comrades will hunt you down, and you'll eventually be\nforced to fight. A peaceful life of freedom is nothing but a\ndream within a dream.□",
+      "en": "...But that's only at first. That near-euphoric feeling of\nindependence doesn't last long.▽\n\nHonestly, I'm not even sure we should still be called shinobi\nwhen we make our living off of part-time jobs.▽\n\nAnd on top of that, people who drop out of shinobi schools\nwill never get actual shinobi jobs. Not to mention the constant\nchange of venue — hideouts generally last a few months\nbefore they're compromised, but depending on the location,\nthey may have to be abandoned after only a few days.▽\n\nFormer comrades will hunt you down, and you'll eventually be\nforced to fight. A peaceful life of freedom is nothing but a\ndream within a dream.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "どうしても、忍のような仕事をしたければ、\n裏社会の中でもさ\rらに汚い案件に手を染めることになる。\r▽\n\nそして、そんな汚い仕事の報酬は、５人全員の数か月分の\nバイ\rト代より遥かに高い。▽\n\n裏の汚い仕事をこなし、それなりの報酬を得る……\nもしかしたら、その方が忍であることを実感できるかも\nしれない。□",
+      "en_original": "If you really want to do a shinobi's work as a renegade, you'll\nhave to stain your hands with blood by accepting the lowest,\nshadiest tasks imaginable from the darkest depths of society.▽\n\nAnd the worst part is, the reward for that kind of dirty work\nis exponentially higher than what you'll get from a few\nmonths' worth of part-time job salaries.▽\n\nSo your options are to struggle from day to day, or do horrible\nthings for a huge payout. But, maybe you just have to bite the\nbullet and set your morals aside in order to feel like a real\nshinobi again, right?□",
+      "en": "If you really want to do a shinobi's work as a renegade, you'll\nhave to stain your hands with blood by accepting the lowest,\nshadiest tasks imaginable from the darkest depths of society.▽\n\nAnd the worst part is, the reward for that kind of dirty work\nis exponentially higher than what you'll get from a few\nmonths' worth of part-time job salaries.▽\n\nSo your options are to struggle from day to day, or do horrible\nthings for a huge payout. But, maybe you just have to bite the\nbullet and set your morals aside in order to feel like a real\nshinobi again, right?□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……しかし。\r▽\n……しかし、だ。\r▽\n\nそんな生活に誇りはあるのだろうか。▽\n\r\n私は自分の誇りを守るために、道元を斬り、\n蛇女を去ろうと決\rめたのだ。\r\nできることなら、忍としての誇りを持って生きたい。\r▽\n\nそうやって生きられるのなら、私は命を賭けて戦うことが\nでき\rるのに……。\r□",
+      "en_original": "...No...▽\n\n...It's not that easy.▽\n\nThere's no honor in that kind of lifestyle.▽\n\nI killed Dōgen and chose to leave Hebijo in order to protect my\nhonor. I sacrificed a lot for it, and I want to continue living\nwith that honor.▽\n\nIf I can manage that, I know I'll be able to fight with\neverything I've got.□",
+      "en": "...No...▽\n\n...It's not that easy.▽\n\nThere's no honor in that kind of lifestyle.▽\n\nI killed Dōgen and chose to leave Hebijo in order to protect my\nhonor. I sacrificed a lot for it, and I want to continue living\nwith that honor.▽\n\nIf I can manage that, I know I'll be able to fight with\neverything I've got.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967504",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1967504半蔵「ほれ、こいつじゃ」\r▽\n\n正門までやってくると、巨大な鍋が置かれていた。\r▽\nいや、鍋というより、ほとんどドラム缶だ。\r\nおまけに中には魚のあら汁がたっぷり入っている。\r▽\n\nこんなものを１人で持ってきたというのか。\r\nとんでもない老人だ。\r□",
+      "en_original": "\u0007v1967504\"Here, this is it.\"▽\n\nThere's an absolutely enormous pot standing unattended at the\nmain gate.▽\n\nOr, scratch that, it's more like a drum can. Filled to the brim\nwith fish stew.▽\n\nHe brought this here on his own? Pretty impressive for an old\nman...□",
+      "en": "\u0007v1967504\"Here, this is it.\"▽\n\nThere's an absolutely enormous pot standing unattended at the\nmain gate.▽\n\nOr, scratch that, it's more like a drum can. Filled to the brim\nwith fish stew.▽\n\nHe brought this here on his own? Pretty impressive for an old\nman...□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967505",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "私と\u0007y013n02半蔵で鍋の取っ手を１つずつ手に取って持ち上げた。\r▽\n\n腕がもげそうになるほど重い。\r\n３００キロ近くあるのではないか。▽\n\r\n\u0007v1967505半蔵「これぐらい軽々と持てぬと、これからの戦いを\n　　　生き抜け\rんぞ」\r□",
+      "en_original": "\u0007y013n05Hanzō and I each grab a handle and together, we lift it off the\nground.▽\n\nIt's so heavy it feels like my arm is about to be ripped from its\nsocket. It has to be...a good 650 pounds, at least.▽\n\n\u0007v1967505\"If you can't lift this with ease, you won't be able to survive\nany of the battles that await you.\"□",
+      "en": "\u0007y013n05Hanzō and I each grab a handle and together, we lift it off the\nground.▽\n\nIt's so heavy it feels like my arm is about to be ripped from its\nsocket. It has to be...a good 650 pounds, at least.▽\n\n\u0007v1967505\"If you can't lift this with ease, you won't be able to survive\nany of the battles that await you.\"□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967795",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967506",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura",
+        "Hanzou"
+      ],
+      "jp": "半蔵の言葉に私は自虐的に答えた。\r▽\n\n\u0007v1967795焔「これからの戦い？　とりあえず決まっているのは、\n　　新しい\rバイトを探すぐらいだ」▽\r\n\r\nすると半蔵が大きく溜め息をついた。\r▽\n\n\u0007v1967506半蔵「やれやれじゃのう」\r□",
+      "en_original": "I respond cynically to Hanzō's words:▽\n\n\u0007v1967795\"What battles? The only thing I know how to do at this point is\nsearch for new part-time jobs.\"▽\n\nAlmost instantly, Hanzō answers my snarky statement with a\ndeep sigh.▽\n\n\u0007v1967506\"Oh, brother...\"□",
+      "en": "I respond cynically to Hanzō's words:▽\n\n\u0007v1967795\"What battles? The only thing I know how to do at this point is\nsearch for new part-time jobs.\"▽\n\nAlmost instantly, Hanzō answers my snarky statement with a\ndeep sigh.▽\n\n\u0007v1967506\"Oh, brother...\"□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967507",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967796",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Homura"
+      ],
+      "jp": "\u0007v1967507半蔵「焔、怨楼血は見たのじゃろ？」\r▽\n\n\u0007v1967796焔「見ただけじゃない。怨楼血には散々な目に遭わされた」\r□",
+      "en_original": "\u0007v1967507\"Homura, you saw Orochi, right?\"▽\n\n\u0007v1967796\"I didn't just see it. I went through a hell of a lot with that\nthing.\"□",
+      "en": "\u0007v1967507\"Homura, you saw Orochi, right?\"▽\n\n\u0007v1967796\"I didn't just see it. I went through a hell of a lot with that\nthing.\"□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "私は蛇女の城での出来事を思い出した。\r▽\n\n道元の企みによって、私たちは怨楼血の復活に利用されて\nしま\rったのだ。\r□",
+      "en_original": "My memories of the incident at Hebijo Castle are still\nhauntingly vivid.▽\n\nEverything was planned by Dōgen. We were all meticulously\ngroomed with the end goal of reviving Orochi.□",
+      "en": "My memories of the incident at Hebijo Castle are still\nhauntingly vivid.▽\n\nEverything was planned by Dōgen. We were all meticulously\ngroomed with the end goal of reviving Orochi.□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967508",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967797",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1967509",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "1967511",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Homura"
+      ],
+      "jp": "\u0007v1967508半蔵「では、怨楼血とはなんじゃ？」\r▽\n\n\u0007v1967797焔「えっ？　\u0007y011n02妖魔という化け物だと聞いたが……」\r▽\n\n\u0007v1967509半蔵「では、妖魔とはなんじゃ？」\r▽\n\n私は答えられなくなってしまった。\r\nそう言われてみれば、妖魔のことを深く考えたことは\nなかっ\rた。▽\n\r\n\u0007v1967511半蔵「本来は\u0007y006n03忍学校を卒業した者にしか話しては\n　　　ならんことじゃが……まあ、抜忍ならば問題なかろう」\r□",
+      "en_original": "\u0007v1967508\"So, what is Orochi?\"▽\n\n\u0007v1967797\"Huh? Well, it's a \u0007y011n04yōma, I guess. That's what I was told,\nanyway.\"▽\n\n\u0007v1967509\"All right, then. What's a yōma?\"▽\n\n...Good point. Try as I might, I can't answer that. I've never\nseriously given any real thought as to what a yōma is, beyond\njust...a demonic entity.▽\n\n\u0007v1967511\"Generally, only \u0007y006n14shinobi school graduates are permitted to hear\nthis, but...since you're a renegade, it should be all right.\"□",
+      "en": "\u0007v1967508\"So, what is Orochi?\"▽\n\n\u0007v1967797\"Huh? Well, it's a \u0007y011n04yōma, I guess. That's what I was told,\nanyway.\"▽\n\n\u0007v1967509\"All right, then. What's a yōma?\"▽\n\n...Good point. Try as I might, I can't answer that. I've never\nseriously given any real thought as to what a yōma is, beyond\njust...a demonic entity.▽\n\n\u0007v1967511\"Generally, only \u0007y006n14shinobi school graduates are permitted to hear\nthis, but...since you're a renegade, it should be all right.\"□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967512",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007y013n02半蔵はいつになく真剣な顔をすると、\u0007y011n02妖魔について詳しく話を\r\nしてくれた。\r▽\n\n\u0007v1967512半蔵「忍同士の戦いから生まれた膿のような存在……\n　　　それが妖\r魔じゃ」\r□",
+      "en_original": "All at once, \u0007y013n05Hanzō's face takes on a more grave expression. He\nbegins to explain the concept of yōma to me in great detail.▽\n\n\u0007v1967512\"Yōma are...pustule-like existences formed from the battles\nbetween shinobi.\"□",
+      "en": "All at once, \u0007y013n05Hanzō's face takes on a more grave expression. He\nbegins to explain the concept of yōma to me in great detail.▽\n\n\u0007v1967512\"Yōma are...pustule-like existences formed from the battles\nbetween shinobi.\"□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "現在、世界中で起こっている大規模の厄災は、\n古の\u0007y011n02妖魔『心』\rに原因があると考えられている。\r▽\n\n古の妖魔『心』を倒さない限り、これから先も永遠に、\n厄災が\r大勢の人に降りかかる。\r▽\n\nそれこそ数万人が死ぬことになる事件や天災が定期的に起こる\r\nのだ。\r□",
+      "en_original": "Evidently, all large-scale calamities suffered throughout the\nworld today originate from an ancient, yet still-living, \u0007y011n04yōma\nknown as \"Shin.\" It's the heart; the soul.▽\n\nAs long as the ancient yōma remains undefeated, major\ndisasters will forever continue to plague the population.▽\n\nThese disasters will mount and intensify over time, claiming\ncountless victims every step of the way.□",
+      "en": "Evidently, all large-scale calamities suffered throughout the\nworld today originate from an ancient, yet still-living, \u0007y011n04yōma\nknown as \"Shin.\" It's the heart; the soul.▽\n\nAs long as the ancient yōma remains undefeated, major\ndisasters will forever continue to plague the population.▽\n\nThese disasters will mount and intensify over time, claiming\ncountless victims every step of the way.□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967513",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967514",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\u0007v1967513半蔵「しかし、古の\u0007y011n02妖魔『心』を倒すためには、奴を現代に\n　　　引\rきずり出さねばならん」\r▽\n\nその手段として考えられたのが\u0007y008n03忍結界だった。\n忍結界の中で流れた血は妖魔を誘い出すには絶好の餌だった。▽\r\n\n\u0007v1967514半蔵「古の妖魔『心』を引きずり出し、奴をこの現代にて\n　　　滅ぼ\rす。それこそが忍が現代に存在している本当の理由\n　　　なのじゃ」\r□",
+      "en_original": "\u0007v1967513\"But in order to defeat Shin, it must first be pulled into our\nown time.▽\n\nAnd the only way to do that is with the \u0007y008n15shinobi barrier. Blood\nspilled within it is the most effective bait to lure yōma out\nfrom hiding.▽\n\n\u0007v1967514\"And that is the true purpose behind the existence of shinobi\ntoday. To bring out the ancient yōma, Shin, and exterminate\nit.\"□",
+      "en": "\u0007v1967513\"But in order to defeat Shin, it must first be pulled into our\nown time.▽\n\nAnd the only way to do that is with the \u0007y008n15shinobi barrier. Blood\nspilled within it is the most effective bait to lure yōma out\nfrom hiding.▽\n\n\u0007v1967514\"And that is the true purpose behind the existence of shinobi\ntoday. To bring out the ancient yōma, Shin, and exterminate\nit.\"□"
+    },
+    {
+      "index": 23,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967798",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967515",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura",
+        "Hanzou"
+      ],
+      "jp": "私は\u0007y013n02半蔵の言葉をすぐには理解できなかった。\r\nしかし、聞いているうちに段々と血がたぎっていくのを感じ\rた。▽\n\r\n\u0007v1967798焔「忍を育成しているのも、\u0007y009n02善忍と\u0007y010n02悪忍の戦いも、全ては\n　　古の\r\u0007y011n02妖魔を倒し、この世界を厄災から救うため……」\r▽\n\n\u0007v1967515半蔵「その通り。そして、最前線で妖魔と戦う忍集団を……\n　　　カ\rグラと呼ぶ」□",
+      "en_original": "I don't entirely comprehend \u0007y013n05Hanzō's words, but the more I\nlisten to them, the more my blood starts to boil.▽\n\n\u0007v1967798\"So...training shinobi and pitting them in battle against one\nanother, good and evil...is all an elaborate ruse to call out and\ndefeat an ancient yōma and save the world from calamity...?\"▽\n\n\u0007v1967515\"Right you are. And the shinobi groups chosen to fight against\nthe yōma are known by a special name. They're called...Kagura.\"□",
+      "en": "I don't entirely comprehend \u0007y013n05Hanzō's words, but the more I\nlisten to them, the more my blood starts to boil.▽\n\n\u0007v1967798\"So...training shinobi and pitting them in battle against one\nanother, good and evil...is all an elaborate ruse to call out and\ndefeat an ancient yōma and save the world from calamity...?\"▽\n\n\u0007v1967515\"Right you are. And the shinobi groups chosen to fight against\nthe yōma are known by a special name. They're called...Kagura.\"□"
+    },
+    {
+      "index": 24,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967799",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967516",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura",
+        "Hanzou"
+      ],
+      "jp": "\u0007v1967799焔「……カグラ」▽\n\n\u0007v1967516半蔵「カグラの称号を得るには\u0007y009n02善忍も\u0007y010n02悪忍も関係ない。\n　　　む\rろん、抜忍であっても構わない。\n　　　必要なのは最強の強さのみ」\r▽\n\nそう言うと、\u0007y013n02半蔵は私の顔をじっと見つめた。\r□",
+      "en_original": "\u0007v1967799\"...Kagura?\"▽\n\n\u0007v1967516\"Exactly. And Kagura's a title with no prejudice. Don't matter\none bit if you're a \u0007y009n12good shinobi or \u0007y010n12evil shinobi. Renegades are\njust as eligible for it too. The only qualification is power\nitself.\"▽\n\nWith that said, \u0007y013n05Hanzō once again begins staring intently at my\nface, as if studying it for signs of my reaction.□",
+      "en": "\u0007v1967799\"...Kagura?\"▽\n\n\u0007v1967516\"Exactly. And Kagura's a title with no prejudice. Don't matter\none bit if you're a \u0007y009n12good shinobi or \u0007y010n12evil shinobi. Renegades are\njust as eligible for it too. The only qualification is power\nitself.\"▽\n\nWith that said, \u0007y013n05Hanzō once again begins staring intently at my\nface, as if studying it for signs of my reaction.□"
+    },
+    {
+      "index": 25,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967517",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou"
+      ],
+      "jp": "\n\n\n\n\n\n\n\n\u0007m\u0007v1967517半蔵「焔、\u0007w020カグラを目指せ」□",
+      "en_original": "\n\n\n\n\n\n\n\n\u0007m\u0007v1967517\"Homura, strive to become \u0007w020a Kagura.\"□",
+      "en": "\n\n\n\n\n\n\n\n\u0007m\u0007v1967517\"Homura, strive to become \u0007w020a Kagura.\"□"
+    },
+    {
+      "index": 26,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "灰色の雲から陽射しが漏れるように、今までの悩みが一瞬で\n吹\rき飛んだ。\r▽\n\nカグラこそが私の生きる道。\r▽\nカグラこそが\u0007y003n04焔紅蓮隊の進む道だ。\r▽\n\n鍋の重さを感じなくなるほどに、全身に力が漲ってくるのが\r\nわかった。\r□",
+      "en_original": "Like a ray of sunlight piercing through the clouds, my concerns\ninstantly dissipate.▽\n\nMy path... No, our path is not that of evil shinobi or renegades,\nbut Kagura.▽\n\nThat is the destiny which awaits \u0007y003n22Homura's Crimson Squad.▽\n\nThe pot in my hand feels weightless to me now as a newfound\nstrength wells up from within my very soul.□",
+      "en": "Like a ray of sunlight piercing through the clouds, my concerns\ninstantly dissipate.▽\n\nMy path... No, our path is not that of evil shinobi or renegades,\nbut Kagura.▽\n\nThat is the destiny which awaits \u0007y003n22Homura's Crimson Squad.▽\n\nThe pot in my hand feels weightless to me now as a newfound\nstrength wells up from within my very soul.□"
+    },
+    {
+      "index": 27,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967518",
+          "speaker_key": "hanzou",
+          "speaker": "Hanzou",
+          "speaker_jp": "半蔵",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967800",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hanzou",
+        "Homura"
+      ],
+      "jp": "\u0007v1967518半蔵「しかし、焔よ。カグラへの道は並みの険しさではない\rぞ。\n　　　お前に辿り着けるかな？」\r▽\n\n\u0007y013n02半蔵が不敵な笑みを浮かべて言った。\r▽\n\n\u0007v1967800焔「愚問だ！　私も仲間たちも必ずカグラになってみせる！」\r▽\n\n\n私も不敵な笑みを半蔵に返してやった。□",
+      "en_original": "\u0007v1967518\"Be prepared, though, Homura... The path of the Kagura is a\nharsh one indeed. Are you certain you're up to the task?\"▽\n\nHe already knows my answer. His smile says as much.▽\n\n\u0007v1967800\"Do you even need to ask?! My companions and I will become\nKagura. You have my word on that!\"▽\n\nI return his fearless, boundless smile.□",
+      "en": "\u0007v1967518\"Be prepared, though, Homura... The path of the Kagura is a\nharsh one indeed. Are you certain you're up to the task?\"▽\n\nHe already knows my answer. His smile says as much.▽\n\n\u0007v1967800\"Do you even need to ask?! My companions and I will become\nKagura. You have my word on that!\"▽\n\nI return his fearless, boundless smile.□"
+    }
+  ]
+}

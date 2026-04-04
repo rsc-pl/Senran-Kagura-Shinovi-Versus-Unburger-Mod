@@ -1,0 +1,280 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0001_script_sto_02_200_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0001_script_sto_02_200_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "02a729866dd93ef27c747211ff319ca41020d3cf63f522e1ba6dc0d5c56a0fc4",
+    "jp_sha256": "c375d82e8908cfb81bfec851e2239def369a91b907958fbd8a5188cc8b762a96",
+    "archive": "script_story_02.cat",
+    "entry": "0001_script_sto_02_200_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……くっ。\r\nさすがだよ、雅緋。",
+      "en_original": "...Just as expected, Miyabi.",
+      "en": "...Just as expected, Miyabi."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "ふむ、腕は落ちていないようだな。\r\n合格だ。",
+      "en_original": "Your skills are still acceptable. You pass.",
+      "en": "Your skills are still acceptable. You pass."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "本当？\r\nボクは雅緋の期待に応えられてる？",
+      "en_original": "Really? You think I'm good enough?",
+      "en": "Really? You think I'm good enough?"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "いいや、まだだ。\r\n忌夢、もっともっと強くなれ。",
+      "en_original": "Good enough to live another day, not good enough for the\nmission. Keep training.",
+      "en": "Good enough to live another day, not good enough for the\nmission. Keep training."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "悲願達成のためには強力な力が必要なのだ。\r\nこんなものではまだ足りない。",
+      "en_original": "We'll have to be stronger than ever to get what we want.\nNeither of us are there yet.",
+      "en": "We'll have to be stronger than ever to get what we want.\nNeither of us are there yet."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……雅緋。\r\nボクは雅緋の側にいたい。ずっといたいんだ。",
+      "en_original": "Then can we keep on training together? I want to stick\nright beside you all the way.",
+      "en": "Then can we keep on training together? I want to stick\nright beside you all the way."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "つまらない質問をするな。",
+      "en_original": "Don't ask foolish questions.",
+      "en": "Don't ask foolish questions."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "お前は私の手足だ。\r\n当然、私から離れることは許さない。",
+      "en_original": "You're my right-hand woman. I wouldn't let you leave if\nyou asked.",
+      "en": "You're my right-hand woman. I wouldn't let you leave if\nyou asked."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "ああ。\r\n雅緋、誓うよ。",
+      "en_original": "And I never would. I'm with you. You have my word.",
+      "en": "And I never would. I'm with you. You have my word."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "たとえ何が起きようと、\nボクは絶対に雅緋の側を離れない。\n絶対に１人にはさせないよ。",
+      "en_original": "No matter what happens, I'll never leave your side. I'll\nnever leave you alone.",
+      "en": "No matter what happens, I'll never leave your side. I'll\nnever leave you alone."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 15,
+        "speaker_key": "miyabi",
+        "speaker": "Miyabi",
+        "speaker_jp": "雅緋",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Miyabi"
+      ],
+      "jp": "期待している。",
+      "en_original": "Good. I'll hold you to that.",
+      "en": "Good. I'll hold you to that."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 17,
+        "speaker_key": "imu",
+        "speaker": "Imu",
+        "speaker_jp": "忌夢",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Imu"
+      ],
+      "jp": "……もう雅緋を１人では戦わせない。\r\nだから、ボクはもっともっと強くならないと。",
+      "en_original": "I can't allow her to fight alone. I need to become stronger,\nno matter the cost.",
+      "en": "I can't allow her to fight alone. I need to become stronger,\nno matter the cost."
+    }
+  ]
+}

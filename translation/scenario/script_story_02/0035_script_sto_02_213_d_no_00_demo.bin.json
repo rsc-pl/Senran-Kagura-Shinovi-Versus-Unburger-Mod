@@ -1,0 +1,300 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_02.cat.d/entries/0035_script_sto_02_213_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_02.cat.d/entries/0035_script_sto_02_213_d_no_00_demo.bin/payload.json",
+    "en_sha256": "c32d5bf04d1f4ee2ed1b0986aa456f3fcdcf3809de15c6eaa1566b4ae7d0eebb",
+    "jp_sha256": "9aa64c5487b42e0a9dca024d9f349b687543e697a4880d5532e59f854f430301",
+    "archive": "script_story_02.cat",
+    "entry": "0035_script_sto_02_213_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901457",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "あれはお姉ちゃんが中学３年生だった頃の話だ。▽\r\n\r\n\u0007v1901457紫「お姉ちゃん……どこ……」▽\n\r\n夜中になっても帰宅しないお姉ちゃんを心配して、\nわたしは近所を彷徨い歩いていた。□",
+      "en_original": "Back when Sis was in middle school...▽\n\n\u0007v1901457\"Sis...where are you...?\"▽\n\nIt was late at night, and Sis still hadn't come home. I got\nworried and started wandering around the neighborhood.□",
+      "en": "Back when Sis was in middle school...▽\n\n\u0007v1901457\"Sis...where are you...?\"▽\n\nIt was late at night, and Sis still hadn't come home. I got\nworried and started wandering around the neighborhood.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "引きこもりのわたしが外に出られるのは、\n人通りが少なくなった深夜だけだ。▽\n\r\n幼い頃の記憶を頼りに\nお姉ちゃんが行きそうな場所に向かう。\r□",
+      "en_original": "The only time a shut-in like me walks outside is in the middle\nof the night, when there's hardly anybody out.▽\n\nUsing only what I remembered from my early childhood, I\nheaded in the direction where Sis was most likely to go.□",
+      "en": "The only time a shut-in like me walks outside is in the middle\nof the night, when there's hardly anybody out.▽\n\nUsing only what I remembered from my early childhood, I\nheaded in the direction where Sis was most likely to go.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y022n04禍魂の力の一件以来、\nお姉ちゃんに避けられるようになった。\r▽\n\nでも、わたしはお姉ちゃんのことが好きだ。\r\nなんとかして仲直りができないかと\nずっと思っている。□",
+      "en_original": "After the \u0007y022n16Root of Calamity incident, Sis began to avoid me.▽\n\nBut I never stopped loving her. I kept trying to think of a way\nto rebuild our relationship.□",
+      "en": "After the \u0007y022n16Root of Calamity incident, Sis began to avoid me.▽\n\nBut I never stopped loving her. I kept trying to think of a way\nto rebuild our relationship.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "急にぽつぽつと雨粒が落ちてきた。\r▽\n\n夜中に降り出す雨はどこか不気味な感じがする。\r\nわたしは不安になって歩みを速めた。\r□",
+      "en_original": "Raindrops suddenly began to fall.▽\n\nRain in the middle of the night always creeps me out. I became\nanxious and started walking faster.□",
+      "en": "Raindrops suddenly began to fall.▽\n\nRain in the middle of the night always creeps me out. I became\nanxious and started walking faster.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "昔、一緒に遊んだことのある公園に入ると、\n屋根付きのベンチに座っているお姉ちゃんを見つけた。▽\n\r\nいや、正確に言うと、お姉ちゃんだけではない。\r▽\n\nお姉ちゃんの隣には雅緋さんが座っていたのだ。\r□",
+      "en_original": "I got to the park where we used to play. I saw Sis there, sitting\non a covered bench.▽\n\nBut she wasn't alone.▽\n\nMiyabi was sitting next to her.□",
+      "en": "I got to the park where we used to play. I saw Sis there, sitting\non a covered bench.▽\n\nBut she wasn't alone.▽\n\nMiyabi was sitting next to her.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "お姉ちゃんは雅緋さんに寄り添っていて、\n声をかけにくい雰囲気だった。\r▽\n\nわたしはその場に立ち尽くし、\nぼんやりと２人の姿を眺めた。\r□",
+      "en_original": "It was hard to approach them. They were so close together, I\nworried that I'd be interrupting.\n\nSo I just stood there and watched the two of them.□",
+      "en": "It was hard to approach them. They were so close together, I\nworried that I'd be interrupting.\n\nSo I just stood there and watched the two of them.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "２人は幼なじみだし、仲がいいのは知っていた。▽\n\nでも、なんと言ったらいいのだろう。\nただの友達とは言えないような空気が、\n２人の間には流れているような感じがした。□",
+      "en_original": "I knew they were childhood friends, and they'd always been\nclose.▽\n\nBut...how should I say this? Something in the air made it feel\nlike more than that between them.□",
+      "en": "I knew they were childhood friends, and they'd always been\nclose.▽\n\nBut...how should I say this? Something in the air made it feel\nlike more than that between them.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "雨はベンチの中にも吹き込んでいるようだ。▽\n\nいつもとは違う雰囲気のお姉ちゃんが、\nハンカチを取り出して雅緋さんの濡れた部分を\n拭いていた。\n\n自分のことをボクと言う、男っぽいお姉ちゃんが、\nとても女性的に見えた。□",
+      "en_original": "The rain was blowing onto the bench.▽\n\nSis took a handkerchief and dried Miyabi off. She looked\ngentler than I usually saw her.\n\nShe was always tomboyish around me, but with Miyabi, she\nlooked really feminine.□",
+      "en": "The rain was blowing onto the bench.▽\n\nSis took a handkerchief and dried Miyabi off. She looked\ngentler than I usually saw her.\n\nShe was always tomboyish around me, but with Miyabi, she\nlooked really feminine.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あんな姿はわたしの前で見せたことがない。▽\n\r\nお姉ちゃんが凄く遠くにいるように感じられた。\r\nそれが無性に悲しくて、雅緋さんに嫉妬を覚えた。□",
+      "en_original": "She'd never showed that side to me before.▽\n\nI felt like there was a gulf between us, growing wider by the\nminute. And I hated Miyabi for putting it there.□",
+      "en": "She'd never showed that side to me before.▽\n\nI felt like there was a gulf between us, growing wider by the\nminute. And I hated Miyabi for putting it there.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007y022n04禍魂の力がある限り、\nもう二度と、お姉ちゃんはわたしに目を向けては\nくれない気がした。▽\n\n仕方なく２人に背を向けて、\nわたしは黙って家へと帰った。□",
+      "en_original": "As long as I had the \u0007y022n16Root of Calamity, I felt like Sis would\nnever look at me again.▽\n\nI turned away from them and walked back home in silence.□",
+      "en": "As long as I had the \u0007y022n16Root of Calamity, I felt like Sis would\nnever look at me again.▽\n\nI turned away from them and walked back home in silence.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1901458",
+          "speaker_key": "murasaki",
+          "speaker": "Murasaki",
+          "speaker_jp": "紫",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "びしょびしょのまま部屋に戻ると、\nわたしはべべたんを思い切り抱き締めた。▽\n\r\n\u0007v1901458紫「……べべたんはわたしを見てくれるよね。\n　　ずっとずっとわたしのことだけを見てくれるよね」□",
+      "en_original": "Once I reached the safety of my room — drenched — I hugged\nBebeby with all my might.▽\n\n\u0007v1901458\"...You'll look at me, Bebeby...won't you? You'll always...always\nlook right at me...won't you?\"□",
+      "en": "Once I reached the safety of my room — drenched — I hugged\nBebeby with all my might.▽\n\n\u0007v1901458\"...You'll look at me, Bebeby...won't you? You'll always...always\nlook right at me...won't you?\"□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "この日から、\nわたしはべべたんをお姉ちゃんと思うことにした。□",
+      "en_original": "From that day forward, Bebeby was basically my surrogate\nsister.",
+      "en": "From that day forward, Bebeby was basically my surrogate\nsister."
+    }
+  ]
+}

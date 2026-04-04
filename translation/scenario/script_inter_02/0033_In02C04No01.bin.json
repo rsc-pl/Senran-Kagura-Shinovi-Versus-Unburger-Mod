@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0033_In02C04No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0033_In02C04No01.bin/payload.json",
+    "en_sha256": "65f7976b8e693b018d0d85f2431b60cde67403dafa47c6f764e6a0342fdf8302",
+    "jp_sha256": "35f8e59e626c4118c13c03b51cb9f5d295b8bb2df1f9f1261780033eee9565ae",
+    "archive": "script_inter_02.cat",
+    "entry": "0033_In02C04No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "半蔵学院って、本当に名門の忍学校なのかな？\n両奈ちゃん、絶対に信じられないよ～。",
+      "en_original": "Is Hanzō National Academy really an elite shinobi school? I\ncan hardly believe it.",
+      "en": "Is Hanzō National Academy really an elite shinobi school? I\ncan hardly believe it."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "だって前の選抜メンバーにさえ\n苦戦したらしいし……。",
+      "en_original": "I've heard they had trouble just fighting the renegades.",
+      "en": "I've heard they had trouble just fighting the renegades."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 19,
+        "speaker_key": "ryouna",
+        "speaker": "Ryouna",
+        "speaker_jp": "両奈",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ryouna"
+      ],
+      "jp": "両奈ちゃんは、いっぱいいっぱい\n痛くしてくれなくちゃ、\n絶対に満足できないのに……。",
+      "en_original": "That's bad for me, because I know they're not going to\nhurt me enough.",
+      "en": "That's bad for me, because I know they're not going to\nhurt me enough."
+    }
+  ]
+}

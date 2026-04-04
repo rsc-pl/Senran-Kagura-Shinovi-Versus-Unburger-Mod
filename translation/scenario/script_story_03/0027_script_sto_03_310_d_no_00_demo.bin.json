@@ -1,0 +1,756 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0027_script_sto_03_310_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0027_script_sto_03_310_d_no_00_demo.bin/payload.json",
+    "en_sha256": "4c10c84b9cc226dd1634bef26c89e2bfd36b1fb2ddaaa4d5a1d869981899fe5d",
+    "jp_sha256": "aed6d4bfac5eaa6dd45d10b82faadfefbb8d6f5015652f68a8edd5a88e9bf024",
+    "archive": "script_story_03.cat",
+    "entry": "0027_script_sto_03_310_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "貧民街はわたくしが生まれ育った故郷です。\r▽\n\n段ボールの一般住宅から、トタン造りの豪邸まで、\n人情味あふ\rれる区画が大都市の外れに広がっています。▽\n\nこの国の富の象徴と呼ばれる威圧的なビル群の側で、\nなんら臆\rすることなく、堂々と存在しているのです。\r□",
+      "en_original": "These slums are my beloved hometown; my life itself.▽\n\nFrom housing made out of cardboard to veritable mansions of\niron, human warmth spills from every corner of this\nshantytown on the outskirts of the city.▽\n\nIronically, it's situated right next to the towering buildings\nthat serve as a symbol of Japan's wealth and prosperity.□",
+      "en": "These slums are my beloved hometown; my life itself.▽\n\nFrom housing made out of cardboard to veritable mansions of\niron, human warmth spills from every corner of this\nshantytown on the outskirts of the city.▽\n\nIronically, it's situated right next to the towering buildings\nthat serve as a symbol of Japan's wealth and prosperity.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967138",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "\u0007v1967138斑鳩「黒髪なびかせ今日も舞う！　人呼んでＫＰ仮面！」\r▽\n\n貧民街の中央広場にＫＰ仮面の声が響き渡りました。\r▽\n\n\u0007s3670018ＫＰ仮面がステージでポーズを決めると、集まった子どもたち\r\nが大歓声を上げます。\r□",
+      "en_original": "\u0007v1967138\"I dance today, my black hair fluttering! Call me BC Mask!\"▽\n\nBC Mask's voice echoes throughout the central plaza.▽\n\n\u0007s3670018Once she performs her signature pose, the children cheer\nwith unbridled glee.□",
+      "en": "\u0007v1967138\"I dance today, my black hair fluttering! Call me BC Mask!\"▽\n\nBC Mask's voice echoes throughout the central plaza.▽\n\n\u0007s3670018Once she performs her signature pose, the children cheer\nwith unbridled glee.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967139",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967140",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1967141",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "1967142",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "\u0007v1967139斑鳩「ぐへぐへ。お嬢ちゃん、おじさんと一緒にどこかへ\n　　　行こ\rうか」▽\r\n\r\n\u0007v1967140斑鳩「やめろ！　その汚い手を離せ！」▽\r\n\r\n\u0007v1967141斑鳩「離せと言って離すぐらいなら、最初から掴んだり\n　　　しない\rってーの。ぐへぐへ」▽\r\n\r\n\u0007v1967142斑鳩「この変質者め！　成敗してやる！」\r□",
+      "en_original": "\u0007v1967139\"Eheh heh heh. Hey, sweet cheeks, how about we go\nsomewhere a little more private?\"▽\n\n\u0007v1967140\"Stop! Get your filthy hands off of her!\"▽\n\n\u0007v1967141\"Pffft. You think you can tell me what to do? Think again,\nmasked weirdo! Eheh heh heh...\"▽\n\n\u0007v1967142\"You deviant! I shall punish you!\"□",
+      "en": "\u0007v1967139\"Eheh heh heh. Hey, sweet cheeks, how about we go\nsomewhere a little more private?\"▽\n\n\u0007v1967140\"Stop! Get your filthy hands off of her!\"▽\n\n\u0007v1967141\"Pffft. You think you can tell me what to do? Think again,\nmasked weirdo! Eheh heh heh...\"▽\n\n\u0007v1967142\"You deviant! I shall punish you!\"□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967279",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "敵も味方も１人で演じる斬新なヒーローショーに、\n子どもたち\rは息を飲んで釘付けです。\r▽\nわたくしもステージの袖で、じっくりとＫＰ仮面の１人芝居を\r\n見ていました。\r▽\n\n\u0007v1967279詠「……わたくしにもあんなことができるのでしょうか」\r□",
+      "en_original": "The kids are holding their breath in anticipation as they watch\nthis one-woman superhero show unfold.▽\n\nI, too, am taking in BC Mask's performance, though my vantage\npoint is a bit closer.▽\n\n\u0007v1967279\"...Can I really do what she's doing?\"□",
+      "en": "The kids are holding their breath in anticipation as they watch\nthis one-woman superhero show unfold.▽\n\nI, too, am taking in BC Mask's performance, though my vantage\npoint is a bit closer.▽\n\n\u0007v1967279\"...Can I really do what she's doing?\"□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967280",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967143",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1967281",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi",
+        "Ikaruga"
+      ],
+      "jp": "\u0007s3670018一際大きい拍手を浴びて、ＫＰ仮面がステージの袖に帰って\nき\rました。▽\r\nＫＰ仮面はマスクを脱ぐと、斑鳩さんに戻って額の汗を拭い\nま\rした。\r▽\n\n\u0007v1967280詠「斑鳩さん、お疲れ様です」\r▽\n\n\u0007v1967143斑鳩「さあ、次は詠さんの出番ですよ」\r▽\n\n\u0007v1967281詠「は、はい」\r□",
+      "en_original": "\u0007s3670018The show ends, and after a round of thunderous applause BC\nMask walks toward me, into the designated backstage area.▽\n\nThe mask is removed and Ikaruga wipes the sweat from her\nbrow.▽\n\n\u0007v1967280\"You did wonderfully, Ikaruga.\"▽\n\n\u0007v1967143\"Now, it's your turn, Yomi.\"▽\n\n\u0007v1967281\"O-of course.\"□",
+      "en": "\u0007s3670018The show ends, and after a round of thunderous applause BC\nMask walks toward me, into the designated backstage area.▽\n\nThe mask is removed and Ikaruga wipes the sweat from her\nbrow.▽\n\n\u0007v1967280\"You did wonderfully, Ikaruga.\"▽\n\n\u0007v1967143\"Now, it's your turn, Yomi.\"▽\n\n\u0007v1967281\"O-of course.\"□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967282",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "もやしの袋を繋いで作った衣装を着て、わたくしはステージに\r\n躍り出ました。\r▽\n\n\u0007v1967282詠「１つ、ひもじさバネにして……。\n　　２つ、不幸せとは思わず\rに。\n　　……３つ、見事な花を咲かせましょう！\n　　パツキンもや\rしマスク、いざ見参！」\r▽\n\n\u0007s0065559わたくしはステージの中央で見事にポーズを決めました。□",
+      "en_original": "Wearing an outfit made from bags of bean sprouts taped\ntogether, I dance out into the spotlight.▽\n\n\u0007v1967282\"One, dodging hunger — to jump, roll and duck!\nTwo, no such thing as a state of bad luck!\n...Three, let us bloom from the depths of the muck!\nCropped Bean Sprout Mask is here, with unmatchable pluck!\"▽\n\n\u0007s0065559All eyes are on me as I practice my carefully choreographed\nentrance in the middle of the stage. Emulating Ikaruga, I\nsuccessfully end with the finishing pose I've rehearsed.□",
+      "en": "Wearing an outfit made from bags of bean sprouts taped\ntogether, I dance out into the spotlight.▽\n\n\u0007v1967282\"One, dodging hunger — to jump, roll and duck!\nTwo, no such thing as a state of bad luck!\n...Three, let us bloom from the depths of the muck!\nCropped Bean Sprout Mask is here, with unmatchable pluck!\"▽\n\n\u0007s0065559All eyes are on me as I practice my carefully choreographed\nentrance in the middle of the stage. Emulating Ikaruga, I\nsuccessfully end with the finishing pose I've rehearsed.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967144",
+          "speaker_key": "ikaruga",
+          "speaker": "Ikaruga",
+          "speaker_jp": "斑鳩",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967283",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ikaruga",
+        "Yomi"
+      ],
+      "jp": "その瞬間、大通りの方で怒号が上がりました。\n何やらプラカードを掲げた人だかりが見えます。\r▽\n\n子供たちが怯えているので、ショーは中止にすることに\nしまし\rた。▽\n\n\u0007v1967144斑鳩「詠さん、あれは？」\r▽\n\n\u0007v1967283詠「わたくしが行ってきます」\r▽\n\n\u0007s3670031わたくしは衣装のまま、人だかりの方へと向かいました。\r□",
+      "en_original": "At this point, however, an angry mob can be heard over by the\nmain road, and there's a group of people with picket signs.▽\n\nThe protestors scare the children — so much so that we have\nno choice but to halt the show.▽\n\n\u0007v1967144\"Yomi, what's going on?\"▽\n\n\u0007v1967283\"I'm not sure. I'll go find out.\"▽\n\n\u0007s3670031I approach the mob, still dressed in my costume.□",
+      "en": "At this point, however, an angry mob can be heard over by the\nmain road, and there's a group of people with picket signs.▽\n\nThe protestors scare the children — so much so that we have\nno choice but to halt the show.▽\n\n\u0007v1967144\"Yomi, what's going on?\"▽\n\n\u0007v1967283\"I'm not sure. I'll go find out.\"▽\n\n\u0007s3670031I approach the mob, still dressed in my costume.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "「再開発反対」と書かれたプラカードを持った人たちに\n囲まれ\rていたのは……大狼財閥の大狼社長でした。\r▽\n顔には立派なひげを生やし、山高帽にステッキと\n蝶ネクタイと\rいう前時代的な格好をしています。\r▽\n\n大狼は政治家たちと癒着をして、貧民街の再開発計画を\n推し進\rめています。\r\nおそらく今日は貧民街の視察にやってきたのでしょう。\r□",
+      "en_original": "Several members of the rowdy throng carry signs reading\nthings like 'NO to Redevelopment!' Standing opposed to these\nmasses is a familiar face from local TV: President Tairō of\nTairō Corporation.▽\n\nWith an elegant moustache, bowler hat, cane and butterfly tie,\nhe looks like he traveled forward in time from the 1800s (and\nacross the ocean, at that).▽\n\nTairō has been coordinating a major media push with other\npoliticians for the redevelopment of the slums. It seems today\nis the day he's chosen to come and observe the shantytown\nfirst-hand.□",
+      "en": "Several members of the rowdy throng carry signs reading\nthings like 'NO to Redevelopment!' Standing opposed to these\nmasses is a familiar face from local TV: President Tairō of\nTairō Corporation.▽\n\nWith an elegant moustache, bowler hat, cane and butterfly tie,\nhe looks like he traveled forward in time from the 1800s (and\nacross the ocean, at that).▽\n\nTairō has been coordinating a major media push with other\npoliticians for the redevelopment of the slums. It seems today\nis the day he's chosen to come and observe the shantytown\nfirst-hand.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "大狼の言い分は……\n貧民街の住民は土地を不法占拠しているか\rら、\n再開発に反対する権利などない……という一方的なもので\rす。▽\n\nですから、貧民街の人たちも黙ってはいません。▽\r\n大通りは「帰れ」の大合唱で包まれています。\r□",
+      "en_original": "According to Tairō, the residents here are unlawfully\noccupying the land and thus have no right to oppose his\nproposition.▽\n\nUnsurprisingly, this isn't the sort of thing the downtrodden\noccupants of the area are particularly willing to accept.▽\n\nThey gather along the main road and begin chanting in unison,\n\"Get out!\"□",
+      "en": "According to Tairō, the residents here are unlawfully\noccupying the land and thus have no right to oppose his\nproposition.▽\n\nUnsurprisingly, this isn't the sort of thing the downtrodden\noccupants of the area are particularly willing to accept.▽\n\nThey gather along the main road and begin chanting in unison,\n\"Get out!\"□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "貧民街の人たちと大狼との距離がどんどん縮んでいきます。\r\n暴動でも起きそうな一触即発の雰囲気です。\r▽\n\nしかし、大狼は全く動じることなく、見下すような目で\n「排除\rしろ」と呟きました。\r□",
+      "en_original": "The locals begin closing in on Tairō, and it feels as though\nviolence could break out at any moment.▽\n\nTairō, however, seems completely nonplussed. With scorn in\nhis eyes, he quietly murmurs:\n\n\"Eliminate them.\"□",
+      "en": "The locals begin closing in on Tairō, and it feels as though\nviolence could break out at any moment.▽\n\nTairō, however, seems completely nonplussed. With scorn in\nhis eyes, he quietly murmurs:\n\n\"Eliminate them.\"□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "その瞬間、大狼の前に奇妙な人物が立ちはだかりました。\r▽\n\n黒髪をポニーテールにしばり、武士の鎧のようなマントを\n羽織\rっています。\r▽\n巨大な肉切り包丁と槍を背負い、顔には鬼の面を被っていま\nし\rた。▽\n\r\nどうやら大狼のボディーガードのようです。\r□",
+      "en_original": "Suddenly, a strange figure can be seen standing before him.▽\n\nShe's clad in an armored, warrior-like cape and sports a dark\nbrown ponytail.▽\n\nIn her hand, she brandishes what looks like a giant meat\ncleaver, and her face is completely obscured behind an ogre\nmask.▽\n\nShe seems to be Tairō's bodyguard.□",
+      "en": "Suddenly, a strange figure can be seen standing before him.▽\n\nShe's clad in an armored, warrior-like cape and sports a dark\nbrown ponytail.▽\n\nIn her hand, she brandishes what looks like a giant meat\ncleaver, and her face is completely obscured behind an ogre\nmask.▽\n\nShe seems to be Tairō's bodyguard.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007s0065556ボディーガードは肉切り包丁を手に取り、貧民街の人たちを\n威\r圧し始めました。\r▽\n\n貧民街の人もプラカードを武器のように構えました。\r□",
+      "en_original": "\u0007s0065556With her imposing cleaver at the ready, she begins\napproaching the residents.▽\n\nCaught off guard, they respond by half-heartedly brandishing\ntheir picket signs and taking up the most convincing battle\nstances they can manage.□",
+      "en": "\u0007s0065556With her imposing cleaver at the ready, she begins\napproaching the residents.▽\n\nCaught off guard, they respond by half-heartedly brandishing\ntheir picket signs and taking up the most convincing battle\nstances they can manage.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967284",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "これはいけません。このままでは絶対に怪我人が出ます。\r▽\n\n\u0007v1967284詠「おやめになって！」\r▽\n\nわたくしがそう言うより早く、貧民街の人がプラカードを\n振り\r下ろし、ボディーガードは肉切り包丁を振り上げました。▽\n\r\nわたくしは大剣を抜き、２人の間に飛び込みました。\r□",
+      "en_original": "This can't end well. At this rate, there will surely be injuries,\nand possibly fatalities.▽\n\n\u0007v1967284\"Please, stop!\"▽\n\nBut it's too late. The residents are already swinging their signs\nand the bodyguard has already swung her cleaver.▽\n\nI draw my blade and quickly position myself between the two\nsides.□",
+      "en": "This can't end well. At this rate, there will surely be injuries,\nand possibly fatalities.▽\n\n\u0007v1967284\"Please, stop!\"▽\n\nBut it's too late. The residents are already swinging their signs\nand the bodyguard has already swung her cleaver.▽\n\nI draw my blade and quickly position myself between the two\nsides.□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1968104",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967285",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo",
+        "Yomi"
+      ],
+      "jp": "肉切り包丁と大剣がぶつかり合って、火花が散りました。\r▽\n\n\u0007v1968104叢「……何奴？」\r▽\n\n\u0007v1967285詠「あなたこそ」\r□",
+      "en_original": "Sparks fly as my weapon and hers collide.▽\n\n\u0007v1968104\"...Who are you?\"▽\n\n\u0007v1967285\"I could ask you the same thing.\"□",
+      "en": "Sparks fly as my weapon and hers collide.▽\n\n\u0007v1968104\"...Who are you?\"▽\n\n\u0007v1967285\"I could ask you the same thing.\"□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967286",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1968105",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi",
+        "Murakumo"
+      ],
+      "jp": "\u0007v1967286詠「わたくしは詠」\r▽\n\n\u0007v1968105叢「……我は叢。\u0007y002n07死塾月閃女学館の選抜メンバーだ」\r▽\n\n月閃女学館と言えば、\u0007y009n02善忍養成のエリート校です。\r\nそこの選抜メンバーなら腕が立つわけです。\r□",
+      "en_original": "\u0007v1967286\"My name is Yomi.\"▽\n\n\u0007v1968105\"...I am Murakumo, of the Elite class at \u0007y002n21Gessen Girls' Academy.\"▽\n\nGessen is a well-known \u0007y009n12good shinobi high school. If she is\nindeed from the Elite class there, this fight will not be an easy\none.□",
+      "en": "\u0007v1967286\"My name is Yomi.\"▽\n\n\u0007v1968105\"...I am Murakumo, of the Elite class at \u0007y002n21Gessen Girls' Academy.\"▽\n\nGessen is a well-known \u0007y009n12good shinobi high school. If she is\nindeed from the Elite class there, this fight will not be an easy\none.□"
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\u0007s0065592\u0007exs010ボディーガードが再び肉切り包丁を振り回してきたので、\nわた\rくしも大剣で迎え撃ちます。\r▽\n\nすると、わたくしのもやしマスクと鬼のお面が吹き飛んで、\n互い\rに素顔が露になりました。\r□",
+      "en_original": "\u0007s0065592\u0007exs010The bodyguard pushes herself away from me, then immediately\ncomes in for another swing. I return the favor.▽\n\nDuring the struggle, my bean sprout mask and her ogre mask\nboth somehow end up knocked away. We're now staring\ndirectly into one another's eyes.□",
+      "en": "\u0007s0065592\u0007exs010The bodyguard pushes herself away from me, then immediately\ncomes in for another swing. I return the favor.▽\n\nDuring the struggle, my bean sprout mask and her ogre mask\nboth somehow end up knocked away. We're now staring\ndirectly into one another's eyes.□"
+    },
+    {
+      "index": 16,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1968106",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967287",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1968107",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 3,
+          "voice_id": "1967288",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo",
+        "Yomi"
+      ],
+      "jp": "わたくしたちは互いの顔を見て、凍り付いたように動きが\n止ま\rりました。▽\n\n\u0007v1968106叢「……まさか……お前は……」\r▽\n\n\u0007v1967287詠「あなたはもしかして……」\r▽\n\n\u0007v1968107叢「……呼ぶなら叢と呼べ……我たちはもう忍だ」\r▽\n\n\u0007v1967288詠「ええ。それなら叢ちゃん……」\r□",
+      "en_original": "This sight causes us both to freeze in place for a moment.▽\n\n\u0007v1968106\"...You... You're...\"▽\n\n\u0007v1967287\"It can't be...\"▽\n\n\u0007v1968107\"...Call me Murakumo. ...We are now shinobi, and should address\neach other as such.\"▽\n\n\u0007v1967288\"We are. So, Murakumo, that means...\"□",
+      "en": "This sight causes us both to freeze in place for a moment.▽\n\n\u0007v1968106\"...You... You're...\"▽\n\n\u0007v1967287\"It can't be...\"▽\n\n\u0007v1968107\"...Call me Murakumo. ...We are now shinobi, and should address\neach other as such.\"▽\n\n\u0007v1967288\"We are. So, Murakumo, that means...\"□"
+    },
+    {
+      "index": 17,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1968108",
+          "speaker_key": "murakumo",
+          "speaker": "Murakumo",
+          "speaker_jp": "叢",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1967289",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Murakumo",
+        "Yomi"
+      ],
+      "jp": "わたくしが話を続けようとしたとき、遠くのほうからパトカー\r\nのサイレンが聞こえてきました。\r\n複数台のパトカーがこちらに近づいているようです。▽\r\n\r\n貧民街の人たちがクモの子のように散っていきました。\r\n大狼たちもいったん引くようです。▽\n\r\n\u0007v1968108叢「……さらば」\r▽\n\n\u0007v1967289詠「ま、待って！」\r▽\n\n\u0007s3670031叢ちゃんは振り返ることなく、いなくなってしまいました。\r□",
+      "en_original": "Before I can finish my thought, the sound of sirens blaring out\nin the distance suddenly reaches our ears. Several patrol cars\nare approaching the area.▽\n\nAll the residents scatter like fearful bugs. Tairō and his group\nbegin their retreat as well.▽\n\n\u0007v1968108\"...Until next time.\"▽\n\n\u0007v1967289\"W-wait!\"▽\n\n\u0007s3670031Murakumo disappears as swiftly as she came, without once\nlooking back.□",
+      "en": "Before I can finish my thought, the sound of sirens blaring out\nin the distance suddenly reaches our ears. Several patrol cars\nare approaching the area.▽\n\nAll the residents scatter like fearful bugs. Tairō and his group\nbegin their retreat as well.▽\n\n\u0007v1968108\"...Until next time.\"▽\n\n\u0007v1967289\"W-wait!\"▽\n\n\u0007s3670031Murakumo disappears as swiftly as she came, without once\nlooking back.□"
+    },
+    {
+      "index": 18,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "わたくしと叢ちゃんはともにこの貧民街で育ちました。▽\n\n年齢は叢ちゃんの方が、わたくしより１つくらい上だったと\n思\rいます。\r□",
+      "en_original": "Murakumo and I were both raised in this shantytown.▽\n\nShe's roughly one year older than I am.□",
+      "en": "Murakumo and I were both raised in this shantytown.▽\n\nShe's roughly one year older than I am.□"
+    },
+    {
+      "index": 19,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "小学生の頃、叢ちゃんは事故で両親を亡くしてしまいました。\r▽\n\nそのせいで、内向的だった性格に拍車がかかり、\nしきりに顔を\r隠したがるようになったのです。\r▽\n\nいつしか目と鼻と口に穴を開けたゴミ袋を被るようになり、\n貧\r民街の子供たちからも笑われるようになりました。□",
+      "en_original": "Her parents were killed in an accident when she was young,\nand it affected her very deeply.▽\n\nHer already shy personality worsened to the point that she\nwanted nothing more than to hide her face from the world.▽\n\nShe began to wear a garbage bag over her head with holes for\nher eyes, nose and mouth, and became a source of ridicule for\nthe other kids as a result.□",
+      "en": "Her parents were killed in an accident when she was young,\nand it affected her very deeply.▽\n\nHer already shy personality worsened to the point that she\nwanted nothing more than to hide her face from the world.▽\n\nShe began to wear a garbage bag over her head with holes for\nher eyes, nose and mouth, and became a source of ridicule for\nthe other kids as a result.□"
+    },
+    {
+      "index": 20,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "見ていられなかったわたくしは、もやしの袋をつぎはぎして、\r\n同じように頭から被りました。\r▽\n\nパツキンもやしマスクのマスクは、そのときに考え付いたもの\r\nだったのです。▽\n\nそんなこともあってか、わたくしと叢ちゃんは仲良くなり\nました。□",
+      "en_original": "I couldn't sit idly by and watch her get tormented, so I made a\nmask out of taped-up bean sprout bags and joined her.▽\n\nThat is the true origin of Cropped Bean Sprout Mask.▽\n\nAnd in that moment, I became fast friends with the girl now\nknown as Murakumo.□",
+      "en": "I couldn't sit idly by and watch her get tormented, so I made a\nmask out of taped-up bean sprout bags and joined her.▽\n\nThat is the true origin of Cropped Bean Sprout Mask.▽\n\nAnd in that moment, I became fast friends with the girl now\nknown as Murakumo.□"
+    },
+    {
+      "index": 21,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも、ある日、叢ちゃんは忽然と姿を消したのです。\r▽\n\nさらわれたとか、亡くなったとか、いろいろな噂が飛び交い\nました。\r\nわたくしも必死に探しましたが、\n結局、叢ちゃんは見つかりませんでした。\r▽\n\nそれがこんな形で再会するなんて……。\r□",
+      "en_original": "But one day, Murakumo disappeared without a word.▽\n\nPeople said she'd been kidnapped, or that she'd passed away. I\ndesperately searched for her, but never did find any clues as\nto her whereabouts.▽\n\nFinally, after all these years, I see her again...but our reunion is\na bit different than I'd hoped.□",
+      "en": "But one day, Murakumo disappeared without a word.▽\n\nPeople said she'd been kidnapped, or that she'd passed away. I\ndesperately searched for her, but never did find any clues as\nto her whereabouts.▽\n\nFinally, after all these years, I see her again...but our reunion is\na bit different than I'd hoped.□"
+    },
+    {
+      "index": 22,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1967290",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi"
+      ],
+      "jp": "\u0007y002n05月閃女学館は\u0007y009n02善忍を養成する学校……\nつまり、\u0007y010n02悪忍であるわた\rくしとは敵対する関係です。\r▽\n\nもしかしたら今度は本当に命を賭けて戦うことになるかも\nしれません。\r▽\n\n\u0007v1967290詠「せっかく会えたのに……」\r▽\n\n\nわたくしは大きな溜め息を１つつきました。□",
+      "en_original": "\u0007y002n14Gessen Academy is a \u0007y009n12good shinobi school, which makes us —\nthe so-called \u0007y010n12evil shinobi — her enemies.▽\n\nIt may mean a fight to the death next time we meet.▽\n\n\u0007v1967290\"So this is our grand reunion, huh?\"▽\n\nI heave a heavy sigh.□",
+      "en": "\u0007y002n14Gessen Academy is a \u0007y009n12good shinobi school, which makes us —\nthe so-called \u0007y010n12evil shinobi — her enemies.▽\n\nIt may mean a fight to the death next time we meet.▽\n\n\u0007v1967290\"So this is our grand reunion, huh?\"▽\n\nI heave a heavy sigh.□"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_01.cat.d/entries/0033_In01C04No01.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_01.cat.d/entries/0033_In01C04No01.bin/payload.json",
+    "en_sha256": "43fde5ae5530e88d1f1736e1375ae51ef07a7fb130cc2cc146f18e22f3a382cc",
+    "jp_sha256": "e0ae7eaac1cf09a8cc296868b14179c3bec2def6da1f2ce3fb444afbd328d1fc",
+    "archive": "script_inter_01.cat",
+    "entry": "0033_In01C04No01.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "あ！\nおなかすいた！\nそろそろおやつの時間だ！",
+      "en_original": "Ohh! I'm getting hungry! Candy time!",
+      "en": "Ohh! I'm getting hungry! Candy time!"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "みのりにとっては\nいつでもおやつの時間なんだよ！\n……でも歯磨きは嫌いだよ！",
+      "en_original": "Candy time is all the time! Except when I have to brush my\nteeth. Yuck!",
+      "en": "Candy time is all the time! Except when I have to brush my\nteeth. Yuck!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 14,
+        "speaker_key": "minori",
+        "speaker": "Minori",
+        "speaker_jp": "美野里",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "だって最近、よざくらちゃんが\nみかん味のおいしい歯磨き粉、\n買ってくれないんだもん！",
+      "en_original": "Yozakura doesn't even buy me that yummy orange\ntoothpaste anymore!",
+      "en": "Yozakura doesn't even buy me that yummy orange\ntoothpaste anymore!"
+    }
+  ]
+}

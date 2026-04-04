@@ -1,0 +1,104 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0045_In00C05No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0045_In00C05No05.bin/payload.json",
+    "en_sha256": "e3b8a9ac43a3851634ca93e619072d75c84f04ac22d65dd4bf5a0ef2a6dd7bdd",
+    "jp_sha256": "88a2ce29fec53818b37e41f53525840ea7d85263bca4b30d88667d92ab03bc07",
+    "archive": "script_inter_00.cat",
+    "entry": "0045_In00C05No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "我が卒業しない理由だと？",
+      "en_original": "Hm? Why haven't I graduated?",
+      "en": "Hm? Why haven't I graduated?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "ふっ……。\n野暮なことを尋ねるでない。",
+      "en_original": "Ha ha... It need not concern you. ",
+      "en": "Ha ha... It need not concern you. "
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "我とて女だ。\n他人に明かせない秘密の一つもあろう。",
+      "en_original": "A warrior has a right to her secrets. ",
+      "en": "A warrior has a right to her secrets. "
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 20,
+        "speaker_key": "daidouji",
+        "speaker": "Daidouji",
+        "speaker_jp": "大道寺",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Daidouji"
+      ],
+      "jp": "いずれ、\n我もこの学校を去る時がくる……。",
+      "en_original": "But I shall say this much: someday, my time here will come\nto an end. ",
+      "en": "But I shall say this much: someday, my time here will come\nto an end. "
+    }
+  ]
+}

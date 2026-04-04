@@ -1,0 +1,464 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0034_script_sto_01_112_d_no_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0034_script_sto_01_112_d_no_00_demo.bin/payload.json",
+    "en_sha256": "22559ecc077d7ef500abbc4bfaba291c3f2335bde3b96cc7dbd347fd27224bbf",
+    "jp_sha256": "375b95498bdbe461041f5ff90ef30dd9f027c8d61a4099dc5144362cd6ecdd0e",
+    "archive": "script_story_01.cat",
+    "entry": "0034_script_sto_01_112_d_no_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835982",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836303",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori",
+        "Kurokage"
+      ],
+      "jp": "\u0007v1835982美野里「きゃはははは！　くろかげおじいちゃーん！」\r▽\n\n\u0007v1836303黒影「美野里、こっちだこっちだ。\n　　　早くオレをつかまえてみろ」□",
+      "en_original": "\u0007v1835982\"Ha ha ha ha! Heeey, Grandpa Kurokage!\"▽\n\n\u0007v1836303\"I'm right here, Minori. Just you try and catch me!\"□",
+      "en": "\u0007v1835982\"Ha ha ha ha! Heeey, Grandpa Kurokage!\"▽\n\n\u0007v1836303\"I'm right here, Minori. Just you try and catch me!\"□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835983",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836304",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori",
+        "Kurokage"
+      ],
+      "jp": "くろかげおじいちゃんは木から木を飛びまわり、\nみのりはそれを全力で追いかける。▽\n\r\n\u0007v1835983美野里「まてまてまてまてー！」\r▽\n\n\u0007v1836304黒影「待たん待たん待たん待たん！」\r□",
+      "en_original": "Grandpa Kurokage jumps from tree to tree. I try to chase after\nhim.▽\n\n\u0007v1835983\"No fair! Hold up, hold up, hold up!\"▽\n\n\u0007v1836304\"Make me, make me, make me!\"□",
+      "en": "Grandpa Kurokage jumps from tree to tree. I try to chase after\nhim.▽\n\n\u0007v1835983\"No fair! Hold up, hold up, hold up!\"▽\n\n\u0007v1836304\"Make me, make me, make me!\"□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "さっきおなかがグゥーって鳴ったから、\nきっともう五時間くらいくろかげおじいちゃんと\n鬼ごっこをしてるのだろう。\r▽\n\nでも、くろかげおじいちゃんは年をとっているくせに\nすごく逃\rげるのが上手で、みのりは全然捕まえることが\nできない。▽\n\r\nあと少しでタッチできる！　と思っても、\nひょいひょいってよけられちゃうのだ。□",
+      "en_original": "My tummy growls. Probably 'cause we've been playing tag for\nfive hours.▽\n\nHe's real old, but he's still real good at getting away. I can't\neven catch him once.▽\n\nSometimes he lets me get close, but he's just teasing, 'cause he\nalways jumps away right when I try to grab him.□",
+      "en": "My tummy growls. Probably 'cause we've been playing tag for\nfive hours.▽\n\nHe's real old, but he's still real good at getting away. I can't\neven catch him once.▽\n\nSometimes he lets me get close, but he's just teasing, 'cause he\nalways jumps away right when I try to grab him.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835984",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1836305",
+          "speaker_key": "kurokage",
+          "speaker": "Kurokage",
+          "speaker_jp": "黒影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "1835985",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori",
+        "Kurokage"
+      ],
+      "jp": "\u0007v1835984美野里「もー！　くろかげおじいちゃん逃げすぎだよ！」\r▽\n\n\u0007v1836305黒影「鬼ごっこだから当たり前だ。それともギブアップか？」▽\n\n\u0007v1835985美野里「しないもん！　まだまだこれからだもん！」\r▽\n\nくろかげおじいちゃんは笑うと、またひゅんひゅんと\n逃げていった。□",
+      "en_original": "\u0007v1835984\"Come on! Quit running, Grandpa Kurokage! It's not fair!\"▽\n\n\u0007v1836305\"We're playing tag. Of course I'm going to run! Are you giving\nup?\"▽\n\n\u0007v1835985\"Nuh-uh! I'm not done yet!\"▽\n\nGrandpa Kurokage laughs and runs away super-fast.□",
+      "en": "\u0007v1835984\"Come on! Quit running, Grandpa Kurokage! It's not fair!\"▽\n\n\u0007v1836305\"We're playing tag. Of course I'm going to run! Are you giving\nup?\"▽\n\n\u0007v1835985\"Nuh-uh! I'm not done yet!\"▽\n\nGrandpa Kurokage laughs and runs away super-fast.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "お母さんとお父さんがいなくなっちゃってから、\nみのりはくろかげおじいちゃんやゆみちゃんたちと\n一緒に暮らしてるけど、毎日毎日本当に楽しい。▽\n\r\nだって、くろかげおじいちゃんはみのりと毎日カラスが\nカーカ\rー鳴くまで、いっぱいいっぱい遊んでくれるから。□",
+      "en_original": "Mommy and Daddy are gone, so I live with Grandpa Kurokage\nnow, and Yumi and the others. I really like it.▽\n\nHe plays with me a lot until the crows start ca-cawing, every\nday.□",
+      "en": "Mommy and Daddy are gone, so I live with Grandpa Kurokage\nnow, and Yumi and the others. I really like it.▽\n\nHe plays with me a lot until the crows start ca-cawing, every\nday.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835986",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "\u0007v1835986美野里「よーし。みのり、全力出しちゃうよー！」\r▽\n\nみのりがスピードを上げて追いかけると、\nくろかげおじいちゃんの走りがさらに速くなった。▽\n\r\nあっという間にくろかげおじいちゃんは豆粒くらいの大きさに\r\nなっていた。□",
+      "en_original": "\u0007v1835986\"Okay, I'm really gonna get you this time!\"▽\n\nEvery time I try to go faster, he goes twice as fast.▽\n\nI blink, and he goes so far away that I can barely see him.□",
+      "en": "\u0007v1835986\"Okay, I'm really gonna get you this time!\"▽\n\nEvery time I try to go faster, he goes twice as fast.▽\n\nI blink, and he goes so far away that I can barely see him.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835987",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "もうこれじゃあ追いつけそうにない。\r\nみのりは焦った。\r▽\n\n\u0007v1835987美野里「くろかげおじいちゃーん！　\n　　　　待って、待ってよー！」\r□\n",
+      "en_original": "That's it. There's no way to catch him, and I'm all out of breath.▽\n\n\u0007v1835987\"Grandpa Kurokageeee! Wait! Please wait!\"□",
+      "en": "That's it. There's no way to catch him, and I'm all out of breath.▽\n\n\u0007v1835987\"Grandpa Kurokageeee! Wait! Please wait!\"□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835988",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "1835989",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "みのりの声が届いていないのか、くろかげおじいちゃんは\n振り向きもせず、どんどんどんどん小さくなっていく。▽\n\n\u0007v1835988美野里「待ってー！　みのりを置いてかないでー！」▽\n\nみのりはなんだか怖くなって力の限りそう叫んだ。▽\n\n\u0007v1835989美野里「待ってよ！　くろかげおじいちゃん！」□",
+      "en_original": "I guess he can't hear me. He goes farther and farther away.▽\n\n\u0007v1835988\"Waaait! Don't leave me!\"▽\n\nI feel a little scared, so I scream at the top of my lungs.▽\n\n\u0007v1835989\"Please wait! Grandpa Kurokage!\"□",
+      "en": "I guess he can't hear me. He goes farther and farther away.▽\n\n\u0007v1835988\"Waaait! Don't leave me!\"▽\n\nI feel a little scared, so I scream at the top of my lungs.▽\n\n\u0007v1835989\"Please wait! Grandpa Kurokage!\"□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……。\r▽\n\n…………。\r▽\n\n\n………………。□\n",
+      "en_original": "...▽\n\n...▽\n\n...□",
+      "en": "...▽\n\n...▽\n\n...□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "また、夢だった。□",
+      "en_original": "It was a dream again.□",
+      "en": "It was a dream again.□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "みのりはベッドの中でもぞもぞと動いた。\r▽\n\n最近、おんなじ夢ばかりみる。\r\nみのりが楽しくて楽しくてしかたなかったころの夢だ。\r□",
+      "en_original": "I wriggle around in my bed.▽\n\nI have the same dream all the time these days, about back\nwhen my life was the happiest.□",
+      "en": "I wriggle around in my bed.▽\n\nI have the same dream all the time these days, about back\nwhen my life was the happiest.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ある日を境にして、くろかげおじいちゃんはみのりと\n遊んでくれなくなった。▽\n\r\nみのりはすごく悲しくて、何度も一緒に遊んで遊んでと\nお願い\rしたけどダメだった。\r□",
+      "en_original": "Back before Grandpa Kurokage stopped playing with me.▽\n\nI was so sad, I asked him over and over to play with me again,\nbut he kept saying no.□",
+      "en": "Back before Grandpa Kurokage stopped playing with me.▽\n\nI was so sad, I asked him over and over to play with me again,\nbut he kept saying no.□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "でも、それがわがままだってことは、\nみのりもちゃんとわかってる。▽\n\nだって、くろかげおじいちゃんは\n病気になってしまったんだから……。□",
+      "en_original": "But I guess I was being selfish.▽\n\nHe couldn't play with me because he got sick...□",
+      "en": "But I guess I was being selfish.▽\n\nHe couldn't play with me because he got sick...□"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "みのりはくろかげおじいちゃんの笑っている顔が見たい。\r\nだから、みのりは自分で遊び相手を探さないといけないの。▽\n\r\nそれができるようになれば、きっと、くろかげおじいちゃんも\r\n安心できるから。□",
+      "en_original": "I want him to smile. So I've gotta go out and find another\nplaymate.▽\n\nIf I can find one, I'm sure that'll make him happy.□",
+      "en": "I want him to smile. So I've gotta go out and find another\nplaymate.▽\n\nIf I can find one, I'm sure that'll make him happy.□"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "1835990",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "みのりは勢いよくベッドから飛び出した。\r▽\n\n\u0007v1835990美野里「よーし！　今日も遊んでくれる人、\n　　　　探しちゃうよー！」□",
+      "en_original": "I jump out of bed.▽\n\n\u0007v1835990\"All right! Who am I gonna find to play with me today?\"□",
+      "en": "I jump out of bed.▽\n\n\u0007v1835990\"All right! Who am I gonna find to play with me today?\"□"
+    }
+  ]
+}

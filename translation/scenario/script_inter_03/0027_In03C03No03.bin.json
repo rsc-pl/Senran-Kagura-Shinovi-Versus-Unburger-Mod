@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0027_In03C03No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0027_In03C03No03.bin/payload.json",
+    "en_sha256": "0f9a20b91ebfcd91dbbc8a1d12cf204a78ed8150b50db2eeabcd00ac8da8ed7a",
+    "jp_sha256": "4e29cd70b4e50330bf587af530395bc61985e72c12f7bb9cfefa0ea975c9f89a",
+    "archive": "script_inter_03.cat",
+    "entry": "0027_In03C03No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "ふふん……！\nあたしは柳生の仇を討った女。",
+      "en_original": "Hee hee! I'm the one who avenged Yagyū.",
+      "en": "Hee hee! I'm the one who avenged Yagyū."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "これであの子は以前のように、\nあたしを無視することはできないはず……！",
+      "en_original": "Now there's no way she can keep ignoring me!",
+      "en": "Now there's no way she can keep ignoring me!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "そんなそぶりを見せてなくても、\n心の中ではひれ伏しているに違いないんだから！",
+      "en_original": "Even if she acts like she doesn't care, I just know I make\nher heart throb!",
+      "en": "Even if she acts like she doesn't care, I just know I make\nher heart throb!"
+    }
+  ]
+}

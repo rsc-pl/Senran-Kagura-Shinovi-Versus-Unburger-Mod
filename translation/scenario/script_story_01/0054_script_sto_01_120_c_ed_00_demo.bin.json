@@ -1,0 +1,324 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_01.cat.d/entries/0054_script_sto_01_120_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_01.cat.d/entries/0054_script_sto_01_120_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "10b0c65921f9f8fa26ae886b4e0edea968da0aea88771bc11bec96e1bb05a474",
+    "jp_sha256": "813c7898d890a4177cd592fa3dba380548638b10491798781384437e922848ad",
+    "archive": "script_story_01.cat",
+    "entry": "0054_script_sto_01_120_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "はあ……はあ……。\r\n柳生ちん、マジ強すぎ……。",
+      "en_original": "*pant* You're, like, way strong, Yaggie...",
+      "en": "*pant* You're, like, way strong, Yaggie..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "いや、勝ったのはお前だ。\r\n悔しいがそれが事実だ。",
+      "en_original": "Thank you, but you are the winner. I hate to admit it, but\nit's true.",
+      "en": "Thank you, but you are the winner. I hate to admit it, but\nit's true."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "いやでもマジでやばかったって。\r\nあたしが勝ったとか信じられないもん。",
+      "en_original": "That was SO close. I still can't believe I won.",
+      "en": "That was SO close. I still can't believe I won."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "きっと\u0007y014n02黒影も喜ぶはずだ。",
+      "en_original": "I'm sure \u0007y014n08Kurokage will be happy for you.",
+      "en": "I'm sure \u0007y014n08Kurokage will be happy for you."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "……そうかな。\r\n……\u0007y014n02黒影様、あたしのこと認めてくれるかな。",
+      "en_original": "...You think so? I'm not so sure he'll even recognize this\nvictory, y'know?",
+      "en": "...You think so? I'm not so sure he'll even recognize this\nvictory, y'know?"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "なぜそう思う？",
+      "en_original": "Why not?",
+      "en": "Why not?"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あたしさ、\u0007y007n03学炎祭でいろんな忍と戦って\nよくわかったんだ。忍は忍。\n\u0007y009n02善忍も\u0007y010n02悪忍も関係ないって。",
+      "en_original": "Well, you know, this whole \u0007y007n21Shinobi Battle Royale, I've\nfought all kinds of shinobi. And you know what? A\nshinobi's a shinobi. Good, evil, you know, whatever.",
+      "en": "Well, you know, this whole \u0007y007n21Shinobi Battle Royale, I've\nfought all kinds of shinobi. And you know what? A\nshinobi's a shinobi. Good, evil, you know, whatever."
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "でも、それだと悪もありってことになっちゃう\nわけで……\u0007y014n02黒影様の考えとは違っちゃうんだよね。",
+      "en_original": "But, you know, if that's true, it means I've gotta accept\nevil...and Master \u0007y014n08Kurokage wouldn't be cool with that.",
+      "en": "But, you know, if that's true, it means I've gotta accept\nevil...and Master \u0007y014n08Kurokage wouldn't be cool with that."
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "たとえ考えが違ったとしても、\n相手のことを認めることはできる。",
+      "en_original": "You might have a different opinion, but I think he can\naccept that you have your reasons.",
+      "en": "You might have a different opinion, but I think he can\naccept that you have your reasons."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "お前が辿り着いた結論を、\u0007y014n02黒影が認めないわけはない。\r\nオレはそう思う。",
+      "en_original": "I don't think \u0007y014n08Kurokage will reject the conclusion you've\nreached after such effort.",
+      "en": "I don't think \u0007y014n08Kurokage will reject the conclusion you've\nreached after such effort."
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "……うん。そうだよね。",
+      "en_original": "...Yeah. I hope not.",
+      "en": "...Yeah. I hope not."
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "お前は立派な忍だ。\r\n\u0007y014n02黒影もそれを誇るだろう。",
+      "en_original": "You're a fine shinobi. I'm sure \u0007y014n08Kurokage will be proud of\nyou.",
+      "en": "You're a fine shinobi. I'm sure \u0007y014n08Kurokage will be proud of\nyou."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "……ありがと、柳生ちん。",
+      "en_original": "...Thank you, Yagyū.",
+      "en": "...Thank you, Yagyū."
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 13,
+        "speaker_key": "shiki",
+        "speaker": "Shiki",
+        "speaker_jp": "四季",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Shiki"
+      ],
+      "jp": "あたし、\u0007y014n02黒影様に自分の考えをちゃんと伝えてみるよ。",
+      "en_original": "I'll go tell Master \u0007y014n08Kurokage what I think.",
+      "en": "I'll go tell Master \u0007y014n08Kurokage what I think."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0019_In03C02No03.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0019_In03C02No03.bin/payload.json",
+    "en_sha256": "19f13f3ae2872ff4f5ac99c07470fbaa865696a7ed55ac457b61ceb653e3e67e",
+    "jp_sha256": "37ef7e11a42add9a979920c17f19f07aa33b0895b415c2d53288e9474a082dac",
+    "archive": "script_inter_03.cat",
+    "entry": "0019_In03C02No03.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "なぁ、『じぇらしぃ』ってなんや？\n新しいデザートかなんかか？",
+      "en_original": "Hey, what's this \"Jelly-C\" stuff? Is it some kind of candy?",
+      "en": "Hey, what's this \"Jelly-C\" stuff? Is it some kind of candy?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "『葛城が他の人に取られるんはしっくり来ん』\nって話したら、春花が、それはジェラシーやて。",
+      "en_original": "I told Haruka I wouldn't feel good if somebody else\nbesides me got to take on Katsuragi. Then, Haruka told me,\n\"See, that's Jelly-C.\"",
+      "en": "I told Haruka I wouldn't feel good if somebody else\nbesides me got to take on Katsuragi. Then, Haruka told me,\n\"See, that's Jelly-C.\""
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 7,
+        "speaker_key": "hikage",
+        "speaker": "Hikage",
+        "speaker_jp": "日影",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "葛城が好きなんはラーメンやで、\nジェラシーなんかよう食わんと思うけどな……。",
+      "en_original": "I don't think Katsuragi even eats candy. I think she mostly\neats ramen. That doesn't even... Oh, wait...",
+      "en": "I don't think Katsuragi even eats candy. I think she mostly\neats ramen. That doesn't even... Oh, wait..."
+    }
+  ]
+}

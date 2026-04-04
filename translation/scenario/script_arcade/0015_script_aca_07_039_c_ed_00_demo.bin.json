@@ -1,0 +1,402 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0015_script_aca_07_039_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0015_script_aca_07_039_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "bc2e899f70cf4834b92af01c3cffd93db5d1eb583c8c339e07d90e37aeeb3bbe",
+    "jp_sha256": "c31e5018f228ddb297c92b95ee34a264b7f23b235492c500be0a781320e5584f",
+    "archive": "script_arcade.cat",
+    "entry": "0015_script_aca_07_039_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031789",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "\u0007v2031789日影「なるほどな。つまりはときめきってのは、\n　　　自分の好き\rなもののことやね」\r▽\n\nみんなのおかげでわしにもようやくときめきってのが\nどんな\rもんかわかったわ。\r▽\n\nこれでようやくときめきをゲットできるわ。\r□",
+      "en_original": "\u0007v2031789\"I see. So excitement comes from things you like, huh?\"▽\n\nThanks to everyone, I finally understand what it's like to feel\nexcited.▽\n\nMaybe someday, I'll feel it myself.□",
+      "en": "\u0007v2031789\"I see. So excitement comes from things you like, huh?\"▽\n\nThanks to everyone, I finally understand what it's like to feel\nexcited.▽\n\nMaybe someday, I'll feel it myself.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……ん？\r\nちょいまち。\r▽\n\nわしの好きなものって何やろ？\r□",
+      "en_original": "...Hm? Wait a minute.▽\n\nWhat do I like?□",
+      "en": "...Hm? Wait a minute.▽\n\nWhat do I like?□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "好きなもの好きなもの……。\r\n\n改めて考えると難しいもんやな。\r□",
+      "en_original": "Something I like... Something I like...?▽\n\nCome to think of it, it's hard to tell.□",
+      "en": "Something I like... Something I like...?▽\n\nCome to think of it, it's hard to tell.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……。□",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "…………。\r□",
+      "en_original": "...",
+      "en": "..."
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "そうか。\r▽\n\nああ、アレや。\r\nわしの好きなものはアレや。\r▽\n\nじゃあ、ちょっと買出しに行きますか。\r□",
+      "en_original": "Oh, right.▽\n\nOf course. That's exactly it.▽\n\nI need to go grab a few things...□",
+      "en": "Oh, right.▽\n\nOf course. That's exactly it.▽\n\nI need to go grab a few things...□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031790",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031775",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hikage",
+        "Yomi"
+      ],
+      "jp": "\u0007v2031790日影「みんなが好きなもやし昆布鍋やで」\r▽\n\nわしが鍋を持って忍部屋に入ると、みんなが嬉しそうな声を\n上げた。\r▽\n\n\u0007v2031775詠「わあ、とても美味しそうです」\r□",
+      "en_original": "\u0007v2031790\"Hey, I cooked a Kelp Sprout Pot.\"▽\n\nWhen I bring the pot to the Ninja Room, everyone shouts with\nglee.▽\n\n\u0007v2031775\"Oh my, that looks delicious!\"□",
+      "en": "\u0007v2031790\"Hey, I cooked a Kelp Sprout Pot.\"▽\n\nWhen I bring the pot to the Ninja Room, everyone shouts with\nglee.▽\n\n\u0007v2031775\"Oh my, that looks delicious!\"□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031841",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031791",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura",
+        "Hikage"
+      ],
+      "jp": "\u0007v2031841焔「日影！　この鍋に肉は入っているのか！？」\r▽\n\n\u0007v2031791日影「もちろんや。鍋の底の方にたくさん入ってるで」\r▽\n\nわしの言葉を聞くなり、焔さんは右腕を高く突き上げた。\r□",
+      "en_original": "\u0007v2031841\"Hey, Hikage! Is there any meat in here?!\"▽\n\n\u0007v2031791\"Of course. There's lots of meat down at the bottom.\"▽\n\nAs soon as I say that, Homura raises her fist in triumph.□",
+      "en": "\u0007v2031841\"Hey, Hikage! Is there any meat in here?!\"▽\n\n\u0007v2031791\"Of course. There's lots of meat down at the bottom.\"▽\n\nAs soon as I say that, Homura raises her fist in triumph.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031842",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "\u0007v2031842焔「肉、きたあああああああ！」\r▽\n\n焔さんのオーバーな反応にみんな爆笑や。\r\nわしが作った鍋で笑いが起こる……ええ気分や。\r□",
+      "en_original": "\u0007v2031842\"Yes! MEEEAAAT!!\"▽\n\nWe all laugh at her extreme reaction. My pot dish is making\npeople smile. ...That makes me feel so good.□",
+      "en": "\u0007v2031842\"Yes! MEEEAAAT!!\"▽\n\nWe all laugh at her extreme reaction. My pot dish is making\npeople smile. ...That makes me feel so good.□"
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031843",
+          "speaker_key": "homura",
+          "speaker": "Homura",
+          "speaker_jp": "焔",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031792",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Homura",
+        "Hikage"
+      ],
+      "jp": "\u0007v2031843焔「しかし、日影が手料理を振舞ってくれるとはな。\n　　珍しい\rこともあるものだ」\r▽\n\n\u0007v2031792日影「気にしなさんな。ときめきってのを味わいたかっただ\rけ\n　　　やから」□",
+      "en_original": "\u0007v2031843\"By the way, I didn't expect you to cook for us. Something\nhappen to you out there?\"▽\n\n\u0007v2031792\"Eh. I just wanted to feel excited.\"□",
+      "en": "\u0007v2031843\"By the way, I didn't expect you to cook for us. Something\nhappen to you out there?\"▽\n\n\u0007v2031792\"Eh. I just wanted to feel excited.\"□"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "やっぱりな。\r▽\n\nわしは今、間違いなくときめいとるわ。\r▽\n仲間たちとの何気ない日常……\nこれこそがわしの好きなもんやから。\r▽\n\nなるほど。\r\n確かにときめきってのはええもんや。\r□",
+      "en_original": "And I do.▽\n\nMy heart is racing, my body feels all lit up... I really have found\nexcitement.▽\n\nHanging out with friends like I always do... This is what I love.▽\n\nJust like Haruka said, excitement is incredible.□",
+      "en": "And I do.▽\n\nMy heart is racing, my body feels all lit up... I really have found\nexcitement.▽\n\nHanging out with friends like I always do... This is what I love.▽\n\nJust like Haruka said, excitement is incredible.□"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031793",
+          "speaker_key": "hikage",
+          "speaker": "Hikage",
+          "speaker_jp": "日影",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Hikage"
+      ],
+      "jp": "\u0007v2031793日影「さあ、みんな、遠慮せずに食べてや」\r□",
+      "en_original": "\u0007v2031793\"Guys, eat as much as you want.\"□",
+      "en": "\u0007v2031793\"Guys, eat as much as you want.\"□"
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031706５",
+          "speaker_key": "people",
+          "speaker": "People",
+          "speaker_jp": "人",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "People"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007m\u0007v2031706５人「いっただっきまーす！」\r□",
+      "en_original": "\u0007m\u0007v2031706\"Let's dig in!\"□",
+      "en": "\u0007m\u0007v2031706\"Let's dig in!\"□"
+    }
+  ]
+}

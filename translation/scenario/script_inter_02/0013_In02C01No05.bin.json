@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_02.cat.d/entries/0013_In02C01No05.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_02.cat.d/entries/0013_In02C01No05.bin/payload.json",
+    "en_sha256": "1942307100cc6bb6fe904cd19e3d6852209447a8453feaf8c05c342784c37f24",
+    "jp_sha256": "0151d63d3a6b70cb3ac9e8e770e61886dd9ee8b7d1179505a3ddba46e3693cee",
+    "archive": "script_inter_02.cat",
+    "entry": "0013_In02C01No05.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "忍の家のラプンツェル……。\nしばらく更新なかったけど……。\nまた再開したみたい……。",
+      "en_original": "Rapunzel the Shinobi... It's been a while since the last\nupdate, but it looks like it's started up again...",
+      "en": "Rapunzel the Shinobi... It's been a while since the last\nupdate, but it looks like it's started up again..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "しかも……しかも……\nコメントの……返信まで……\nふひゃっ……！",
+      "en_original": "And...and the author replied to my comment!! Nya-ha-ha-\nha-ha-haaa!",
+      "en": "And...and the author replied to my comment!! Nya-ha-ha-\nha-ha-haaa!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 16,
+        "speaker_key": "murasaki",
+        "speaker": "Murasaki",
+        "speaker_jp": "紫",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Murasaki"
+      ],
+      "jp": "ど……どしよ……ふひゃっ……！\n嬉しくて……笑いが……ふひゃ！",
+      "en_original": "Wh-what should I do...? Nya-ha! I'm so happy I can't stop\nsmiling!",
+      "en": "Wh-what should I do...? Nya-ha! I'm so happy I can't stop\nsmiling!"
+    }
+  ]
+}

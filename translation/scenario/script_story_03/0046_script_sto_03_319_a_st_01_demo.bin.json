@@ -1,0 +1,368 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_story_03.cat.d/entries/0046_script_sto_03_319_a_st_01_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_story_03.cat.d/entries/0046_script_sto_03_319_a_st_01_demo.bin/payload.json",
+    "en_sha256": "e8649faefa5e29e7be46159886951fb91058310e8fa57a2a5985d8844bf2dc93",
+    "jp_sha256": "b8721ff57867bd24fc8fe81331cc6c0f171f6fd5d397f410ad5341f850b6ecef",
+    "archive": "script_story_03.cat",
+    "entry": "0046_script_sto_03_319_a_st_01_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ほら、あら汁を持ってきたぞ。",
+      "en_original": "Hey, we brought you guys some fish stew.",
+      "en": "Hey, we brought you guys some fish stew."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "わあ、あら汁だ。\r\nおいしそう！",
+      "en_original": "Yay, fish stew! Ooh, and it looks so tasty!",
+      "en": "Yay, fish stew! Ooh, and it looks so tasty!"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "待て、ひばり。",
+      "en_original": "Hibari. Wait.",
+      "en": "Hibari. Wait."
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 3,
+        "speaker_key": "yagyuu",
+        "speaker": "Yagyuu",
+        "speaker_jp": "柳生",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Yagyuu"
+      ],
+      "jp": "このあら汁、かなり熱いと見た。\r\nオレがふーふーしてやろう。",
+      "en_original": "This fish stew looks really hot. Please allow me to blow on\nit for you.",
+      "en": "This fish stew looks really hot. Please allow me to blow on\nit for you."
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 4,
+        "speaker_key": "hibari",
+        "speaker": "Hibari",
+        "speaker_jp": "雲雀",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Hibari"
+      ],
+      "jp": "わーい。\r\nありがとう、柳生ちゃん。",
+      "en_original": "Yay! Thanks, Yagyū!",
+      "en": "Yay! Thanks, Yagyū!"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あら汁もいいけど……。\r\n焔ちゃん、さっきの続き！",
+      "en_original": "Fish stew is nice and all...but we have other matters to\nattend to, Homura.",
+      "en": "Fish stew is nice and all...but we have other matters to\nattend to, Homura."
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "続き？",
+      "en_original": "Other matters?",
+      "en": "Other matters?"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "ほら、抜忍としての迷いがあるとかないとか……。",
+      "en_original": "You, worrying about being a renegade? Remember?",
+      "en": "You, worrying about being a renegade? Remember?"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ああ、私ならもう大丈夫だ。\r\n飛鳥、お前は迷い続けるがいい。",
+      "en_original": "Oh, that. I'm fine now, actually. Though please, don't let\nme stop you from dwelling on your own worries.",
+      "en": "Oh, that. I'm fine now, actually. Though please, don't let\nme stop you from dwelling on your own worries."
+    },
+    {
+      "index": 9,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "あっー！\r\nずるい！　一人だけすっきりして！",
+      "en_original": "Hey, come on, that's not fair! How come you get to feel\nbetter all by yourself?!",
+      "en": "Hey, come on, that's not fair! How come you get to feel\nbetter all by yourself?!"
+    },
+    {
+      "index": 10,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "じっちゃんに何か言われたんでしょ！？\r\n私にも教えてよ！",
+      "en_original": "Grandpa said something to you, didn't he? He must've!\nWhat was it? You can tell me!",
+      "en": "Grandpa said something to you, didn't he? He must've!\nWhat was it? You can tell me!"
+    },
+    {
+      "index": 11,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "ふっ、簡単には教えられない。\r\n飛鳥にも強くなってもらわないといけないからな。",
+      "en_original": "Oh, I don't know if you're ready for it yet. Focus on your\ntraining for now.",
+      "en": "Oh, I don't know if you're ready for it yet. Focus on your\ntraining for now."
+    },
+    {
+      "index": 12,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "なんでそんなに上から目線かなー！\r\n私だって毎日修行して強くなってるもん！",
+      "en_original": "Well, aren't we feeling all high and mighty?! I've been\ntraining every single day, you know!",
+      "en": "Well, aren't we feeling all high and mighty?! I've been\ntraining every single day, you know!"
+    },
+    {
+      "index": 13,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "では、お互いの信念が揺らいでいないか戦って証明する\r\nとしよう！",
+      "en_original": "You think you're ready to prove it? Come on, let's see if\nyou want it badly enough!",
+      "en": "You think you're ready to prove it? Come on, let's see if\nyou want it badly enough!"
+    },
+    {
+      "index": 14,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 5,
+        "speaker_key": "homura",
+        "speaker": "Homura",
+        "speaker_jp": "焔",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Homura"
+      ],
+      "jp": "そうすれば、\u0007y013n02半蔵が私に教えてくれたことも理解できる\r\nはず。",
+      "en_original": "Maybe you can figure out what \u0007y013n05Hanzō said to me that way.",
+      "en": "Maybe you can figure out what \u0007y013n05Hanzō said to me that way."
+    },
+    {
+      "index": 15,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "望むところだよ！",
+      "en_original": "Bring it on!",
+      "en": "Bring it on!"
+    }
+  ]
+}

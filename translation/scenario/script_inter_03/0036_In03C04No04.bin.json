@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0036_In03C04No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0036_In03C04No04.bin/payload.json",
+    "en_sha256": "887b67b11afb1a36cda39a7678c6f09ecc2feeb4d8de84e23b28f6390a4f5ea6",
+    "jp_sha256": "025ff96272d90c84c2fdb135fddca16bd4c1b848dd7baf314110ef9f67a61e9e",
+    "archive": "script_inter_03.cat",
+    "entry": "0036_In03C04No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "悪忍でも拭いきれない汚れをきれいにする……。\nそれがわたしたちの役目。",
+      "en_original": "We'll have to do for Hebijo what they can't do for\nthemselves.",
+      "en": "We'll have to do for Hebijo what they can't do for\nthemselves."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "今の蛇女をどうにかできるのは\n抜忍であるわたしたちだけよ。",
+      "en_original": "It's our distance from Hebijo that gives us the proper\nperspective. Only we can see what they've become.",
+      "en": "It's our distance from Hebijo that gives us the proper\nperspective. Only we can see what they've become."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 9,
+        "speaker_key": "haruka",
+        "speaker": "Haruka",
+        "speaker_jp": "春花",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Haruka"
+      ],
+      "jp": "抜忍の誇り、見せつけてやりましょ。",
+      "en_original": "It's time to show our pride as renegades.",
+      "en": "It's time to show our pride as renegades."
+    }
+  ]
+}

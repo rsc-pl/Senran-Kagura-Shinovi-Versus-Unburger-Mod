@@ -1,0 +1,311 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0029_script_aca_14_074_c_ed_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0029_script_aca_14_074_c_ed_00_demo.bin/payload.json",
+    "en_sha256": "bb21301edaaad0d15a959a44371c72ae241e48cb80c7548b896982aee27e28fd",
+    "jp_sha256": "543326ef68952fc22b397217243c165252ab0c27da588124ea730ec0d61e365c",
+    "archive": "script_arcade.cat",
+    "entry": "0029_script_aca_14_074_c_ed_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031729",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori"
+      ],
+      "jp": "\u0007v2031729美野里「すごーい！　これ、今まで食べたお菓子の中で\n　　　　一番お\rいしい！」▽\n\r\nシャキシャキしたもやしの食感と、チョコレートの甘さが\nお口\rの中で仲良く飛び回ってる。\r▽\n\nこんなに幸せな気持ちになるお菓子は食べたことない。\r□",
+      "en_original": "\u0007v2031729\"Wow, this is the yummiest yummy ever!\"▽\n\nIt's crispy and sweet at the same time, and the blend is just\namazing.▽\n\nMy smile's so big, I can barely bite down.□",
+      "en": "\u0007v2031729\"Wow, this is the yummiest yummy ever!\"▽\n\nIt's crispy and sweet at the same time, and the blend is just\namazing.▽\n\nMy smile's so big, I can barely bite down.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031776",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031730",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 2,
+          "voice_id": "2031777",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi",
+        "Minori"
+      ],
+      "jp": "\u0007v2031776詠「もやしスイーツの良さがわかるんですか！？」\r▽\n\n\u0007v2031730美野里「うん！　もっともっと食べたい！」\r▽\n\n\u0007v2031777詠「嬉しいです！　やっともやし仲間を見つけました！」\r▽\n\nそう言ってよみちゃんはみのりに抱きついてきた。\r□",
+      "en_original": "\u0007v2031776\"You understand the greatness of sprout sweets?!\"▽\n\n\u0007v2031730\"Oh, yeah! Lemme eat some more, please!\"▽\n\n\u0007v2031777\"I'm so glad to hear that! Finally, I've found a sister in sprout-\nitude!\"▽\n\nShe gives me a great big hug.□",
+      "en": "\u0007v2031776\"You understand the greatness of sprout sweets?!\"▽\n\n\u0007v2031730\"Oh, yeah! Lemme eat some more, please!\"▽\n\n\u0007v2031777\"I'm so glad to hear that! Finally, I've found a sister in sprout-\nitude!\"▽\n\nShe gives me a great big hug.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031778",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031731",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi",
+        "Minori"
+      ],
+      "jp": "\u0007v2031778詠「もし良かったら、一緒にもやしスイーツを作りませんか？　\r\n　　そうしたらもっといっぱい食べれますよ」\r▽\n\n\u0007v2031731美野里「本当に！？　作る！　\n　　　　みのり、もやしスイーツ作るよ\r！」▽\n\r\nそうしてみのりはよみちゃんに弟子入りすることになったの\nです。\r□",
+      "en_original": "\u0007v2031778\"Would you like to make more sprout sweets with me? Then\nyou can eat as much as you want.\"▽\n\n\u0007v2031731\"For real? Yeah, I'm in! Let's make sprout sweets!\"▽\n\nI get to be Yomi's apprentice.□",
+      "en": "\u0007v2031778\"Would you like to make more sprout sweets with me? Then\nyou can eat as much as you want.\"▽\n\n\u0007v2031731\"For real? Yeah, I'm in! Let's make sprout sweets!\"▽\n\nI get to be Yomi's apprentice.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007m１週間後……。\r□",
+      "en_original": "\u0007mA week later...□",
+      "en": "\u0007mA week later...□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031732",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031779",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Minori",
+        "Yomi"
+      ],
+      "jp": "\u0007v2031732美野里「もやしおかしもやしおかし……でへへへへ～」\r▽\n\n\u0007v2031779詠「もやしですわね～。\n　　ええ、これは間違いなくもやしですわ\rね～。うふふふふ」\r▽\n\nあれからというもの、みのりは毎日毎日、よみちゃんと一緒に\nもや\rしスイーツを作っている。\r▽\n\n作っては食べ、作っては食べ……\nいつしか頭の中が幸せという\r名のもやしでいっぱいになった。\r□",
+      "en_original": "\u0007v2031732\"Sprout sweets, sprout sweets, hee, hee, hee...\"▽\n\n\u0007v2031779\"Sprouts for you and sprouts for me!\"▽\n\nMe and Yomi have been making sprout sweets every day.▽\n\nWe bake them up and eat them up, and then happiness sprouts\ninside us!□",
+      "en": "\u0007v2031732\"Sprout sweets, sprout sweets, hee, hee, hee...\"▽\n\n\u0007v2031779\"Sprouts for you and sprouts for me!\"▽\n\nMe and Yomi have been making sprout sweets every day.▽\n\nWe bake them up and eat them up, and then happiness sprouts\ninside us!□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031780",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031733",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi",
+        "Minori"
+      ],
+      "jp": "みのりは、もやし以外、もう何もいらない。\nもやしがあればそれだけで生きてける。\r▽\n\nビバ！　もやしお菓子！\r▽\n\n\u0007v2031780詠「もやしもやしもやしもやし～」\r▽\n\n\u0007v2031733美野里「もやしもやしもやしもやし～」\r□",
+      "en_original": "I don't need any other yummies. As long as I've got sprouts, I'm\ngood.▽\n\nViva sprout sweets!▽\n\n\u0007v2031780\"Sprouts, sprouts, sprouts, sprouts... ♪\"▽\n\n\u0007v2031733\"Sprou-sprou-sprou-sprouts, sp-sprouts!! ♪\"□",
+      "en": "I don't need any other yummies. As long as I've got sprouts, I'm\ngood.▽\n\nViva sprout sweets!▽\n\n\u0007v2031780\"Sprouts, sprouts, sprouts, sprouts... ♪\"▽\n\n\u0007v2031733\"Sprou-sprou-sprou-sprouts, sp-sprouts!! ♪\"□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "みのりたちは、もやしというラビリンスに迷い込み、\nそのまま\r帰ってこれなくなりました。\r▽\n\nでも、いいの。\r▽\nみのりたちは幸せだから。▽\n\r\nもやしに囲まれて幸せなんだもん！\r□",
+      "en_original": "It's like we're lost in a deep, dark jungle of sprouts.▽\n\nBut we're happy here.▽\n\nAnd we're never coming out.□",
+      "en": "It's like we're lost in a deep, dark jungle of sprouts.▽\n\nBut we're happy here.▽\n\nAnd we're never coming out.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031781",
+          "speaker_key": "yomi",
+          "speaker": "Yomi",
+          "speaker_jp": "詠",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031734",
+          "speaker_key": "minori",
+          "speaker": "Minori",
+          "speaker_jp": "美野里",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Yomi",
+        "Minori"
+      ],
+      "jp": "\n\n\n\n\n\n\n\u0007m\u0007v2031781詠「もやしもやしもやしもやし～」\r▽\n\n\u0007v2031734美野里「もやしもやしもやしもやし～」□",
+      "en_original": "\u0007v2031780\"Sprouts, sprouts, sprouts, sprouts... ♪\"▽\n\n\u0007v2031733\"Sprou-sprou-sprou-sprouts, sp-sprouts!! ♪\"□",
+      "en": "\u0007v2031780\"Sprouts, sprouts, sprouts, sprouts... ♪\"▽\n\n\u0007v2031733\"Sprou-sprou-sprou-sprouts, sp-sprouts!! ♪\"□"
+    }
+  ]
+}

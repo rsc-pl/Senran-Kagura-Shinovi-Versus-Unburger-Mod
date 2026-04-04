@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0047_In03C05No07.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0047_In03C05No07.bin/payload.json",
+    "en_sha256": "05ba5bc37b8675207dbf7c89ce312ba769206f2a92f46dc6627192a4cb1417d6",
+    "jp_sha256": "412b2a003b832dfc04b0e577874ebf0bfbf3603ea478a33cba0cfdfa6771e9fe",
+    "archive": "script_inter_03.cat",
+    "entry": "0047_In03C05No07.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "妖魔を倒せるとは決して思うな。",
+      "en_original": "Never let yourself believe you can win against a yōma.",
+      "en": "Never let yourself believe you can win against a yōma."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "慢心は油断を産み、油断は死を招く。",
+      "en_original": "Too much pride WILL lower your guard, and once that\nhappens, you're dead, plain and simple.",
+      "en": "Too much pride WILL lower your guard, and once that\nhappens, you're dead, plain and simple."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 29,
+        "speaker_key": "suzune",
+        "speaker": "Suzune",
+        "speaker_jp": "鈴音",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Suzune"
+      ],
+      "jp": "妖魔と対する際は、\n常に死と隣り合わせと認識しろ。",
+      "en_original": "When you fight a yōma, always remember: every moment\ncould be your last.",
+      "en": "When you fight a yōma, always remember: every moment\ncould be your last."
+    }
+  ]
+}

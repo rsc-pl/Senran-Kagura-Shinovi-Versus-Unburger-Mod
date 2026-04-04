@@ -1,0 +1,243 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_arcade.cat.d/entries/0036_script_aca_18_090_a_st_00_demo.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_arcade.cat.d/entries/0036_script_aca_18_090_a_st_00_demo.bin/payload.json",
+    "en_sha256": "db0f5f850add3c74cbc71561978eb2ae5c3d21fbb0dfc2827351301fe195699d",
+    "jp_sha256": "b5617914efd6d7a90c1ef691784e9b7450af4af7ac23131aba1de1c832e75fd8",
+    "archive": "script_arcade.cat",
+    "entry": "0036_script_aca_18_090_a_st_00_demo.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "忍は「忍力」という力を持っている。▽\n\n忍力は術などを行うための源で、忍の体のどこかに\n宿っている\rのだ。\r□",
+      "en_original": "All shinobi have a special power called Shinobi Force.▽\n\nIt's an energy we use when we perform Ninja Arts, and it\nresides somewhere within our bodies.□",
+      "en": "All shinobi have a special power called Shinobi Force.▽\n\nIt's an energy we use when we perform Ninja Arts, and it\nresides somewhere within our bodies.□"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "忍力が宿っている体の場所を自覚している忍はほとんどいない。▽\n\r\nけれども、両備は自分の忍力が宿っている体の場所がわかる。\r□",
+      "en_original": "Different shinobi store their power in different body parts.\nAnd most shinobi don't know where they have it.▽\n\nBut I know exactly where mine is.□",
+      "en": "Different shinobi store their power in different body parts.\nAnd most shinobi don't know where they have it.▽\n\nBut I know exactly where mine is.□"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "なぜなら、両備は忍転身すると、貧乳から爆乳に変わるからだ。\r\r□",
+      "en_original": "...Because my breasts swell when I perform my Shinobi\nTransformation.□",
+      "en": "...Because my breasts swell when I perform my Shinobi\nTransformation.□"
+    },
+    {
+      "index": 3,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "つまり、胸に忍力が宿っていると考えて間違いない。\r▽\n\nすごい。\r\u0007w020\n両備はすごい。\u0007w020\n胸に忍力が宿っているなんてカッコイイ。\r▽\n\n両備は本当にすごい胸を持っている。\r□",
+      "en_original": "Therefore, my power clearly resides in them.▽\n\nWhich is amazing.\u0007w020 Awesome, if you think about it.\u0007w020 Most breasts\nhave milk; mine have milk and ninja power.▽\n\nBreast. Power source. Ever.□",
+      "en": "Therefore, my power clearly resides in them.▽\n\nWhich is amazing.\u0007w020 Awesome, if you think about it.\u0007w020 Most breasts\nhave milk; mine have milk and ninja power.▽\n\nBreast. Power source. Ever.□"
+    },
+    {
+      "index": 4,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "……。\u0007w010\n…………。\u0007w010\n\n……っていうのは、両備の妄想だ。\r▽\n\n勝手に作った設定だ。\r\nだって、そんな風に考えないとやっていられないし。\r□",
+      "en_original": "...\u0007w010 ...\u0007w010 At least, that's what I like to imagine.▽\n\nI made up that whole thing about Shinobi Force myself, as a\nway of not going insane.□",
+      "en": "...\u0007w010 ...\u0007w010 At least, that's what I like to imagine.▽\n\nI made up that whole thing about Shinobi Force myself, as a\nway of not going insane.□"
+    },
+    {
+      "index": 5,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "忍転身すれば貧乳が爆乳になる。\r\nこのよくわからない現象をうらやましがる人もいるだろう。\r▽\n\n\u0007y003n04焔紅蓮隊の未来なんかはきっとそうに違いない。\r□",
+      "en_original": "When I perform my Shinobi Transformation, my breasts\nbecome huge; that much is true. And I'm sure it makes some\npeople jealous.▽\n\nEspecially Mirai of \u0007y003n22Homura's Crimson Squad. She's always\nlooking for a get-racked-quick scheme.□",
+      "en": "When I perform my Shinobi Transformation, my breasts\nbecome huge; that much is true. And I'm sure it makes some\npeople jealous.▽\n\nEspecially Mirai of \u0007y003n22Homura's Crimson Squad. She's always\nlooking for a get-racked-quick scheme.□"
+    },
+    {
+      "index": 6,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Asuka"
+      ],
+      "jp": "しかし、よく考えてほしい。\r▽\n両備は忍転身のたびごとに、爆乳から貧乳に戻る空しさを\n味わ\rっているのだ。\r▽\n\nその精神的ダメージは女の子だったら容易に想像がつくはず\nである。□",
+      "en_original": "But it's really not all it's racked up to be.▽\n\nShinobi Transformations don't last forever, and every time\nthey end, I go flat again.▽\n\nIf you're a girl, you can easily imagine how painful that is.□",
+      "en": "But it's really not all it's racked up to be.▽\n\nShinobi Transformations don't last forever, and every time\nthey end, I go flat again.▽\n\nIf you're a girl, you can easily imagine how painful that is.□"
+    },
+    {
+      "index": 7,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031662",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        },
+        {
+          "segment_index": 1,
+          "voice_id": "2031663",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "\u0007v2031662両備「……いや、あいつらには想像できないか」\r▽\n\n腹が立つことに両備の周りの忍は爆乳だらけだ。\r▽\n\n\u0007v2031663両備「ああ、でかい胸の女はむかつく！」\r▽\n\nもうこうなったら、爆乳の忍たちをぶちのめして、\nうさを晴ら\rすしかない。□",
+      "en_original": "\u0007v2031662\"...Well, THEY can't imagine how painful it is.\"▽\n\nAll the shinobi around me had their huge tits handed to them\non a silver platter, and it pisses me off.▽\n\n\u0007v2031663\"Seriously, I HATE when girls have bigger tits than me!\"▽\n\nI can't take the stress anymore. Time to go take it out on them.□",
+      "en": "\u0007v2031662\"...Well, THEY can't imagine how painful it is.\"▽\n\nAll the shinobi around me had their huge tits handed to them\non a silver platter, and it pisses me off.▽\n\n\u0007v2031663\"Seriously, I HATE when girls have bigger tits than me!\"▽\n\nI can't take the stress anymore. Time to go take it out on them.□"
+    },
+    {
+      "index": 8,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 0,
+        "speaker_key": "asuka",
+        "speaker": "Asuka",
+        "speaker_jp": "飛鳥",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [
+        {
+          "segment_index": 0,
+          "voice_id": "2031664",
+          "speaker_key": "ryoubi",
+          "speaker": "Ryoubi",
+          "speaker_jp": "両備",
+          "source": "inline_jp_voice_tag",
+          "confidence": "exact_label"
+        }
+      ],
+      "speakers": [
+        "Ryoubi"
+      ],
+      "jp": "\u0007v2031664両備「見てなさい！　貧乳の恨みの恐ろしさを\n　　　胸に刻み込んで\rやる！」□",
+      "en_original": "\u0007v2031664\"I'm gonna carve my pain into your boobs! Do you hear me?!\"□",
+      "en": "\u0007v2031664\"I'm gonna carve my pain into your boobs! Do you hear me?!\"□"
+    }
+  ]
+}

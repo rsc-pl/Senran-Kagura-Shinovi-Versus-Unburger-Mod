@@ -1,0 +1,60 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0028_In03C03No04.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0028_In03C03No04.bin/payload.json",
+    "en_sha256": "4c7e380445e4e5705da044519d73af5c9abc69db70ce09f40515559a08c65d57",
+    "jp_sha256": "cec9ca74ad413f3d9e56aafd4857599c9ece9381c754b9334504a03dd89176fb",
+    "archive": "script_inter_03.cat",
+    "entry": "0028_In03C03No04.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "道元……。\n焔を苦しめた上に蛇女そのものを\n妖魔復活に利用するなんて……。",
+      "en_original": "Dōgen... He made Homura suffer. He even sacrificed\nHebijo itself to revive a monster...",
+      "en": "Dōgen... He made Homura suffer. He even sacrificed\nHebijo itself to revive a monster..."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "絶対に許せない！\nあたしがぎったんぎたんにしてやるんだから！",
+      "en_original": "He's gone way too far! I'm gonna kick his ass for sure!",
+      "en": "He's gone way too far! I'm gonna kick his ass for sure!"
+    }
+  ]
+}

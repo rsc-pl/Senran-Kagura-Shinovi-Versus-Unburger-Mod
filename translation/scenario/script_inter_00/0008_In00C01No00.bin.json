@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_00.cat.d/entries/0008_In00C01No00.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_00.cat.d/entries/0008_In00C01No00.bin/payload.json",
+    "en_sha256": "6198e5aa5b696bc02b4c257ef427ecca24f42438ce295a8ae919b61b5e67d7fe",
+    "jp_sha256": "0fcc805169f6eaeae2c55137b6352b6ce0d6b213fd749fdf134507a5eda39abb",
+    "archive": "script_inter_00.cat",
+    "entry": "0008_In00C01No00.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "卒業試験まであとわずか。\nいけませんね、つい肩に力が入ってしまいます。",
+      "en_original": "The final exam gets closer every day. I can't help but feel\nnervous.",
+      "en": "The final exam gets closer every day. I can't help but feel\nnervous."
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "家の名に恥じない立派な忍になるためにも、\n失敗は許されないというのに……。",
+      "en_original": "It's not just my own prestige on the line, but my family's\ntoo. I can't afford to fail...",
+      "en": "It's not just my own prestige on the line, but my family's\ntoo. I can't afford to fail..."
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 1,
+        "speaker_key": "ikaruga",
+        "speaker": "Ikaruga",
+        "speaker_jp": "斑鳩",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Ikaruga"
+      ],
+      "jp": "こんな時こそ精神統一です。\n気持ちを整えることも大事な修行の一環ですから。",
+      "en_original": "I think I need to meditate. It's the best way I know to keep\nrelaxed and focused.",
+      "en": "I think I need to meditate. It's the best way I know to keep\nrelaxed and focused."
+    }
+  ]
+}

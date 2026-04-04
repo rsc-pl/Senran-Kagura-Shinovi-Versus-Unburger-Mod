@@ -1,0 +1,82 @@
+{
+  "type": "sv_translation_unit",
+  "format_version": 2,
+  "tool_version": "0.8.0",
+  "category": "scenario",
+  "source": {
+    "en_json": "archives/script/scenario/script_inter_03.cat.d/entries/0026_In03C03No02.bin/payload.json",
+    "jp_json": "archives/script/scenario_jp/script_inter_03.cat.d/entries/0026_In03C03No02.bin/payload.json",
+    "en_sha256": "bddcdce3eb638c3f284588a8971fb00852a2b677b25eb841589a73456d891586",
+    "jp_sha256": "ccffba8fafc49f48bbf75f83f3d884540b56cdefcf305c28cbcc681542f2c5ec",
+    "archive": "script_inter_03.cat",
+    "entry": "0026_In03C03No02.bin"
+  },
+  "records": [
+    {
+      "index": 0,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "あの……さ、\nちょっと聞きたいことがあるんだけど……。",
+      "en_original": "Hey, can I ask you something?",
+      "en": "Hey, can I ask you something?"
+    },
+    {
+      "index": 1,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "……あたしって、\n臭い……かな？",
+      "en_original": "...Do I smell...?",
+      "en": "...Do I smell...?"
+    },
+    {
+      "index": 2,
+      "en_present": true,
+      "jp_present": true,
+      "en_storage": "offset",
+      "jp_storage": "offset",
+      "speaker_context": {
+        "character_id": 8,
+        "speaker_key": "mirai",
+        "speaker": "Mirai",
+        "speaker_jp": "未来",
+        "source": "tams_command_opcode_3",
+        "confidence": "exact"
+      },
+      "dialogue_segments": [],
+      "speakers": [
+        "Mirai"
+      ],
+      "jp": "あ、ううん！\n特に深い意味はないんだけど！\n全然、本当に！",
+      "en_original": "Ah, never mind! I was just curious! Just...forget I said\nanything!",
+      "en": "Ah, never mind! I was just curious! Just...forget I said\nanything!"
+    }
+  ]
+}

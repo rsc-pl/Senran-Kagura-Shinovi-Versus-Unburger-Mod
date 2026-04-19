@@ -7,7 +7,7 @@
 /audio_research/
 /.local/
 /logs/
-
+patches/
 /docs/
 **/*.md
 /.gitignore.private
@@ -33,6 +33,7 @@
 *.awb
 *.acf
 
+# Generated packages/reports
 *.zip
 *.7z
 *.rar

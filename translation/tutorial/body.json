@@ -22,7 +22,7 @@
       "context_title_en": "The Ninja Room",
       "jp": "『忍部屋（しのびべや）』は忍学生達の拠点となる場所です。\n忍部屋では②を押して室内を調べることで、\n各メニュー画面を開くことが可能です。",
       "en_original": "The \"Ninja Room\" is a stronghold for shinobi students.\nExamine objects in the room with ② to open various menu\nscreens.",
-      "en": "The \"Ninja Room\" is a stronghold for shinobi students.\nExamine objects in the room with ② to open various menu\nscreens.",
+      "en": "The \"Shinobi Room\" is a stronghold for shinobi students.\nExamine objects in the room with ② to open various menu\nscreens.",
       "mapping": "mapped"
     },
     {
@@ -87,7 +87,7 @@
       "context_title_en": "The Mission Menu",
       "jp": "任務は大きく分けて\n『新説少女忍法帖（ストーリー任務）』と\n『百華繚乱記（アーケード任務）』の２種類に分けられます。",
       "en_original": "There are two main mission types: \"Shinobi Girls' Code\" (story\nmissions) and \"Shinobi Girl's Heart\" (sub missions).",
-      "en": "There are two main mission types: \"Shinobi Girls' Code\" (story\nmissions) and \"Shinobi Girl's Heart\" (sub missions).",
+      "en": "There are two main mission types: \"Shinsetsu Shoujo\nNinpouchou\" (story missions) and \"Hyakka Ryouranki\"\n(arcade missions).",
       "mapping": "mapped"
     },
     {
@@ -100,7 +100,7 @@
       "context_title_en": "The Mission Menu",
       "jp": "『新説少女忍法帖』は学校ごとの物語に沿った任務です。\n『百華繚乱記』はキャラごとの物語に沿った任務です。",
       "en_original": "\"Shinobi Girls' Code\" tells the story of your selected school.\n\"Shinobi Girl's Heart\" stories help reveal the personalities\nand inner workings of each individual student.",
-      "en": "\"Shinobi Girls' Code\" tells the story of your selected school.\n\"Shinobi Girl's Heart\" stories help reveal the personalities\nand inner workings of each individual student.",
+      "en": "\"Shinsetsu Shoujo Ninpouchou\" follows each school's story.\n\"Hyakka Ryouranki\" follows an individual character's story.",
       "mapping": "mapped"
     },
     {

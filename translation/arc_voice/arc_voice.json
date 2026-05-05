@@ -298,7 +298,7 @@
       ],
       "jp": "そうねぇ、そう言う事ならだし汁昆布なんてどう？\n噛んで刺激を与える程どんどん味が出てくるの。",
       "en_original": "Let's see, how about kelp stock? You bite into\nthem and the flavor just flows into your mouth.",
-      "en": "Let's see, how about kelp stock? You bite into\nthem and the flavor just flows into your mouth."
+      "en": "Let's see, how about dashi kombu? You bite into\nit and the flavor just flows into your mouth."
     },
     {
       "index": 14,
@@ -621,7 +621,7 @@
       ],
       "jp": "柳生ちゃんからお詫びにって一年干しスルメを貰ったよ。",
       "en_original": "Yagyū gave this nice cuttlefish to make up for that whole\nmisunderstanding. It's been dried for a whole year.",
-      "en": "Yagyuu-chan gave this nice cuttlefish to make up for\nthat whole misunderstanding. It's been dried for a\nwhole year."
+      "en": "Yagyuu-chan gave me this year-dried surume to make up for\nthat whole misunderstanding."
     },
     {
       "index": 31,
@@ -640,7 +640,7 @@
       ],
       "jp": "よく考えれば、一年干しスルメって…\nもしかして太巻きに合う最高の食材かも！",
       "en_original": "I hadn't thought about it, but this'd make\na great ingredient for the futomaki.",
-      "en": "I hadn't thought about it, but this'd make\na great ingredient for the futomaki."
+      "en": "Come to think of it, year-dried surume might make\na great ingredient for futomaki!"
     },
     {
       "index": 32,
@@ -3300,7 +3300,7 @@
       ],
       "jp": "このウサちゃんおせんべいにしよう！　…はっ！",
       "en_original": "I'll just take this Mr. Bunny Cracker. ...Huh?!",
-      "en": "I'll just take this Usa-chan Cracker. ...Huh?!"
+      "en": "I'll just take this Usa-chan Senbei. ...Huh?!"
     },
     {
       "index": 172,
@@ -3319,7 +3319,7 @@
       ],
       "jp": "うむ、やはりここはこのウサちゃんおせんべいに決まり…はっ！",
       "en_original": "This Mr. Bunny cracker's just what I'm looking for... Huh?!",
-      "en": "This Usa-chan cracker's just what I'm looking for... Huh?!"
+      "en": "This Usa-chan Senbei's just what I'm looking for... Huh?!"
     },
     {
       "index": 173,
@@ -4022,7 +4022,7 @@
       ],
       "jp": "あ！　夜桜さんがウサちゃんおせんべい食べてる！",
       "en_original": "Ah! You're eating Mr. Bunny crackers!",
-      "en": "Ah! Yozakura-san is eating Usa-chan crackers!"
+      "en": "Ah! Yozakura-san is eating Usa-chan Senbeis!"
     },
     {
       "index": 210,
@@ -4041,7 +4041,7 @@
       ],
       "jp": "ひばり、ウサちゃんおせんべい大好き！",
       "en_original": "I love Mr. Bunny crackers!",
-      "en": "I love Usa-chan crackers!"
+      "en": "I love Usa-chan Senbeis!"
     },
     {
       "index": 211,
@@ -4060,7 +4060,7 @@
       ],
       "jp": "…お前もウサちゃんおせんべいが好きなのですか？",
       "en_original": "...You too, huh?",
-      "en": "...You too, huh?"
+      "en": "...You like Usa-chan Senbei too?"
     },
     {
       "index": 212,
@@ -4079,7 +4079,7 @@
       ],
       "jp": "うんっ！　ねぇ、夜桜さん友達にならない？\nお友達になってウサちゃんおせんべいパーティーしようよ！",
       "en_original": "Yup! Hey, why don't we be friends? We can have a whole\nparty where we just see how many Mr. Bunny crackers we\ncan eat!",
-      "en": "Yup! Hey, Yozakura-san, why don't we be friends?\nWe can have a whole party where we see how many\nUsa-chan crackers we can eat!"
+      "en": "Yup! Hey, Yozakura-san, why don't we be friends?\nWe can have a whole party where we see how many\nUsa-chan Senbei we can eat!"
     },
     {
       "index": 213,
@@ -4364,7 +4364,7 @@
       ],
       "jp": "今度ウサちゃんおせんべいとキャンディーのパーティやろうね。",
       "en_original": "Next time, let's have a party. We'll\nhave Mr. Bunny crackers AND candy.",
-      "en": "Next time, let's have a party. We'll\nhave Usa-chan crackers AND candy."
+      "en": "Next time, let's have a party. We'll\nhave Usa-chan Senbeis AND candy."
     },
     {
       "index": 228,
@@ -8221,7 +8221,7 @@
       ],
       "jp": "え～いいでしょ～。みらいちゃんはよくここに来てるんでしょ？",
       "en_original": "Oh, come on! You come in here all the\ntime. You've got tons of these by now!",
-      "en": "Oh, come on, Mirai-chan! You come in here all the\ntime. You've got tons of these by now!"
+      "en": "Oh, come on, Mirai-chan! You come in here all the\ntime. You must have plenty of these by now!"
     },
     {
       "index": 431,
@@ -14206,7 +14206,7 @@
       ],
       "jp": "何がけちじゃ！　わしはこれからこのウサちゃんおせんべいを…。",
       "en_original": "Who ya callin' cheapskate?! I was just about\nto share these Mr. Bunny crackers...",
-      "en": "Who ya callin' cheapskate?! I was just about\nto share these Usa-chan crackers..."
+      "en": "Who ya callin' cheapskate?! I was just about\nto share these Usa-chan Senbeis..."
     },
     {
       "index": 746,
@@ -14567,7 +14567,7 @@
       ],
       "jp": "野菜やお肉、お魚、納豆、穀物など…\n色々なモノが入った特製スイーツです！",
       "en_original": "Sweets full of vegetables, meat,\nfish, fermented beans and grains!",
-      "en": "Sweets full of vegetables, meat,\nfish, fermented beans and grains!"
+      "en": "Sweets full of vegetables, meat,\nfish, natto and grains!"
     },
     {
       "index": 765,
@@ -21027,7 +21027,7 @@
       ],
       "jp": "楽しいね、大道寺。私、とても心がドキドキしてる。",
       "en_original": "Whoa, Daidōji! My heart's racing a mile a minute!",
-      "en": "Whoa, Daidouji! My heart's racing a mile a minute!"
+      "en": "Whoa, Daidouji! My heart's pounding!"
     },
     {
       "index": 1105,

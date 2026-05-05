@@ -751,7 +751,7 @@
       "id": 105,
       "jp": "【焔紅蓮隊】\n道元を斬り抜忍となった焔を筆頭に、\n元蛇女選抜メンバーで構成された集団。\n洞窟に隠れ住み、追跡者から逃れている。",
       "en_original": "[Homura's Crimson Squad]\nA shinobi group consisting\nof former members from the\nHebijo Academy. Led by\nHomura, who became a\nrenegade when she killed\nDōgen, they live in a cave to\nhide from their pursuers.",
-      "en": "[Homura's Crimson Squad]\nA shinobi group consisting\nof former members from the\nHebijo Academy. Led by\nHomura, who became a\nrenegade when she killed\nDougen, they live in a cave to\nhide from their pursuers."
+      "en": "[Homura Crimson Squad]\nA shinobi group consisting\nof former members from the\nHebijo Academy. Led by\nHomura, who became a\nrenegade when she killed\nDougen, they live in a cave to\nhide from their pursuers."
     },
     {
       "index": 106,
@@ -863,35 +863,35 @@
       "id": 121,
       "jp": "【禁伝忍法】\n忍の世界で使用が禁じられている忍法。\n禁止される主な理由は同士討ち、心身への反動や\n失敗のリスクが高すぎる為。",
       "en_original": "[Anathematic Ninja Art]\nA Ninja Art that is\nforbidden because of its\nrisk to allies.",
-      "en": "[Anathematic Ninja Art]\nA Ninja Art that is\nforbidden because of its\nrisk to allies."
+      "en": "[Forbidden Ninja Art]\nA Ninja Art that is\nforbidden because of its\nrisk to allies."
     },
     {
       "index": 122,
       "id": 122,
       "jp": "【深淵血塊】\n忍結界に漂う血を急激に取り込む禁伝忍法。\n戦闘能力を一時的に大幅に増幅するが、\n心身への多大な負担から廃人と化す可能性あり。",
       "en_original": "[Blood Riot]\nAn Anathematic Ninja Art\nthat absorbs blood from the\nshinobi blood barrier. It\ntemporarily increases\nstrength, but wears out the\nmind and body.",
-      "en": "[Blood Riot]\nAn Anathematic Ninja Art\nthat absorbs blood from the\nshinobi blood barrier. It\ntemporarily increases\nstrength, but wears out the\nmind and body."
+      "en": "[Blood Riot]\nA Forbidden Ninja Art\nthat absorbs blood from the\nshinobi blood barrier. It\ntemporarily increases\nstrength, but wears out the\nmind and body."
     },
     {
       "index": 123,
       "id": 123,
       "jp": "【血塊反転】\n体内に取り込んだ血を抜き出す禁伝忍法。\n術者の生命力と引き換えに発動することが出来るが、\n使い続けると死に至る。",
       "en_original": "[Blood Reverse]\nAn Anathematic Ninja Art\nthat extracts blood\nabsorbed by the body.\nPowered by consuming the\nshinobi's vitality, overuse of\nthis art can lead to death.",
-      "en": "[Blood Reverse]\nAn Anathematic Ninja Art\nthat extracts blood\nabsorbed by the body.\nPowered by consuming the\nshinobi's vitality, overuse of\nthis art can lead to death."
+      "en": "[Blood Reverse]\nA Forbidden Ninja Art\nthat extracts blood\nabsorbed by the body.\nPowered by consuming the\nshinobi's vitality, overuse of\nthis art can lead to death."
     },
     {
       "index": 124,
       "id": 124,
       "jp": "【禍魂の力】\n忌夢、紫の家系の特殊体質から生まれる秘伝忍法。\n精神力の爆発により、身体能力を数十倍に強化する。",
       "en_original": "[Root of Calamity]\nA special Secret Ninja Art\nused only by Imu and\nMurasaki's family because of\ntheir unique constitutions.\nThey are able to focus their\nmental power into an\nexplosion, making their\nbodies several times\nstronger.",
-      "en": "[Root of Calamity]\nA special Secret Ninja Art\nused only by Imu and\nMurasaki's family because of\ntheir unique constitutions.\nThey are able to focus their\nmental power into an\nexplosion, making their\nbodies several times\nstronger."
+      "en": "[Power of Calamity]\nA special Secret Ninja Art\nused only by Imu and\nMurasaki's family because of\ntheir unique constitutions.\nThey are able to focus their\nmental power into an\nexplosion, making their\nbodies several times\nstronger."
     },
     {
       "index": 125,
       "id": 125,
       "jp": "【陰陽裏重ね】\n複数の人物の秘伝忍法書を使い、\n自身を急激に強化する忍法。",
       "en_original": "[Cataclysmic Force]\nA forbidden technique that\ngathers all the Secret Ninja\nArts of other shinobi into a\nsingle person. Incredibly\ndangerous to perform, as its\nextreme power severely\ndamages the body.",
-      "en": "[Cataclysmic Force]\nA forbidden technique that\ngathers all the Secret Ninja\nArts of other shinobi into a\nsingle person. Incredibly\ndangerous to perform, as its\nextreme power severely\ndamages the body."
+      "en": "[Inyou Uragasane]\nA forbidden technique that\ngathers all the Secret Ninja\nArts of other shinobi into a\nsingle person. Incredibly\ndangerous to perform, as its\nextreme power severely\ndamages the body."
     },
     {
       "index": 126,
@@ -4391,7 +4391,7 @@
       "id": 625,
       "jp": "忍部屋に戻ります。",
       "en_original": "Ninja Room",
-      "en": "Ninja Room"
+      "en": "Shinobi Room"
     },
     {
       "index": 626,
@@ -6127,7 +6127,7 @@
       "id": 873,
       "jp": "忍部屋に戻る",
       "en_original": "Ninja Room",
-      "en": "Ninja Room"
+      "en": "Shinobi Room"
     },
     {
       "index": 874,
@@ -6757,7 +6757,7 @@
       "id": 963,
       "jp": "忍部屋に戻る",
       "en_original": "Back to Ninja Room",
-      "en": "Back to Ninja Room"
+      "en": "Back to Shinobi Room"
     },
     {
       "index": 964,
@@ -7163,14 +7163,14 @@
       "id": 1021,
       "jp": "【柳生の特徴】\n敵を行動不能にする凍結の状態異常や\nホーミング墨弾幕などを使いこなすテクニカルキャラ。\nジャンプ墨弾幕の偶数回が敵にヒットすると\n再度空中でジャンプできる特性を活かし、\n地上を這い回る奴らを凍りつかせてやろう。",
       "en_original": "[Yagyū]\nAs a more technical combatant, Yagyū's rain-based Ninja\nArts make her proficient in freezing, and thus immobilizing,\nher enemies. When her inky aerial bullets hit enemies an\neven number of times, she can launch into the air and admire\nthe view as her adversaries are frozen below. ",
-      "en": "[Yagyuu]\nAs a more technical combatant, Yagyuu's rain-based Ninja\nArts make her proficient in freezing, and thus immobilizing,\nher enemies. When her inky aerial bullets hit enemies an\neven number of times, she can launch into the air and admire\nthe view as her adversaries are frozen below. "
+      "en": "[Yagyuu]\nAs a more technical combatant, Yagyuu's rain-based attacks\nmake her proficient in freezing, and thus immobilizing, her\nenemies. When her inky aerial bullets hit enemies an even\nnumber of times, she can launch into the air and admire\nthe view as her adversaries are frozen below. "
     },
     {
       "index": 1022,
       "id": 1022,
       "jp": "【雲雀の特徴】\n空中からの連続ヒップドロップやポカポカパンチなど、\n変則的なアクションが特徴のトリッキーなキャラ。\n可愛いからって油断してる奴は感電技で動きを止め、\n威力と範囲と可愛さに優れた連続ヒップドロップで\n無防備な頭上からドッスンドッスン叩き潰してやろう。",
       "en_original": "[Hibari]\nHibari has a multitude of dastardly and downright bizarre\nattacks at her disposal, like a hip drop and a barrage of fists.\nEnemies who lower their guard due to her cuteness will be\ndazzled by her lightning-based Ninja Arts and destroyed by\nher hips of steel!",
-      "en": "[Hibari]\nHibari has a multitude of dastardly and downright bizarre\nattacks at her disposal, like a hip drop and a barrage of fists.\nEnemies who lower their guard due to her cuteness will be\ndazzled by her lightning-based Ninja Arts and destroyed by\nher hips of steel!"
+      "en": "[Hibari]\nHibari has a multitude of dastardly and downright bizarre\nattacks at her disposal, like a hip drop and a barrage of fists.\nEnemies who lower their guard due to her cuteness will be\ndazzled by her lightning attacks and destroyed by\nher hips of steel!"
     },
     {
       "index": 1023,
@@ -7254,7 +7254,7 @@
       "id": 1034,
       "jp": "【紫の特徴】\n長い髪の毛で巨大回転手裏剣を振り回し、\n禍魂の力による拒絶の波動を放つテクニカルキャラ。\n通常連閃技よりジャンプ弱攻撃の方が出が早く、\n①や②のキャンセルと組み合わせると使い勝手がいい。\n遁術で拒絶の波動を放つが他のキャラとは異なり、\n溜めた後、任意のタイミングで発動させることが可能。",
       "en_original": "[Murasaki]\nMurasaki skillfully uses a giant shuriken entangled into her\nlong hair as a weapon and intense waves of rejection thanks\nto her Root of Calamity Ninja Art. Her weak aerial attack is\nfaster than her weak ground attack, so pressing ① or ② to\ncancel and alternate between the two types makes her a\nmost efficient, capable battle artist. Her Breach Art grants\nher the ability to charge and release her waves of rejection\nwhenever she wishes rather than immediately use it. ",
-      "en": "[Murasaki]\nMurasaki skillfully uses a giant shuriken entangled into her\nlong hair as a weapon and intense waves of rejection thanks\nto her Root of Calamity Ninja Art. Her weak aerial attack is\nfaster than her weak ground attack, so pressing ① or ② to\ncancel and alternate between the two types makes her a\nmost efficient, capable battle artist. Her Breach Art grants\nher the ability to charge and release her waves of rejection\nwhenever she wishes rather than immediately use it. "
+      "en": "[Murasaki]\nMurasaki skillfully uses a giant shuriken entangled into her\nlong hair as a weapon and intense waves of rejection thanks\nto her Power of Calamity. Her weak aerial attack is\nfaster than her weak ground attack, so pressing ① or ② to\ncancel and alternate between the two types makes her a\nmost efficient, capable battle artist. Her Breach Art grants\nher the ability to charge and release her waves of rejection\nwhenever she wishes rather than immediately use it. "
     },
     {
       "index": 1035,
@@ -7275,14 +7275,14 @@
       "id": 1037,
       "jp": "【両奈の特徴】\n手数の多さと凍結属性を兼ね備えたトリッキーキャラ。\n発砲しながら高速回転する遁術は一定回数当てると\n敵を凍結させる性能を持つが技の終わり際に隙がある。\n連続回転中に①で技をキャンセルし、再度④を溜めると\nスケーターのように華麗に舞わり続けることが可能。",
       "en_original": "[Ryōna]\nWith a diverse set of moves at her disposal and a tendency\ntoward ice-based Ninja Arts, Ryōna is a uniquely graceful\nfighter. Her Breach Art shoots bullets while spinning,\nleaving enemies who get too close frozen in her wake. She is\ntemporarily rooted after the move, but if one were to press\n① to cancel the spin and immediately charge again, she can\ntheoretically forever glide like a figure skater.",
-      "en": "[Ryouna]\nWith a diverse set of moves at her disposal and a tendency\ntoward ice-based Ninja Arts, Ryouna is a uniquely graceful\nfighter. Her Breach Art shoots bullets while spinning,\nleaving enemies who get too close frozen in her wake. She is\ntemporarily rooted after the move, but if one were to press\n① to cancel the spin and immediately charge again, she can\ntheoretically forever glide like a figure skater."
+      "en": "[Ryouna]\nWith a diverse set of moves at her disposal and a tendency\ntoward ice-based attacks, Ryouna is a uniquely graceful\nfighter. Her Breach Art shoots bullets while spinning,\nleaving enemies who get too close frozen in her wake. She is\ntemporarily rooted after the move, but if one were to press\n① to cancel the spin and immediately charge again, she can\ntheoretically forever glide like a figure skater."
     },
     {
       "index": 1038,
       "id": 1038,
       "jp": "【大道寺先輩の特徴】\n圧倒的な攻撃力に加え、遠距離攻撃も持ち合わせる\n天上天下、唯我独尊、一騎当億のパワーキャラ。\n遁術や溜めジャンプ弱攻撃で火球を飛ばす事が可能。\nさらに接近戦では無類の打たれ強さと\n超越的な破壊力の溜め攻撃を武器に暴れまわれる。\n相手が誰だろうが関係なしに殴り飛ばしてやろう。",
       "en_original": "[Daidōji]\nDaidōji is a beast on the field, dominating with her Ninja\nArts and exceptionally long range. She can shoot fireballs\nwith her Breach Art and charged weak aerial attack alike.\nHer charge attacks are particularly useful in close quarters,\nwhere she systematically obliterates everything that would\ndare stand in her path. ",
-      "en": "[Daidouji-senpai]\nDaidouji is a beast on the field, dominating with her Ninja\nArts and exceptionally long range. She can shoot fireballs\nwith her Breach Art and charged weak aerial attack alike.\nHer charge attacks are particularly useful in close quarters,\nwhere she systematically obliterates everything that would\ndare stand in her path. "
+      "en": "[Daidouji-senpai]\nDaidouji is a beast on the field, dominating with\noverwhelming power and exceptional range. She can shoot\nfireballs with her Breach Art and charged weak aerial\nattacks alike. Her charge attacks are particularly useful\nin close quarters, where she systematically obliterates\neverything that would dare stand in her path. "
     },
     {
       "index": 1039,
@@ -7296,14 +7296,14 @@
       "id": 1040,
       "jp": "忍部屋で⑯、もしくは⑬を押すと\nショートカットメニューが開きます。\n各種イメージアイコンを選択することでも、\n各メニュー画面を開くことが可能です。",
       "en_original": "In the Ninja Room, press ⑯ or ⑬ to open the shortcut menu.\nSelect any icon to jump directly to other game modes or\nmenus.",
-      "en": "In the Ninja Room, press ⑯ or ⑬ to open the shortcut menu.\nSelect any icon to jump directly to other game modes or\nmenus."
+      "en": "In the Shinobi Room, press ⑯ or ⑬ to open the shortcut\nmenu. Select any icon to jump directly to other game modes\nor menus."
     },
     {
       "index": 1041,
       "id": 1041,
       "jp": "忍部屋ではキャラクターの近くで①を押すと、\n他のキャラクターに話しかけることが可能です。\n章が進むごとに会話の内容が変化するので、\n章が進んだら話しかけてみましょう。",
       "en_original": "Talk to characters around you by pressing ② in the Ninja\nRoom. As the story progresses, characters will have new\nthings to say, so be sure to talk to them again after finishing\neach chapter!",
-      "en": "Talk to characters around you by pressing ② in the Ninja\nRoom. As the story progresses, characters will have new\nthings to say, so be sure to talk to them again after finishing\neach chapter!"
+      "en": "Talk to characters around you by pressing ② in the Shinobi\nRoom. As the story progresses, characters will have new\nthings to say, so be sure to talk to them again after finishing\neach chapter!"
     },
     {
       "index": 1042,
@@ -7912,7 +7912,7 @@
       "id": 1128,
       "jp": "ゲーム中に秘伝忍法カットインが発生するかの設定です。",
       "en_original": "Toggle cut-away scenes showing ninja art animations.",
-      "en": "Toggle cut-away scenes showing ninja art animations."
+      "en": "Toggle cut-away scenes showing Secret Ninja Art cut-ins."
     },
     {
       "index": 1129,

@@ -32,7 +32,7 @@
       ],
       "jp": "きゃっ！",
       "en_original": "Ahh!",
-      "en": "Ahh!"
+      "en": "Eek!"
     },
     {
       "index": 1,
@@ -54,7 +54,7 @@
       ],
       "jp": "あ、あなたは。",
       "en_original": "...I know you!",
-      "en": "...I know you!"
+      "en": "Y-you are..."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "み、見ないでください！　\n恥ずかしい顔でごめんなさい！\r\nごめんなさいったらごめんなさい。",
       "en_original": "D-don't look at me! I'm so s-s-sorry I'm so hideous!",
-      "en": "D-don't look at me! I'm so s-s-sorry I'm so hideous!"
+      "en": "P-please don't look at me! I'm sorry for showing you\nsuch an embarrassing face! I'm sorry, I really am!"
     },
     {
       "index": 3,
@@ -120,7 +120,7 @@
       ],
       "jp": "我の顔なんて見たってなんの得にもなりません！\r\nなりませんたらなりません。",
       "en_original": "My face! It's repulsive! Just please stop looking!",
-      "en": "My face! It's repulsive! Just please stop looking!"
+      "en": "There's nothing to gain from looking at my face! Nothing\nat all!"
     },
     {
       "index": 5,
@@ -164,7 +164,7 @@
       ],
       "jp": "やっぱりバレてしまいましたか……。\r\nそうですよね。バレバレでしたよね。ですよね。",
       "en_original": "Well, looks like you found me out. How could you not? It's\nso obvious. I knew this was going to happen...",
-      "en": "Well, looks like you found me out. How could you not? It's\nso obvious. I knew this was going to happen..."
+      "en": "So you did find out... Of course. It was obvious, wasn't\nit? It was, wasn't it?"
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "でも仕方ないです。はい。仕方ないと思います。\r\nこんな不細工な顔、一度見たら忘れないですから。",
       "en_original": "I mean, come on. It's natural. You wouldn't forget a face\nthis ugly. Nobody could!",
-      "en": "I mean, come on. It's natural. You wouldn't forget a face\nthis ugly. Nobody could!"
+      "en": "It can't be helped. Yes, I suppose it can't. Once you\nsee an ugly face like mine, you never forget it."
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "い、いえ。そんなことは……。\r\n叢さんとは財閥のパーティーでお会いしたので……。",
       "en_original": "No, that's not what I'm saying. I... I saw you once at a\ncompany ball, that's all.",
-      "en": "N-no, nothing like that... I met Murakumo-san at a company\nparty..."
+      "en": "N-no, it isn't that... I met Murakumo-san at a zaibatsu\nparty..."
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "いいんです、いいんです。お気遣いは無用です。\n自分でわかってますから。\nええ、わかっていることですから。",
       "en_original": "Don't worry. You... You don't have to be nice. I kn-kn-\nknow how I look, all right? I get it!",
-      "en": "Don't worry. You... You don't have to be nice. I kn-kn-\nknow how I look, all right? I get it!"
+      "en": "It's all right, it's all right. You needn't spare my\nfeelings. I know what I look like. Yes, I know."
     },
     {
       "index": 10,
@@ -274,7 +274,7 @@
       ],
       "jp": "あ、あの、わたくしは別に……。",
       "en_original": "You don't have to be so hard on yourself...",
-      "en": "You don't have to be so hard on yourself..."
+      "en": "I-I wasn't..."
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "いえいえ。お願いですからそんなにじっくり顔を\n見ないでください。\nそんなに見られたら恥ずかしくて困ります……。",
       "en_original": "Stop STARING at me! What am I even supposed to do? I\ncan't change the way I look...",
-      "en": "Stop STARING at me! What am I even supposed to do? I\ncan't change the way I look..."
+      "en": "No, no. Please don't stare at my face so closely. It's\nembarrassing to be looked at like that..."
     },
     {
       "index": 13,
@@ -340,7 +340,7 @@
       ],
       "jp": "ごめんなさい、ごめんなさい、ごめんなさいったら、\nごめんなさい。\n我はずっとお面をつけてろってことですね。",
       "en_original": "I'm sorry. I'm very sorry. I'm terribly sorry. And when I say\nI'm sorry, I mean that I'm REALLY sorry. I know I should\nkeep my mask on at all times!",
-      "en": "I'm sorry. I'm very sorry. I'm terribly sorry. And when I say\nI'm sorry, I mean that I'm REALLY sorry. I know I should\nkeep my mask on at all times!"
+      "en": "I'm sorry, I'm sorry, I'm sorry, I really am.\nSo you're saying I should keep my mask on forever."
     },
     {
       "index": 15,
@@ -472,7 +472,7 @@
       ],
       "jp": "……さらば。",
       "en_original": "Say your prayers.",
-      "en": "Say your prayers."
+      "en": "...Farewell."
     },
     {
       "index": 21,
@@ -494,7 +494,7 @@
       ],
       "jp": "……叢さん。\r\n大狼財閥のご令嬢がどうして？",
       "en_original": "...Murakumo. Tairō Corporation's daughter. What\nhappened to you?",
-      "en": "...Murakumo-san. Heiress of the Tairou Zaibatsu. What\nhappened to you?"
+      "en": "...Murakumo-san. Why would the heiress of the Tairou\nZaibatsu...?"
     }
   ]
 }

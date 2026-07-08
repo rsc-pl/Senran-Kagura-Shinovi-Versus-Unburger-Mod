@@ -54,7 +54,7 @@
       ],
       "jp": "勝つには勝ったけど……。\r\nアタイもかなりのダメージだ。",
       "en_original": "I won... but oww, that hurt...",
-      "en": "I won... but oww, that hurt..."
+      "en": "I won, but... I took a lot of damage too."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "どうしたのですか？\r\nわしにトドメを刺さないのですか？",
       "en_original": "What's wrong, eh? You too scared to finish me off?",
-      "en": "What's wrong, eh? You too scared to finish me off?"
+      "en": "What's wrong? Aren't you going to finish me off?"
     },
     {
       "index": 3,
@@ -164,7 +164,7 @@
       ],
       "jp": "あなたは勝利を手にしたくないのですか？",
       "en_original": "Oh, don't tell me now you don't care about winnin'!",
-      "en": "Oh, don't tell me now you don't care about winnin'!"
+      "en": "Don't you want victory?"
     },
     {
       "index": 7,
@@ -274,7 +274,7 @@
       ],
       "jp": "なるほど。そういうことですか。\r\nどうもおかしいと思ったのです。",
       "en_original": "Huh. Well, that makes sense. I knew there was something\noff about you.",
-      "en": "Huh. Well, that makes sense. I knew there was something\noff about you."
+      "en": "I see. So that's it. I thought something felt strange."
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "あなたの攻撃にはあまりに殺意がない。\r\n決闘というより、まるでスポーツです。",
       "en_original": "You think it's all a sport, not a duel. You were never gonna\nkill me at all.",
-      "en": "You think it's all a sport, not a duel. You were never gonna\nkill me at all."
+      "en": "There's far too little killing intent in your attacks.\nThis is more like a sport than a duel."
     },
     {
       "index": 13,
@@ -318,7 +318,7 @@
       ],
       "jp": "そこでわざとやられたふりをして、\nあなたの真意を探ろ\rうと思ったのですが……。",
       "en_original": "That's why I took a dive. I wanted to see what you'd do.\nTruth is...",
-      "en": "That's why I took a dive. I wanted to see what you'd do.\nTruth is..."
+      "en": "So I feigned defeat to learn your true intentions,\nbut..."
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "あなたの心、完全に見切りました。",
       "en_original": "You're not even in my league.",
-      "en": "You're not even in my league."
+      "en": "I've seen through your heart completely."
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "おんどれええかげんにせぇよ。\r\n覚悟のない忍など忍ではありません。\r\nあなたは忍失格です。",
       "en_original": "Heh. A \"shinobi\" who won't kill. You don't know nothin'!\nYou're a failure.",
-      "en": "Heh. A \"shinobi\" who won't kill. You don't know nothin'!\nYou're a failure."
+      "en": "Enough already! A shinobi without resolve is no shinobi.\nYou're unfit to be one."
     },
     {
       "index": 16,
@@ -428,7 +428,7 @@
       ],
       "jp": "ふ、ふざけるな！\r\nアタイは負けてない！",
       "en_original": "Th-that's bullshit! I didn't lose!",
-      "en": "Th-that's bullshit! I didn't lose!"
+      "en": "D-don't be ridiculous! I haven't lost!"
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "今のままでは何度やっても同じこと。\r\nもう止めじゃ。",
       "en_original": "Well, you won't beat me. Not with that attitude, no matter\nwhat. We're done here.",
-      "en": "Well, you won't beat me. Not with that attitude, no matter\nwhat. We're done here."
+      "en": "As you are now, the result will be the same every time.\nI'm done."
     },
     {
       "index": 20,
@@ -472,7 +472,7 @@
       ],
       "jp": "次に戦うときまでには……ちゃんと覚悟を\n決めておいてください。",
       "en_original": "And next time...you'd better be ready to fight like a\nshinobi.",
-      "en": "And next time...you'd better be ready to fight like a\nshinobi."
+      "en": "Before we fight again... make sure you've found\nyour resolve."
     },
     {
       "index": 21,
@@ -494,7 +494,7 @@
       ],
       "jp": "相手をぶち殺す覚悟をのう。",
       "en_original": "Ready to kill. Or be killed; your choice.",
-      "en": "Ready to kill. Or be killed; your choice."
+      "en": "The resolve to kill your opponent."
     },
     {
       "index": 22,
@@ -516,7 +516,7 @@
       ],
       "jp": "では、そのときまで。\r\nじゃあの。",
       "en_original": "See you then. ",
-      "en": "See you then. "
+      "en": "Until then. Farewell."
     },
     {
       "index": 23,
@@ -538,7 +538,7 @@
       ],
       "jp": "ちきしょう……。\r\nアタイは……アタイは……。",
       "en_original": "Damn it... I didn't... I didn't...",
-      "en": "Damn it... I didn't... I didn't..."
+      "en": "Damn it... I... I..."
     }
   ]
 }

@@ -76,7 +76,7 @@
       ],
       "jp": "あなたを倒すことで、おじい様の大願が成就します。",
       "en_original": "Time to sweep you out of the way of my grandfather's\nwish.",
-      "en": "Time to sweep you out of the way of my grandfather's\nwish."
+      "en": "By defeating you, my grandfather's greatest wish\nwill be fulfilled."
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "白も黒もない、善だけの世界。\r\n皆が笑って過ごせる世界……。",
       "en_original": "A world without evil, without conflict, where all good\npeople live together in peace and happiness.",
-      "en": "A world without evil, without conflict, where all good\npeople live together in peace and happiness."
+      "en": "A world with neither white nor black, only good.\nA world where everyone can live with a smile..."
     },
     {
       "index": 4,
@@ -164,7 +164,7 @@
       ],
       "jp": "善と悪があるから争いが生まれ、争いから\n悲しみと憎しみが生まれるのです。",
       "en_original": "Good and evil cannot coexist. They're at constant war.\nAnd war breeds sorrow and hatred.",
-      "en": "Good and evil cannot coexist. They're at constant war.\nAnd war breeds sorrow and hatred."
+      "en": "Conflict is born because good and evil both exist,\nand conflict gives birth to sorrow and hatred."
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "善のみ、善だけの世界。\r\nそれこそが完全なる世界の形。",
       "en_original": "Evil has no place in a perfect world. Only good has the\nright to exist.",
-      "en": "Evil has no place in a perfect world. Only good has the\nright to exist."
+      "en": "A world of good, and good alone.\nThat is the form of a perfect world."
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "……わたしはそうは思わない。\r\n善悪の区別は必要だよ。",
       "en_original": "...I don't think so. I think you need both.",
-      "en": "...I don't think so. I think you need both."
+      "en": "...I don't think so.\nThe distinction between good and evil is necessary."
     },
     {
       "index": 9,
@@ -252,7 +252,7 @@
       ],
       "jp": "善として生きられない忍だっているんだよ。\r\nそういう人たちはどうすればいいの？",
       "en_original": "Not everyone can be good all the time, even if they want\nto be. What about them?",
-      "en": "Not everyone can be good all the time, even if they want\nto be. What about them?"
+      "en": "Some shinobi cannot live as good shinobi.\nWhat are they supposed to do?"
     },
     {
       "index": 11,
@@ -274,7 +274,7 @@
       ],
       "jp": "生きられないのなら滅ぶのみです。",
       "en_original": "They have no place in a perfect world.",
-      "en": "They have no place in a perfect world."
+      "en": "If they cannot, then they must perish."
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "生き方が合わないなら滅べなんて……。\r\nそんなの絶対におかしいよ！",
       "en_original": "So anyone who doesn't fit into YOUR utopia has to die?\nThat doesn't make any sense!",
-      "en": "So anyone who doesn't fit into YOUR utopia has to die?\nThat doesn't make any sense!"
+      "en": "Telling people to perish because their way of life\ndoesn't fit... That's absolutely wrong!"
     },
     {
       "index": 13,
@@ -384,7 +384,7 @@
       ],
       "jp": "私のじっちゃんが言っていたんだ。\r\n光と影があるからこそ世の中は成り立つって。",
       "en_original": "My grandpa told me. So there can be balance between\nthem.",
-      "en": "My grandpa told me. So there can be balance between\nthem."
+      "en": "My grandpa told me the world exists\nbecause there is both light and shadow."
     },
     {
       "index": 17,
@@ -428,7 +428,7 @@
       ],
       "jp": "この世界にはいろんな人がいるんだ。\nどっちか片方だけ\rじゃ、誰もが笑顔になんて\nならないんだよ！",
       "en_original": "There are so many different people. You going to start\npicking favorites? Force everyone else to be just like\nthem? No one'll be happy that way!",
-      "en": "There are so many different people. You going to start\npicking favorites? Force everyone else to be just like\nthem? No one'll be happy that way!"
+      "en": "There are all kinds of people in this world.\nIf only one side is allowed to exist,\nnot everyone can smile!"
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "善と悪の争いで両親を失った者に、\nその理屈が通用すると思いますか？　\n理屈では人の心は動かないのです。",
       "en_original": "My, how rich. The 'balance' between good and evil. Tell me\nwhat that 'balance' did for my parents, would you?",
-      "en": "My, how rich. The 'balance' between good and evil. Tell me\nwhat that 'balance' did for my parents, would you?"
+      "en": "Do you think that reasoning can reach people who lost\ntheir parents in the conflict between good and evil?\nLogic alone cannot move a person's heart."
     },
     {
       "index": 20,
@@ -494,7 +494,7 @@
       ],
       "jp": "四季も、美野里も、夜桜も、叢も同じです。\r\n善と悪の戦いとやらに両親を奪われました。",
       "en_original": "Shiki, Minori, Yozakura and Murakumo lost their parents\ntoo, just as I did. The very evil you defend took them all\naway!",
-      "en": "Shiki, Minori, Yozakura and Murakumo lost their parents\ntoo, just as I did. The very evil you defend took them all\naway!"
+      "en": "Shiki, Minori, Yozakura, and Murakumo are the same.\nThe battle between good and evil took their parents\nfrom them."
     },
     {
       "index": 22,
@@ -516,7 +516,7 @@
       ],
       "jp": "もうそんな悲しみを増やしてはならない！",
       "en_original": "I can NEVER let it happen again. Not to ANYONE.",
-      "en": "I can NEVER let it happen again. Not to ANYONE."
+      "en": "We must not allow that sorrow to spread any further!"
     },
     {
       "index": 23,
@@ -604,7 +604,7 @@
       ],
       "jp": "雪泉ちゃん、私は死なない！\r\n絶対に死なない！",
       "en_original": "I'm not dying for your wish, Yumi!",
-      "en": "I'm not dying for your wish, Yumi-chan!"
+      "en": "Yumi-chan, I won't die! I absolutely won't!"
     },
     {
       "index": 27,
@@ -648,7 +648,7 @@
       ],
       "jp": "きましたね！　その力、私が打ち砕きます！",
       "en_original": "That power of yours! It's time for me to destroy it!",
-      "en": "That power of yours! It's time for me to destroy it!"
+      "en": "There it is! I'll shatter that power!"
     },
     {
       "index": 29,
@@ -670,7 +670,7 @@
       ],
       "jp": "飛鳥さん！　\r\nいざ尋常に！",
       "en_original": "Prepare yourself, Asuka!",
-      "en": "Prepare yourself, Asuka-san!"
+      "en": "Asuka-san! Let us fight honorably!"
     },
     {
       "index": 30,
@@ -692,7 +692,7 @@
       ],
       "jp": "勝負！",
       "en_original": "Let's go!",
-      "en": "Let's go!"
+      "en": "Let's fight!"
     }
   ]
 }

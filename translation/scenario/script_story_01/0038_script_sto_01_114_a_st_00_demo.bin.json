@@ -32,7 +32,7 @@
       ],
       "jp": "蛇女の抜忍がいるのはここですね。",
       "en_original": "This is where the renegades hide.",
-      "en": "This is where the renegades hide."
+      "en": "This is where the Hebijo renegades are."
     },
     {
       "index": 1,
@@ -76,7 +76,7 @@
       ],
       "jp": "誰かと思ってきてみれば……。\r\n飛鳥たちにちょっかいを出した\u0007y009n02善忍じゃないか。",
       "en_original": "Well, I was wondering who might've dropped by. You're\nthe 'good' shinobi who attacked Asuka and the others.",
-      "en": "Well, I was wondering who might've dropped by. You're\nthe 'good' shinobi who attacked Asuka and the others."
+      "en": "So I came to see who it was... You're the good shinobi\nwho picked a fight with Asuka and the others."
     },
     {
       "index": 3,
@@ -120,7 +120,7 @@
       ],
       "jp": "私たち\u0007y003n04焔紅蓮隊は学校ではないが、\n団体戦ならいつでも受けてやるぞ。",
       "en_original": "We're not a school, techinically. We're \u0007y003n16Homura's Crimson\n\u0007y003n05Squad. But our team's always up for a fight.",
-      "en": "We're not a school, technically. We're \u0007y003n13Homura Crimson\n\u0007y003n05Squad. But our team's always up for a fight."
+      "en": "\u0007y003n13Homura Crimson\n\u0007y003n05Squad isn't a school, but we're always ready for a team battle."
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "……悪の存在は善を惑わします。\r\nやはり見過ごすわけにはいきません。",
       "en_original": "The existence of evil is a blight upon this world. We\ncannot possibly abide you.",
-      "en": "The existence of evil is a blight upon this world. We\ncannot possibly abide you."
+      "en": "...The existence of evil leads good astray.\nI cannot simply overlook it."
     },
     {
       "index": 6,
@@ -208,7 +208,7 @@
       ],
       "jp": "あなたと同じにしないでください。",
       "en_original": "Don't lump me in with the likes of you.",
-      "en": "Don't lump me in with the likes of you."
+      "en": "Don't compare me to you."
     },
     {
       "index": 9,
@@ -274,7 +274,7 @@
       ],
       "jp": "ほいほーい！\r\nじゃあ最初はあたしがやっちゃうよー。",
       "en_original": "Suh-weet! Let me go first!",
-      "en": "Suh-weet! Let me go first!"
+      "en": "Okay! Then I'll go first!"
     },
     {
       "index": 12,
@@ -340,7 +340,7 @@
       ],
       "jp": "あたしは四季。よろしく～。\r\n未来ちんがあたしの相手ってわけね。",
       "en_original": "I'm Shiki! Totally nice to meet you. So my opponent's\nMirairai? Like, I'm totally down with that.",
-      "en": "I'm Shiki! Totally nice to meet you. So my opponent's\nMirai-chin? Like, I'm totally down with that."
+      "en": "I'm Shiki. Nice to meet you~.\nSo Mirai-chin is my opponent."
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "な、なんなの。このギャルっぽい子は？",
       "en_original": "Wh-what? Is she some kind of valley girl?",
-      "en": "Wh-what? Is she some kind of valley girl?"
+      "en": "Wh-what is with this gyaru-looking girl?"
     },
     {
       "index": 16,
@@ -450,7 +450,7 @@
       ],
       "jp": "だって聞こえたんだからしょーがないじゃん。\r\nっていうか、\u0007y010n02悪忍の書く小説って興味あるんだけど。",
       "en_original": "Oh, I wasn't trying to eavesdrop. Just kinda curious what\nan \u0007y010n12evil shinobi's novel reads like, you know?",
-      "en": "Oh, I wasn't trying to eavesdrop. Just kinda curious what\nan \u0007y010n12evil shinobi's novel reads like, you know?"
+      "en": "I heard you, so what could I do? More importantly, I'm\ncurious about novels written by \u0007y010n12evil shinobi."
     },
     {
       "index": 20,
@@ -494,7 +494,7 @@
       ],
       "jp": "あっ、超失礼じゃない。それ。\r\nあたし、こう見えても読書家だし。",
       "en_original": "Hey, don't be all mean! I read books, like, all the time! Like\none of those bookworms, you know?",
-      "en": "Hey, don't be all mean! I read books, like, all the time! Like\none of those bookworms, you know?"
+      "en": "Hey, that's super rude! I may not look it, but I'm a reader."
     },
     {
       "index": 22,
@@ -538,7 +538,7 @@
       ],
       "jp": "毎日１冊は本読んでるしー。\r\nオールジャンルかかってこいだしー。",
       "en_original": "Y'ah! I read a book, like every day, you know. All kinds.",
-      "en": "Y'ah! I read a book, like every day, you know. All kinds."
+      "en": "I read at least one book every day. I'll take on any genre."
     },
     {
       "index": 24,
@@ -560,7 +560,7 @@
       ],
       "jp": "漫画を書く友達にもアドバイスしてるしー。\r\n関係ないけど般若心経が趣味だしー。",
       "en_original": "My friend draws comics, and I give her feedback. Also, I\nread the Heart Sutra, like, all the time. Not really a 'book'\nbook, but...you know.",
-      "en": "My friend draws comics, and I give her feedback. Also, I\nread the Heart Sutra, like, all the time. Not really a 'book'\nbook, but...you know."
+      "en": "I even give advice to a friend who draws manga.\nAnd this is unrelated, but the Heart Sutra is my hobby."
     },
     {
       "index": 25,
@@ -582,7 +582,7 @@
       ],
       "jp": "しーしーしーしー、うるさい！",
       "en_original": "Stop saying \"you know\"!",
-      "en": "Stop saying \"you know\"!"
+      "en": "Enough with all the 'and this, and that'!"
     },
     {
       "index": 26,

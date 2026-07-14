@@ -32,7 +32,7 @@
       ],
       "jp": "これでもうこりたでしょう。\r\nさあ、早く月閃に戻ってきなさい。",
       "en_original": "You learn your lesson yet? Now, come back to Gessen.",
-      "en": "You learn your lesson yet? Now, come back to Gessen."
+      "en": "You learned your lesson, didn't you?\nNow hurry back to Gessen."
     },
     {
       "index": 1,
@@ -76,7 +76,7 @@
       ],
       "jp": "\u0007y010n02悪忍でいることが居心地がいい？\r\nそんなバカな。",
       "en_original": "\"Comfortable\"? In a house of evil?! You've got to be\nkiddin' me.",
-      "en": "\"Comfortable\"? In a house of evil?! You've got to be\nkiddin' me."
+      "en": "You feel comfortable being an evil shinobi?\nThat's absurd."
     },
     {
       "index": 3,
@@ -208,7 +208,7 @@
       ],
       "jp": "いいから行ってください！\r\nわしの気持ちが変わらないうちに！",
       "en_original": "Hurry up, before I change my mind!",
-      "en": "Hurry up, before I change my mind!"
+      "en": "Just go!\nBefore I change my mind!"
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "う、うん。わかったよ。",
       "en_original": "O-okay... Thanks.",
-      "en": "O-okay... Thanks."
+      "en": "O-okay... I understand."
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "……悪が居心地がいいなど……わしには信じられぬ。",
       "en_original": "...Comfortable. Here, of all places... I find that very hard\nto believe.",
-      "en": "...Comfortable. Here, of all places... I find that very hard\nto believe."
+      "en": "...To think anyone could feel at home in evil...\nI cannot believe it."
     }
   ]
 }

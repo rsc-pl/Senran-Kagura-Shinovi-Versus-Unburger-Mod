@@ -54,7 +54,7 @@
       ],
       "jp": "しかし、こうも簡単に侵入できるとは……。\r\n\u0007y009n02善忍の学校のくせにセキュリティーが甘いようですね。",
       "en_original": "For a shinobi school of such repute, they certainly don't\ncare much for security.",
-      "en": "For a shinobi school of such repute, they certainly don't\ncare much for security."
+      "en": "We managed to get in so easily...\nSecurity seems lax for a good shinobi school."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "残念！\r\nそんなことありません！",
       "en_original": "Ha! Wrong!",
-      "en": "Ha! Wrong!"
+      "en": "Too bad! That's not true!"
     },
     {
       "index": 3,
@@ -164,7 +164,7 @@
       ],
       "jp": "私の名は雪泉。\r\n\u0007y002n07死塾月閃女学館を束ねております。",
       "en_original": "My name is Yumi. I am the Elite team leader at \u0007y002n06Gessen\n\u0007y002n14Girls' Academy.",
-      "en": "My name is Yumi. I am the Elite team leader at \u0007y002n06Gessen\n\u0007y002n14Girls' Academy."
+      "en": "My name is Yumi. I lead \u0007y002n06Gessen \u0007y002n14Girls' Academy."
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "私は飛鳥。\r\n\u0007y000n04半蔵学院の選抜チームの一員だよ。",
       "en_original": "I'm Asuka. I'm one of the Elite members around here.",
-      "en": "I'm Asuka. I'm one of the Elite members around here."
+      "en": "I'm Asuka. I'm one of Hanzou Academy's elite members."
     },
     {
       "index": 8,
@@ -274,7 +274,7 @@
       ],
       "jp": "今日はあくまでご挨拶に伺ったまでですから。",
       "en_original": "Today, we've simply come to issue the challenge. Nothing\nmore.",
-      "en": "Today, we've simply come to issue the challenge. Nothing\nmore."
+      "en": "We've only come to introduce ourselves today."
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "なんじゃつまらんのう！\r\n出し惜しみはいかんぞ、出し惜しみは！",
       "en_original": "Aw, come on! No sense holdin' back! You've come an awful\nlong way, after all!",
-      "en": "Aw, come on! No sense holdin' back! You've come an awful\nlong way, after all!"
+      "en": "How boring! Don't hold back! Don't hold back!"
     },
     {
       "index": 13,
@@ -362,7 +362,7 @@
       ],
       "jp": "とうとう始まるんじゃな！\r\n史上初、同じ\u0007y009n02善忍同士の戦いが！",
       "en_original": "Ha! Finally, here we go! The first official battle between\n\u0007y009n12good shinobi in history!",
-      "en": "Ha! Finally, here we go! The first official battle between\n\u0007y009n12good shinobi in history!"
+      "en": "At last! The first battle in history between fellow\n\u0007y009n12good shinobi!"
     },
     {
       "index": 16,
@@ -384,7 +384,7 @@
       ],
       "jp": "姿を見せなさい！\r\nこの変態老人！",
       "en_original": "Show yourself, you filthy old man!",
-      "en": "Show yourself, you filthy old man!"
+      "en": "Show yourself, you perverted old man!"
     },
     {
       "index": 17,
@@ -406,7 +406,7 @@
       ],
       "jp": "……変態老人。\r\nひどい言い方だけど事実だから返す言葉がないよ。",
       "en_original": "\"Filthy old...\" Well, yeah, I guess that is Grandpa for you.\nIt's mean, but...fair.",
-      "en": "\"Filthy old...\" Well, yeah, I guess that is Grandpa for you.\nIt's mean, but...fair."
+      "en": "\"Perverted old man\"... That's harsh, but it's true, so I\ncan't argue."
     },
     {
       "index": 18,
@@ -428,7 +428,7 @@
       ],
       "jp": "雪泉ちゃん、そんなにワシの姿が見たいか？\r\nどうやらワシの魅力にメロメロのようじゃの？",
       "en_original": "You really want to see me, Yumi? You're attracted to my\nmusk, are you?",
-      "en": "You really want to see me, Yumi-chan? You're attracted to my\nmusk, are you?"
+      "en": "You want to see me that badly, Yumi-chan? Have you fallen\nfor my charms?"
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "ふ、ふざけないでください！",
       "en_original": "S-stop toying with me!",
-      "en": "S-stop toying with me!"
+      "en": "D-don't be ridiculous!"
     },
     {
       "index": 20,
@@ -494,7 +494,7 @@
       ],
       "jp": "むっ。\r\n飛鳥さん、私に同調しないでください。",
       "en_original": "Asuka. Don't pretend we're on the same side.",
-      "en": "Asuka-san. Don't pretend we're on the same side."
+      "en": "Asuka-san, don't agree with me."
     },
     {
       "index": 22,
@@ -516,7 +516,7 @@
       ],
       "jp": "べ、別に同調したわけじゃなくて、思ったことを\n言ったまでだよ。",
       "en_original": "I-It's not like I'm TRYING to agree with you! We're just\nboth in agreement here.",
-      "en": "I-It's not like I'm TRYING to agree with you! We're just\nboth in agreement here."
+      "en": "I-I wasn't agreeing with you. I was only saying what I\nthought."
     },
     {
       "index": 23,
@@ -648,7 +648,7 @@
       ],
       "jp": "えっ？　あんなちっちゃい子が忍なの？\r\nどう見ても子供みたいなのに……。",
       "en_original": "Huh? That little kid's a shinobi? How old is she?",
-      "en": "Huh? That little kid's a shinobi? How old is she?"
+      "en": "Huh? That little girl is a shinobi? She looks just like a\nchild..."
     },
     {
       "index": 29,
@@ -868,7 +868,7 @@
       ],
       "jp": "……だって。",
       "en_original": "What do you expect?",
-      "en": "What do you expect?"
+      "en": "...But..."
     },
     {
       "index": 39,
@@ -978,7 +978,7 @@
       ],
       "jp": "……ひばり、同じレベルになってるぞ。",
       "en_original": "You both present very convincing arguments.",
-      "en": "You both present very convincing arguments."
+      "en": "...Hibari, you're acting just like her."
     },
     {
       "index": 44,
@@ -1044,7 +1044,7 @@
       ],
       "jp": "ひばりちゃん、泣いても許さないんだから！",
       "en_original": "And I'm not going to forgive you even if you cry, Hibari!",
-      "en": "And I'm not going to forgive you even if you cry, Hibari-chan!"
+      "en": "Hibari-chan, I won't go easy on you even if you cry!"
     }
   ]
 }

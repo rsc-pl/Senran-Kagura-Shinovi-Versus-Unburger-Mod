@@ -162,7 +162,7 @@
       ],
       "jp": "\u0007v1836283黒影「知りたければオレについてこい。お前を忍にしてやる」▽\n\n私はなんの迷いもなく、もう一度、大きく頷いた。▽\n\nすると老人は微かな笑みを浮かべた。□",
       "en_original": "\u0007v1836283\"If you really want to know, then come with me. I'll make you a\nshinobi.\"▽\n\nI nodded again, without any hesitation.□",
-      "en": "\u0007v1836283\"If you really want to know, then come with me. I'll make you a\nshinobi.\"▽\n\nI nodded again, without any hesitation.□"
+      "en": "\u0007v1836283\"If you really want to know, then come with me.\nI'll make you a\nshinobi.\"▽\n\nI nodded again without any hesitation. The old man gave a\nfaint\nsmile.□"
     },
     {
       "index": 6,
@@ -267,7 +267,7 @@
       ],
       "jp": "私が修行に耐えることができたのは、両親と同じように\n忍になりたいと思ったからだ。▽\n\n忍になれば両親の死の理由がわかる。\r\n死んだ理由がはっきりすれば、復讐する相手も見つかるに\n違いない。▽\n\r\nだから、少しでも早く忍になりたい。ならなければならない。\r□",
       "en_original": "I survived only through my own sheer will...my singular desire\nto become a shinobi.▽\n\nIf I succeeded, I knew I could find out why my parents died.\nWho killed them. Where those people are now. When they\nsleep.▽\n\nMy only goal in life was to become a shinobi as quickly as\npossible. Of course, that was then.□",
-      "en": "I survived only through my own sheer will...my singular desire\nto become a shinobi.▽\n\nIf I succeeded, I knew I could find out why my parents died.\nWho killed them. Where those people are now. When they\nsleep.▽\n\nMy only goal in life was to become a shinobi as quickly as\npossible. Of course, that was then.□"
+      "en": "I endured the training because I wanted to become a\nshinobi like\nmy parents.▽\n\nIf I became a shinobi, I could learn why they died. Once I\nknew,\nI would surely find the person responsible and take my\nrevenge.▽\n\nI wanted—needed—to become a shinobi as soon as possible.□"
     },
     {
       "index": 9,
@@ -409,7 +409,7 @@
       ],
       "jp": "一体、いつになったら修行は再開するのだろう。\r▽\n\nその頃の私はいつもふてくされた顔をしていたに違いない。\r□",
       "en_original": "I constantly wondered when he would see reason and let me\ntrain again.▽\n\nI must have been very unpleasant to be around back then.□",
-      "en": "I constantly wondered when he would see reason and let me\ntrain again.▽\n\nI must have been very unpleasant to be around back then.□"
+      "en": "When would he let me resume training?▽\n\nI must have worn a sullen expression all the time back\nthen.□"
     },
     {
       "index": 15,
@@ -441,7 +441,7 @@
       ],
       "jp": "私が草原で山菜を摘んでいると、ふいに頬に冷たいものが\n押し当てられた。▽\n\r\n\u0007v1835831雪泉「きゃ」\r▽\n\n私が小さな声を上げると、後ろにおじい様が立っていた。\r□",
       "en_original": "One day, when I was picking wild grass in a field, I suddenly\nfelt something cold pressed against my cheek.▽\n\n\u0007v1835831\"Ahh!\"▽\n\nI cried out a little and found my grandfather standing behind\nme.□",
-      "en": "One day, when I was picking wild grass in a field, I suddenly\nfelt something cold pressed against my cheek.▽\n\n\u0007v1835831\"Ahh!\"▽\n\nI cried out a little and found my grandfather standing behind\nme.□"
+      "en": "One day, while I was gathering wild mountain vegetables in\na\nfield, something cold was suddenly pressed against my\ncheek.▽\n\n\u0007v1835831\"Ah!\"▽\n\nI let out a small cry and found my grandfather standing\nbehind\nme.□"
     },
     {
       "index": 16,
@@ -547,7 +547,7 @@
       ],
       "jp": "\u0007v1836289黒影「力をつけて強くなれば全てが解決すると思っている」▽\n\n\u0007v1835832雪泉「……強ければなんでもできます」▽\n\n口を尖らせて言うと、おじい様は私の頭を、\nポンと叩いた。□",
       "en_original": "\u0007v1836289\"You think you can solve anything just by growing strong\nenough.\"▽\n\n\u0007v1835832\"That's what power is! You get enough of it, you can do what\nyou want.\"▽\n\nMy lips must have been so pouty as I said that. He reached\ndown and patted me on the head.□",
-      "en": "\u0007v1836289\"You think you can solve anything just by growing strong\nenough.\"▽\n\n\u0007v1835832\"That's what power is! You get enough of it, you can do what\nyou want.\"▽\n\nMy lips must have been so pouty as I said that. He reached\ndown and patted me on the head.□"
+      "en": "\u0007v1836289\"You think everything will be solved if you gain\nenough power.\"▽\n\n\u0007v1835832\"...If you're strong, you can do anything.\"▽\n\nI answered with a pout, and my grandfather gently patted\nmy\nhead.□"
     },
     {
       "index": 19,
@@ -589,7 +589,7 @@
       ],
       "jp": "\u0007v1836290黒影「この世は強さだけでは解決しないことばかりだ」\r▽\n\n\u0007v1835833雪泉「そうでしょうか？」\r▽\n\n私がすぐに反論すると、おじい様は薄く笑って腰を上げた。\r\nそして、小太刀を抜くと低く構えた。\r□",
       "en_original": "\u0007v1836290\"Some problems can't be solved with raw power, no matter\nhow much of it you have.\"▽\n\n\u0007v1835833\"Really?\"▽\n\nHe cracked a smile and stood up. Then he drew his kodachi and\ntook a battle stance.□",
-      "en": "\u0007v1836290\"Some problems can't be solved with raw power, no matter\nhow much of it you have.\"▽\n\n\u0007v1835833\"Really?\"▽\n\nHe cracked a smile and stood up. Then he drew his kodachi and\ntook a battle stance.□"
+      "en": "\u0007v1836290\"This world is full of things that strength alone\ncannot solve.\"▽\n\n\u0007v1835833\"Is that so?\"▽\n\nWhen I immediately objected, my grandfather smiled faintly\nand\nstood. Then he drew his kodachi (short sword) and took a\nlow\nstance.□"
     },
     {
       "index": 20,
@@ -801,7 +801,7 @@
       ],
       "jp": "身に付けたこの大きな力を何に使うべきなのか。\r\n私はそんなことを真剣に考えるようになった。\r▽\n\n両親の復讐という個人的な恨みではなく、大きな理想を\n実現するために力を使いたかった。□",
       "en_original": "As my power grew, I considered how to use it. What to use it\nfor.▽\n\nAvenging my parents seemed petty and personal. No; I wanted\nto use my strength for a greater ideal.□",
-      "en": "As my power grew, I considered how to use it. What to use it\nfor.▽\n\nAvenging my parents seemed petty and personal. No; I wanted\nto use my strength for a greater ideal.□"
+      "en": "I began seriously considering what I should use this great\npower\nfor.▽\n\nI wanted to use it to realize a great ideal, not for a\npersonal\ngrudge such as avenging my parents.□"
     },
     {
       "index": 27,
@@ -877,7 +877,7 @@
       ],
       "jp": "だから私は飛鳥さんが許せない。\r▽\n\n悪に近付く善が許せない。\r\nそこにはなんの理想も信念も感じられないからだ。▽\n\r\nくだらない善なら悪同様に滅ぼすのみ。\r□",
       "en_original": "That is why I cannot tolerate Asuka.▽\n\nShe calls herself 'good,' but keeps company with evil. That is a\nweakness of character, a failure of moral courage. And if I\nlooked the other way, I'd be just as guilty.▽\n\nWhen I burn away evil, I'll throw her false goodness into the\nfire.□",
-      "en": "That is why I cannot tolerate Asuka-san.▽\n\nShe calls herself 'good,' but keeps company with evil. That is a\nweakness of character, a failure of moral courage. And if I\nlooked the other way, I'd be just as guilty.▽\n\nWhen I burn away evil, I'll throw her false goodness into the\nfire.□"
+      "en": "That is why I cannot forgive Asuka-san.▽\n\nI cannot forgive good that draws close to evil. I sense no\nideal\nor conviction in it.▽\n\nIf her good is so hollow, I will destroy it just as I\nwould evil.□"
     },
     {
       "index": 30,
@@ -899,7 +899,7 @@
       ],
       "jp": "これは孫対孫の対決なんて生易しいものではない。\r▽\n\n\n孫対孫の戦争なのだ。□",
       "en_original": "This is no simple family grudge between us.▽\n\nThis is a war that transcends generations.□",
-      "en": "This is no simple family grudge between us.▽\n\nThis is a war that transcends generations.□"
+      "en": "This isn't merely a contest between granddaughters.▽\n\nThis is a war between granddaughters.□"
     }
   ]
 }

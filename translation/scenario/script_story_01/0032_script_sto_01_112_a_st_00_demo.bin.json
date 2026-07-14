@@ -54,7 +54,7 @@
       ],
       "jp": "いえ、帰ります。\r\nわたしは帰ります。",
       "en_original": "N-no, I have to go home... I definitely have to go home.",
-      "en": "N-no, I have to go home... I definitely have to go home."
+      "en": "No... I'm going home.\nI'm going home."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "だめだよー！！\r\nまだカエルさんも鳴いてないのに帰っちゃだめ！",
       "en_original": "Nuh-uh! I didn't hear any froggies croak to tell you it's\ntime to hop away!",
-      "en": "Nuh-uh! I didn't hear any froggies croak to tell you it's\ntime to hop away!"
+      "en": "No! The frogs haven't even croaked yet, so you can't go\nhome!"
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "……ゲロゲロ。\r\nカエルが鳴いたようなので帰ります。",
       "en_original": "Um... Ribbit-ribbit-ribbit. ...There, they croaked. Time to\ngo.",
-      "en": "Um... Ribbit-ribbit-ribbit. ...There, they croaked. Time to\ngo."
+      "en": "...Ribbit, ribbit.\nThere. A frog croaked, so I'm going home."
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "あっ！　カエルさんのモノマネ？\r\nみのりもやるー！",
       "en_original": "Oh, you're playing froggie? I wanna play!",
-      "en": "Oh, you're playing froggie? Minori wants to play too!"
+      "en": "Oh! Are you imitating a frog?\nMinori will do it too!"
     },
     {
       "index": 5,
@@ -406,7 +406,7 @@
       ],
       "jp": "もー、わがままなんだから！\r\nだったら、人形遊びは終わり！",
       "en_original": "Argh, you're so selfish! Fine, no more playing dolls!",
-      "en": "Argh, you're so selfish! Fine, no more playing dolls!"
+      "en": "Geez, you're so selfish!\nFine, we're done playing with dolls!"
     },
     {
       "index": 18,

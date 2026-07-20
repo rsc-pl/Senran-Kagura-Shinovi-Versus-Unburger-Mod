@@ -54,7 +54,7 @@
       ],
       "jp": "こんなよくわからない人に負けるなんて……。",
       "en_original": "Can't believe I lost to such a nitwit...",
-      "en": "Can't believe I lost to such a nitwit..."
+      "en": "I can't believe I lost to someone I can't make heads or tails of..."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "よくわからないとは失礼やな。\r\nわしのどんなところがよくわからんのや？",
       "en_original": "Hey, don't be rude. How am I a nitwit?",
-      "en": "Hey, don't be rude. How am I a nitwit?"
+      "en": "That's rude.\nWhat exactly is so hard to understand about me?"
     },
     {
       "index": 3,
@@ -142,7 +142,7 @@
       ],
       "jp": "やはりよく言われますか。\r\nそれで仲間と連携がとれているのですか？",
       "en_original": "See? I'm not the only one. How do you even work with\nyour team?",
-      "en": "See? I'm not the only one. How do you even work with\nyour team?"
+      "en": "So people do tell you that.\nCan you coordinate properly with your teammates?"
     },
     {
       "index": 6,
@@ -252,7 +252,7 @@
       ],
       "jp": "サンキュー。ありがとな。",
       "en_original": "Much obliged.",
-      "en": "Much obliged."
+      "en": "Thank you.\nI appreciate it."
     },
     {
       "index": 11,
@@ -296,7 +296,7 @@
       ],
       "jp": "……って、やっぱりおかしな会話になってるんですけ\nど……。",
       "en_original": "...Though...wait...what the hell am I saying...?",
-      "en": "...Though...wait...what the hell am I saying...?"
+      "en": "...And yet...this conversation has gotten strange again..."
     }
   ]
 }

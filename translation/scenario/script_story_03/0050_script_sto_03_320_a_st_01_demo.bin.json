@@ -32,7 +32,7 @@
       ],
       "jp": "私は蛇女を辞めて、\u0007y011n02妖魔との戦いに参戦する。\r\nそれが私の選んだ道だ。",
       "en_original": "I'm leaving Hebijo to join the fight against \u0007y011n04yōma. That is\nthe path I've chosen.",
-      "en": "I'm leaving Hebijo to join the fight against \u0007y011n04Yōma. That is\nthe path I've chosen."
+      "en": "I'm leaving Hebijo to join the fight against \u0007y011n04Youma. That is\nthe path I've chosen."
     },
     {
       "index": 1,
@@ -142,7 +142,7 @@
       ],
       "jp": "ただ、勝ち残ってきた者とは、\u0007y011n02妖魔を倒すために、共に\r\n行動したいと思っている。",
       "en_original": "Whoever emerges the victor, she will be the one I would\nlike to work with to defeat that \u0007y011n04yōma.",
-      "en": "Whoever emerges the victor, she will be the one I would\nlike to work with to defeat that \u0007y011n04Yōma."
+      "en": "Whoever emerges the victor, she will be the one I would\nlike to work with to defeat that \u0007y011n04Youma."
     },
     {
       "index": 6,
@@ -318,7 +318,7 @@
       ],
       "jp": "見た目は元通りになっても、内情が酷くなっては仕方あ\r\nりません。",
       "en_original": "It may not look different on the outside, but it is where it\ncounts. Don't forget that.",
-      "en": "It may not look different on the outside, but it is where it\ncounts. Don't forget that."
+      "en": "Even if the school looks the same again, it's no use if things\ninside have only gotten worse."
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "全くその通りだ。\r\n\u0007y011n02妖魔を戦争の道具に使うなど、許すわけにはいかん。",
       "en_original": "You're absolutely right. Using that \u0007y011n04yōma as a tool of war\nis...unforgivable.",
-      "en": "You're absolutely right. Using that \u0007y011n04Yōma as a tool of war\nis...unforgivable."
+      "en": "You're absolutely right. Using that \u0007y011n04Youma as a tool of war\nis...unforgivable."
     },
     {
       "index": 15,
@@ -428,7 +428,7 @@
       ],
       "jp": "蛇女から逃げた忍が揃って未練がましい。\r\n情けない奴らだ。",
       "en_original": "You ex-Hebijo renegades don't know when to give up, do\nyou? How pitiful...",
-      "en": "You ex-Hebijo renegades don't know when to give up, do\nyou? How pitiful..."
+      "en": "All of you who fled Hebijo are shamelessly clinging to it.\nHow pathetic."
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "道元に洗脳されていいように使われている方が情けない\r\nさ。お前の意思はどこにいった！",
       "en_original": "You're one to talk! How does it feel to be completely\nunder Dōgen's control? Do you have ANY self-respect?\nAny sense of free will?!",
-      "en": "You're one to talk! How does it feel to be completely\nunder Dougen's control? Do you have ANY self-respect?\nAny sense of free will?!"
+      "en": "You're the pathetic one, letting Dougen brainwash and use you!\nWhat happened to your own will?!"
     },
     {
       "index": 20,
@@ -472,7 +472,7 @@
       ],
       "jp": "道元はお前を\u0007y011n02妖魔を呼び出すためのエサだとしか思って\r\nいないのだぞ！",
       "en_original": "Dōgen sees nothing in you but bait for \u0007y011n04yōma!",
-      "en": "Dougen sees nothing in you but bait for \u0007y011n04Yōma!"
+      "en": "Dougen sees nothing in you but bait for \u0007y011n04Youma!"
     },
     {
       "index": 21,
@@ -494,7 +494,7 @@
       ],
       "jp": "ふん。\r\n寝言は寝て言うがいい。",
       "en_original": "Hmph. Save your breath. You might need it later.",
-      "en": "Hmph. Save your breath. You might need it later."
+      "en": "Hmph. Talk nonsense in your sleep."
     },
     {
       "index": 22,
@@ -802,7 +802,7 @@
       ],
       "jp": "あなたは自分のことなど省みず、人に優しく接するので\r\nしょう！？",
       "en_original": "You disregard yourself in favor of others!",
-      "en": "You disregard yourself in favor of others!"
+      "en": "You treat others kindly without giving any thought to yourself,\ndon't you?!"
     },
     {
       "index": 36,
@@ -824,7 +824,7 @@
       ],
       "jp": "そして、突然、目の前からいなくなるのよ！\r\n残された者のことなど考えずに！",
       "en_original": "And then without a word, they just go, right out from\nunder you! Without ever once thinking about who they\nleft behind!",
-      "en": "And then without a word, they just go, right out from\nunder you! Without ever once thinking about who they\nleft behind!"
+      "en": "And then you suddenly disappear, without thinking of the people\nyou leave behind!"
     },
     {
       "index": 37,
@@ -846,7 +846,7 @@
       ],
       "jp": "そんなの勝手すぎると思わないの！？",
       "en_original": "It's self-centered, to the highest order! Surely you can see\nthat too!",
-      "en": "It's self-centered, to the highest order! Surely you can see\nthat too!"
+      "en": "Don't you think that's far too selfish?!"
     },
     {
       "index": 38,
@@ -912,7 +912,7 @@
       ],
       "jp": "お前を見てるとお姉ちゃんのことを思い出す！",
       "en_original": "You remind me of my sister, damn it!",
-      "en": "You remind me of onee-chan, damn it!"
+      "en": "Looking at you reminds me of onee-chan!"
     },
     {
       "index": 41,
@@ -934,7 +934,7 @@
       ],
       "jp": "お姉ちゃん？　道元に洗脳されていても、家族のことは\r\n覚えているんですね。",
       "en_original": "Sister? Brainwashed by Dōgen or no, it's good to see you\nstill have it in you to think of your family...",
-      "en": "onee-chan? Even after Dougen brainwashed you, you still\nremember your family..."
+      "en": "Onee-chan? Even under Dougen's brainwashing, you still\nremember your family..."
     },
     {
       "index": 42,
@@ -956,7 +956,7 @@
       ],
       "jp": "くそっ！\r\nだまれだまれだまれ！",
       "en_original": "Goddamn it, shut up! Shut up! Shut up! SHUT THE HELL UP!!",
-      "en": "Goddamn it, shut up! Shut up! Shut up! SHUT THE HELL UP!!"
+      "en": "Damn it! Shut up, shut up, shut up!"
     },
     {
       "index": 43,
@@ -1044,7 +1044,7 @@
       ],
       "jp": "わかりました。行き場のない思いなら、わたくしが全力\r\nで受け止めてあげましょう！",
       "en_original": "Okay. If there's something you don't want to remember\nhere, I'll be sure to put it right out of your mind!",
-      "en": "Okay. If there's something you don't want to remember\nhere, I'll be sure to put it right out of your mind!"
+      "en": "Very well. If those feelings have nowhere to go, I'll take them\nall on at full strength!"
     }
   ]
 }

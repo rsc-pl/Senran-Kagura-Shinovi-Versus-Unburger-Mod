@@ -252,7 +252,7 @@
       ],
       "jp": "ハンバーグ！　ステーキ！　カレーライス！\r\n寿司！　すき焼き！　焼き魚定食！",
       "en_original": "Hamburg steak! Filet mignon! Curry rice! Sushi! Sukiyaki!\nBroiled fish, with all the trimmings!",
-      "en": "Hamburg steak! Filet mignon! Curry rice! Sushi! Sukiyaki!\nBroiled fish, with all the trimmings!"
+      "en": "Hamburg steak! Steak! Curry rice!\nSushi! Sukiyaki! A grilled fish set meal!"
     },
     {
       "index": 11,
@@ -362,7 +362,7 @@
       ],
       "jp": "うそだ！\r\nじゅるじゅるいってるじゃないか！",
       "en_original": "Oh, come on! Just admit it! The floor is soaked with your\nslobber!",
-      "en": "Oh, come on! Just admit it! The floor is soaked with your\nslobber!"
+      "en": "That's a lie!\nYou're drooling as you say it!"
     },
     {
       "index": 16,
@@ -384,7 +384,7 @@
       ],
       "jp": "焔ちゃん、落ち着いてください。\r\nいくら空腹だからといって取り乱しすぎですよ。",
       "en_original": "Please calm down, Homura. Just because you're hungry\ndoesn't mean you have to be so confrontational!",
-      "en": "Please calm down, Homura-chan. Just because you're hungry\ndoesn't mean you have to be so confrontational!"
+      "en": "Please calm down, Homura-chan.\nYou're getting far too worked up just because you're hungry."
     },
     {
       "index": 17,
@@ -450,7 +450,7 @@
       ],
       "jp": "それはそうなんだが……腹が減っては戦ができん。\r\nなんとかならないものだろうか？",
       "en_original": "I hear what you're saying, but this food just isn't filling.\nAnd you can't fight on an empty stomach! Isn't there\nanything we can do?",
-      "en": "I hear what you're saying, but this food just isn't filling.\nAnd you can't fight on an empty stomach! Isn't there\nanything we can do?"
+      "en": "That is true, but you cannot fight on an empty stomach.\nIsn't there something we can do?"
     },
     {
       "index": 20,
@@ -560,7 +560,7 @@
       ],
       "jp": "みなさんのお財布を預かっている身としては、簡単には\r\n負けられません。",
       "en_original": "As I have full control over everyone's wallet, I will not\nlose so easily!",
-      "en": "As I have full control over everyone's wallet, I will not\nlose so easily!"
+      "en": "As the one entrusted with everyone's money, I can't let you\nwin that easily!"
     },
     {
       "index": 25,

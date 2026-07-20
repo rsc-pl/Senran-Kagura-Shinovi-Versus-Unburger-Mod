@@ -32,7 +32,7 @@
       ],
       "jp": "忘れもしない。\r\nあれは小学校３年生の夏休みのことだった。\r▽\n\n真っ青な空に浮かぶ入道雲を眺めながら、\nボクは雅緋と草むらに寝転がり、溜め息ばかり\nついていた。□",
       "en_original": "I'll never forget that day in the summer of the third grade.▽\n\nMiyabi and I lay in the grass, watching all the fluffy clouds\nwander across the blue sky. And we each let out a long sigh at\nthe same time.□",
-      "en": "I'll never forget that day in the summer of the third grade.▽\n\nMiyabi and I lay in the grass, watching all the fluffy clouds\nwander across the blue sky. And we each let out a long sigh at\nthe same time.□"
+      "en": "I'll never forget.\nIt was during summer vacation in third grade.▽\n\nMiyabi and I lay in the grass, gazing at the towering clouds in\nthe deep blue sky and letting out one sigh after another.□"
     },
     {
       "index": 1,
@@ -73,7 +73,7 @@
       ],
       "jp": "\u0007v1902263忌夢「なんかつまらないな」\r▽\n\nボクは雅緋の方を向くと、唇を尖らせながら言った。\r▽\n\n\u0007v1902264忌夢「もう忍者ごっこはつまらないよ」□",
       "en_original": "\u0007v1902263\"I'm bored.\"▽\n\nI turned my head toward Miyabi and puffed up my cheeks.▽\n\n\u0007v1902264\"I'm tired of this, and I'm tired of playing shinobi.\"□",
-      "en": "\u0007v1902263\"I'm bored.\"▽\n\nI turned my head toward Miyabi and puffed up my cheeks.▽\n\n\u0007v1902264\"I'm tired of this, and I'm tired of playing shinobi.\"□"
+      "en": "\u0007v1902263\"I'm bored.\"▽\n\nI turned toward Miyabi and said with a pout.▽\n\n\u0007v1902264\"I'm tired of playing ninja already.\"□"
     },
     {
       "index": 2,
@@ -95,7 +95,7 @@
       ],
       "jp": "ボクのお父さんは当時現役の\u0007y010n02悪忍で、\n雅緋のお父さんとコンビを組んで任務にあたっていた。▽\n\nその娘である以上、２人の武勇伝は耳に入ってくる。\nボクも忍者ごっこではなく、早く本物の忍となって、\n危険な任務に挑んでみたかった。□",
       "en_original": "My father was an active \u0007y010n12evil shinobi and worked together\nwith Miyabi's father on missions.▽\n\nBeing their daughters and hearing their stories, we wanted to\nbecome real shinobi and brave those same dangerous missions\nourselves.□",
-      "en": "My father was an active \u0007y010n12evil shinobi and worked together\nwith Miyabi's father on missions.▽\n\nBeing their daughters and hearing their stories, we wanted to\nbecome real shinobi and brave those same dangerous missions\nourselves.□"
+      "en": "My father was an active \u0007y010n12evil shinobi at the time and\nworked missions alongside Miyabi's father.▽\n\nAs their daughters, we were always hearing tales of their exploits.\nI wanted to stop playing ninja, become a real shinobi as soon as\npossible, and take on dangerous missions myself.□"
     },
     {
       "index": 3,
@@ -146,7 +146,7 @@
       ],
       "jp": "\u0007v1902265忌夢「ねえ、本当の忍者ごっこしようよ？」\r▽\n\n\u0007v1901912雅緋「本当の忍者ごっこ？」\r▽\n\n\u0007v1902266忌夢「そう。ただの忍者ごっこじゃない。\n　　　お父さんたちみたいに、ちゃんとした武器を持って、\n　　　危ないところでやるんだ」\r▽\n\nボクの提案に雅緋の瞳が輝いた。\r□",
       "en_original": "\u0007v1902265\"Hey, I know... Let's play REAL shinobi!\"▽\n\n\u0007v1901912\"What do you mean, 'real shinobi'?\"▽\n\n\u0007v1902266\"We'll borrow our dads' weapons and go have our own\ndangerous mission!\"▽\n\nThe idea put a sparkle in Miyabi's eyes.□",
-      "en": "\u0007v1902265\"Hey, I know... Let's play REAL shinobi!\"▽\n\n\u0007v1901912\"What do you mean, 'real shinobi'?\"▽\n\n\u0007v1902266\"We'll borrow our dads' weapons and go have our own\ndangerous mission!\"▽\n\nThe idea put a sparkle in Miyabi's eyes.□"
+      "en": "\u0007v1902265\"Hey, why don't we play ninja for real?\"▽\n\n\u0007v1901912\"What do you mean, 'for real'?\"▽\n\n\u0007v1902266\"Instead of ordinary make-believe, we'll use real weapons like\nour dads and do it somewhere dangerous.\"▽\n\nMiyabi's eyes lit up at my suggestion.□"
     },
     {
       "index": 4,
@@ -168,7 +168,7 @@
       ],
       "jp": "ボクたちは実家の忍蔵に侵入し、本物の忍道具を調達すると、\r\n近所の裏山へと入っていった。\r▽\n\nそこは絶対に行ってはいけないと、両親に口を酸っぱくして\r\n言われていた場所だった。\r□",
       "en_original": "We each snuck into our home's shinobi room and grabbed an\narmful of real weapons. Once we were ready, we met up and\nheaded for the nearby mountain.▽\n\nThe mountain our parents had heavily warned us never to go\nnear under any circumstances.□",
-      "en": "We each snuck into our home's shinobi room and grabbed an\narmful of real weapons. Once we were ready, we met up and\nheaded for the nearby mountain.▽\n\nThe mountain our parents had heavily warned us never to go\nnear under any circumstances.□"
+      "en": "We broke into the shinobi storehouses at our homes and gathered\nreal shinobi tools, then headed into the mountain behind our\nneighborhood.▽\n\nOur parents had repeatedly warned us never to go there.□"
     },
     {
       "index": 5,
@@ -232,7 +232,7 @@
       ],
       "jp": "うっそうとした山道を進んでも、\nまるで怖いとは思わなかった。▽\n\n本物の手裏剣やクナイを持っているだけで、\n物凄く自分が強くなったような気がしていた。□",
       "en_original": "No matter how dense the mountain path became, we felt no\nfear.▽\n\nWe were armed to the teeth with real shuriken and kunai.\nNothing could stop us.□",
-      "en": "No matter how dense the mountain path became, we felt no\nfear.▽\n\nWe were armed to the teeth with real shuriken and kunai.\nNothing could stop us.□"
+      "en": "Even as the mountain path grew dense, we weren't scared at all.▽\n\nJust holding real shuriken and kunai made us feel incredibly\nstrong.□"
     },
     {
       "index": 7,
@@ -296,7 +296,7 @@
       ],
       "jp": "武器を構えながら、２人で木々の間を走り回った。▽\n\n一騎打ちなど言葉だけで、実際は落ち葉を投げたり、\n木に登ったりするだけだ。▽\n\nどんなに立派な武器を持ったところで、\n結局やることはいつもの忍者ごっこと同じだった。□",
       "en_original": "We readied our weapons, started dashing back and forth\nbetween the trees, and...▽\n\n...in the end, we 'dueled' each other with thrown leaves and\npracticed our climbing and leaping from branch to branch,\nlaughing all the while.▽\n\nThough we had prepared ahead of time with real weapons, we\nwere children, after all. As soon as it was time to play shinobi,\nwe'd long stopped caring whether what we were playing with\nwas the real thing or not.□",
-      "en": "We readied our weapons, started dashing back and forth\nbetween the trees, and...▽\n\n...in the end, we 'dueled' each other with thrown leaves and\npracticed our climbing and leaping from branch to branch,\nlaughing all the while.▽\n\nThough we had prepared ahead of time with real weapons, we\nwere children, after all. As soon as it was time to play shinobi,\nwe'd long stopped caring whether what we were playing with\nwas the real thing or not.□"
+      "en": "We ran between the trees with our weapons at the ready.▽\n\nThough we called it a duel, all we really did was throw leaves\nand climb trees.▽\n\nNo matter how fine the weapons we carried, in the end it was no\ndifferent from our usual game of ninja.□"
     },
     {
       "index": 9,
@@ -446,7 +446,7 @@
       ],
       "jp": "ボクたちが呆然としていると、\n黒い塊は奇声を上げて突っ込んできた。▽\r\n\r\nボクは死ぬ。\r\nこの化け物に殺される。\r▽\n\nあまりの恐怖にボクは目を閉じることしかできなかった。□",
       "en_original": "We were still frozen in shock when it roared and charged us.▽\n\nI knew what was next: We were going to die. That monster\nwas going to kill us.▽\n\nMy body locked up in terror. All I could do was squeeze my\neyes shut.□",
-      "en": "We were still frozen in shock when it roared and charged us.▽\n\nI knew what was next: We were going to die. That monster\nwas going to kill us.▽\n\nMy body locked up in terror. All I could do was squeeze my\neyes shut.□"
+      "en": "We stood frozen as the black mass let out a strange cry and\ncharged at us.▽\n\nI was going to die.\nThis monster was going to kill me.▽\n\nI was so terrified that all I could do was close my eyes.□"
     },
     {
       "index": 14,
@@ -610,7 +610,7 @@
       ],
       "jp": "今度は忍者ごっこじゃない。\r\n下手したら命を落とす可能性があるほどの\n厳しい訓練だった。\r▽\n\nまだ子供だったボクたちが耐えられたのは、\n強くなるという明確な目的があったからだろう。□",
       "en_original": "No more games. The training we endured since that day was\ndeadly if either of us made a single mistake.▽\n\nAll that got us through it was our singularity of purpose.□",
-      "en": "No more games. The training we endured since that day was\ndeadly if either of us made a single mistake.▽\n\nAll that got us through it was our singularity of purpose.□"
+      "en": "This time it wasn't make-believe.\nThe training was so harsh that one mistake could cost us our lives.▽\n\nWe were still children, but we endured it because we had a clear\ngoal: to become strong.□"
     },
     {
       "index": 21,
@@ -676,7 +676,7 @@
       ],
       "jp": "\u0007y009n02善忍の\u0007y005n03忍学生を待ち伏せして殲滅するという、\n蛇女の任務中の\rことだった。▽\n\r\n突然、\u0007y011n02妖魔たちが襲ってきて、\n雅緋は禁法である\u0007y020n04深淵血塊を発\r動して\n迎え撃った。□",
       "en_original": "It happened while we were both on a mission to ambush and\neliminate \u0007y009n12good shinobi \u0007y005n08students.▽\n\nAll of a sudden, a \u0007y011n04yōma attacked. Miyabi had to retaliate with\n\u0007y020n10Blood Riot.□",
-      "en": "It happened while we were both on a mission to ambush and\neliminate \u0007y009n12good shinobi \u0007y005n08students.▽\n\nAll of a sudden, a \u0007y011n04Yōma attacked. Miyabi had to retaliate with\n\u0007y020n10Blood Riot.□"
+      "en": "It happened during a Hebijo mission to ambush and eliminate\n\u0007y009n12good shinobi \u0007y005n08students.▽\n\nSuddenly, several \u0007y011n04Youma attacked. Miyabi activated the\nforbidden art \u0007y020n10Blood Riot to fight them.□"
     },
     {
       "index": 24,
@@ -698,7 +698,7 @@
       ],
       "jp": "\u0007y020n04深淵血塊が発動した雅緋は、\n恐怖すら感じる強さだった。▽\n\nしかし、肉体も精神も制御不能になり、\n妖魔を追い払ったあとも延々と暴れ続けた。▽\n\nこのまま放っておけば、雅緋は死ぬまで暴れるだろう。□",
       "en_original": "Empowered by her \u0007y020n10Blood Riot, she became an unstoppable\nberserker. Even the yōma had to retreat.▽\n\nBut 'unstoppable' meant exactly that. Even with the demon\ngone, she kept on thrashing and screaming.▽\n\nShe looked ready to pull herself apart, as if she might break\nher own spine.□",
-      "en": "Empowered by her \u0007y020n10Blood Riot, she became an unstoppable\nberserker. Even the Yōma had to retreat.▽\n\nBut 'unstoppable' meant exactly that. Even with the demon\ngone, she kept on thrashing and screaming.▽\n\nShe looked ready to pull herself apart, as if she might break\nher own spine.□"
+      "en": "With \u0007y020n10Blood Riot active, Miyabi was so powerful that even I\nwas afraid.▽\n\nBut she lost control of both body and mind and continued rampaging\nlong after driving the Youma away.▽\n\nIf left alone, she would keep rampaging until she died.□"
     },
     {
       "index": 25,
@@ -796,7 +796,7 @@
       ],
       "jp": "\u0007v1902271忌夢「そうだ。\u0007y021n04血塊反転だ！」\r▽\n\nまだ実際に試したことのない\u0007y019n04禁伝忍法だが、\n成功すれば、侵蝕した血の力を開放することができる。\r□",
       "en_original": "\u0007v1902271\"That's it. \u0007y021n13Blood Reverse!\"▽\n\nIt's one of the \u0007y019n22Anathematic Ninja Arts. I'd never tried it\nbefore, but if I succeeded, I could stop the excess blood flow\nand cut off the source of her anger.□",
-      "en": "\u0007v1902271\"That's it. \u0007y021n13Blood Reverse!\"▽\n\nIt's one of the \u0007y019n22Forbidden Ninja Arts. I'd never tried it\nbefore, but if I succeeded, I could stop the excess blood flow\nand cut off the source of her anger.□"
+      "en": "\u0007v1902271\"That's it. \u0007y021n13Blood Reverse!\"▽\n\nIt was a \u0007y019n22Forbidden Ninja Art I had never actually attempted,\nbut if it succeeded, it could release the power of the blood that\nhad consumed her.□"
     },
     {
       "index": 29,
@@ -850,7 +850,7 @@
       ],
       "jp": "ボクの手から放たれた力が、雅緋の全身から血を抜き、\n忍血塊を収縮させていく。▽\r\n\r\nしかし、雅緋の暴走は一向に治まらない。\r□",
       "en_original": "With the power from my hand, I drew the excess blood from\nMiyabi and watched it dissipate in the air.▽\n\nBut Miyabi didn't stop.□",
-      "en": "With the power from my hand, I drew the excess blood from\nMiyabi and watched it dissipate in the air.▽\n\nBut Miyabi didn't stop.□"
+      "en": "The power released from my hand drew the blood out of Miyabi's\nentire body, causing the shinobi blood mass to contract.▽\n\nBut Miyabi's rampage showed no sign of stopping.□"
     },
     {
       "index": 31,
@@ -936,7 +936,7 @@
       ],
       "jp": "\u0007v1902274忌夢「くそおおおおおっ！」▽\n\nボクのせいで雅緋はお母さんを失った。▽\n\nそのとき許してくれた恩を\nボクは返さなければならないんだ。□",
       "en_original": "\u0007v1902274\"YEEEAAAUGH!!\"▽\n\nIt was because of me that Miyabi lost her mother.▽\n\nI had to save her life to be forgiven.□",
-      "en": "\u0007v1902274\"YEEEAAAUGH!!\"▽\n\nIt was because of me that Miyabi lost her mother.▽\n\nI had to save her life to be forgiven.□"
+      "en": "\u0007v1902274\"Damn iiiit!\"▽\n\nMiyabi lost her mother because of me.▽\n\nI had to repay the kindness she showed by forgiving me then.□"
     },
     {
       "index": 34,
@@ -1000,7 +1000,7 @@
       ],
       "jp": "\u0007v1902276忌夢「あああああっ！」\r▽\n\nボクが最後の力を振り絞ると、忍血塊が消失し、\n雅緋は力なく地面に倒れた。\r□",
       "en_original": "\u0007v1902276\"AAAHHH!!\"▽\n\nI squeezed out the last of my strength. The blood completely\ndisappeared as Miyabi collapsed to the ground.□",
-      "en": "\u0007v1902276\"AAAHHH!!\"▽\n\nI squeezed out the last of my strength. The blood completely\ndisappeared as Miyabi collapsed to the ground.□"
+      "en": "\u0007v1902276\"AAAHHH!!\"▽\n\nWhen I squeezed out the last of my strength, the shinobi blood\nmass vanished and Miyabi collapsed weakly to the ground.□"
     },
     {
       "index": 36,
@@ -1041,7 +1041,7 @@
       ],
       "jp": "\u0007v1902277忌夢「……や、やった」▽\n\n雅緋を想う気持ちの強さが、高難度の\u0007y019n04禁伝忍法を\n成功させたのだ。▽\n\n\u0007v1902278忌夢「……雅緋」▽\n\nボクは雅緋の元へと駆け寄った。\n雅緋は意識を失っていたが、ちゃんと呼吸をしていた。□",
       "en_original": "\u0007v1902277\"...I-I did it.\"▽\n\nThe highly difficult \u0007y019n21Anathematic Ninja Art had succeeded.\nWhat I had in my heart for Miyabi, that's what saw it through.▽\n\n\u0007v1902278\"...Miyabi!\"▽\n\nI staggered over to her. She was unconscious, but still\nbreathing.□",
-      "en": "\u0007v1902277\"...I-I did it.\"▽\n\nThe highly difficult \u0007y019n21Forbidden Ninja Art had succeeded.\nWhat I had in my heart for Miyabi, that's what saw it through.▽\n\n\u0007v1902278\"...Miyabi!\"▽\n\nI staggered over to her. She was unconscious, but still\nbreathing.□"
+      "en": "\u0007v1902277\"...I-I did it.\"▽\n\nThe strength of my feelings for Miyabi had allowed me to perform\nsuch a difficult \u0007y019n21Forbidden Ninja Art.▽\n\n\u0007v1902278\"...Miyabi!\"▽\n\nI ran to her. Miyabi was unconscious, but she was breathing.□"
     },
     {
       "index": 37,
@@ -1095,7 +1095,7 @@
       ],
       "jp": "しかし、事件はこれでは終わらなかった。\r▽\n\n\u0007y020n04深淵血塊の後遺症で、雅緋は雅緋でなくなった。\r□",
       "en_original": "But that wasn't the end of the story.▽\n\nShe paid the price for using \u0007y020n10Blood Riot. It clouded her mind and\nbroke her will. Miyabi was no longer Miyabi.□",
-      "en": "But that wasn't the end of the story.▽\n\nShe paid the price for using \u0007y020n10Blood Riot. It clouded her mind and\nbroke her will. Miyabi was no longer Miyabi.□"
+      "en": "But that wasn't the end of the incident.▽\n\nThe aftereffects of \u0007y020n10Blood Riot left Miyabi no longer herself.□"
     },
     {
       "index": 39,
@@ -1117,7 +1117,7 @@
       ],
       "jp": "目を開いて意識はあるものの、\nなんの反応も示さないのだ。▽\n\n急に戻るかもしれないし、一生このままかもしれない、と\n医師の説明もはっきりしなかった。□",
       "en_original": "She was still aware, but she showed no signs of response. She\ndidn't speak, or walk, or smile.▽\n\nThe doctor couldn't say whether she'd recover quickly or stay\nin that state forever.□",
-      "en": "She was still aware, but she showed no signs of response. She\ndidn't speak, or walk, or smile.▽\n\nThe doctor couldn't say whether she'd recover quickly or stay\nin that state forever.□"
+      "en": "Her eyes were open and she was conscious, but she showed no\nresponse at all.▽\n\nThe doctor could not say whether she might suddenly recover or\nremain that way for the rest of her life.□"
     },
     {
       "index": 40,
@@ -1139,7 +1139,7 @@
       ],
       "jp": "そして私立蛇女子学園も、\nこの事件を機に\u0007y001n07秘立蛇女子学園と名を変え、\n再建された。▽\n\r\nまるで昨日までの出来事が夢だったかのように、\nボクたち自身も、ボクたちの周囲も、\n全てが大きく変わってしまったのだ。□",
       "en_original": "After that tragedy, Hebijo Private Girls' Academy was rebuilt\nand renamed \u0007y001n33Hebijo Clandestine Girls' Academy.▽\n\nEverything around me changed. It felt like Miyabi and I didn't\nmatter anymore.□",
-      "en": "After that tragedy, Hebijo Private Girls' Academy was rebuilt\nand renamed \u0007y001n33Hebijo Clandestine Girls' Academy.▽\n\nEverything around me changed. It felt like Miyabi and I didn't\nmatter anymore.□"
+      "en": "After this incident, Hebijo Private Girls' Academy was rebuilt and\nrenamed \u0007y001n33Hebijo Clandestine Girls' Academy.▽\n\nAs though everything up to the day before had been a dream,\nboth we and everything around us had changed completely.□"
     },
     {
       "index": 41,
@@ -1183,7 +1183,7 @@
       ],
       "jp": "幸いなことに蛇女から少し離れた場所に療養所があった。\r\nそこで、ボクは雅緋と２人きりで生活することにした。\r▽\n\n魂の抜けた人形のような雅緋の身体を洗い、\n口を開けさせて消化のいいものを食べさせた。▽\n\r\n夜中になると何かに怯え、震える雅緋を抱きしめて寝た。\r□",
       "en_original": "Luckily, there was a nursing home away from Hebijo. Miyabi\nand I moved there together.▽\n\nI kept her clean and fed her soft, nutritious foods.▽\n\nSome nights, she'd grow frightened, and I'd hold her trembling\nbody while we slept.□",
-      "en": "Luckily, there was a nursing home away from Hebijo. Miyabi\nand I moved there together.▽\n\nI kept her clean and fed her soft, nutritious foods.▽\n\nSome nights, she'd grow frightened, and I'd hold her trembling\nbody while we slept.□"
+      "en": "Fortunately, there was a convalescent facility some distance from\nHebijo. Miyabi and I went to live there alone together.▽\n\nI washed Miyabi's body, limp like a soulless doll, opened her mouth,\nand fed her food that was easy to digest.▽\n\nAt night, I slept holding her whenever she trembled in fear of\nsomething.□"
     },
     {
       "index": 43,
@@ -1227,7 +1227,7 @@
       ],
       "jp": "そして、それは雅緋が怨楼血によって復活した今も\n変わらない。▽\n\r\n雅緋のために。\r\nボクの全ては雅緋のために。\r▽\n\nそれがボクの生きる道なのだ。□",
       "en_original": "And she still is. Having her back on her feet now doesn't\nchange that.▽\n\nIt's all for Miyabi. Everything I do, everything I am, is for\nMiyabi.▽\n\nThat's the path I've chosen for my life.□",
-      "en": "And she still is. Having her back on her feet now doesn't\nchange that.▽\n\nIt's all for Miyabi. Everything I do, everything I am, is for\nMiyabi.▽\n\nThat's the path I've chosen for my life.□"
+      "en": "And that remains unchanged even now, after Orochi revived Miyabi.▽\n\nFor Miyabi.\nEverything I am is for Miyabi.▽\n\nThat is the path I have chosen in life.□"
     }
   ]
 }

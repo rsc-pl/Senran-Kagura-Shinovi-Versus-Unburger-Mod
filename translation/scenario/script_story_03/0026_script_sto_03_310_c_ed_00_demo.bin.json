@@ -120,7 +120,7 @@
       ],
       "jp": "……我も強くならないとね。\r\nあなたに負けないぐらい。",
       "en_original": "...I must become stronger. Stronger than you.",
-      "en": "...I must become stronger. Stronger than you."
+      "en": "...I need to become stronger too.\nStrong enough not to lose to you."
     },
     {
       "index": 5,
@@ -208,7 +208,7 @@
       ],
       "jp": "戦う前に約束したからね。\r\n大狼さんは我の言うことなら聞いてくれるはず……。",
       "en_original": "I promised you before the battle. Mr. Tairō may listen to\nme.",
-      "en": "I promised you before the battle. Tairou-san may listen to\nme."
+      "en": "We made a promise before the battle.\nTairou-san should listen to me..."
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "……叢ちゃんと大狼はどういう関係なのですか？",
       "en_original": "...What's your relationship with him?",
-      "en": "...What is the relationship between Murakumo-chan and Tairou?"
+      "en": "...What is your relationship with Tairou?"
     },
     {
       "index": 10,
@@ -362,7 +362,7 @@
       ],
       "jp": "ええ。",
       "en_original": "Okay!",
-      "en": "Okay!"
+      "en": "Yes."
     }
   ]
 }

@@ -32,7 +32,7 @@
       ],
       "jp": "\u0007v4456511私は飛鳥と別れ、アジトへと戻る道を歩いた。\r▽\n\n\u0007v4456512飛鳥と全力でぶつかりあえた。\n勝った負けたに関係なく、満ち足りた気分だった。□",
       "en_original": "\u0007v4456511After I part with Asuka, I head home.▽\n\n\u0007v4456512I showed her everything I've got. Win or lose, that's all I've\never wanted.□",
-      "en": "\u0007v4456511After I part with Asuka, I head home.▽\n\n\u0007v4456512I showed her everything I've got. Win or lose, that's all I've\never wanted.□"
+      "en": "\u0007v4456511After I part with Asuka, I walk the road back to our hideout.▽\n\n\u0007v4456512I was able to clash with her at full strength. Win or lose, I felt\ncompletely fulfilled.□"
     },
     {
       "index": 1,
@@ -54,7 +54,7 @@
       ],
       "jp": "\u0007v4456513全力でぶつかりあうということは難しいもので、\nなかなか実現\rするものではない。▽\n\r\n\u0007v4456514まず相手と自分のパワーやテクニックの均衡が\n取れている必要があるが、それだけではない。\r□",
       "en_original": "\u0007v4456513It's harder than you might think to fight someone at full\npower.▽\n\n\u0007v4456514First of all, your power and technique have to be at the same\nlevel at your opponent's, but that's not all.□",
-      "en": "\u0007v4456513It's harder than you might think to fight someone at full\npower.▽\n\n\u0007v4456514First of all, your power and technique have to be at the same\nlevel at your opponent's, but that's not all.□"
+      "en": "\u0007v4456513It is harder than one might think to clash with someone at full\nstrength.▽\n\n\u0007v4456514First, your power and technique must be balanced with your\nopponent's—but that alone is not enough.□"
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "\u0007v4456515こいつにならば全てをぶつけられる。\n\n全てをさらけ出せる。\n\nそう思える相手でなければ成立しにくいものなのだ。□",
       "en_original": "\u0007v4456515You need an opponent who makes you feel you can fight at full\nstretch and give everything you've got.\n\nOnly when you have that certain perfect match can you really\ngo full-tilt at them.□",
-      "en": "\u0007v4456515You need an opponent who makes you feel you can fight at full\nstretch and give everything you've got.\n\nOnly when you have that certain perfect match can you really\ngo full-tilt at them.□"
+      "en": "\u0007v4456515You also need an opponent you feel you can give everything to—\nsomeone you can lay your whole self bare before.\n\nWithout that, a true all-out clash is difficult.□"
     },
     {
       "index": 3,
@@ -186,7 +186,7 @@
       ],
       "jp": "\n\n\n\n\u0007m\u0007h05.00\n\u0007v4456601これより続く物語は、忍学校で日々鍛錬を重ねる、\n少女たちの戦いの軌跡……。\u0007w170\n\n\u0007m\n\u0007v4456602そう。\r\nそれは彼女たちの生きている証明である。\r\u0007p130□",
       "en_original": "\n\n\n\u0007m\n\u0007v4456601And so our story continues. Each of these girls has chosen the\nPath of the Shinobi. They hone their skills and discipline each\nday, living their lives through their many great struggles.\u0007w040\n\n\u0007m\n\u0007v4456602And thus they prove that for this moment, they are alive.\u0007p130□",
-      "en": "\n\n\n\u0007m\n\u0007v4456601And so our story continues. Each of these girls has chosen the\nPath of the Shinobi. They hone their skills and discipline each\nday, living their lives through their many great struggles.\u0007w040\n\n\u0007m\n\u0007v4456602And thus they prove that for this moment, they are alive.\u0007p130□"
+      "en": "\n\n\n\u0007m\n\u0007v4456601The story that follows traces the battles of girls who train day\nafter day at shinobi schools.\u0007w040\n\n\u0007m\n\u0007v4456602Yes. It is proof that they are alive.\u0007p130□"
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "\n\n\n\n\n\n\u0007m\u0007h05.00\n\u0007v4456603少女たちは、紅蓮の戦いの果てに、\n真影の先に何を得て、何を\r失うのか。\u0007p240\r□",
       "en_original": "\n\n\n\n\u0007m\n\u0007v4456603What awaits the shinobi girls beyond their struggles? What\nwill they find hiding in the dark? Are they aware of what they\nstand to gain? What they stand to lose?\u0007p150\n□",
-      "en": "\n\n\n\n\u0007m\n\u0007v4456603What awaits the shinobi girls beyond their struggles? What\nwill they find hiding in the dark? Are they aware of what they\nstand to gain? What they stand to lose?\u0007p150\n□"
+      "en": "\n\n\n\n\n\u0007m\n\u0007v4456603At the end of the crimson battle, beyond the true shadow, what\nwill the girls gain, and what will they lose?\u0007p150\n□"
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "\n\n\n\n\n\n\u0007m\u0007h06.00\n\u0007v4456604それはまだ誰もわからない。\u0007p100",
       "en_original": "\n\n\n\n\n\n\u0007m\n\u0007v4456604Who knows what trials lie in the shadows ahead?\u0007p100",
-      "en": "\n\n\n\n\n\n\u0007m\n\u0007v4456604Who knows what trials lie in the shadows ahead?\u0007p100"
+      "en": "\n\n\n\n\n\u0007m\n\u0007v4456604No one knows yet.\u0007p100"
     }
   ]
 }

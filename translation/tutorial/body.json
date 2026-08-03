@@ -113,7 +113,7 @@
       "context_title_en": "The Mission Menu",
       "jp": "訓練では基本動作などの\n各種アクションのチュートリアルを行えます。",
       "en_original": "If you're not quite ready to dive into the story, the Training\nField is ideal for both new recruits to get a handle on\ncombat one step at a time or for veterans to hone their\nskills. ",
-      "en": "If you're not quite ready to dive into the story, the Training\nField is ideal for both new recruits to get a handle on\ncombat one step at a time or for veterans to hone their\nskills. ",
+      "en": "Training lets you practice tutorials for basic controls and\nother actions.",
       "mapping": "mapped"
     },
     {
@@ -178,7 +178,7 @@
       "context_title_en": "The Training Select Screen",
       "jp": "自由訓練では訓練の条件を設定せず、\nプレイヤーの自由に様々なアクションを試すことができます。",
       "en_original": "In free training, you can practice your selected character's\nmoves freely.",
-      "en": "In free training, you can practice your selected character's\nmoves freely.",
+      "en": "In free training, no conditions are imposed, allowing you to\nfreely try out a variety of actions.",
       "mapping": "mapped"
     },
     {
@@ -217,7 +217,7 @@
       "context_title_en": "The Shinobi Dōjō",
       "jp": "『番付表』を選択すると、\nプレイヤーの対戦戦績ランキングを確認できます。",
       "en_original": "Selecting \"Honor Roll\" shows other players' scores.",
-      "en": "Selecting \"Honor Roll\" shows other players' scores.",
+      "en": "Selecting \"Honor Roll\" displays rankings based on players'\nmatch records.",
       "mapping": "mapped"
     },
     {
@@ -243,7 +243,7 @@
       "context_title_en": "Patch Version Warning",
       "jp": "アップデートパッチが配信された場合、\n同じバージョンのパッチを当ててあるプレイヤー同士でしか\n対戦することができなくなります。",
       "en_original": "If a new patch should be released, you may find yourself able\nto play only with players who are on the same version as\nyou.",
-      "en": "If a new patch should be released, you may find yourself able\nto play only with players who are on the same version as\nyou.",
+      "en": "If an update patch is released, you can only play against\nplayers who have installed the same patch version.",
       "mapping": "mapped"
     },
     {
@@ -269,7 +269,7 @@
       "context_title_en": "Patch Version Warning",
       "jp": "最新版のパッチが配信された場合は\n即座にパッチを当ててください。",
       "en_original": "Whenever a new patch is released, it is recommended that\nyou install it as soon as possible.",
-      "en": "Whenever a new patch is released, it is recommended that\nyou install it as soon as possible.",
+      "en": "When the latest patch is released, install it immediately.",
       "mapping": "mapped"
     },
     {
@@ -477,7 +477,7 @@
       "context_title_en": "Match Rules",
       "jp": "このルールでは敵の衣装を破壊すると加点される、\n『衣装破壊ポイント』の量を競います。",
       "en_original": "In this mode, players need to tear off all their opponents'\nclothes for points.",
-      "en": "In this mode, players need to tear off all their opponents'\nclothes for points.",
+      "en": "In this mode, players compete for Clothing Damage Points,\nwhich are awarded for destroying opponents' outfits.",
       "mapping": "mapped"
     },
     {
@@ -516,7 +516,7 @@
       "context_title_en": "Match Rules",
       "jp": "『ふわふわパンツ』はステージに降ってくる物のほか、\n他プレイヤーを攻撃して奪うことも可能です。",
       "en_original": "You can collect Skimpy Undies from the heavens, or you can\nmug other players for the lingerie they've gathered thus far.",
-      "en": "You can collect Skimpy Undies from the heavens, or you can\nmug other players for the lingerie they've gathered thus far.",
+      "en": "You can collect Skimpy Undies as they fall onto the stage,\nor attack other players to steal the pairs they have collected.",
       "mapping": "mapped"
     },
     {
@@ -568,7 +568,7 @@
       "context_title_en": "The Dressing Room",
       "jp": "『更衣室』では衣装や『装飾（アクセサリー）』の着脱が可能です。\n装備品の一覧画面で⑫/⑬を押すとキャラクターの交代、\n③を押すとキャラクターを全画面表示にできます。\n全画面表示時にはタッチ操作などが可能です。",
       "en_original": "Customize your character's outfit in the \"Dressing Room.\"\nPress ⑫ or ⑬ on the equipment screen to change characters,\nand ③ to display the character in full screen mode (allowing\nfor \"enhanced interaction\" with her).",
-      "en": "Customize your character's outfit in the \"Dressing Room.\"\nPress ⑫ or ⑬ on the equipment screen to change characters,\nand ③ to display the character in full screen mode (allowing\nfor \"enhanced interaction\" with her).",
+      "en": "In the \"Dressing Room,\" you can equip and remove outfits and\naccessories. Press ⑫ or ⑬ on the equipment screen to change\ncharacters, and ③ to enter full-screen mode. Touch controls\nand other interactions are available in full-screen mode.",
       "mapping": "mapped"
     },
     {
@@ -581,7 +581,7 @@
       "context_title_en": "The Dressing Room",
       "jp": "リストを選択中は⑫/⑬でカテゴリを切り替えることが可能です。\n装飾を装備した際に④で装飾の位置調整が可能です。",
       "en_original": "On the list of equippable items, you may press ⑫ or ⑬ to\nchange categories. When equipping an accessory, you will\nhave the ability to adjust its size and position.",
-      "en": "On the list of equippable items, you may press ⑫ or ⑬ to\nchange categories. When equipping an accessory, you will\nhave the ability to adjust its size and position.",
+      "en": "While selecting from a list, press ⑫ or ⑬ to switch categories.\nAfter equipping an accessory, press ④ to adjust its position.",
       "mapping": "mapped"
     },
     {
@@ -594,7 +594,7 @@
       "context_title_en": "The Dressing Room",
       "jp": "⑯で衣装のお気に入りセットメニューを開くことが可能です。\n衣装や装飾の気に入った組み合わせを登録したり、\n即座に組み合わせごと装着することが可能です。",
       "en_original": "You can open your list of favorite clothing sets by pressing\n⑯. Always register your favorite sets so you can put them\non at a moment's notice!",
-      "en": "You can open your list of favorite clothing sets by pressing\n⑯. Always register your favorite sets so you can put them\non at a moment's notice!",
+      "en": "Press ⑯ to open the favorite outfit set menu. You can register\nfavorite outfit and accessory combinations or equip an entire\nsaved combination instantly.",
       "mapping": "mapped"
     },
     {
@@ -659,7 +659,7 @@
       "context_title_en": "The Store",
       "jp": "下着おみくじは『銭』を使って、\nおみくじを引くことで新しい下着が当たるミニゲームです。",
       "en_original": "The Lingerie Lottery is a game that uses zeni \nto score you some new lingerie. ",
-      "en": "The Lingerie Lottery is a game that uses zeni \nto score you some new lingerie. ",
+      "en": "The Lingerie Lottery is a minigame where you spend zeni to\ndraw a fortune and win new lingerie.",
       "mapping": "mapped"
     },
     {
@@ -685,7 +685,7 @@
       "context_title_en": "The Character Screen",
       "jp": "③で各キャラクターの能力を確認することが可能で、\n④で各キャラクターの技表を確認することができます。",
       "en_original": "You can check a character's stats by pressing ③ or view a\ntech list for that character by pressing ④. ",
-      "en": "You can check a character's stats by pressing ③ or view a\ntech list for that character by pressing ④. ",
+      "en": "You can check a character's stats by pressing ③ or view a\nMove List for that character by pressing ④. ",
       "mapping": "mapped"
     },
     {
@@ -750,7 +750,7 @@
       "context_title_en": "Strategic Analysis: Asuka",
       "jp": "地面潜りワープ奇襲",
       "en_original": "Six Weeks of Winter",
-      "en": "Six Weeks of Winter",
+      "en": "Burrowing Warp Ambush",
       "mapping": "mapped"
     },
     {
@@ -763,7 +763,7 @@
       "context_title_en": "Strategic Analysis: Ikaruga",
       "jp": "スピードによる攪乱戦法",
       "en_original": "Flash Step",
-      "en": "Flash Step",
+      "en": "High-Speed Disruption",
       "mapping": "mapped"
     },
     {
@@ -776,7 +776,7 @@
       "context_title_en": "Strategic Analysis: Ikaruga",
       "jp": "居合斬撃飛ばし",
       "en_original": "Slash Wave",
-      "en": "Slash Wave",
+      "en": "Ranged Iai Slash",
       "mapping": "mapped"
     },
     {
@@ -789,7 +789,7 @@
       "context_title_en": "Strategic Analysis: Katsuragi",
       "jp": "攻撃中はスーパーアーマー２倍",
       "en_original": "Double Super Combat Armor",
-      "en": "Double Super Combat Armor",
+      "en": "Double Super Armor While Attacking",
       "mapping": "mapped"
     },
     {
@@ -854,7 +854,7 @@
       "context_title_en": "Strategic Analysis: Hibari",
       "jp": "忍兎感電ガード(忍兎が出ているあいだは無敵)",
       "en_original": "Ninto Electric Guard",
-      "en": "Nintou Electric Guard",
+      "en": "Nintou Electric Guard (Invincible While Active)",
       "mapping": "mapped"
     },
     {
@@ -867,7 +867,7 @@
       "context_title_en": "Strategic Analysis: Homura",
       "jp": "火傷属性持ち",
       "en_original": "Fire Elemental",
-      "en": "Fire Elemental",
+      "en": "Inflicts Burn",
       "mapping": "mapped"
     },
     {
@@ -932,7 +932,7 @@
       "context_title_en": "Combos",
       "jp": "タイミングよくボタンを組み合わせることで\n『連閃攻撃（コンボ攻撃）』を繰り出すことができます。",
       "en_original": "Successful chaining is based on the timing of your button\npresses.",
-      "en": "Successful chaining is based on the timing of your button\npresses.",
+      "en": "Combine attack buttons with proper timing to perform combo\nattacks.",
       "mapping": "mapped"
     },
     {
@@ -945,7 +945,7 @@
       "context_title_en": "Combos",
       "jp": "『連閃ルート（コンボルート）』は\n　ポーズ画面の『技表』で確認出来ます。\n『昇段（レベルアップ）』によって\n　新しい技を習得することが可能です。",
       "en_original": "You can check your selected character's \"tech list\" in the\npause menu. New moves are unlocked by raising that\ncharacter's level.",
-      "en": "You can check your selected character's \"tech list\" in the\npause menu. New moves are unlocked by raising that\ncharacter's level.",
+      "en": "You can check your selected character's Move List in the\npause menu. New moves are unlocked by raising that\ncharacter's level.",
       "mapping": "mapped"
     },
     {
@@ -984,7 +984,7 @@
       "context_title_en": "Combos",
       "jp": "遁術にはキャラクターごとに性能が異なり、\n敵との距離を一瞬で詰める術や、\n敵の動きを一定時間封じる術など、\n戦闘を有利にする効果を秘めています。",
       "en_original": "Breach Arts are not only unique visually, but in how they\nfunction as well. Some allow you to instantly warp to an\nenemy's side, while others can immobilize entire units.\nLearning when to use them is key!",
-      "en": "Breach Arts are not only unique visually, but in how they\nfunction as well. Some allow you to instantly warp to an\nenemy's side, while others can immobilize entire units.\nLearning when to use them is key!",
+      "en": "Breach Arts vary by character. Some instantly close the\ndistance to an enemy, while others immobilize enemies for a\ntime, giving you an advantage in battle.",
       "mapping": "mapped"
     },
     {
@@ -1036,7 +1036,7 @@
       "context_title_en": "Aerial Attack",
       "jp": "『③ジャンプ弱攻撃』は敵を浮かせる効果があります。\nただし、ジャンプ弱攻撃はキャラクターによって\n技の段数が異なり、空中戦の得意/不得意が分かれます。",
       "en_original": "\"Weak aerial attacks\" triggered by pressing ③ can\nsometimes launch enemies into the air, depending on the\ncharacter.",
-      "en": "\"Weak aerial attacks\" triggered by pressing ③ can\nsometimes launch enemies into the air, depending on the\ncharacter.",
+      "en": "Press ③ to perform a \"weak aerial attack,\" which launches\nenemies. The number of hits varies by character, making some\ncharacters better suited to aerial combat than others.",
       "mapping": "mapped"
     },
     {
@@ -1062,7 +1062,7 @@
       "context_title_en": "Short Dash",
       "jp": "①を軽くを押すことで短距離を高速移動する\n『ショートダッシュ』が可能です。\nショートダッシュには若干の無敵時間や\n攻撃動作を中断（キャンセル）する特性があります。",
       "en_original": "The \"Short Dash\" maneuver can be performed by pressing ①.\nThis can also be used to cancel an attack.",
-      "en": "The \"Short Dash\" maneuver can be performed by pressing ①.\nThis can also be used to cancel an attack.",
+      "en": "Lightly press ① to perform a \"Short Dash.\" It grants a brief\nperiod of invincibility and can also cancel attack animations.",
       "mapping": "mapped"
     },
     {
@@ -1075,7 +1075,7 @@
       "context_title_en": "Short Dash",
       "jp": "敵の攻撃を回避する際や\n連閃攻撃をキャンセルする際などに発動することで\n素早いアクションを組み立てることが可能です。",
       "en_original": "Utilizing this maneuver to dodge attacks and cancel combos\nwill allow you to fight quickly and with unmatched grace.",
-      "en": "Utilizing this maneuver to dodge attacks and cancel combos\nwill allow you to fight quickly and with unmatched grace.",
+      "en": "Use it to evade enemy attacks or cancel combos, allowing you\nto act quickly and fluidly.",
       "mapping": "mapped"
     },
     {
@@ -1101,7 +1101,7 @@
       "context_title_en": "Short Dash",
       "jp": "①を押し続けることで長距離を高速移動する\n『ロングダッシュ』が可能です。\n逃げる敵を追う際や、強敵から逃げる際に最適な移動方法です。",
       "en_original": "If you press and hold ①, you can perform a \"Long Dash.\" This\nis a good way to chase after weak enemies or run from\nstrong ones.",
-      "en": "If you press and hold ①, you can perform a \"Long Dash.\" This\nis a good way to chase after weak enemies or run from\nstrong ones.",
+      "en": "Press and hold ① to perform a \"Long Dash.\" It is ideal for\nchasing fleeing enemies or escaping from powerful ones.",
       "mapping": "mapped"
     },
     {
@@ -1114,7 +1114,7 @@
       "context_title_en": "Aerial Rave",
       "jp": "技表で緑枠が付いたボタンの技で敵を吹き飛ばした際に\n①を押すとキャラクターが敵を自動追尾し、\n空中での特殊な連閃攻撃、\n『飛翔乱舞（ひしょうらんぶ）』を繰り出せます。",
       "en_original": "If a skill has a green circle on it in the tech list, you can use\nthat skill to launch enemies into the air, then press ① to\nchase after them and perform an \"Aerial Rave\" attack.",
-      "en": "If a skill has a green circle on it in the tech list, you can use\nthat skill to launch enemies into the air, then press ① to\nchase after them and perform an \"Aerial Rave\" attack.",
+      "en": "If a move has a green border in the Move List, use it to launch\nan enemy, then press ① to automatically chase them and begin\nan \"Aerial Rave,\" a special mid-air combo.",
       "mapping": "mapped"
     },
     {
@@ -1127,7 +1127,7 @@
       "context_title_en": "Aerial Rave",
       "jp": "飛翔乱舞の最終段で敵を吹き飛ばした際に\n①を押すとさらに飛翔乱舞を繋げることが可能です。\n敵への大ダメージが狙えるので、敵を浮かせたら\nタイミング良く飛翔乱舞を繋げましょう。",
       "en_original": "Press ① again after knocking an enemy back during an\nAerial Rave and you may be able to keep the Aerial Rave\ngoing.",
-      "en": "Press ① again after knocking an enemy back during an\nAerial Rave and you may be able to keep the Aerial Rave\ngoing.",
+      "en": "When the final hit of an Aerial Rave knocks an enemy away,\npress ① to chain into another Aerial Rave. Time it well to deal\nheavy damage.",
       "mapping": "mapped"
     },
     {
@@ -1153,7 +1153,7 @@
       "context_title_en": "Aerial Rave",
       "jp": "飛翔乱舞合閃はボタン連打数、スティック回転数を相手と競います。\n飛翔乱舞合閃で押し勝った場合は負けた相手に\n飛翔乱舞を行うことができるので、一発逆転の可能性があります。",
       "en_original": "To win an Aerial Rave Battle, you need to quickly and\nrepeatedly press the action buttons and rotate the analog\nsticks. If you win the battle, you (and you alone) will earn\nthe right to perform the attempted Aerial Rave.",
-      "en": "To win an Aerial Rave Battle, you need to quickly and\nrepeatedly press the action buttons and rotate the analog\nsticks. If you win the battle, you (and you alone) will earn\nthe right to perform the attempted Aerial Rave.",
+      "en": "During an Aerial Rave Battle, compete by rapidly pressing\nbuttons and rotating the stick. The winner can perform an\nAerial Rave on the loser, creating a chance to turn the fight\naround.",
       "mapping": "mapped"
     },
     {
@@ -1179,7 +1179,7 @@
       "context_title_en": "Limit Break",
       "jp": "リミットブレイクは敵の攻撃を受けている間でも使用可能で、\n発動中はダメージを受けないので敵の攻撃への反撃として使えます。\n大人数から袋叩きにされた場合はリミットブレイクで\n窮地を脱するように心がけましょう。",
       "en_original": "The Limit Break is usable even while being hit, and it\ntriggers temporary invincibility. It's an effective\ncounterattack, and can also be employed in mid-air.",
-      "en": "The Limit Break is usable even while being hit, and it\ntriggers temporary invincibility. It's an effective\ncounterattack, and can also be employed in mid-air.",
+      "en": "Limit Break can be used even while under attack, and you take\nno damage during its activation. Use it to counterattack or\nescape when surrounded by many enemies.",
       "mapping": "mapped"
     },
     {
@@ -1231,7 +1231,7 @@
       "context_title_en": "Guard",
       "jp": "弾きを成功させると、ザコ/ボス問わず敵の攻撃を中断させ、\n強制的に敵の隙を作りだすことが可能です。",
       "en_original": "If you successfully parry an attack, you can stop the enemy's\nmovements for a time — and this works even against bosses!",
-      "en": "If you successfully parry an attack, you can stop the enemy's\nmovements for a time — and this works even against bosses!",
+      "en": "A successful parry interrupts the enemy's attack and forces\nan opening, whether the enemy is a grunt or a boss.",
       "mapping": "mapped"
     },
     {
@@ -1270,7 +1270,7 @@
       "context_title_en": "Aerial Recover",
       "jp": "敵に吹き飛ばされても空中受け身で体勢を立て直し、\nジャンプ攻撃に繋ぐことで反撃に転じることが可能です。",
       "en_original": "This is your chance to fight back, even when spiraling out of\ncontrol into the heavens!",
-      "en": "This is your chance to fight back, even when spiraling out of\ncontrol into the heavens!",
+      "en": "After being knocked away, use Aerial Recover to regain your\nbalance, then follow with an aerial attack to counter.",
       "mapping": "mapped"
     },
     {
@@ -1283,7 +1283,7 @@
       "context_title_en": "Taunt",
       "jp": "⑤を押すことで敵を挑発することが可能です。\n敵を挑発することで連閃の持続時間を延ばすことが可能になります。",
       "en_original": "Hold ⑤ to taunt enemies. Taunting extends the duration of\ncombo hits.",
-      "en": "Hold ⑤ to taunt enemies. Taunting extends the duration of\ncombo hits.",
+      "en": "Press ⑤ to taunt enemies. Taunting extends the time before\nyour combo counter expires.",
       "mapping": "mapped"
     },
     {
@@ -1309,7 +1309,7 @@
       "context_title_en": "Ninja Art Gauge",
       "jp": "忍法ゲージが１本以上溜まっている状態で⑫を押すと\n忍法ゲージを１本分消費して『忍転身』が可能です。",
       "en_original": "When the Ninja Art gauge is full, press ⑫ to perform a\nShinobi Transformation.",
-      "en": "When the Ninja Art gauge is full, press ⑫ to perform a\nShinobi Transformation.",
+      "en": "When at least one bar of the Ninja Art gauge is filled, press\n⑫ to consume one bar and perform a Shinobi Transformation.",
       "mapping": "mapped"
     },
     {
@@ -1374,7 +1374,7 @@
       "context_title_en": "Going Frantic",
       "jp": "命駆中は攻撃力が増加し、\n連閃ルート（コンボルート）が永続的に繋がるようになりますが\n防御力が低下しますので敵の奇襲や反撃に用心しましょう。",
       "en_original": "While Frantic, your attack power will be greatly increased\nbut your defense will be greatly reduced, so try not to get\nhit!",
-      "en": "While Frantic, your attack power will be greatly increased\nbut your defense will be greatly reduced, so try not to get\nhit!",
+      "en": "While Frantic, your attack power increases and your combo\nroutes loop indefinitely, but your defense decreases. Watch\nout for enemy ambushes and counterattacks.",
       "mapping": "mapped"
     },
     {
@@ -1413,7 +1413,7 @@
       "context_title_en": "Secret Ninja Arts",
       "jp": "秘伝忍法の内容はキャラクターごとに異なるので、\n発動タイミングや活用法を工夫してみましょう。",
       "en_original": "Each Secret Ninja Art has a different range and a different\nsituation for which it's best suited, so try to get a feel for\nthem both and plan ahead!",
-      "en": "Each Secret Ninja Art has a different range and a different\nsituation for which it's best suited, so try to get a feel for\nthem both and plan ahead!",
+      "en": "Each character's Secret Ninja Arts work differently, so\nexperiment with when and how to use them.",
       "mapping": "mapped"
     },
     {
@@ -1439,7 +1439,7 @@
       "context_title_en": "Clothing Damage",
       "jp": "衣装は衣装耐久力の減少により段階的に破壊されていき、\n上半身３段階、下半身３段階で合計６段階まで破壊されます。\n●『衣装破れ状態』→『下着状態』→『裸状態』\n※下着状態の相手を秘伝忍法で倒すと『裸状態』になります。",
       "en_original": "Outfit damage goes through three different levels:\n\"Costume Break,\" \"Lingerie\" and \"Naked.\" To fully strip an\nopponent, wear her down to \"Lingerie,\" then strike the final\nblow with a Secret Ninja Art.",
-      "en": "Outfit damage goes through three different levels:\n\"Costume Break,\" \"Lingerie\" and \"Naked.\" To fully strip an\nopponent, wear her down to \"Lingerie,\" then strike the final\nblow with a Secret Ninja Art.",
+      "en": "Outfits are damaged in six stages: three for the upper body\nand three for the lower body. The overall states are \"Costume\nBreak,\" \"Lingerie\" and \"Naked.\" Defeat an opponent in the\n\"Lingerie\" state with a Secret Ninja Art to make her \"Naked.\"",
       "mapping": "mapped"
     },
     {
@@ -1517,7 +1517,7 @@
       "context_title_en": "Clothing Damage",
       "jp": "閃属性を強化していくと、『弾き受付時間延長』や、\n『経験値/銭の取得量増加』等の特殊技能が発動します。",
       "en_original": "As you enhance Flash, you will be able to parry attacks more\neasily and increase your EXP and money gain.",
-      "en": "As you enhance Flash, you will be able to parry attacks more\neasily and increase your EXP and money gain.",
+      "en": "As Flash is enhanced, special skills activate, such as a longer\nparry window and increased EXP and zeni gains.",
       "mapping": "mapped"
     },
     {
@@ -1530,7 +1530,7 @@
       "context_title_en": "Clothing Damage",
       "jp": "忍転身状態の時は『陽属性』となります。\nボタン連打による連続技が発動可能になる、\n連閃繋ぎに適したアグレッシブな属性です。",
       "en_original": "During Shinobi Transformation, your outfit status is \"Yang.\"\nWhile in Yang mode, you can perform continuous attacks by\npressing the various action buttons repeatedly.",
-      "en": "During Shinobi Transformation, your outfit status is \"Yang.\"\nWhile in Yang mode, you can perform continuous attacks by\npressing the various action buttons repeatedly.",
+      "en": "During Shinobi Transformation, your outfit status is \"Yang.\"\nThis aggressive state allows repeated-button combos and is\nwell suited to chaining attacks.",
       "mapping": "mapped"
     },
     {
@@ -1556,7 +1556,7 @@
       "context_title_en": "Clothing Damage",
       "jp": "命駆状態の時は『陰属性』となります。\n連閃ルート（コンボルート）がループするようになり、\n永続的な連閃が可能になるテクニカルな属性です。",
       "en_original": "When you've gone Frantic, your outfit status is \"Yin.\" In this\nstate, weak attacks can be chained together infinitely.",
-      "en": "When you've gone Frantic, your outfit status is \"Yin.\" In this\nstate, weak attacks can be chained together infinitely.",
+      "en": "When you have gone Frantic, your outfit status is \"Yin.\" In\nthis technical state, combo routes loop, allowing you to\ncontinue combos indefinitely.",
       "mapping": "mapped"
     },
     {

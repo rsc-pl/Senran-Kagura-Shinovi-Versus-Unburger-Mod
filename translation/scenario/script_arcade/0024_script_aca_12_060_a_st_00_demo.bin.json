@@ -42,7 +42,7 @@
       ],
       "jp": "\u0007v2031948雪泉「夜桜さん、そんな動きでは私の剣に\n　　　真っ二つにされます\rよ」▽\r\n\n氷の剣を振りかぶって雪泉が言った。\r\r□",
       "en_original": "\u0007v2031948\"Yozakura, pay attention. If you move like that, I can easily cut\nyou in half.\"▽\n\nHer ice sword dances in her hand as she keeps on giving me\nlessons.□",
-      "en": "\u0007v2031948\"Yozakura-san, pay attention. If you move like that, I can easily cut\nyou in half.\"▽\n\nHer ice sword dances in her hand as she keeps on giving me\nlessons.□"
+      "en": "\u0007v2031948\"Yozakura-san, with movements like those, my sword will cut\nyou in half.\"▽\n\nYumi says this as she raises her sword of ice.□"
     },
     {
       "index": 1,
@@ -84,7 +84,7 @@
       ],
       "jp": "\u0007v2031795夜桜「くっ……！」\r▽\n\nわしは体勢を崩して後ろに飛び退いた。\r▽\n雪泉の氷の剣はわしの体のすれすれのところを通って\u0007s0065563地面に\n食\rい込んだ。\r▽\n\n尻餅をついたわしに雪泉が言った。▽\n\n\u0007v2031949雪泉「これが実戦だったら命がいくつあっても足りません。\n　　　あなたにはもっと訓練が必要です」□",
       "en_original": "\u0007v2031795\"Ugh...!\"▽\n\nI jump back and lose my balance. Her sword whistles past my\near, \u0007s0065563then cuts the ground.▽\n\nI fall on my butt. Yumi steps up over me.▽\n\n\u0007v2031949\"If this were an actual fight, you would now be dead. You need\nto train harder.\"□",
-      "en": "\u0007v2031795\"Ugh...!\"▽\n\nI jump back and lose my balance. Her sword whistles past my\near, \u0007s0065563then cuts the ground.▽\n\nI fall on my butt. Yumi steps up over me.▽\n\n\u0007v2031949\"If this were an actual fight, you would now be dead. You need\nto train harder.\"□"
+      "en": "\u0007v2031795\"Ugh...!\"▽\n\nI lose my balance as I leap backward. Yumi's ice sword passes a\nhair's breadth from my body and \u0007s0065563bites into the ground.▽\n\nAs I land on my backside, Yumi speaks.▽\n\n\u0007v2031949\"If this were a real battle, no number of lives would be enough.\nYou need more training.\"□"
     },
     {
       "index": 2,
@@ -176,7 +176,7 @@
       ],
       "jp": "わしが言い訳をすると、雪泉は鼻で笑った。\r▽\n\n\u0007v2031951雪泉「私たちの戦いはスポーツではないのです。\n　　　命のやりとり\rに不公平なんて言葉は通じません」\r▽\n\nそう言われてしまうと反論できない。\r▽\n\n\u0007v2031952雪泉「自分の武器に不満があるのなら、薙刀にでも\n　　　持ち替える\rんですね」\r▽\n\n\n\u0007s3670048去っていく雪泉の背中を、わしは唇を噛んで見送った。\r□",
       "en_original": "Yumi snorts at my excuse.▽\n\n\u0007v2031951\"This is life-and-death combat, not an after-school kendo club.\nAll is fair.\"▽\n\nThat's true. Nothing I can say to that.▽\n\n\u0007v2031952\"If you are not content with those gauntlets of yours, then\nswitch them out for a naginata or something else with reach.\"▽\n\n\u0007s3670048Yumi leaves. I stare at her back, biting my lip.□",
-      "en": "Yumi snorts at my excuse.▽\n\n\u0007v2031951\"This is life-and-death combat, not an after-school kendo club.\nAll is fair.\"▽\n\nThat's true. Nothing I can say to that.▽\n\n\u0007v2031952\"If you are not content with those gauntlets of yours, then\nswitch them out for a naginata or something else with reach.\"▽\n\n\u0007s3670048Yumi leaves. I stare at her back, biting my lip.□"
+      "en": "Yumi snorts at my excuse.▽\n\n\u0007v2031951\"Our battles are not a sport. In an exchange of lives, the word\n'unfair' has no meaning.\"▽\n\nI cannot argue with that.▽\n\n\u0007v2031952\"If you are dissatisfied with your weapon, switch to a naginata\nor something.\"▽\n\n\u0007s3670048I bite my lip as I watch Yumi walk away.□"
     },
     {
       "index": 4,
@@ -220,7 +220,7 @@
       ],
       "jp": "だとしたら、わしにできるのは、もっと強くなることだけだ。\r\n射程の短さなど言い訳にせず、武器の使い方に磨きをかける\nし\rかない。\r▽\n\nそうすれば雪泉だって認めてくれるはずだ。\r□",
       "en_original": "So all I can do is get better with them. I can't use their range as\nan excuse. I have to learn all their advantages and\ndisadvantages, and then learn the same things for all the other\nweapons I'll go up against.▽\n\nThen Yumi will call me a worthy opponent.□",
-      "en": "So all I can do is get better with them. I can't use their range as\nan excuse. I have to learn all their advantages and\ndisadvantages, and then learn the same things for all the other\nweapons I'll go up against.▽\n\nThen Yumi will call me a worthy opponent.□"
+      "en": "Then all I can do is become stronger. I cannot use my short reach\nas an excuse; I must polish the way I use my weapon.▽\n\nThen Yumi is sure to acknowledge me.□"
     },
     {
       "index": 6,
@@ -252,7 +252,7 @@
       ],
       "jp": "修行の相手ならいくらでもいる。\r▽\nざっと数え上げただけでも、一瞬で片手が埋まったほどだ。\r▽\n\n\n\u0007v2031798夜桜「ではまいりましょう。\n　　　わしは射程の差を克服してみせる」□",
       "en_original": "There are plenty of people I can train with. Offhand, I know at\nleast five.▽\n\n\u0007v2031798\"All right. Time to learn how to take on anybody!\"□",
-      "en": "There are plenty of people I can train with. Offhand, I know at\nleast five.▽\n\n\u0007v2031798\"All right. Time to learn how to take on anybody!\"□"
+      "en": "There are plenty of people I can train against. Just counting\nquickly fills one hand.▽\n\n\u0007v2031798\"Then let us begin. I will overcome the difference in reach.\"□"
     }
   ]
 }

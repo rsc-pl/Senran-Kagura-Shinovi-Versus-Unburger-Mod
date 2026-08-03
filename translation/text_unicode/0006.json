@@ -16,14 +16,14 @@
       "id": 0,
       "jp": "ゴールに到達",
       "en_original": "ゴールに到達",
-      "en": "ゴールに到達"
+      "en": "Reach the goal"
     },
     {
       "index": 1,
       "id": 1,
       "jp": "アイテム取得",
       "en_original": "アイテム取得",
-      "en": "アイテム取得"
+      "en": "Obtain the item"
     },
     {
       "index": 2,
@@ -44,28 +44,28 @@
       "id": 4,
       "jp": "一定数討伐",
       "en_original": "一定数討伐",
-      "en": "一定数討伐"
+      "en": "Defeat the required number"
     },
     {
       "index": 5,
       "id": 5,
       "jp": "一定時間生存",
       "en_original": "一定時間生存",
-      "en": "一定時間生存"
+      "en": "Survive for the required time"
     },
     {
       "index": 6,
       "id": 6,
       "jp": "障害物破壊",
       "en_original": "障害物破壊",
-      "en": "障害物破壊"
+      "en": "Destroy obstacles"
     },
     {
       "index": 7,
       "id": 7,
       "jp": "指定オブジェクト防衛",
       "en_original": "指定オブジェクト防衛",
-      "en": "指定オブジェクト防衛"
+      "en": "Defend the designated object"
     },
     {
       "index": 8,
@@ -86,7 +86,7 @@
       "id": 10,
       "jp": "ザコ集団を全滅させろ！",
       "en_original": "Defeat all enemies!",
-      "en": "Defeat all enemies!"
+      "en": "Defeat all the grunts!"
     },
     {
       "index": 11,
@@ -233,21 +233,21 @@
       "id": 31,
       "jp": "大道寺を倒せ！",
       "en_original": "大道寺を倒せ！",
-      "en": "大道寺を倒せ！"
+      "en": "Defeat Daidouji!"
     },
     {
       "index": 32,
       "id": 32,
       "jp": "凛を倒せ！",
       "en_original": "凛を倒せ！",
-      "en": "凛を倒せ！"
+      "en": "Defeat Rin!"
     },
     {
       "index": 33,
       "id": 33,
       "jp": "蛇女３人組を倒せ！",
       "en_original": "Defeat the 3 Hebijo girls!",
-      "en": "Defeat the 3 Hebijo girls!"
+      "en": "Defeat the Hebijo trio!"
     },
     {
       "index": 34,
@@ -268,7 +268,7 @@
       "id": 36,
       "jp": "自らの幻影を倒せ！",
       "en_original": "Defeat your phantom!",
-      "en": "Defeat your phantom!"
+      "en": "Defeat your own phantom!"
     },
     {
       "index": 37,
@@ -289,7 +289,7 @@
       "id": 39,
       "jp": "約束を果たせ！",
       "en_original": "Fulfill the promise!",
-      "en": "Fulfill the promise!"
+      "en": "Fulfill your promise!"
     },
     {
       "index": 40,
@@ -303,14 +303,14 @@
       "id": 41,
       "jp": "制限時間以内に敵を全滅させろ！",
       "en_original": "Defeat all enemies in time!",
-      "en": "Defeat all enemies in time!"
+      "en": "Defeat all enemies within the time limit!"
     },
     {
       "index": 42,
       "id": 42,
       "jp": "大岩を破壊しろ！",
       "en_original": "Destroy the boulders!",
-      "en": "Destroy the boulders!"
+      "en": "Destroy the giant boulder!"
     },
     {
       "index": 43,

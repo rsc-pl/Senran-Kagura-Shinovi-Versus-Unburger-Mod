@@ -23,14 +23,14 @@
       "id": 1,
       "jp": "キャラを切り替えて任務を開始してもよろしいですか？",
       "en_original": "Change characters and proceed?",
-      "en": "Change characters and proceed?"
+      "en": "Change characters and start the mission?"
     },
     {
       "index": 2,
       "id": 2,
       "jp": "任務を開始してもよろしいですか？",
       "en_original": "Proceed?",
-      "en": "Proceed?"
+      "en": "Start the mission?"
     },
     {
       "index": 3,
@@ -44,7 +44,7 @@
       "id": 4,
       "jp": "変更した設定が反映されませんがよろしいですか？",
       "en_original": "Quit without saving?",
-      "en": "Quit without saving?"
+      "en": "Changed settings will not be applied. Continue?"
     },
     {
       "index": 5,
@@ -79,7 +79,7 @@
       "id": 9,
       "jp": "交代",
       "en_original": "Change",
-      "en": "Change"
+      "en": "Switch"
     },
     {
       "index": 10,
@@ -107,7 +107,7 @@
       "id": 13,
       "jp": "選択解除",
       "en_original": "Cancel",
-      "en": "Cancel"
+      "en": "Deselect"
     },
     {
       "index": 14,
@@ -366,7 +366,7 @@
       "id": 50,
       "jp": "装着するキャラを選択してください",
       "en_original": "Select a character.",
-      "en": "Select a character."
+      "en": "Select a character to equip."
     },
     {
       "index": 51,
@@ -457,7 +457,7 @@
       "id": 63,
       "jp": "部屋が解散しました。",
       "en_original": "The room has been dismissed.",
-      "en": "The room has been dismissed."
+      "en": "The room has been disbanded."
     },
     {
       "index": 64,
@@ -492,14 +492,14 @@
       "id": 68,
       "jp": "メンバーとの通信が確立できませんでした。自身、もしくは相手のNATタイプや通信環境に問題がある可能性があります。",
       "en_original": "Failed to connect to members.",
-      "en": "Failed to connect to members."
+      "en": "Failed to connect to the other players. Your NAT type, another player's NAT type, or the network environment may be causing the problem."
     },
     {
       "index": 69,
       "id": 69,
       "jp": "さんが切断しました。\\nCPUに切り替えます。",
       "en_original": " disconnected. Replaced with CPU opponent.",
-      "en": " disconnected. Replaced with CPU opponent."
+      "en": " disconnected. Switching to CPU."
     },
     {
       "index": 70,
@@ -520,7 +520,7 @@
       "id": 72,
       "jp": "既に同一ユーザーが参加しています。",
       "en_original": "An identical user has already joined.",
-      "en": "An identical user has already joined."
+      "en": "The same user has already joined."
     },
     {
       "index": 73,
@@ -534,21 +534,21 @@
       "id": 74,
       "jp": "その部屋は解散しました。",
       "en_original": "The room has been dismissed.",
-      "en": "The room has been dismissed."
+      "en": "The room has been disbanded."
     },
     {
       "index": 75,
       "id": 75,
       "jp": "対戦開始済みです。",
       "en_original": "The match has begun.",
-      "en": "The match has begun."
+      "en": "The match has already started."
     },
     {
       "index": 76,
       "id": 76,
       "jp": "接続に失敗しました。",
       "en_original": "Connection error occurred.",
-      "en": "Connection error occurred."
+      "en": "Failed to connect."
     },
     {
       "index": 77,
@@ -583,7 +583,7 @@
       "id": 81,
       "jp": "対戦結果",
       "en_original": "Result",
-      "en": "Result"
+      "en": "Match Results"
     },
     {
       "index": 82,
@@ -611,14 +611,14 @@
       "id": 85,
       "jp": "対戦する場所を選択してください",
       "en_original": "Select play area.",
-      "en": "Select play area."
+      "en": "Select battle location."
     },
     {
       "index": 86,
       "id": 86,
       "jp": "対戦時間を選択してください",
       "en_original": "Select play time.",
-      "en": "Select play time."
+      "en": "Select match duration."
     },
     {
       "index": 87,
@@ -632,7 +632,7 @@
       "id": 88,
       "jp": "コメントを設定できます",
       "en_original": "Set display comment.",
-      "en": "Set display comment."
+      "en": "Set a comment."
     },
     {
       "index": 89,
@@ -674,14 +674,14 @@
       "id": 94,
       "jp": "変更",
       "en_original": "Confirm",
-      "en": "Confirm"
+      "en": "Change"
     },
     {
       "index": 95,
       "id": 95,
       "jp": "対戦開始",
       "en_original": "Start",
-      "en": "Start"
+      "en": "Start Match"
     },
     {
       "index": 96,
@@ -695,49 +695,49 @@
       "id": 97,
       "jp": "対戦ルール編集",
       "en_original": "Edit rules",
-      "en": "Edit rules"
+      "en": "Edit Battle Rules"
     },
     {
       "index": 98,
       "id": 98,
       "jp": "対戦ルール確認",
       "en_original": "Check rules",
-      "en": "Check rules"
+      "en": "View Battle Rules"
     },
     {
       "index": 99,
       "id": 99,
       "jp": "衣装変更",
       "en_original": "Change clothing",
-      "en": "Change clothing"
+      "en": "Change Outfit"
     },
     {
       "index": 100,
       "id": 100,
       "jp": "挑戦取消",
       "en_original": "Cancel",
-      "en": "Cancel"
+      "en": "Cancel Challenge"
     },
     {
       "index": 101,
       "id": 101,
       "jp": "参加取消",
       "en_original": "Cancel",
-      "en": "Cancel"
+      "en": "Cancel Participation"
     },
     {
       "index": 102,
       "id": 102,
       "jp": "【国立半蔵学院】\nまもなく創立百周年を迎える名門進学校。\nしかし、実態は国家の為に善忍を育てる忍学校。",
       "en_original": "[Hanzō National Academy]\nEstablished 100 years ago,\nthe Hanzō Academy is a\nfamous, elite school that\ntrains good shinobi for the\ngovernment.",
-      "en": "[Hanzou National Academy]\nEstablished 100 years ago,\nthe Hanzou Academy is a\nfamous, elite school that\ntrains good shinobi for the\ngovernment."
+      "en": "[Hanzou National Academy]\nA prestigious college-prep\nschool nearing its 100th\nanniversary. In reality, it is a\nshinobi school that trains\ngood shinobi to serve the\nnation."
     },
     {
       "index": 103,
       "id": 103,
       "jp": "【秘立蛇女子学園】\n”悪は善よりも寛大である”を理念とする\n悪忍専門の養成機関。元々私立校だったが、\nとある事件により秘立校として再建される。",
       "en_original": "[Hebijo Clandestine Girls'\nAcademy]\nA school that trains evil\nshinobi, based on the\nprinciple that \"where good\nfavors few, evil accepts all.\"\nRecently rebuilt after an\nincident that resulted in its\ndestruction.",
-      "en": "[Hebijo Clandestine Girls'\nAcademy]\nA school that trains evil\nshinobi, based on the\nprinciple that \"where good\nfavors few, evil accepts all.\"\nRecently rebuilt after an\nincident that resulted in its\ndestruction."
+      "en": "[Hebijo Clandestine Girls'\nAcademy]\nA training institution for evil\nshinobi, founded on the belief\nthat \"evil is more tolerant\nthan good.\" Originally a\nprivate school, it was rebuilt\nas a clandestine school after\na certain incident."
     },
     {
       "index": 104,
@@ -751,35 +751,35 @@
       "id": 105,
       "jp": "【焔紅蓮隊】\n道元を斬り抜忍となった焔を筆頭に、\n元蛇女選抜メンバーで構成された集団。\n洞窟に隠れ住み、追跡者から逃れている。",
       "en_original": "[Homura's Crimson Squad]\nA shinobi group consisting\nof former members from the\nHebijo Academy. Led by\nHomura, who became a\nrenegade when she killed\nDōgen, they live in a cave to\nhide from their pursuers.",
-      "en": "[Homura Crimson Squad]\nA shinobi group consisting\nof former members from the\nHebijo Academy. Led by\nHomura, who became a\nrenegade when she killed\nDougen, they live in a cave to\nhide from their pursuers."
+      "en": "[Homura Crimson Squad]\nA group of former Hebijo\nElite members led by Homura,\nwho became a nukenin after\ncutting down Dougen. They\nlive hidden in a cave, fleeing\ntheir pursuers."
     },
     {
       "index": 106,
       "id": 106,
       "jp": "【忍学科】\n政府が秘密裏に設立した忍学校の中で、\n一人前の忍となる為の教育を受ける学科。\n一般人にその存在は秘密とされている。",
       "en_original": "[Shinobi Course]\nA school course for students\nwho wish to be shinobi. This\ncourse does not exist to the\npublic, and is only offered in\nschools secretly run by the\ngovernment.",
-      "en": "[Shinobi Course]\nA school course for students\nwho wish to be shinobi. This\ncourse does not exist to the\npublic, and is only offered in\nschools secretly run by the\ngovernment."
+      "en": "[Shinobi Course]\nA course offered at shinobi\nschools secretly established\nby the government, where\nstudents train to become\nfull-fledged shinobi. Its\nexistence is kept secret from\nthe public."
     },
     {
       "index": 107,
       "id": 107,
       "jp": "【忍学生】\n忍学科に通う学生の総称。\n善忍、悪忍を問わず忍学生と呼ばれる。\n年齢制限などは特にない。",
       "en_original": "[Shinobi Student]\nThe generic term for the\nstudents who want to be\nshinobi, whether good or\nevil. There's no age\nrestriction for those who\nwish to be students.",
-      "en": "[Shinobi Student]\nThe generic term for the\nstudents who want to be\nshinobi, whether good or\nevil. There's no age\nrestriction for those who\nwish to be students."
+      "en": "[Shinobi Student]\nA general term for students\nenrolled in a Shinobi Course.\nBoth good and evil shinobi\nstudents are called this, and\nthere is no particular age\nrestriction."
     },
     {
       "index": 108,
       "id": 108,
       "jp": "【忍学校】\n資本主義の流れの中で「企業」の為に働く\n「忍」が増えたことを受け、政府が学校を\n隠れ蓑として開始した忍の養成機関。",
       "en_original": "[Shinobi School]\nA school secretly\nestablished by the\ngovernment during the age\nof Capitalism. Its goal is to\ntrain good shinobi to fight\nagainst the evil shinobi\nemployed by various\ncompanies.",
-      "en": "[Shinobi School]\nA school secretly\nestablished by the\ngovernment during the age\nof Capitalism. Its goal is to\ntrain good shinobi to fight\nagainst the evil shinobi\nemployed by various\ncompanies."
+      "en": "[Shinobi School]\nAs capitalism led more\nshinobi to work for\ncorporations, the government\nestablished training\ninstitutions disguised as\nordinary schools."
     },
     {
       "index": 109,
       "id": 109,
       "jp": "【学炎祭】\n正式に認められている忍学校同士の決闘祭。\n各校で設定したリーダーを倒すことで勝利となる。\n敗れた学校は廃校となる。",
       "en_original": "[Shinobi Battle Royale]\nA free-for-all battle\nbetween two shinobi\nschools, officially\nsanctioned by the\ngovernment. Defeat the\nopposing school's leader to\nwin the battle. The losing\nschool will be abolished and\nburned to the ground.",
-      "en": "[Shinobi Battle Royale]\nA free-for-all battle\nbetween two shinobi\nschools, officially\nsanctioned by the\ngovernment. Defeat the\nopposing school's leader to\nwin the battle. The losing\nschool will be abolished and\nburned to the ground."
+      "en": "[Shinobi Battle Royale]\nAn officially sanctioned duel\nfestival between shinobi\nschools. Defeat the leader\ndesignated by the opposing\nschool to win. The losing\nschool is shut down."
     },
     {
       "index": 110,
@@ -793,42 +793,42 @@
       "id": 111,
       "jp": "【善忍】\n国家に所属し、国益に資する善行を積む忍。\n自分の意志で自由に忍の力を使えないが、\n堅い結束力を持つ。",
       "en_original": "[Good Shinobi]\nShinobi who work to further\nnational interests. They do\nnot use their powers for\npersonal gain, and will\nalways help other good\nshinobi.",
-      "en": "[Good Shinobi]\nShinobi who work to further\nnational interests. They do\nnot use their powers for\npersonal gain, and will\nalways help other good\nshinobi."
+      "en": "[Good Shinobi]\nShinobi who belong to the\nstate and perform good deeds\nfor the national interest. They\ncannot use their shinobi\npowers freely at their own\ndiscretion, but they share\nstrong bonds."
     },
     {
       "index": 112,
       "id": 112,
       "jp": "【悪忍】\n闇企業や悪徳政治家に雇用され、彼らの利益の\n為に暗躍する忍。善悪を問わず依頼を遂行するが、\n己の利益が最優先となる。",
       "en_original": "[Evil Shinobi]\nShinobi who work behind\nthe scenes, typically for\ncorrupt businesses or\npoliticians. They are trained\nto perform any task, no\nmatter how illegal or dirty.\nIn truth, however, they act\nonly in their own best\ninterests.",
-      "en": "[Evil Shinobi]\nShinobi who work behind\nthe scenes, typically for\ncorrupt businesses or\npoliticians. They are trained\nto perform any task, no\nmatter how illegal or dirty.\nIn truth, however, they act\nonly in their own best\ninterests."
+      "en": "[Evil Shinobi]\nShinobi employed by shady\ncorporations or corrupt\npoliticians to work behind the\nscenes for their benefit. They\naccept jobs regardless of good\nor evil, but put their own\ninterests first."
     },
     {
       "index": 113,
       "id": 113,
       "jp": "【妖魔】\n忍同士の戦いから生まれた膿のような存在。\n忍結界内で忍が流した「血」を糧に現世に誕生する。",
       "en_original": "[Yōma]\nDemons of Japanese lore\nthat are born from the\nviolent energy released by\nbattles between shinobi.\nThey gain power from\nshinobi blood, which allows\nthem to materialize in the\nworld.",
-      "en": "[Youma]\nDemons of Japanese lore\nthat are born from the\nviolent energy released by\nbattles between shinobi.\nThey gain power from\nshinobi blood, which allows\nthem to materialize in the\nworld."
+      "en": "[Youma]\nPus-like beings born from\nconflict between shinobi.\nThey are born into this world\nby feeding on blood shed by\nshinobi within a Shinobi\nBarrier."
     },
     {
       "index": 114,
       "id": 114,
       "jp": "【カグラ】\n最前線で妖魔と戦い続ける忍に与えられる称号。\n善忍であろうと、悪忍であろうと称号を\n得るために必要なのは最強の強さのみ。",
       "en_original": "[Kagura]\nThe title for shinobi who\nfight yōma on the front line.\nBoth good and evil shinobi\ncan obtain this title. It\nrequires nothing more than\nveritable invincibility.",
-      "en": "[Kagura]\nThe title for shinobi who\nfight Youma on the front line.\nBoth good and evil shinobi\ncan obtain this title. It\nrequires nothing more than\nveritable invincibility."
+      "en": "[Kagura]\nA title given to shinobi who\ncontinue fighting Youma on\nthe front lines. Whether good\nor evil, only supreme strength\nis required to earn the title."
     },
     {
       "index": 115,
       "id": 115,
       "jp": "【半蔵】\n国立半蔵学院の改名の由来にもなった「伝説の善忍」。\nその実力は年老いた今でも失われていないが、\n実態はただのスケベジジイ。",
       "en_original": "[Hanzō]\nA legendary good shinobi.\nHanzō Academy was\nrenamed in his honor. He is\nold, and a bit of a pervert,\nbut still possesses incredible\npower.",
-      "en": "[Hanzou]\nA legendary good shinobi.\nHanzou Academy was\nrenamed in his honor. He is\nold, and a bit of a pervert,\nbut still possesses incredible\npower."
+      "en": "[Hanzou]\nThe legendary good shinobi\nfor whom Hanzou National\nAcademy was renamed. His\npower remains undiminished\neven in old age, though in\ntruth he is merely a lecherous\nold man."
     },
     {
       "index": 116,
       "id": 116,
       "jp": "【黒影】\n一時は半蔵と双璧をなすほどの実力を持った善忍。\n悪を滅ぼすことを求めすぎた結果、\n忍の世界を追われることとなる。",
       "en_original": "[Kurokage]\nA good shinobi once\nconsidered Hanzō's equal.\nHowever, due to his\nfanatical destruction of evil\nshinobi, he was exiled from\nthe world of shinobi.",
-      "en": "[Kurokage]\nA good shinobi once\nconsidered Hanzou's equal.\nHowever, due to his\nfanatical destruction of evil\nshinobi, he was exiled from\nthe world of shinobi."
+      "en": "[Kurokage]\nA good shinobi whose skill\nonce rivaled Hanzou's. His\nobsession with eradicating evil\nwent too far, and he was\ndriven from the shinobi world."
     },
     {
       "index": 117,
@@ -849,49 +849,49 @@
       "id": 119,
       "jp": "【瞳術】\n瞳に宿る特別な力。\n見つめるだけで能力を発揮する。\n魅了、予知など能力の種類は様々。",
       "en_original": "[Mystic Eye]\nEncompasses a variety of\npowers contained within the\neye, including mind control.\nActivated by staring at an\nopponent.",
-      "en": "[Mystic Eye]\nEncompasses a variety of\npowers contained within the\neye, including mind control.\nActivated by staring at an\nopponent."
+      "en": "[Mystic Eye]\nA special power residing in\nthe eyes, activated merely by\nstaring. Its forms vary widely,\nincluding charm and\nforesight."
     },
     {
       "index": 120,
       "id": 120,
       "jp": "【華眼】\n雲雀の家系のみ発現する瞳術使いの証。\n瞳の中に華の印が現れる。\n主に思春期に入る頃に発現する。",
       "en_original": "[Kagan]\nA special Mystic Eye that\nonly occurs in members of\nHouse Hibari. Appears\naround puberty as a flower\nshape in the eye.",
-      "en": "[Kagan]\nA special Mystic Eye that\nonly occurs in members of\nHouse Hibari. Appears\naround puberty as a flower\nshape in the eye."
+      "en": "[Kagan]\nA sign of a Mystic Eye user\nthat manifests only in\nHibari's family line. A\nflower-shaped mark appears\nin the eye, usually around\npuberty."
     },
     {
       "index": 121,
       "id": 121,
       "jp": "【禁伝忍法】\n忍の世界で使用が禁じられている忍法。\n禁止される主な理由は同士討ち、心身への反動や\n失敗のリスクが高すぎる為。",
       "en_original": "[Anathematic Ninja Art]\nA Ninja Art that is\nforbidden because of its\nrisk to allies.",
-      "en": "[Forbidden Ninja Art]\nA Ninja Art that is\nforbidden because of its\nrisk to allies."
+      "en": "[Forbidden Ninja Art]\nA Ninja Art forbidden in the\nshinobi world, chiefly due to\nthe risks of friendly fire,\nmental and physical backlash,\nand the high risk of failure."
     },
     {
       "index": 122,
       "id": 122,
       "jp": "【深淵血塊】\n忍結界に漂う血を急激に取り込む禁伝忍法。\n戦闘能力を一時的に大幅に増幅するが、\n心身への多大な負担から廃人と化す可能性あり。",
       "en_original": "[Blood Riot]\nAn Anathematic Ninja Art\nthat absorbs blood from the\nshinobi blood barrier. It\ntemporarily increases\nstrength, but wears out the\nmind and body.",
-      "en": "[Blood Riot]\nA Forbidden Ninja Art\nthat absorbs blood from the\nshinobi blood barrier. It\ntemporarily increases\nstrength, but wears out the\nmind and body."
+      "en": "[Blood Riot]\nA Forbidden Ninja Art that\nrapidly absorbs blood drifting\nwithin a Shinobi Barrier. It\ngreatly boosts combat ability\nfor a time, but the burden on\nmind and body can leave the\nuser mentally and physically\nruined."
     },
     {
       "index": 123,
       "id": 123,
       "jp": "【血塊反転】\n体内に取り込んだ血を抜き出す禁伝忍法。\n術者の生命力と引き換えに発動することが出来るが、\n使い続けると死に至る。",
       "en_original": "[Blood Reverse]\nAn Anathematic Ninja Art\nthat extracts blood\nabsorbed by the body.\nPowered by consuming the\nshinobi's vitality, overuse of\nthis art can lead to death.",
-      "en": "[Blood Reverse]\nA Forbidden Ninja Art\nthat extracts blood\nabsorbed by the body.\nPowered by consuming the\nshinobi's vitality, overuse of\nthis art can lead to death."
+      "en": "[Blood Reverse]\nA Forbidden Ninja Art that\nextracts blood absorbed into\nthe body. It can be activated\nat the cost of the user's life\nforce, and continued use will\nlead to death."
     },
     {
       "index": 124,
       "id": 124,
       "jp": "【禍魂の力】\n忌夢、紫の家系の特殊体質から生まれる秘伝忍法。\n精神力の爆発により、身体能力を数十倍に強化する。",
       "en_original": "[Root of Calamity]\nA special Secret Ninja Art\nused only by Imu and\nMurasaki's family because of\ntheir unique constitutions.\nThey are able to focus their\nmental power into an\nexplosion, making their\nbodies several times\nstronger.",
-      "en": "[Power of Calamity]\nA special Secret Ninja Art\nused only by Imu and\nMurasaki's family because of\ntheir unique constitutions.\nThey are able to focus their\nmental power into an\nexplosion, making their\nbodies several times\nstronger."
+      "en": "[Power of Calamity]\nA Secret Ninja Art born from\nthe unique constitution of\nImu and Murasaki's family.\nAn explosion of mental power\nstrengthens the body dozens\nof times over."
     },
     {
       "index": 125,
       "id": 125,
       "jp": "【陰陽裏重ね】\n複数の人物の秘伝忍法書を使い、\n自身を急激に強化する忍法。",
       "en_original": "[Cataclysmic Force]\nA forbidden technique that\ngathers all the Secret Ninja\nArts of other shinobi into a\nsingle person. Incredibly\ndangerous to perform, as its\nextreme power severely\ndamages the body.",
-      "en": "[Inyou Uragasane]\nA forbidden technique that\ngathers all the Secret Ninja\nArts of other shinobi into a\nsingle person. Incredibly\ndangerous to perform, as its\nextreme power severely\ndamages the body."
+      "en": "[Inyou Uragasane]\nA Ninja Art that uses the\nSecret Ninja Art scrolls of\nmultiple people to rapidly\nstrengthen the user."
     },
     {
       "index": 126,
@@ -4328,21 +4328,21 @@
       "id": 616,
       "jp": "●任務",
       "en_original": "●任務",
-      "en": "●任務"
+      "en": "●Missions"
     },
     {
       "index": 617,
       "id": 617,
       "jp": "学校別のストーリー任務を行います。",
       "en_original": "Story mode for each school.",
-      "en": "Story mode for each school."
+      "en": "Play story missions for each school."
     },
     {
       "index": 618,
       "id": 618,
       "jp": "キャラクター個別の任務を行います。",
       "en_original": "Character missions.",
-      "en": "Character missions."
+      "en": "Play character-specific missions."
     },
     {
       "index": 619,
@@ -4377,28 +4377,28 @@
       "id": 623,
       "jp": "各種チュートリアルを行えます。",
       "en_original": "Display tutorials.",
-      "en": "Display tutorials."
+      "en": "Access various tutorials."
     },
     {
       "index": 624,
       "id": 624,
       "jp": "自由にアクションの練習ができます。",
       "en_original": "Free practice space.",
-      "en": "Free practice space."
+      "en": "Practice actions freely."
     },
     {
       "index": 625,
       "id": 625,
       "jp": "忍部屋に戻ります。",
       "en_original": "Ninja Room",
-      "en": "Shinobi Room"
+      "en": "Return to the Shinobi Room."
     },
     {
       "index": 626,
       "id": 626,
       "jp": "訓練内容を選択してください。",
       "en_original": "Select ",
-      "en": "Select "
+      "en": "Select a training exercise."
     },
     {
       "index": 627,
@@ -4419,14 +4419,14 @@
       "id": 629,
       "jp": "●対戦",
       "en_original": "●対戦",
-      "en": "●対戦"
+      "en": "●Battle"
     },
     {
       "index": 630,
       "id": 630,
       "jp": "対戦メニューに入ります。",
       "en_original": "Set up or join a multiplayer battle.",
-      "en": "Set up or join a multiplayer battle."
+      "en": "Enter the battle menu."
     },
     {
       "index": 631,
@@ -4447,35 +4447,35 @@
       "id": 633,
       "jp": "必要項目を入力してください。",
       "en_original": "Enter the required code.",
-      "en": "Enter the required code."
+      "en": "Enter the required information."
     },
     {
       "index": 634,
       "id": 634,
       "jp": "入力内容が間違っています。",
       "en_original": "The code is incorrect.",
-      "en": "The code is incorrect."
+      "en": "The information entered is incorrect."
     },
     {
       "index": 635,
       "id": 635,
       "jp": "挑戦状（ルーム）を作成します。",
       "en_original": "Create a room.",
-      "en": "Create a room."
+      "en": "Create a challenge (room)."
     },
     {
       "index": 636,
       "id": 636,
       "jp": "挑戦状（ルーム）を検索します。",
       "en_original": "Search rooms.",
-      "en": "Search rooms."
+      "en": "Search for challenges (rooms)."
     },
     {
       "index": 637,
       "id": 637,
       "jp": "準備完了状態にします。",
       "en_original": "Ready to go.",
-      "en": "Ready to go."
+      "en": "Mark yourself as ready."
     },
     {
       "index": 638,
@@ -4489,21 +4489,21 @@
       "id": 639,
       "jp": "対戦ルールを確認できます。",
       "en_original": "Check battle rules.",
-      "en": "Check battle rules."
+      "en": "View battle rules."
     },
     {
       "index": 640,
       "id": 640,
       "jp": "衣装のお気に入りセットを着用できます。",
       "en_original": "Wear favorite clothing set.",
-      "en": "Wear favorite clothing set."
+      "en": "Equip a favorite outfit set."
     },
     {
       "index": 641,
       "id": 641,
       "jp": "挑戦状（ルーム）を解散します。",
       "en_original": "Dismiss the room.",
-      "en": "Dismiss the room."
+      "en": "Disband the room."
     },
     {
       "index": 642,
@@ -4524,14 +4524,14 @@
       "id": 644,
       "jp": "⑫/⑬でキャラクターの強さを調整できます。",
       "en_original": "Change character strength.",
-      "en": "Change character strength."
+      "en": "Adjust character strength with ⑫/⑬."
     },
     {
       "index": 645,
       "id": 645,
       "jp": "空き枠で④を押すとＣＰＵキャラを追加できます。",
       "en_original": "Press ④ while highlighting an empty slot to add an AI bot.",
-      "en": "Press ④ while highlighting an empty slot to add an AI bot."
+      "en": "Press ④ on an empty slot to add a CPU character."
     },
     {
       "index": 646,
@@ -4552,14 +4552,14 @@
       "id": 648,
       "jp": "プレイヤーランキングを閲覧できます。",
       "en_original": "View leaderboards.",
-      "en": "View leaderboards."
+      "en": "View player rankings."
     },
     {
       "index": 649,
       "id": 649,
       "jp": "対戦のヘルプを確認できます。",
       "en_original": "Learn helpful strategies for multiplayer.",
-      "en": "Learn helpful strategies for multiplayer."
+      "en": "View battle help."
     },
     {
       "index": 650,
@@ -4573,14 +4573,14 @@
       "id": 651,
       "jp": "参加したい挑戦状を選択してください。",
       "en_original": "Select a room to join.",
-      "en": "Select a room to join."
+      "en": "Select a challenge to join."
     },
     {
       "index": 652,
       "id": 652,
       "jp": "挑戦状（ルーム）を解散しますか。",
       "en_original": "Dismiss the room?",
-      "en": "Dismiss the room?"
+      "en": "Disband the room?"
     },
     {
       "index": 653,
@@ -4601,14 +4601,14 @@
       "id": 655,
       "jp": "⑭/⑮上下でコメント選択、①で決定します。",
       "en_original": "Move ⑭ or ⑮ to select and confirm with  ②.",
-      "en": "Move ⑭ or ⑮ to select and confirm with  ②."
+      "en": "Move ⑭ or ⑮ up/down to select a comment, then press ① to confirm."
     },
     {
       "index": 656,
       "id": 656,
       "jp": "●更衣室",
       "en_original": "●更衣室",
-      "en": "●更衣室"
+      "en": "●Dressing Room"
     },
     {
       "index": 657,
@@ -4664,14 +4664,14 @@
       "id": 664,
       "jp": "③でキャラクターを全画面表示します。",
       "en_original": "Display character in full screen.",
-      "en": "Display character in full screen."
+      "en": "Display the character full-screen."
     },
     {
       "index": 665,
       "id": 665,
       "jp": "着替えたい衣装を選択してください。",
       "en_original": "Select clothing to wear.",
-      "en": "Select clothing to wear."
+      "en": "Select an outfit to wear."
     },
     {
       "index": 666,
@@ -4692,7 +4692,7 @@
       "id": 668,
       "jp": "⑫/⑬で装着物のカテゴリーを切り替え可能です。",
       "en_original": "Change categories by pressing ⑫/⑬.",
-      "en": "Change categories by pressing ⑫/⑬."
+      "en": "Switch accessory categories with ⑫/⑬."
     },
     {
       "index": 669,
@@ -4727,7 +4727,7 @@
       "id": 673,
       "jp": "お気に入りセットが登録されていません。",
       "en_original": "No favorite is currently registered here.",
-      "en": "No favorite is currently registered here."
+      "en": "No favorite set is registered."
     },
     {
       "index": 674,
@@ -4741,49 +4741,49 @@
       "id": 675,
       "jp": "初期衣装へ戻す",
       "en_original": "Revert clothing",
-      "en": "Revert clothing"
+      "en": "Restore Default Outfit"
     },
     {
       "index": 676,
       "id": 676,
       "jp": "キャラクターの初期衣装へ戻します。",
       "en_original": "Change to the character's default clothing.",
-      "en": "Change to the character's default clothing."
+      "en": "Restore the character's default outfit."
     },
     {
       "index": 677,
       "id": 677,
       "jp": "位置調整",
       "en_original": "Adjust",
-      "en": "Adjust"
+      "en": "Adjust Position"
     },
     {
       "index": 678,
       "id": 678,
       "jp": "設定を初期化します。",
       "en_original": "Change to default setting.",
-      "en": "Change to default setting."
+      "en": "Reset settings to default."
     },
     {
       "index": 679,
       "id": 679,
       "jp": "設定を保存して終了します。",
       "en_original": "Save changes and quit.",
-      "en": "Save changes and quit."
+      "en": "Save settings and exit."
     },
     {
       "index": 680,
       "id": 680,
       "jp": "装着箇所を決めてください。",
       "en_original": "Select where to equip.",
-      "en": "Select where to equip."
+      "en": "Select an attachment slot."
     },
     {
       "index": 681,
       "id": 681,
       "jp": "装着部位を決めてください。",
       "en_original": "Select which part to equip.",
-      "en": "Select which part to equip."
+      "en": "Select a body part."
     },
     {
       "index": 682,
@@ -4797,21 +4797,21 @@
       "id": 683,
       "jp": "お気に入りセットに登録された衣装に着替えます。",
       "en_original": "Change to a favorite set.",
-      "en": "Change to a favorite set."
+      "en": "Equip a registered favorite outfit set."
     },
     {
       "index": 684,
       "id": 684,
       "jp": "お気に入りセットに登録された衣装を削除します。",
       "en_original": "Delete a favorite set.",
-      "en": "Delete a favorite set."
+      "en": "Delete a registered favorite outfit set."
     },
     {
       "index": 685,
       "id": 685,
       "jp": "衣装を着替えるキャラを選択してください。",
       "en_original": "Select a character to change clothing.",
-      "en": "Select a character to change clothing."
+      "en": "Select the character whose outfit you want to change."
     },
     {
       "index": 686,
@@ -4832,7 +4832,7 @@
       "id": 688,
       "jp": "③②",
       "en_original": "③/①",
-      "en": "③/①"
+      "en": "③/②"
     },
     {
       "index": 689,
@@ -4874,7 +4874,7 @@
       "id": 694,
       "jp": "横に倒す",
       "en_original": "Display ",
-      "en": "Display "
+      "en": "Tilt Sideways"
     },
     {
       "index": 695,
@@ -4895,14 +4895,14 @@
       "id": 697,
       "jp": "カメラ上下/回転",
       "en_original": "Rotate, U/D",
-      "en": "Rotate, U/D"
+      "en": "Camera Up/Down/Rotate"
     },
     {
       "index": 698,
       "id": 698,
       "jp": "カメラ上下/回転",
       "en_original": "Rotate, U/D",
-      "en": "Rotate, U/D"
+      "en": "Camera Up/Down/Rotate"
     },
     {
       "index": 699,
@@ -4937,7 +4937,7 @@
       "id": 703,
       "jp": "ヘルプ表示",
       "en_original": "Help",
-      "en": "Help"
+      "en": "Show Help"
     },
     {
       "index": 704,
@@ -4951,7 +4951,7 @@
       "id": 705,
       "jp": "この衣装は最新のパッチを当てることで\n着ることができます。",
       "en_original": "この衣装は最新のパッチを当てることで\n着ることができます。",
-      "en": "この衣装は最新のパッチを当てることで\n着ることができます。"
+      "en": "This outfit can be worn after\ninstalling the latest patch."
     },
     {
       "index": 706,
@@ -5007,7 +5007,7 @@
       "id": 713,
       "jp": "●資料室",
       "en_original": "●資料室",
-      "en": "●資料室"
+      "en": "●Library"
     },
     {
       "index": 714,
@@ -5049,42 +5049,42 @@
       "id": 719,
       "jp": "①でＢＧＭの再生/一時停止が可能です。",
       "en_original": "Play/pause by pressing ②.",
-      "en": "Play/pause by pressing ②."
+      "en": "Play/pause BGM by pressing ①."
     },
     {
       "index": 720,
       "id": 720,
       "jp": "ボイスを聞きたいキャラを選択してください。",
       "en_original": "Select a character voice to hear.",
-      "en": "Select a character voice to hear."
+      "en": "Select a character whose voice you want to hear."
     },
     {
       "index": 721,
       "id": 721,
       "jp": "聞きたいボイスを選択してください。",
       "en_original": "Select the desired character.",
-      "en": "Select the desired character."
+      "en": "Select a voice to hear."
     },
     {
       "index": 722,
       "id": 722,
       "jp": "①でボイスの再生が可能です。",
       "en_original": "Play/pause by pressing ②.",
-      "en": "Play/pause by pressing ②."
+      "en": "Play the selected voice by pressing ①."
     },
     {
       "index": 723,
       "id": 723,
       "jp": "各種戦績を確認できます。",
       "en_original": "View various rankings and records.",
-      "en": "View various rankings and records."
+      "en": "View various battle records."
     },
     {
       "index": 724,
       "id": 724,
       "jp": "⑩でキャラ使用ランキングを表示します。",
       "en_original": "Press ⑩ to display each character's rank.",
-      "en": "Press ⑩ to display each character's rank."
+      "en": "Press ⑩ to display character usage rankings."
     },
     {
       "index": 725,
@@ -5119,14 +5119,14 @@
       "id": 729,
       "jp": "●購買部",
       "en_original": "●購買部",
-      "en": "●購買部"
+      "en": "●Store"
     },
     {
       "index": 730,
       "id": 730,
       "jp": "お金である『銭』を使って買い物ができます。",
       "en_original": "Exchange zeni for items here.",
-      "en": "Exchange zeni for items here."
+      "en": "Use zeni to purchase items here."
     },
     {
       "index": 731,
@@ -5168,7 +5168,7 @@
       "id": 736,
       "jp": "投入するコインを選択してください。",
       "en_original": "Which would you like to use?",
-      "en": "Which would you like to use?"
+      "en": "Select the coin to insert."
     },
     {
       "index": 737,
@@ -5182,7 +5182,7 @@
       "id": 738,
       "jp": "特殊コインを投入すると必ず新しい下着が当たります。",
       "en_original": "Win new lingerie by using Lottery Tokens. ",
-      "en": "Win new lingerie by using Lottery Tokens. "
+      "en": "Using a Lottery Token guarantees new lingerie."
     },
     {
       "index": 739,
@@ -5210,14 +5210,14 @@
       "id": 742,
       "jp": "投入金額を決めてください",
       "en_original": "Amount spent.",
-      "en": "Amount spent."
+      "en": "Choose how much to spend."
     },
     {
       "index": 743,
       "id": 743,
       "jp": "既に手に入れていた下着なので２０銭で売却します。",
       "en_original": "Already owned. Sells for 20 zeni.",
-      "en": "Already owned. Sells for 20 zeni."
+      "en": "Already owned, so it will be sold for 20 zeni."
     },
     {
       "index": 744,
@@ -5259,7 +5259,7 @@
       "id": 749,
       "jp": "●交代",
       "en_original": "●交代",
-      "en": "●交代"
+      "en": "●Character Switch"
     },
     {
       "index": 750,
@@ -5273,14 +5273,14 @@
       "id": 751,
       "jp": "④で技表（コンボ表）を確認できます。",
       "en_original": "Press ④ to see the tech list.",
-      "en": "Press ④ to see the tech list."
+      "en": "Press ④ to view the Combo List."
     },
     {
       "index": 752,
       "id": 752,
       "jp": "③で能力（パラメータ）や属性効果を確認できます。",
       "en_original": "Press ③ to see stats and balance effects.",
-      "en": "Press ③ to see stats and balance effects."
+      "en": "Press ③ to view stats and attribute effects."
     },
     {
       "index": 753,
@@ -5301,7 +5301,7 @@
       "id": 755,
       "jp": "●記録",
       "en_original": "●記録",
-      "en": "●記録"
+      "en": "●Records"
     },
     {
       "index": 756,
@@ -5343,7 +5343,7 @@
       "id": 761,
       "jp": "●設定",
       "en_original": "●設定",
-      "en": "●設定"
+      "en": "●Settings"
     },
     {
       "index": 762,
@@ -5371,28 +5371,28 @@
       "id": 765,
       "jp": "カメラ操作の有効範囲を設定できます。",
       "en_original": "Set the range of the camera function.",
-      "en": "Set the range of the camera function."
+      "en": "Adjust the camera control range."
     },
     {
       "index": 766,
       "id": 766,
       "jp": "カメラの上下移動軸の挙動を設定できます。",
       "en_original": "Change vertical axis camera setting.",
-      "en": "Change vertical axis camera setting."
+      "en": "Adjust vertical camera controls."
     },
     {
       "index": 767,
       "id": 767,
       "jp": "カメラの左右移動軸の挙動を設定できます。",
       "en_original": "Change horizontal axis camera setting.",
-      "en": "Change horizontal axis camera setting."
+      "en": "Adjust horizontal camera controls."
     },
     {
       "index": 768,
       "id": 768,
       "jp": "すべての設定を初期化します。",
       "en_original": "Revert settings.",
-      "en": "Revert settings."
+      "en": "Reset all settings."
     },
     {
       "index": 769,
@@ -5406,7 +5406,7 @@
       "id": 770,
       "jp": "●学校選択",
       "en_original": "●学校選択",
-      "en": "●学校選択"
+      "en": "●School Selection"
     },
     {
       "index": 771,
@@ -5420,7 +5420,7 @@
       "id": 772,
       "jp": "●対戦用追加ヘルプ",
       "en_original": "●対戦用追加ヘルプ",
-      "en": "●対戦用追加ヘルプ"
+      "en": "●Additional Battle Help"
     },
     {
       "index": 773,
@@ -5441,7 +5441,7 @@
       "id": 775,
       "jp": "●セーブ画面",
       "en_original": "●セーブ画面",
-      "en": "●セーブ画面"
+      "en": "●Save Screen"
     },
     {
       "index": 776,
@@ -5490,28 +5490,28 @@
       "id": 782,
       "jp": "●コンボ表",
       "en_original": "●コンボ表",
-      "en": "●コンボ表"
+      "en": "●Combo List"
     },
     {
       "index": 783,
       "id": 783,
       "jp": "閃属性技表",
       "en_original": "Flash Tech List",
-      "en": "Flash Tech List"
+      "en": "Flash Move List"
     },
     {
       "index": 784,
       "id": 784,
       "jp": "陰属性技表",
       "en_original": "Yin Tech List",
-      "en": "Yin Tech List"
+      "en": "Yin Move List"
     },
     {
       "index": 785,
       "id": 785,
       "jp": "陽属性技表",
       "en_original": "Yang Tech List",
-      "en": "Yang Tech List"
+      "en": "Yang Move List"
     },
     {
       "index": 786,
@@ -5581,14 +5581,14 @@
       "id": 795,
       "jp": "●ランキングリスト画面",
       "en_original": "●ランキングリスト画面",
-      "en": "●ランキングリスト画面"
+      "en": "●Ranking List Screen"
     },
     {
       "index": 796,
       "id": 796,
       "jp": "変更した内容を反映してもよろしいですか？",
       "en_original": "Do you want to save the changes?",
-      "en": "Do you want to save the changes?"
+      "en": "Apply the changes?"
     },
     {
       "index": 797,
@@ -5602,7 +5602,7 @@
       "id": 798,
       "jp": "登録されたランキングを表示しています。",
       "en_original": "Leaderboards.",
-      "en": "Leaderboards."
+      "en": "Displaying registered rankings."
     },
     {
       "index": 799,
@@ -5623,14 +5623,14 @@
       "id": 801,
       "jp": "⑬で自分のランキングを検索出来ます。",
       "en_original": "Press ⑬ to search rank.",
-      "en": "Press ⑬ to search rank."
+      "en": "Press ⑬ to find your ranking."
     },
     {
       "index": 802,
       "id": 802,
       "jp": "①で登録されているユーザー情報を閲覧出来ます。",
       "en_original": "Press ② to see player information.",
-      "en": "Press ② to see player information."
+      "en": "Press ① to view user information."
     },
     {
       "index": 803,
@@ -5644,7 +5644,7 @@
       "id": 804,
       "jp": "お気に入りキャラ[二人目]を表示しています。",
       "en_original": "お気に入りキャラ[二人目]を表示しています。",
-      "en": "お気に入りキャラ[二人目]を表示しています。"
+      "en": "Displaying the second favorite character."
     },
     {
       "index": 805,
@@ -5658,14 +5658,14 @@
       "id": 806,
       "jp": "⑮でキャラを操作出来ます。",
       "en_original": "Push ⑮ to move the character.",
-      "en": "Push ⑮ to move the character."
+      "en": "Press ⑮ to control the character."
     },
     {
       "index": 807,
       "id": 807,
       "jp": "⑬でお気に入りキャラを切り替えられます。",
       "en_original": "⑬でお気に入りキャラを切り替えられます。",
-      "en": "⑬でお気に入りキャラを切り替えられます。"
+      "en": "Press ⑬ to switch favorite characters."
     },
     {
       "index": 808,
@@ -5693,7 +5693,7 @@
       "id": 811,
       "jp": "●リザルト画面（アンロック）",
       "en_original": "●リザルト画面（アンロック）",
-      "en": "●リザルト画面（アンロック）"
+      "en": "●Results Screen (Unlocks)"
     },
     {
       "index": 812,
@@ -5735,7 +5735,7 @@
       "id": 817,
       "jp": "●訓練選択画面",
       "en_original": "●訓練選択画面",
-      "en": "●訓練選択画面"
+      "en": "●Training Selection Screen"
     },
     {
       "index": 818,
@@ -5756,28 +5756,28 @@
       "id": 820,
       "jp": "基礎体術",
       "en_original": "Basic Action",
-      "en": "Basic Action"
+      "en": "Basic Physical Techniques"
     },
     {
       "index": 821,
       "id": 821,
       "jp": "上級体術",
       "en_original": "Advanced Action",
-      "en": "Advanced Action"
+      "en": "Advanced Physical Techniques"
     },
     {
       "index": 822,
       "id": 822,
       "jp": "座学",
       "en_original": "Lecture",
-      "en": "Lecture"
+      "en": "Classroom Study"
     },
     {
       "index": 823,
       "id": 823,
       "jp": "●ダウンロードコンテンツチェック画面",
       "en_original": "●ダウンロードコンテンツチェック画面",
-      "en": "●ダウンロードコンテンツチェック画面"
+      "en": "●DLC Check Screen"
     },
     {
       "index": 824,
@@ -5826,7 +5826,7 @@
       "id": 830,
       "jp": "●戦術指南",
       "en_original": "●戦術指南",
-      "en": "●戦術指南"
+      "en": "●Tactical Guide"
     },
     {
       "index": 831,
@@ -5840,21 +5840,21 @@
       "id": 832,
       "jp": "掲示板（対戦ルーム）について",
       "en_original": "About the Waiting Room",
-      "en": "About the Waiting Room"
+      "en": "About Battle Rooms"
     },
     {
       "index": 833,
       "id": 833,
       "jp": "挑戦者待ち中にできること",
       "en_original": "What to do while waiting for challengers.",
-      "en": "What to do while waiting for challengers."
+      "en": "What You Can Do While Waiting for Challengers"
     },
     {
       "index": 834,
       "id": 834,
       "jp": "対戦ルールについて",
       "en_original": "About the match rules.",
-      "en": "About the match rules."
+      "en": "About Battle Rules"
     },
     {
       "index": 835,
@@ -5868,154 +5868,154 @@
       "id": 836,
       "jp": "飛鳥の性能について",
       "en_original": "About Asuka's performance",
-      "en": "About Asuka's performance"
+      "en": "Asuka's Abilities"
     },
     {
       "index": 837,
       "id": 837,
       "jp": "斑鳩の性能について",
       "en_original": "About Ikaruga's performance",
-      "en": "About Ikaruga's performance"
+      "en": "Ikaruga's Abilities"
     },
     {
       "index": 838,
       "id": 838,
       "jp": "葛城の性能について",
       "en_original": "About Katsuragi's performance",
-      "en": "About Katsuragi's performance"
+      "en": "Katsuragi's Abilities"
     },
     {
       "index": 839,
       "id": 839,
       "jp": "柳生の性能について",
       "en_original": "About Yagyū's performance",
-      "en": "About Yagyuu's performance"
+      "en": "Yagyuu's Abilities"
     },
     {
       "index": 840,
       "id": 840,
       "jp": "雲雀の性能について",
       "en_original": "About Hibari's performance",
-      "en": "About Hibari's performance"
+      "en": "Hibari's Abilities"
     },
     {
       "index": 841,
       "id": 841,
       "jp": "焔の性能について",
       "en_original": "About Homura's performance",
-      "en": "About Homura's performance"
+      "en": "Homura's Abilities"
     },
     {
       "index": 842,
       "id": 842,
       "jp": "詠の性能について",
       "en_original": "About Yomi's performance",
-      "en": "About Yomi's performance"
+      "en": "Yomi's Abilities"
     },
     {
       "index": 843,
       "id": 843,
       "jp": "日影の性能について",
       "en_original": "About Hikage's performance",
-      "en": "About Hikage's performance"
+      "en": "Hikage's Abilities"
     },
     {
       "index": 844,
       "id": 844,
       "jp": "未来の性能について",
       "en_original": "About Mirai's performance",
-      "en": "About Mirai's performance"
+      "en": "Mirai's Abilities"
     },
     {
       "index": 845,
       "id": 845,
       "jp": "春花の性能について",
       "en_original": "About Haruka's performance",
-      "en": "About Haruka's performance"
+      "en": "Haruka's Abilities"
     },
     {
       "index": 846,
       "id": 846,
       "jp": "雪泉の性能について",
       "en_original": "About Yumi's performance",
-      "en": "About Yumi's performance"
+      "en": "Yumi's Abilities"
     },
     {
       "index": 847,
       "id": 847,
       "jp": "叢の性能について",
       "en_original": "About Murakumo's performance",
-      "en": "About Murakumo's performance"
+      "en": "Murakumo's Abilities"
     },
     {
       "index": 848,
       "id": 848,
       "jp": "夜桜の性能について",
       "en_original": "About Yozakura's performance",
-      "en": "About Yozakura's performance"
+      "en": "Yozakura's Abilities"
     },
     {
       "index": 849,
       "id": 849,
       "jp": "四季の性能について",
       "en_original": "About Shiki's performance",
-      "en": "About Shiki's performance"
+      "en": "Shiki's Abilities"
     },
     {
       "index": 850,
       "id": 850,
       "jp": "美野里の性能について",
       "en_original": "About Minori's performance",
-      "en": "About Minori's performance"
+      "en": "Minori's Abilities"
     },
     {
       "index": 851,
       "id": 851,
       "jp": "雅緋の性能について",
       "en_original": "About Miyabi's performance",
-      "en": "About Miyabi's performance"
+      "en": "Miyabi's Abilities"
     },
     {
       "index": 852,
       "id": 852,
       "jp": "紫の性能について",
       "en_original": "About Murasaki's performance",
-      "en": "About Murasaki's performance"
+      "en": "Murasaki's Abilities"
     },
     {
       "index": 853,
       "id": 853,
       "jp": "忌夢の性能について",
       "en_original": "About Imu's performance",
-      "en": "About Imu's performance"
+      "en": "Imu's Abilities"
     },
     {
       "index": 854,
       "id": 854,
       "jp": "両備の性能について",
       "en_original": "About Ryōbi's performance",
-      "en": "About Ryoubi's performance"
+      "en": "Ryoubi's Abilities"
     },
     {
       "index": 855,
       "id": 855,
       "jp": "両奈の性能について",
       "en_original": "About Ryōna's performance",
-      "en": "About Ryouna's performance"
+      "en": "Ryouna's Abilities"
     },
     {
       "index": 856,
       "id": 856,
       "jp": "大道寺先輩の性能について",
       "en_original": "About Daidōji's performance",
-      "en": "About Daidouji-senpai's performance"
+      "en": "Daidouji-senpai's Abilities"
     },
     {
       "index": 857,
       "id": 857,
       "jp": "凛の性能について",
       "en_original": "About Rin's performance",
-      "en": "About Rin's performance"
+      "en": "Rin's Abilities"
     },
     {
       "index": 858,
@@ -6043,28 +6043,28 @@
       "id": 861,
       "jp": "●ポーズ画面",
       "en_original": "●ポーズ画面",
-      "en": "●ポーズ画面"
+      "en": "●Pause Screen"
     },
     {
       "index": 862,
       "id": 862,
       "jp": "任務を再開します。",
       "en_original": "Continue mission.",
-      "en": "Continue mission."
+      "en": "Resume Mission."
     },
     {
       "index": 863,
       "id": 863,
       "jp": "能力（パラメータ）や属性効果を確認できます。",
       "en_original": "View stats and balance effects.",
-      "en": "View stats and balance effects."
+      "en": "View stats and attribute effects."
     },
     {
       "index": 864,
       "id": 864,
       "jp": "技表（コンボ表）を確認できます。",
       "en_original": "View tech list.",
-      "en": "View tech list."
+      "en": "View Combo List."
     },
     {
       "index": 865,
@@ -6078,7 +6078,7 @@
       "id": 866,
       "jp": "任務を中断します。",
       "en_original": "Abort a mission.",
-      "en": "Abort a mission."
+      "en": "Abort Mission."
     },
     {
       "index": 867,
@@ -6120,21 +6120,21 @@
       "id": 872,
       "jp": "●リザルト画面",
       "en_original": "●リザルト画面",
-      "en": "●リザルト画面"
+      "en": "●Results Screen"
     },
     {
       "index": 873,
       "id": 873,
       "jp": "忍部屋に戻る",
       "en_original": "Ninja Room",
-      "en": "Shinobi Room"
+      "en": "Return to Shinobi Room"
     },
     {
       "index": 874,
       "id": 874,
       "jp": "学校選択へ戻る",
       "en_original": "School Select",
-      "en": "School Select"
+      "en": "Return to School Selection"
     },
     {
       "index": 875,
@@ -6155,21 +6155,21 @@
       "id": 877,
       "jp": "【髪型入手】",
       "en_original": "[Obtained a new hairstyle]",
-      "en": "[Obtained a new hairstyle]"
+      "en": "[Hairstyle Obtained]"
     },
     {
       "index": 878,
       "id": 878,
       "jp": "【キャラクター解禁】",
       "en_original": "[A new character has been unlocked]",
-      "en": "[A new character has been unlocked]"
+      "en": "[Character Unlocked]"
     },
     {
       "index": 879,
       "id": 879,
       "jp": "属性効果Lv",
       "en_original": "Balance Lvl.",
-      "en": "Balance Lvl."
+      "en": "Attribute Effect Lv."
     },
     {
       "index": 880,
@@ -6190,14 +6190,14 @@
       "id": 882,
       "jp": "【新技習得】",
       "en_original": "[A new technique has been learned]",
-      "en": "[A new technique has been learned]"
+      "en": "[New Move Learned]"
     },
     {
       "index": 883,
       "id": 883,
       "jp": "●アンロックメッセージ",
       "en_original": "●アンロックメッセージ",
-      "en": "●アンロックメッセージ"
+      "en": "●Unlock Messages"
     },
     {
       "index": 884,
@@ -6260,7 +6260,7 @@
       "id": 892,
       "jp": "●次",
       "en_original": "●次",
-      "en": "●次"
+      "en": "●Next"
     },
     {
       "index": 893,
@@ -6428,42 +6428,42 @@
       "id": 916,
       "jp": "マッチング中です。",
       "en_original": "Connecting to match.",
-      "en": "Connecting to match."
+      "en": "Matchmaking..."
     },
     {
       "index": 917,
       "id": 917,
       "jp": "マッチングに失敗しました。",
       "en_original": "Failed to connect.",
-      "en": "Failed to connect."
+      "en": "Matchmaking failed."
     },
     {
       "index": 918,
       "id": 918,
       "jp": "練習相手求む",
       "en_original": "Searching for opponents...",
-      "en": "Searching for opponents..."
+      "en": "Practice Partners Wanted"
     },
     {
       "index": 919,
       "id": 919,
       "jp": "初心者大歓迎",
       "en_original": "For Beginners",
-      "en": "For Beginners"
+      "en": "Beginners Welcome"
     },
     {
       "index": 920,
       "id": 920,
       "jp": "強者の集い",
       "en_original": "For Advanced Players",
-      "en": "For Advanced Players"
+      "en": "Gathering of the Strong"
     },
     {
       "index": 921,
       "id": 921,
       "jp": "死合いの場",
       "en_original": "Shinobi Showdown",
-      "en": "Shinobi Showdown"
+      "en": "Fight to the Death"
     },
     {
       "index": 922,
@@ -6491,21 +6491,21 @@
       "id": 925,
       "jp": "通信が切断されたため、通信対戦が行えなくなりました。",
       "en_original": "You have been disconnected and cannot access multiplayer.\nOnline features including Battle Mode and Honor Roll\nrankings will be unavailable while you remain offline.",
-      "en": "You have been disconnected and cannot access multiplayer.\nOnline features including Battle Mode and Honor Roll\nrankings will be unavailable while you remain offline."
+      "en": "The connection was lost, so multiplayer is unavailable."
     },
     {
       "index": 926,
       "id": 926,
       "jp": "通信が切断されたため、通信対戦を中断します。",
       "en_original": "Multiplayer has ended because you were disconnected.\nOnline features including Battle Mode and Honor Roll\nrankings will be unavailable while you remain offline.",
-      "en": "Multiplayer has ended because you were disconnected.\nOnline features including Battle Mode and Honor Roll\nrankings will be unavailable while you remain offline."
+      "en": "The connection was lost, so the multiplayer match will end."
     },
     {
       "index": 927,
       "id": 927,
       "jp": "あなたはメッセージ機能のご利用が許可されていないため、以下の制限がかかります。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　・部屋の「コメント」を設定することが出来ません。　・部屋の「コメント」を見ることが出来ません。",
       "en_original": "Your are not permitted to use the message\nfunction, and cannot perform the following\nfunctions:\nCannot set a comment.\nCannot view comments in the room.",
-      "en": "Your are not permitted to use the message\nfunction, and cannot perform the following\nfunctions:\nCannot set a comment.\nCannot view comments in the room."
+      "en": "You are not permitted to use the messaging feature,\nso the following restrictions apply:\n· You cannot set a room comment.\n· You cannot view room comments."
     },
     {
       "index": 928,
@@ -6526,7 +6526,7 @@
       "id": 930,
       "jp": "現在、このサービスはご利用出来ません。",
       "en_original": "This service is no longer available.",
-      "en": "This service is no longer available."
+      "en": "This service is currently unavailable."
     },
     {
       "index": 931,
@@ -6547,21 +6547,21 @@
       "id": 933,
       "jp": "データを見つけることが出来ませんでした。",
       "en_original": "Cannot find data.",
-      "en": "Cannot find data."
+      "en": "No data found."
     },
     {
       "index": 934,
       "id": 934,
       "jp": "通信が切断されたため、\nこの機能は使用出来ません。",
       "en_original": "This function is not available without a network connection.\nOnline features including Battle Mode and Honor Roll\nrankings will be unavailable while you remain offline.",
-      "en": "This function is not available without a network connection.\nOnline features including Battle Mode and Honor Roll\nrankings will be unavailable while you remain offline."
+      "en": "This function is unavailable because the connection was lost."
     },
     {
       "index": 935,
       "id": 935,
       "jp": "順位",
       "en_original": "Ranking",
-      "en": "Ranking"
+      "en": "Rank"
     },
     {
       "index": 936,
@@ -6582,7 +6582,7 @@
       "id": 938,
       "jp": "使用キャラ",
       "en_original": "Character",
-      "en": "Character"
+      "en": "Character Used"
     },
     {
       "index": 939,
@@ -6596,28 +6596,28 @@
       "id": 940,
       "jp": "近くの人と遊ぶ",
       "en_original": "Play multiplayer mode.",
-      "en": "Play multiplayer mode."
+      "en": "Play with nearby players."
     },
     {
       "index": 941,
       "id": 941,
       "jp": "遠くの人と遊ぶ",
       "en_original": "Play multiplayer mode.",
-      "en": "Play multiplayer mode."
+      "en": "Play with distant players."
     },
     {
       "index": 942,
       "id": 942,
       "jp": "◆操作ヘルプ一覧\n　・①：文字送り\n　・②：文字送り\n　・③：テキストウィンドウ非表示\n　・④：テキスト早送り\n　・⑤：バックログ表示\n　・⑫：文字送り\n　・⑬：ボイス再生\n　・⑯：テキストスキップ\n　・⑰：ヘルプ表示/非表示",
       "en_original": "Controls\n   ·①: Forward\n   ·②: Forward\n   ·③: Hide the Text Window\n   ·④: Fast Forward\n   ·⑤: Display the Log\n   ·⑫: Forward\n   ·⑬: Play Voice\n   ·⑯: Skip\n   ·⑰:Display/Hide Help",
-      "en": "Controls\n   ·①: Forward\n   ·②: Forward\n   ·③: Hide the Text Window\n   ·④: Fast Forward\n   ·⑤: Display the Log\n   ·⑫: Forward\n   ·⑬: Play Voice\n   ·⑯: Skip\n   ·⑰:Display/Hide Help"
+      "en": "Controls\n   ·①: Advance Text\n   ·②: Advance Text\n   ·③: Hide Text Window\n   ·④: Fast-Forward Text\n   ·⑤: Open Backlog\n   ·⑫: Advance Text\n   ·⑬: Play Voice\n   ·⑯: Skip Text\n   ·⑰: Show/Hide Help"
     },
     {
       "index": 943,
       "id": 943,
       "jp": "ルームが見つかりません",
       "en_original": "There are no rooms available.",
-      "en": "There are no rooms available."
+      "en": "No rooms found."
     },
     {
       "index": 944,
@@ -6631,14 +6631,14 @@
       "id": 945,
       "jp": "ストーリーの流れがわからなくなってしまいますが、\nよろしいですか？",
       "en_original": "Are you sure you want to skip the story?",
-      "en": "Are you sure you want to skip the story?"
+      "en": "You may lose track of the story. Continue?"
     },
     {
       "index": 946,
       "id": 946,
       "jp": "準備完了取消",
       "en_original": "Cancel",
-      "en": "Cancel"
+      "en": "Cancel Ready Status"
     },
     {
       "index": 947,
@@ -6652,28 +6652,28 @@
       "id": 948,
       "jp": "準備完了を取り消します。",
       "en_original": "Cancel",
-      "en": "Cancel"
+      "en": "Cancel Ready Status."
     },
     {
       "index": 949,
       "id": 949,
       "jp": "コインの取得に失敗しました。\nネットワークへの接続状況を確認してください。",
       "en_original": "Failed to receive Lottery Token. Please check your\nnetwork connection.",
-      "en": "Failed to receive Lottery Token. Please check your\nnetwork connection."
+      "en": "Failed to obtain a Lottery Token. Please check your\nnetwork connection."
     },
     {
       "index": 950,
       "id": 950,
       "jp": "コインの消費に失敗しました。\nネットワークへの接続状況を確認してください。",
       "en_original": "Failed to use Lottery Token. Please check your\nnetwork connection.",
-      "en": "Failed to use Lottery Token. Please check your\nnetwork connection."
+      "en": "Failed to spend a Lottery Token. Please check your\nnetwork connection."
     },
     {
       "index": 951,
       "id": 951,
       "jp": "壊れたデータを削除し、\n新規にシステムデータを作成します。",
       "en_original": "New system data will be created after deleting\ncorrupted data.",
-      "en": "New system data will be created after deleting\ncorrupted data."
+      "en": "Corrupted data will be deleted,\nand new system data will be created."
     },
     {
       "index": 952,
@@ -6708,14 +6708,14 @@
       "id": 956,
       "jp": "挑戦状の内容が変更されました。",
       "en_original": "The challenge has been adjusted.",
-      "en": "The challenge has been adjusted."
+      "en": "The challenge details have changed."
     },
     {
       "index": 957,
       "id": 957,
       "jp": "はい",
       "en_original": "Okay",
-      "en": "Okay"
+      "en": "Yes"
     },
     {
       "index": 958,
@@ -6785,21 +6785,21 @@
       "id": 967,
       "jp": "未所持",
       "en_original": "None",
-      "en": "None"
+      "en": "Not Obtained"
     },
     {
       "index": 968,
       "id": 968,
       "jp": "画像",
       "en_original": "Pics",
-      "en": "Pics"
+      "en": "Pictures"
     },
     {
       "index": 969,
       "id": 969,
       "jp": "動画",
       "en_original": "Vids",
-      "en": "Vids"
+      "en": "Videos"
     },
     {
       "index": 970,
@@ -6820,7 +6820,7 @@
       "id": 972,
       "jp": "戦績",
       "en_original": "Score",
-      "en": "Score"
+      "en": "Battle Records"
     },
     {
       "index": 973,
@@ -6834,7 +6834,7 @@
       "id": 974,
       "jp": "忍服",
       "en_original": "Shinobi",
-      "en": "Shinobi"
+      "en": "Shinobi Outfit"
     },
     {
       "index": 975,
@@ -6848,7 +6848,7 @@
       "id": 976,
       "jp": "髪型",
       "en_original": "Hair",
-      "en": "Hair"
+      "en": "Hairstyle"
     },
     {
       "index": 977,
@@ -6904,7 +6904,7 @@
       "id": 984,
       "jp": "装着",
       "en_original": "Change",
-      "en": "Change"
+      "en": "Equip"
     },
     {
       "index": 985,
@@ -6918,21 +6918,21 @@
       "id": 986,
       "jp": "初期化",
       "en_original": "Default",
-      "en": "Default"
+      "en": "Reset"
     },
     {
       "index": 987,
       "id": 987,
       "jp": "枚先取",
       "en_original": "First to get",
-      "en": "First to get"
+      "en": "First to Collect"
     },
     {
       "index": 988,
       "id": 988,
       "jp": "点先取",
       "en_original": "First to earn",
-      "en": "First to earn"
+      "en": "First to Score"
     },
     {
       "index": 989,
@@ -6953,14 +6953,14 @@
       "id": 991,
       "jp": "未習得",
       "en_original": "Not learned yet",
-      "en": "Not learned yet"
+      "en": "Not Learned"
     },
     {
       "index": 992,
       "id": 992,
       "jp": "通信対戦を行うには\n「対戦チケット」が必要です。",
       "en_original": "You need an Internet connection to play the\nmultiplayer mode.",
-      "en": "You need an Internet connection to play the\nmultiplayer mode."
+      "en": "A Battle Ticket is required\nto play online multiplayer."
     },
     {
       "index": 993,
@@ -7058,14 +7058,14 @@
       "id": 1006,
       "jp": "コインは通信でのみ使用できます。",
       "en_original": "Lottery Tokens are only available with a network connection.",
-      "en": "Lottery Tokens are only available with a network connection."
+      "en": "Lottery Tokens can only be used while connected to the network."
     },
     {
       "index": 1007,
       "id": 1007,
       "jp": "Connect Failure",
       "en_original": "Failed to connect to the network.",
-      "en": "Failed to connect to the network."
+      "en": "Connection Failed"
     },
     {
       "index": 1008,
@@ -7121,7 +7121,7 @@
       "id": 1015,
       "jp": "挑戦状なし",
       "en_original": "No Invite Sent",
-      "en": "No Invite Sent"
+      "en": "No Challenge"
     },
     {
       "index": 1016,
@@ -7135,42 +7135,42 @@
       "id": 1017,
       "jp": "以降のノベル・アドベンチャーパートをスキップします。\n任務を開始してよろしいですか？",
       "en_original": "The  rest of the Novel and Adv. Parts will be skipped. Start\nmission?",
-      "en": "The  rest of the Novel and Adv. Parts will be skipped. Start\nmission?"
+      "en": "All subsequent Novel and Adventure sections will be skipped.\nStart the mission?"
     },
     {
       "index": 1018,
       "id": 1018,
       "jp": "【飛鳥の特徴】\nスピードや手数に優れた初心者でも扱いやすいキャラ。\n強引な接近戦も離れた距離での読み合いも可能な\nオールラウンダーとして立ち回れる性能を秘めている。\n遁術の地面潜りはロックオン対象の真下にワープする\n奇襲技になっているので敵の隙を見て狙っていこう。",
       "en_original": "[Asuka]\nAsuka is nimble, making it easy for beginners to learn how\nto chain attacks. She is best at close-quarters combat, but\ncan also fight from a distance if need be. Her Breach Art has\nher diving into the ground and moving beneath a locked-on\nenemy for a surprise attack. ",
-      "en": "[Asuka]\nAsuka is nimble, making it easy for beginners to learn how\nto chain attacks. She is best at close-quarters combat, but\ncan also fight from a distance if need be. Her Breach Art has\nher diving into the ground and moving beneath a locked-on\nenemy for a surprise attack. "
+      "en": "[Asuka]\nAsuka is a fast, beginner-friendly fighter with plenty of\nattacks. She can force her way through close combat or play\nmind games from a distance, making her a true all-rounder.\nHer Breach Art burrows underground and warps directly\nbeneath the locked-on target, so wait for an opening and\nlaunch a surprise attack."
     },
     {
       "index": 1019,
       "id": 1019,
       "jp": "【斑鳩の特徴】\n居合による高速連撃や連続ショートダッシュでの\nヒット＆アウェイが得意なスピードキャラ。\n相手との真正面からの接近戦に付き合わず、\n連続ダッシュを多用して距離間を支配することが可能。\n遁術では居合の斬撃を飛ばすことが可能。\n立ち止まってる奴を遠い間合いから切り刻んでやろう。",
       "en_original": "[Ikaruga]\nIkaruga's attacks are as agile and numerous as she is\ngraceful. By using short dashes, she can dodge and strike\neffectively with ease. Her Breach Art involves a brutal\nseries of slashes across the field with one impossibly\nquickdraw of her sword, making even distant foes fall\nvictim to her blade. ",
-      "en": "[Ikaruga]\nIkaruga's attacks are as agile and numerous as she is\ngraceful. By using short dashes, she can dodge and strike\neffectively with ease. Her Breach Art involves a brutal\nseries of slashes across the field with one impossibly\nquickdraw of her sword, making even distant foes fall\nvictim to her blade. "
+      "en": "[Ikaruga]\nIkaruga is a speed fighter skilled at hit-and-run tactics,\nusing rapid iai combos and repeated short dashes. Rather\nthan meeting foes head-on, she can use consecutive dashes\nto control the distance. Her Breach Art fires an iai slash,\nletting her cut down stationary foes from long range."
     },
     {
       "index": 1020,
       "id": 1020,
       "jp": "【葛城の特徴】\n打たれ強さと溜め攻撃を武器に戦うパワーキャラ。\nほぼすべての攻撃が溜め可能なパワフルさを活かして\nタイマン勝負に持ち込めば、もはや敵なし。\n遁術の突進蹴りは破壊力に加え、移動距離も長い。\n邪魔な奴らをまとめて蹴り飛ばしてやろう。",
       "en_original": "[Katsuragi]\nKatsuragi is powerful, determined, and deadly. Since almost\nall of her attacks can be charged for extra force, she's\nvirtually invincible when it comes to one-on-one combat.\nHer Breach Art is a weighty kick that effortlessly knocks\nthe wind out of everything in her way.",
-      "en": "[Katsuragi]\nKatsuragi is powerful, determined, and deadly. Since almost\nall of her attacks can be charged for extra force, she's\nvirtually invincible when it comes to one-on-one combat.\nHer Breach Art is a weighty kick that effortlessly knocks\nthe wind out of everything in her way."
+      "en": "[Katsuragi]\nKatsuragi is a power fighter who combines toughness with\ncharge attacks. Since nearly all her attacks can be charged,\nshe is virtually unbeatable one-on-one. Her charging-kick\nBreach Art packs tremendous force and travels a long\ndistance, letting her kick away groups of enemies at once."
     },
     {
       "index": 1021,
       "id": 1021,
       "jp": "【柳生の特徴】\n敵を行動不能にする凍結の状態異常や\nホーミング墨弾幕などを使いこなすテクニカルキャラ。\nジャンプ墨弾幕の偶数回が敵にヒットすると\n再度空中でジャンプできる特性を活かし、\n地上を這い回る奴らを凍りつかせてやろう。",
       "en_original": "[Yagyū]\nAs a more technical combatant, Yagyū's rain-based Ninja\nArts make her proficient in freezing, and thus immobilizing,\nher enemies. When her inky aerial bullets hit enemies an\neven number of times, she can launch into the air and admire\nthe view as her adversaries are frozen below. ",
-      "en": "[Yagyuu]\nAs a more technical combatant, Yagyuu's rain-based attacks\nmake her proficient in freezing, and thus immobilizing, her\nenemies. When her inky aerial bullets hit enemies an even\nnumber of times, she can launch into the air and admire\nthe view as her adversaries are frozen below. "
+      "en": "[Yagyuu]\nYagyuu is a technical fighter who uses freezing status\neffects and homing ink barrages. Whenever an even-numbered\nhit from her aerial ink barrage connects, she can jump again\nin midair. Use this trait to stay aloft and freeze the enemies\ncrawling around below."
     },
     {
       "index": 1022,
       "id": 1022,
       "jp": "【雲雀の特徴】\n空中からの連続ヒップドロップやポカポカパンチなど、\n変則的なアクションが特徴のトリッキーなキャラ。\n可愛いからって油断してる奴は感電技で動きを止め、\n威力と範囲と可愛さに優れた連続ヒップドロップで\n無防備な頭上からドッスンドッスン叩き潰してやろう。",
       "en_original": "[Hibari]\nHibari has a multitude of dastardly and downright bizarre\nattacks at her disposal, like a hip drop and a barrage of fists.\nEnemies who lower their guard due to her cuteness will be\ndazzled by her lightning-based Ninja Arts and destroyed by\nher hips of steel!",
-      "en": "[Hibari]\nHibari has a multitude of dastardly and downright bizarre\nattacks at her disposal, like a hip drop and a barrage of fists.\nEnemies who lower their guard due to her cuteness will be\ndazzled by her lightning attacks and destroyed by\nher hips of steel!"
+      "en": "[Hibari]\nHibari is a tricky fighter known for unusual moves such as\nrepeated aerial Hip Drops and Poka-Poka Punches. Stop foes\nwho let their guard down at her cuteness with electric\nattacks, then pound their exposed heads with repeated Hip\nDrops that excel in power, range, and cuteness."
     },
     {
       "index": 1023,
@@ -7184,28 +7184,28 @@
       "id": 1024,
       "jp": "【詠の特徴】\n大剣と重火器で武装したオールレンジ対応キャラ。\nほぼすべての攻撃を溜めることが可能なので\n攻防の中に強引に溜め攻撃をねじ込んで攻めよう。\n遁術の連射式２連装ボウガンで遠くの敵を牽制できる。\n素早い敵にはボウガンや大砲をぶっぱなし、\n向かってくる敵は大剣で切り伏せてやろう。",
       "en_original": "[Yomi]\nYomi uses a colossal broadsword and various artillery for\nher melee and ranged attacks, almost all of which can be\ncharged in the middle of combat. Her Breach Art involves\nusing both her doubleshot crossbow and cannon from a\ndistance to force her speedier foes to a grinding halt, while\nthe broadsword is reserved for splitting enemies within\nrange.",
-      "en": "[Yomi]\nYomi uses a colossal broadsword and various artillery for\nher melee and ranged attacks, almost all of which can be\ncharged in the middle of combat. Her Breach Art involves\nusing both her doubleshot crossbow and cannon from a\ndistance to force her speedier foes to a grinding halt, while\nthe broadsword is reserved for splitting enemies within\nrange."
+      "en": "[Yomi]\nYomi is an all-range fighter armed with a broadsword and\nheavy weapons. Nearly all her attacks can be charged, so\nwork charge attacks into both offense and defense. Her\nrapid-fire twin-crossbow Breach Art can keep distant foes in\ncheck. Blast fast enemies with the crossbow or cannon, then\ncut down approaching foes with her broadsword."
     },
     {
       "index": 1025,
       "id": 1025,
       "jp": "【日影の特徴】\nナイフを使った手数の多さと連続ダッシュの機動力を\n持ち合わせたスピード狂キャラ。\n⑫＋④の秘伝忍法で狂乱化すると\nさらに攻撃速度が上がり、一定時間無敵状態になる。\n遁術の連続ナイフ投げによる毒でじわじわ弱らせ、\n弱った敵を蛇のような素早さで切り刻んでやろう。",
       "en_original": "[Hikage]\nHikage tears through the air at impossible speeds while\ndashing, all while slicing through her enemies with her\nknives. When inducing a frenzied state by pressing ⑬ +④,\nnot only does her speed become even greater, she is granted\ntemporary invincibility as well. She laces her weapons with\npoison for her lethal Ninja Arts, much like how a snake coats\nits fangs before it strikes its weakened prey.",
-      "en": "[Hikage]\nHikage tears through the air at impossible speeds while\ndashing, all while slicing through her enemies with her\nknives. When inducing a frenzied state by pressing ⑬ +④,\nnot only does her speed become even greater, she is granted\ntemporary invincibility as well. She laces her weapons with\npoison for her lethal Ninja Arts, much like how a snake coats\nits fangs before it strikes its weakened prey."
+      "en": "[Hikage]\nHikage is a speed-obsessed fighter who combines rapid knife\nattacks with the mobility of consecutive dashes. Press ⑫+④\nto enter a frenzied state, increasing her attack speed and\ngranting temporary invincibility. Her Breach Art's barrage\nof thrown knives gradually weakens foes with poison, letting\nher carve them up with a snake's speed."
     },
     {
       "index": 1026,
       "id": 1026,
       "jp": "【未来の特徴】\n追尾式弾幕やバックダッシュなど、\n遠距離戦闘に特化したキャラクター。\n地上の追尾式弾幕は上下に追尾しないが、\n空中の追尾式弾幕はあらゆる方向に追尾する。\n弾幕をかいくぐって強引に近づいてきた敵は\n遁術の突進突きで吹き飛ばしてやろう。",
       "en_original": "[Mirai]\nMirai excels at long-range combat, utilizing her machine gun-\nbrella and performing solely back dashes with masterful\nprecision. Her ground homing bullets cannot be tracked\nvertically, but her aerial ones can be shot in every direction.\nHer Breach Art allows her to blow away any stragglers\nwho've managed to escape her bullet hell.",
-      "en": "[Mirai]\nMirai excels at long-range combat, utilizing her machine gun-\nbrella and performing solely back dashes with masterful\nprecision. Her ground homing bullets cannot be tracked\nvertically, but her aerial ones can be shot in every direction.\nHer Breach Art allows her to blow away any stragglers\nwho've managed to escape her bullet hell."
+      "en": "[Mirai]\nMirai specializes in long-range combat with homing barrages\nand back dashes. Her ground homing barrage cannot track\nvertically, while her aerial barrage can track in any\ndirection. If an enemy forces their way through the bullets,\nblow them away with her charging-thrust Breach Art."
     },
     {
       "index": 1027,
       "id": 1027,
       "jp": "【春花の特徴】\n傀儡の剛腕とすべての状態異常攻撃を持ち合わせた\n立ち回りにコツが要るテクニカルキャラ。\n傀儡を使った攻撃は火炎放射やチェーンソーなど、\n強力な物が多いが出が遅いのが難点。\n状態異常で敵の動きを止めていたぶってやろう。",
       "en_original": "[Haruka]\nHaruka, ever the seductress, commands a robot to attack\nand inflict status ailments on her behalf. Its weapons, a\nchainsaw and flamethrower, sacrifice momentum for might,\nallowing her to crush her enemies slowly, but painfully.\nHaruka's frequent use of status ailments aids her in stopping\nenemies right in their tracks.",
-      "en": "[Haruka]\nHaruka, ever the seductress, commands a robot to attack\nand inflict status ailments on her behalf. Its weapons, a\nchainsaw and flamethrower, sacrifice momentum for might,\nallowing her to crush her enemies slowly, but painfully.\nHaruka's frequent use of status ailments aids her in stopping\nenemies right in their tracks."
+      "en": "[Haruka]\nHaruka is a technical fighter who commands a puppet's\npowerful arms and can inflict every type of status ailment.\nHer puppet's flamethrower, chainsaw, and other attacks are\npowerful, but slow to come out. Stop enemies with status\nailments, then take your time tormenting them."
     },
     {
       "index": 1028,
@@ -7219,70 +7219,70 @@
       "id": 1029,
       "jp": "【叢の特徴】\n広い攻撃範囲と縦横無尽な機動力の高さを備えた\n扱いやすさ抜群のスピードキャラ。\nジャンプ弱攻撃を溜めると槍で地面を削りながら進む、\n強力な長距離突進を繰り出すことが可能。\n敵との距離が多少離れていようとお構いなしに\n空中からの長距離突進で貫いてやろう。",
       "en_original": "[Murakumo]\nMurakumo is a fast fighter who makes use of wide-ranging\nattacks. When her weak aerial attack is charged, she\nstampedes forward, weapon sharply pointed before her, and\ndecimates everything that would attempt to raise its\ndefenses against such an unquestionably offensive\nmaneuver. ",
-      "en": "[Murakumo]\nMurakumo is a fast fighter who makes use of wide-ranging\nattacks. When her weak aerial attack is charged, she\nstampedes forward, weapon sharply pointed before her, and\ndecimates everything that would attempt to raise its\ndefenses against such an unquestionably offensive\nmaneuver. "
+      "en": "[Murakumo]\nMurakumo is an easy-to-use speed fighter with wide-ranging\nattacks and outstanding mobility. Charging her weak aerial\nattack unleashes a powerful long-distance rush as her spear\nscrapes along the ground. Even when a foe is some distance\naway, pierce them with this aerial charge."
     },
     {
       "index": 1030,
       "id": 1030,
       "jp": "【夜桜の特徴】\nディレイ入力で発動する炸裂式パイルバンカーと\n溜め攻撃を合わせ持つ超武闘派パワータイプキャラ。\n攻撃後、次のボタン入力を一拍遅らせると\n強力なパイルバンカーが炸裂して敵に追撃を加える。\nさらに溜め攻撃後にパイルバンカーを炸裂させると、\n合計攻撃力が最大６倍にまで跳ね上がる。",
       "en_original": "[Yozakura]\nYozakura prefers to fight with pure power, taking\nadvantage of gauntlets inspired by pilebunkers and charge\nattacks. If you hold the attack button instead of instantly\nstriking, a stressed coil within them springs forward,\ntriggering a miniature explosion from her knuckles for\nadditional damage. Following a charged attack, their overall\nstrength has the potential to increase up to 600 percent.",
-      "en": "[Yozakura]\nYozakura prefers to fight with pure power, taking\nadvantage of gauntlets inspired by pilebunkers and charge\nattacks. If you hold the attack button instead of instantly\nstriking, a stressed coil within them springs forward,\ntriggering a miniature explosion from her knuckles for\nadditional damage. Following a charged attack, their overall\nstrength has the potential to increase up to 600 percent."
+      "en": "[Yozakura]\nYozakura is an intensely martial power fighter who combines\ncharge attacks with explosive pile bunkers triggered by\ndelayed inputs. After an attack, delay the next button press\nby one beat to detonate a powerful pile bunker and add a\nfollow-up hit. Triggering it after a charged attack can raise\nthe total attack power to as much as six times normal."
     },
     {
       "index": 1031,
       "id": 1031,
       "jp": "【四季の特徴】\n攻撃範囲の広い大鎌や使い魔のコウモリを行使し、\n血煙へ化けるなどのトリッキーな戦術を行うキャラ。\nジャンプ弱攻撃の大鎌投げは単発だが高い威力を持つ。\n①や②でのキャンセルと組み合わせて繰り出そう。\n血煙に化けて闇討ちする遁術は相手が空中にいようが\n敵の懐にワープして奇襲を仕掛けられる。",
       "en_original": "[Shiki]\nBetween trick or treat, Shiki and her double-bladed scythe\nalways chooses trick. She can also use her familiars, bats, to\ntransform into blood mist and instantly warp towards an\nenemy for sneak attacks. Attempts to avoid such moves are\nfutile, as she can even follow her enemies mid-air. Her weak\naerial attack throws her scythe for a one-hit strike, dealing\nimmeasurable damage. One may also combine it with ① or ②\nfor a stylish gambit worthy vampiric valley girl such as\nherself. ",
-      "en": "[Shiki]\nBetween trick or treat, Shiki and her double-bladed scythe\nalways chooses trick. She can also use her familiars, bats, to\ntransform into blood mist and instantly warp towards an\nenemy for sneak attacks. Attempts to avoid such moves are\nfutile, as she can even follow her enemies mid-air. Her weak\naerial attack throws her scythe for a one-hit strike, dealing\nimmeasurable damage. One may also combine it with ① or ②\nfor a stylish gambit worthy vampiric valley girl such as\nherself. "
+      "en": "[Shiki]\nShiki is a tricky fighter who wields a wide-ranging scythe,\ncommands bat familiars, and transforms into blood mist. Her\nweak aerial scythe throw hits only once, but deals heavy\ndamage; combine it with cancels using ① or ②. Her Breach\nArt turns her into blood mist and warps her into an enemy's\nguard for a surprise attack, even while they are airborne."
     },
     {
       "index": 1032,
       "id": 1032,
       "jp": "【美野里の特徴】\nお菓子を使った戦法が特徴的なテクニカルキャラ。\n④でバケツにお菓子を入れるとバケツが光りだし、\n敵を攻撃するとバケツの光が徐々に強くなっていく。\nバケツが虹色に輝いている状態で再度④を押すと、\n絶大な破壊力と高い追尾性能を持つ星を発射する。\n敵に密着した状態から発射してお星様に還してやろう。",
       "en_original": "[Minori]\nMinori loves to play and uses candy to fight— literally. Her\nBreach Art begins with her putting sweets into her pail by\npressing ④, which will subsequently glow brighter and\nbrighter each time she uses it as a weapon. Once it begins\nshimmering with a rainbow of colors, pressing ④ launches a\nflurry of shooting stars that track her enemies. It is\nespecially effective up close, where it can be used to launch\nenemies into the air. ",
-      "en": "[Minori]\nMinori loves to play and uses candy to fight— literally. Her\nBreach Art begins with her putting sweets into her pail by\npressing ④, which will subsequently glow brighter and\nbrighter each time she uses it as a weapon. Once it begins\nshimmering with a rainbow of colors, pressing ④ launches a\nflurry of shooting stars that track her enemies. It is\nespecially effective up close, where it can be used to launch\nenemies into the air. "
+      "en": "[Minori]\nMinori is a technical fighter with a distinctive candy-based\nstyle. Press ④ to put sweets into her pail; attacking enemies\nthen makes its glow steadily stronger. Once the pail shines\nwith rainbow colors, press ④ again to fire a tremendously\npowerful, highly accurate homing star. Launch it at point-\nblank range and send your enemy back to the stars."
     },
     {
       "index": 1033,
       "id": 1033,
       "jp": "【雅緋の特徴】\n左拳と黒翼による溜め技と七支刀を用いた連打技を\n合わせ持つ変則的なパワーキャラ。\n通常の素早い連閃から溜め攻撃へ派生させ、\n相手のリズムや体制を崩す戦い方が可能。\n離れた敵には④のダッシュストレートで近づき、\n溜め攻撃を織り交ぜた連閃で叩きのめしてやろう。",
       "en_original": "[Miyabi]\nMiyabi has a unique fighting style that varies between her\nleft fist, a chargeable black wing and a seven-pronged\nsword. She can chain her quick attacks with her charge\nattack to throw off her foes' momentum. If she's battling\nfrom a distance and needs to close in on an enemy in a hurry,\nshe can unleash her dash attack by pressing ④. Executing\nadversaries with quick movements and expertly-timed\ncharges is the key to Miyabi's devastating fighting style. ",
-      "en": "[Miyabi]\nMiyabi has a unique fighting style that varies between her\nleft fist, a chargeable black wing and a seven-pronged\nsword. She can chain her quick attacks with her charge\nattack to throw off her foes' momentum. If she's battling\nfrom a distance and needs to close in on an enemy in a hurry,\nshe can unleash her dash attack by pressing ④. Executing\nadversaries with quick movements and expertly-timed\ncharges is the key to Miyabi's devastating fighting style. "
+      "en": "[Miyabi]\nMiyabi is an unconventional power fighter who combines\ncharged attacks with her left fist and black wing and rapid\nstrikes with her seven-pronged sword. She can branch from\nfast normal combos into charge attacks to disrupt her foe's\nrhythm and stance. Close the distance with her ④ dash\nstraight, then crush them with combos mixed with charges."
     },
     {
       "index": 1034,
       "id": 1034,
       "jp": "【紫の特徴】\n長い髪の毛で巨大回転手裏剣を振り回し、\n禍魂の力による拒絶の波動を放つテクニカルキャラ。\n通常連閃技よりジャンプ弱攻撃の方が出が早く、\n①や②のキャンセルと組み合わせると使い勝手がいい。\n遁術で拒絶の波動を放つが他のキャラとは異なり、\n溜めた後、任意のタイミングで発動させることが可能。",
       "en_original": "[Murasaki]\nMurasaki skillfully uses a giant shuriken entangled into her\nlong hair as a weapon and intense waves of rejection thanks\nto her Root of Calamity Ninja Art. Her weak aerial attack is\nfaster than her weak ground attack, so pressing ① or ② to\ncancel and alternate between the two types makes her a\nmost efficient, capable battle artist. Her Breach Art grants\nher the ability to charge and release her waves of rejection\nwhenever she wishes rather than immediately use it. ",
-      "en": "[Murasaki]\nMurasaki skillfully uses a giant shuriken entangled into her\nlong hair as a weapon and intense waves of rejection thanks\nto her Power of Calamity. Her weak aerial attack is\nfaster than her weak ground attack, so pressing ① or ② to\ncancel and alternate between the two types makes her a\nmost efficient, capable battle artist. Her Breach Art grants\nher the ability to charge and release her waves of rejection\nwhenever she wishes rather than immediately use it. "
+      "en": "[Murasaki]\nMurasaki is a technical fighter who swings a giant spinning\nshuriken with her long hair and releases waves of rejection\nthrough the Power of Calamity. Her weak aerial attack comes\nout faster than her normal combo and works well with ① or\n② cancels. Unlike other Breach Arts, her rejection wave can\nbe charged and released whenever you choose."
     },
     {
       "index": 1035,
       "id": 1035,
       "jp": "【忌夢の特徴】\n感電属性と連続ダッシュを合わせ持つスピードキャラ。\n高く飛び上がって帯電飛び蹴りを行う遁術は\n斜めに下降するので敵の近くで行うと当たらない。\n離れた距離から近づいてくる相手に対して\nスライディングするように当てると綺麗にヒットする。\n一撃感電属性と飛翔属性を活かして立ち回ろう。",
       "en_original": "[Imu]\nImu's rapid, lightning-based attacks and consecutive dashes\nrank her among the fastest shinobi. Her Breach Art allows\nher to jump high and perform an electric dive kick from the\nair. It's not very effective at close range, but if one were to\nlaunch enemies out of the way as they approached and then\nchain her Breach Art into her Aerial Rave, it suddenly\nbecomes one of her most indispensable abilities. ",
-      "en": "[Imu]\nImu's rapid, lightning-based attacks and consecutive dashes\nrank her among the fastest shinobi. Her Breach Art allows\nher to jump high and perform an electric dive kick from the\nair. It's not very effective at close range, but if one were to\nlaunch enemies out of the way as they approached and then\nchain her Breach Art into her Aerial Rave, it suddenly\nbecomes one of her most indispensable abilities. "
+      "en": "[Imu]\nImu is a speed fighter who combines electrifying attacks\nwith consecutive dashes. Her Breach Art leaps high before\ndescending diagonally in an electrified flying kick, so it will\nmiss enemies who are too close. Slide it cleanly into foes\napproaching from a distance, then exploit its instant shock\nand launching properties."
     },
     {
       "index": 1036,
       "id": 1036,
       "jp": "【両備の特徴】\n壁や地面に当たると反射する跳弾や散弾を発射したり、\n銃床の斧で近接戦闘もこなすオールラウンダーキャラ。\n昇段すると跳弾を最大５発まで連射可能。\n狭いステージで壁に向かって射角を変えつつ発射すると\n敵を包囲するように跳弾を飛び交わす戦略が可能。\n近づいてくる敵はジャンプ弱攻撃で吹き飛ばそう。",
       "en_original": "[Ryōbi]\nRyōbi has the upper hand in both long and close-range\ncombat, bombarding her enemies with bullets. Even if they\nmiss, they can ricochet off walls for extra damage, making\nher doubly dangerous in small spaces. She can eventually fire\nup to five bullets in a row, but even if she couldn't, she has a\nrazor-sharp blade on the gunstock of her rifle for up close\nand personal battles. ",
-      "en": "[Ryoubi]\nRyoubi has the upper hand in both long and close-range\ncombat, bombarding her enemies with bullets. Even if they\nmiss, they can ricochet off walls for extra damage, making\nher doubly dangerous in small spaces. She can eventually fire\nup to five bullets in a row, but even if she couldn't, she has a\nrazor-sharp blade on the gunstock of her rifle for up close\nand personal battles. "
+      "en": "[Ryoubi]\nRyoubi is an all-rounder who fires ricocheting bullets and\nshotgun blasts and can fight up close with the axe on her\ngunstock. As she levels up, she can fire up to five ricochet\nrounds in succession. On narrow stages, vary the angle of\nshots against the walls to surround foes with ricochets, and\nuse her weak aerial attack to blow back anyone closing in."
     },
     {
       "index": 1037,
       "id": 1037,
       "jp": "【両奈の特徴】\n手数の多さと凍結属性を兼ね備えたトリッキーキャラ。\n発砲しながら高速回転する遁術は一定回数当てると\n敵を凍結させる性能を持つが技の終わり際に隙がある。\n連続回転中に①で技をキャンセルし、再度④を溜めると\nスケーターのように華麗に舞わり続けることが可能。",
       "en_original": "[Ryōna]\nWith a diverse set of moves at her disposal and a tendency\ntoward ice-based Ninja Arts, Ryōna is a uniquely graceful\nfighter. Her Breach Art shoots bullets while spinning,\nleaving enemies who get too close frozen in her wake. She is\ntemporarily rooted after the move, but if one were to press\n① to cancel the spin and immediately charge again, she can\ntheoretically forever glide like a figure skater.",
-      "en": "[Ryouna]\nWith a diverse set of moves at her disposal and a tendency\ntoward ice-based attacks, Ryouna is a uniquely graceful\nfighter. Her Breach Art shoots bullets while spinning,\nleaving enemies who get too close frozen in her wake. She is\ntemporarily rooted after the move, but if one were to press\n① to cancel the spin and immediately charge again, she can\ntheoretically forever glide like a figure skater."
+      "en": "[Ryouna]\nRyouna is a tricky fighter who combines rapid attacks with\nfreezing effects. Her Breach Art spins at high speed while\nfiring; after enough hits, it freezes the enemy, though she is\nleft open as the move ends. Cancel the spin with ①, then\ncharge ④ again to keep dancing gracefully like a skater."
     },
     {
       "index": 1038,
       "id": 1038,
       "jp": "【大道寺先輩の特徴】\n圧倒的な攻撃力に加え、遠距離攻撃も持ち合わせる\n天上天下、唯我独尊、一騎当億のパワーキャラ。\n遁術や溜めジャンプ弱攻撃で火球を飛ばす事が可能。\nさらに接近戦では無類の打たれ強さと\n超越的な破壊力の溜め攻撃を武器に暴れまわれる。\n相手が誰だろうが関係なしに殴り飛ばしてやろう。",
       "en_original": "[Daidōji]\nDaidōji is a beast on the field, dominating with her Ninja\nArts and exceptionally long range. She can shoot fireballs\nwith her Breach Art and charged weak aerial attack alike.\nHer charge attacks are particularly useful in close quarters,\nwhere she systematically obliterates everything that would\ndare stand in her path. ",
-      "en": "[Daidouji-senpai]\nDaidouji is a beast on the field, dominating with\noverwhelming power and exceptional range. She can shoot\nfireballs with her Breach Art and charged weak aerial\nattacks alike. Her charge attacks are particularly useful\nin close quarters, where she systematically obliterates\neverything that would dare stand in her path. "
+      "en": "[Daidouji-senpai]\nDaidouji is a supreme power fighter who combines crushing\nattack strength with ranged options and can take on a\nhundred million foes alone. Her Breach Art and charged weak\naerial attack both launch fireballs. At close range, her\nmatchless toughness and transcendent charged attacks let\nher rampage through anyone who stands before her."
     },
     {
       "index": 1039,
@@ -7303,14 +7303,14 @@
       "id": 1041,
       "jp": "忍部屋ではキャラクターの近くで①を押すと、\n他のキャラクターに話しかけることが可能です。\n章が進むごとに会話の内容が変化するので、\n章が進んだら話しかけてみましょう。",
       "en_original": "Talk to characters around you by pressing ② in the Ninja\nRoom. As the story progresses, characters will have new\nthings to say, so be sure to talk to them again after finishing\neach chapter!",
-      "en": "Talk to characters around you by pressing ② in the Shinobi\nRoom. As the story progresses, characters will have new\nthings to say, so be sure to talk to them again after finishing\neach chapter!"
+      "en": "Talk to other characters by pressing ① while standing near\nthem in the Shinobi Room. Their conversations change as\nthe story advances, so speak to them again after progressing\nto a new chapter."
     },
     {
       "index": 1042,
       "id": 1042,
       "jp": "任務選択画面で⑩を押すと\n高難易度の任務が選べます。\n普通の任務が簡単に感じたら挑戦してみましょう。",
       "en_original": "Press ⑩ in the mission select screen to increase difficulty. If\nyou think the mission is too easy for you, this is where you\ncan go to change it.",
-      "en": "Press ⑩ in the mission select screen to increase difficulty. If\nyou think the mission is too easy for you, this is where you\ncan go to change it."
+      "en": "Press ⑩ on the mission selection screen to choose\nhigh-difficulty missions. Give them a try once normal\nmissions start to feel easy."
     },
     {
       "index": 1043,
@@ -7324,7 +7324,7 @@
       "id": 1044,
       "jp": "交代画面で③を押すと能力確認が可能です。\n交代画面で④を押すと技表を見ることが可能です。",
       "en_original": "View character stats by pressing ③ on the character select\nscreen. View tech lists by pressing ④.",
-      "en": "View character stats by pressing ③ on the character select\nscreen. View tech lists by pressing ④."
+      "en": "View character stats by pressing ③ on the character select\nscreen. View Move Lists by pressing ④."
     },
     {
       "index": 1045,
@@ -7359,7 +7359,7 @@
       "id": 1049,
       "jp": "体力が残り少ない時こそ絶・秘伝忍法のチャンス。\n体力ゲージが赤くなった時に⑫＋①を押すと、\n忍法ゲージを５本消費して絶・秘伝忍法を発動します。\n絶・秘伝忍法で下着姿のボスを倒すと\n全裸にすることができます。",
       "en_original": "Once you've unlocked it, you can perform your Ultimate\nSecret Ninja Art. Save up five Ninja Art Scrolls, watch for\nthe HP gauge to turn red, then press ⑫ and ① at the same\ntime to trigger it. If you finish off a boss who's down to\nlingerie, too, that lingerie is history!",
-      "en": "Once you've unlocked it, you can perform your Ultimate\nSecret Ninja Art. Save up five Ninja Art Scrolls, watch for\nthe HP gauge to turn red, then press ⑫ and ① at the same\ntime to trigger it. If you finish off a boss who's down to\nlingerie, too, that lingerie is history!"
+      "en": "Low HP is your chance to use an Ultimate Secret Ninja Art.\nWhen the HP gauge turns red, press ⑫+① to spend five bars\nof the Ninja Art Gauge and activate it. Defeat a boss in her\nlingerie with an Ultimate Secret Ninja Art to strip her\ncompletely naked."
     },
     {
       "index": 1050,
@@ -7373,7 +7373,7 @@
       "id": 1051,
       "jp": "忍転身すると体力が最大まで回復します。\n強敵との戦いに備えて、\n忍転身を温存するのも戦略の一つです。",
       "en_original": "Performing a Shinobi Transformation fully restores HP.\nSaving your transformation until you need it most is\ngenerally the best tactic.",
-      "en": "Performing a Shinobi Transformation fully restores HP.\nSaving your transformation until you need it most is\ngenerally the best tactic."
+      "en": "A Shinobi Transformation fully restores your HP. Saving\nyour transformation in preparation for a powerful enemy is\nalso a valid strategy."
     },
     {
       "index": 1052,
@@ -7387,14 +7387,14 @@
       "id": 1053,
       "jp": "敵の攻撃が激しい時は⑬でガードしてみましょう。\nあらゆる方向からの攻撃も無傷でやり過ごせます。\nただし、ボスの連閃を受け続けると\nガードが破壊されてしまうので注意しましょう。",
       "en_original": "If enemy attacks are too strong for you, try guarding by\npressing ⑬. Guarding protects you from attacks in every\ndirection. However, boss attacks can break your guard, so\nwatch out!",
-      "en": "If enemy attacks are too strong for you, try guarding by\npressing ⑬. Guarding protects you from attacks in every\ndirection. However, boss attacks can break your guard, so\nwatch out!"
+      "en": "When enemy attacks become intense, try guarding with ⑬.\nThis protects you from attacks coming from any direction.\nBe careful, however: taking a boss's combo continuously can\nbreak your guard."
     },
     {
       "index": 1054,
       "id": 1054,
       "jp": "敵の攻撃タイミングに合わせて⑬を押すと\n攻撃を弾いて強制的に隙を作ることができます。\n\n敵の攻撃を弾くと忍法ゲージが溜まるので\n攻撃を弾いた隙に秘伝忍法を浴びせる\nテクニカルな立ち回りも可能です。",
       "en_original": "Timing a guard to an enemy's attack can reflect that attack\nand make the enemy lose balance. This greatly builds up the\nNinja Art gauge, often allowing you to perform a Secret\nNinja Art immediately afterward.",
-      "en": "Timing a guard to an enemy's attack can reflect that attack\nand make the enemy lose balance. This greatly builds up the\nNinja Art gauge, often allowing you to perform a Secret\nNinja Art immediately afterward."
+      "en": "Press ⑬ in time with an enemy's attack to parry it and\nforce an opening. A successful parry also charges the Ninja\nArt Gauge, allowing you to exploit that opening with a Secret\nNinja Art."
     },
     {
       "index": 1055,
@@ -7408,7 +7408,7 @@
       "id": 1056,
       "jp": "戦闘中、一方的に攻撃される状況になったら\n一旦、敵との距離を置いて自分のペースで\n攻撃を仕掛け直すようにしましょう。",
       "en_original": "When you're attacked from all sides, try your best to put\nsome distance between you and the enemy. This improves\nyour tactical position.",
-      "en": "When you're attacked from all sides, try your best to put\nsome distance between you and the enemy. This improves\nyour tactical position."
+      "en": "If you're being overwhelmed by an enemy's attacks, create\nsome distance for the moment, then start your offense again\nat your own pace."
     },
     {
       "index": 1057,
@@ -7429,7 +7429,7 @@
       "id": 1059,
       "jp": "更衣室で装飾品選択中に④を押すと\n装飾品の位置を調整できます。\n\n何をどこに付けるかはあなたのセンス次第です。",
       "en_original": "Change the position of an accessory by pressing ④ while\nsetting it. Where you place something is entirely up to you,\nbut remember: somebody might be watching over your\nshoulder!",
-      "en": "Change the position of an accessory by pressing ④ while\nsetting it. Where you place something is entirely up to you,\nbut remember: somebody might be watching over your\nshoulder!"
+      "en": "Press ④ while selecting an accessory in the Dressing Room\nto adjust its position. What you attach and where you place\nit are entirely up to your sense of style."
     },
     {
       "index": 1060,
@@ -7443,7 +7443,7 @@
       "id": 1061,
       "jp": "更衣室で座標調整中に③を押すと\nキャラクターを拡大して見ることができます。\n\n更衣室で座標調整中に④を押すと\n制服と忍服を切り替えることができます。",
       "en_original": "When adjusting the position of an accessory, you can zoom\nin on a character by pressing ③. You can also change a\ncharacter's clothing to her shinobi outfit on the fly by\npressing ④ during this process.",
-      "en": "When adjusting the position of an accessory, you can zoom\nin on a character by pressing ③. You can also change a\ncharacter's clothing to her shinobi outfit on the fly by\npressing ④ during this process."
+      "en": "While adjusting an accessory's position in the Dressing\nRoom, press ③ to zoom in on the character. Press ④ to\nswitch between her school uniform and Shinobi Outfit."
     },
     {
       "index": 1062,
@@ -7457,35 +7457,35 @@
       "id": 1063,
       "jp": "更衣室で③の全画面表示中、\n②＋Rスティックを押し込むと……。",
       "en_original": "After selecting full screen view in the Dressing Room with\n③, press ② and click the right analog stick together to\nmake a breeze blow…",
-      "en": "After selecting full screen view in the Dressing Room with\n③, press ② and click the right analog stick together to\nmake a breeze blow…"
+      "en": "After entering full-screen view with ③ in the Dressing Room,\nhold ② and click the right analog stick to..."
     },
     {
       "index": 1064,
       "id": 1064,
       "jp": "更衣室で横向き表示中、\nマウスを左右に動かし続けると……。",
       "en_original": "In the Dressing Room's full screen view, use ⑫/⑬ to rotate\nyour character horizontally. Then repeatedly move your\nmouse left and right for a special surprise…",
-      "en": "In the Dressing Room's full screen view, use ⑫/⑬ to rotate\nyour character horizontally. Then repeatedly move your\nmouse left and right for a special surprise…"
+      "en": "While using the sideways view in the Dressing Room, keep\nmoving the mouse left and right to..."
     },
     {
       "index": 1065,
       "id": 1065,
       "jp": "善忍、悪忍問わず利用可能な購買部の売り子として\nバイトしている菖蒲（あやめ）ちゃん。\n\n購買部を利用するときは軽く胸でもタッチして、\nいつも頑張っている彼女に挨拶しよう。",
       "en_original": "Ayame works at a store where any shinobi can buy items,\nregardless of his or her alliance. Since she's been working so\nhard, you should say hi to her! You might even want to give\nher a tap just to see what happens...",
-      "en": "Ayame works at a store where any shinobi can buy items,\nregardless of his or her alliance. Since she's been working so\nhard, you should say hi to her! You might even want to give\nher a tap just to see what happens..."
+      "en": "Ayame-chan works part-time as the clerk at a store open to\nboth good and evil shinobi. When you visit, lightly touch her\nbreasts to greet the hardworking girl."
     },
     {
       "index": 1066,
       "id": 1066,
       "jp": "資料室の戦績画面で⑧を押すと\nキャラクターの出撃回数を確認できる。\n\nお気に入りの子を１位にすると良いことあるかも……。",
       "en_original": "While looking at scores in the Library, press ⑧ to check how\nmany times you've used each character. Using your favorite\ncharacter may yield special rewards!",
-      "en": "While looking at scores in the Library, press ⑧ to check how\nmany times you've used each character. Using your favorite\ncharacter may yield special rewards!"
+      "en": "Press ⑧ on the Battle Records screen in the Library to\ncheck how many times each character has been deployed.\nSomething good may happen if your favorite girl reaches\nfirst place..."
     },
     {
       "index": 1067,
       "id": 1067,
       "jp": "ロード中に⑰を押し続けると、\nお面やメガネが外れるキャラがいるらしい……。\n\nみんなには　ナイショだよ。",
       "en_original": "There's a rumor that it's possible to take off certain\ncharacters' glasses or masks if you press and hold ⑰ during\nloading. But...IT'S A SECRET TO EVERYBODY.",
-      "en": "There's a rumor that it's possible to take off certain\ncharacters' glasses or masks if you press and hold ⑰ during\nloading. But...IT'S A SECRET TO EVERYBODY."
+      "en": "Rumor has it that holding ⑰ during loading removes the\nmasks or glasses from certain characters... Keep it a secret\nfrom everyone."
     },
     {
       "index": 1068,
@@ -7520,7 +7520,7 @@
       "id": 1072,
       "jp": "この入力は既に使用されています。\nこの入力を設定しますか？",
       "en_original": "Are you sure? This input has already been assigned.",
-      "en": "Are you sure? This input has already been assigned."
+      "en": "This input is already in use.\nAssign it anyway?"
     },
     {
       "index": 1073,
@@ -7534,7 +7534,7 @@
       "id": 1074,
       "jp": "使用しているデバイスが切り替わりました。",
       "en_original": "There are input buttons not assigned to this input device.",
-      "en": "There are input buttons not assigned to this input device."
+      "en": "The active input device has changed."
     },
     {
       "index": 1075,
@@ -7555,7 +7555,7 @@
       "id": 1077,
       "jp": "マウスの操作割当を変更します。",
       "en_original": "Change the binding for this mouse input?",
-      "en": "Change the binding for this mouse input?"
+      "en": "Change the mouse control assignment."
     },
     {
       "index": 1078,
@@ -7660,7 +7660,7 @@
       "id": 1092,
       "jp": "キーまたはボタンを忍転身に割り当てます。",
       "en_original": "Assign preferred inputs for \"Transform.\"",
-      "en": "Assign preferred inputs for \"Transform.\""
+      "en": "Assign preferred inputs for \"Shinobi Transformation.\""
     },
     {
       "index": 1093,
@@ -7681,7 +7681,7 @@
       "id": 1095,
       "jp": "キーまたはボタンをコンボリスト表示に割り当てます。",
       "en_original": "Assign preferred inputs for \"Tech List.\"",
-      "en": "Assign preferred inputs for \"Tech List.\""
+      "en": "Assign preferred inputs for \"Combo List.\""
     },
     {
       "index": 1096,
@@ -7765,14 +7765,14 @@
       "id": 1107,
       "jp": "左スティック押込",
       "en_original": "L_THUMB",
-      "en": "L_THUMB"
+      "en": "Left Stick Click"
     },
     {
       "index": 1108,
       "id": 1108,
       "jp": "右スティック押込",
       "en_original": "R_THUMB",
-      "en": "R_THUMB"
+      "en": "Right Stick Click"
     },
     {
       "index": 1109,
@@ -7877,7 +7877,7 @@
       "id": 1123,
       "jp": "ウィンドウのサイズを調整します。",
       "en_original": "Adjust resolution and/or window size.",
-      "en": "Adjust resolution and/or window size."
+      "en": "Adjust the window size."
     },
     {
       "index": 1124,
@@ -7898,28 +7898,28 @@
       "id": 1126,
       "jp": "ゲーム中に破れカットインが発生するかを設定です。",
       "en_original": "Toggle cut-away scenes showing torn clothing animations.",
-      "en": "Toggle cut-away scenes showing torn clothing animations."
+      "en": "Toggle clothing-damage cut-ins during gameplay."
     },
     {
       "index": 1127,
       "id": 1127,
       "jp": "ゲーム中に忍転身カットインが発生するかの設定です。",
       "en_original": "Toggle cut-away scenes showing transformation animations.",
-      "en": "Toggle cut-away scenes showing transformation animations."
+      "en": "Toggle Shinobi Transformation cut-ins during gameplay."
     },
     {
       "index": 1128,
       "id": 1128,
       "jp": "ゲーム中に秘伝忍法カットインが発生するかの設定です。",
       "en_original": "Toggle cut-away scenes showing ninja art animations.",
-      "en": "Toggle cut-away scenes showing Secret Ninja Art cut-ins."
+      "en": "Toggle Secret Ninja Art cut-ins during gameplay."
     },
     {
       "index": 1129,
       "id": 1129,
       "jp": "右クリックでキャラクターにタッチできます。",
       "en_original": "Right click with the mouse to touch your character.",
-      "en": "Right click with the mouse to touch your character."
+      "en": "Right-click to touch the character."
     },
     {
       "index": 1130,
@@ -8934,14 +8934,14 @@
       "id": 1274,
       "jp": "ザコ敵有りで準備完了状態にします。",
       "en_original": "Ready to go with grunts enabled.",
-      "en": "Ready to go with grunts enabled."
+      "en": "Mark yourself as ready with grunts enabled."
     },
     {
       "index": 1275,
       "id": 1275,
       "jp": "ザコ敵無しで準備完了状態にします。",
       "en_original": "Ready to go with grunts disabled.",
-      "en": "Ready to go with grunts disabled."
+      "en": "Mark yourself as ready with grunts disabled."
     },
     {
       "index": 1276,

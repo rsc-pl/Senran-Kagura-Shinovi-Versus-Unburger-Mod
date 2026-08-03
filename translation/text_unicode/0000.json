@@ -191,7 +191,7 @@
       "id": 25,
       "jp": "アニメ",
       "en_original": "アニメ",
-      "en": "アニメ"
+      "en": "Anime"
     },
     {
       "index": 26,
@@ -205,63 +205,63 @@
       "id": 27,
       "jp": "下忍",
       "en_original": "Lesser",
-      "en": "Lesser"
+      "en": "Genin"
     },
     {
       "index": 28,
       "id": 28,
       "jp": "中忍",
       "en_original": "Middle",
-      "en": "Middle"
+      "en": "Chuunin"
     },
     {
       "index": 29,
       "id": 29,
       "jp": "上忍",
       "en_original": "Greater",
-      "en": "Greater"
+      "en": "Jounin"
     },
     {
       "index": 30,
       "id": 30,
       "jp": "隠密・狢",
       "en_original": "Tanuki",
-      "en": "Tanuki"
+      "en": "Mujina Onmitsu"
     },
     {
       "index": 31,
       "id": 31,
       "jp": "隠密・狼",
       "en_original": "Wolf",
-      "en": "Wolf"
+      "en": "Wolf Onmitsu"
     },
     {
       "index": 32,
       "id": 32,
       "jp": "隠密・鴉",
       "en_original": "Crow",
-      "en": "Crow"
+      "en": "Crow Onmitsu"
     },
     {
       "index": 33,
       "id": 33,
       "jp": "隠密・熊",
       "en_original": "Bear",
-      "en": "Bear"
+      "en": "Bear Onmitsu"
     },
     {
       "index": 34,
       "id": 34,
       "jp": "隠密・鼠",
       "en_original": "Rat",
-      "en": "Rat"
+      "en": "Rat Onmitsu"
     },
     {
       "index": 35,
       "id": 35,
       "jp": "隠密・亀",
       "en_original": "Turtle",
-      "en": "Turtle"
+      "en": "Turtle Onmitsu"
     },
     {
       "index": 36,
@@ -366,42 +366,42 @@
       "id": 50,
       "jp": "母校のジャージ（緑）",
       "en_original": "School Jersey (Green)",
-      "en": "School Jersey (Green)"
+      "en": "Former School Tracksuit (Green)"
     },
     {
       "index": 51,
       "id": 51,
       "jp": "母校のジャージ（赤）",
       "en_original": "School Jersey (Red)",
-      "en": "School Jersey (Red)"
+      "en": "Former School Tracksuit (Red)"
     },
     {
       "index": 52,
       "id": 52,
       "jp": "冬物セーター（赤）",
       "en_original": "Sweater (Red)",
-      "en": "Sweater (Red)"
+      "en": "Winter Sweater (Red)"
     },
     {
       "index": 53,
       "id": 53,
       "jp": "冬物セーター（白）",
       "en_original": "Sweater (White)",
-      "en": "Sweater (White)"
+      "en": "Winter Sweater (White)"
     },
     {
       "index": 54,
       "id": 54,
       "jp": "お子様キャミソール（桃）",
       "en_original": "Camisole (Pink)",
-      "en": "Camisole (Pink)"
+      "en": "Child's Camisole (Pink)"
     },
     {
       "index": 55,
       "id": 55,
       "jp": "お子様キャミソール（水色）",
       "en_original": "Camisole (Aqua)",
-      "en": "Camisole (Aqua)"
+      "en": "Child's Camisole (Aqua)"
     },
     {
       "index": 56,
@@ -576,14 +576,14 @@
       "id": 80,
       "jp": "女教師衣装（黒）",
       "en_original": "Female Instructor (Blk.)",
-      "en": "Female Instructor (Blk.)"
+      "en": "Teacher Outfit (Black)"
     },
     {
       "index": 81,
       "id": 81,
       "jp": "女教師衣装（赤）",
       "en_original": "Female Instructor (Red)",
-      "en": "Female Instructor (Red)"
+      "en": "Teacher Outfit (Red)"
     },
     {
       "index": 82,
@@ -632,7 +632,7 @@
       "id": 88,
       "jp": "ブレザー（紺）",
       "en_original": "Blazer (Indigo)",
-      "en": "Blazer (Indigo)"
+      "en": "Blazer (Navy)"
     },
     {
       "index": 89,
@@ -646,126 +646,126 @@
       "id": 90,
       "jp": "セーラー（紺）",
       "en_original": "School Uniform (Indigo)",
-      "en": "School Uniform (Indigo)"
+      "en": "Sailor Uniform (Navy)"
     },
     {
       "index": 91,
       "id": 91,
       "jp": "セーラー（赤）",
       "en_original": "School Uniform (Red)",
-      "en": "School Uniform (Red)"
+      "en": "Sailor Uniform (Red)"
     },
     {
       "index": 92,
       "id": 92,
       "jp": "冬物セーラー服（紺）",
       "en_original": "Winter Uniform (Indigo)",
-      "en": "Winter Uniform (Indigo)"
+      "en": "Winter Sailor Uniform (Navy)"
     },
     {
       "index": 93,
       "id": 93,
       "jp": "冬物セーラー服（薄緑）",
       "en_original": "Winter Uniform (Green)",
-      "en": "Winter Uniform (Green)"
+      "en": "Winter Sailor Uniform (Light Green)"
     },
     {
       "index": 94,
       "id": 94,
       "jp": "セーター制服（ベージュ）",
       "en_original": "Uniform w. Sweater (Bge.)",
-      "en": "Uniform w. Sweater (Bge.)"
+      "en": "Sweater Uniform (Beige)"
     },
     {
       "index": 95,
       "id": 95,
       "jp": "セーター制服（緑）",
       "en_original": "Uniform w. Sweater (Grn.)",
-      "en": "Uniform w. Sweater (Grn.)"
+      "en": "Sweater Uniform (Green)"
     },
     {
       "index": 96,
       "id": 96,
       "jp": "セーラー＆スク水",
       "en_original": "Uniform ＆ Swimsuit",
-      "en": "Uniform ＆ Swimsuit"
+      "en": "Sailor Uniform ＆ School Swimsuit"
     },
     {
       "index": 97,
       "id": 97,
       "jp": "セーラー＆スク水（色違い）",
       "en_original": "Uniform ＆ Swimsuit (Alt.)",
-      "en": "Uniform ＆ Swimsuit (Alt.)"
+      "en": "Sailor Uniform ＆ School Swimsuit (Alt.)"
     },
     {
       "index": 98,
       "id": 98,
       "jp": "セーラー＆ニーソ",
       "en_original": "Ufm. ＆ Thigh Highs",
-      "en": "Ufm. ＆ Thigh Highs"
+      "en": "Sailor Uniform ＆ Thigh-Highs"
     },
     {
       "index": 99,
       "id": 99,
       "jp": "セーラー＆ニーソ（色違い）",
       "en_original": "Ufm. ＆ Thigh Highs (Alt.)",
-      "en": "Ufm. ＆ Thigh Highs (Alt.)"
+      "en": "Sailor Uniform ＆ Thigh-Highs (Alt.)"
     },
     {
       "index": 100,
       "id": 100,
       "jp": "フリルセーラー（赤）",
       "en_original": "Frilly Uniform (Red)",
-      "en": "Frilly Uniform (Red)"
+      "en": "Frilly Sailor Uniform (Red)"
     },
     {
       "index": 101,
       "id": 101,
       "jp": "フリルセーラー（緑）",
       "en_original": "Frilly Uniform (Green)",
-      "en": "Frilly Uniform (Green)"
+      "en": "Frilly Sailor Uniform (Green)"
     },
     {
       "index": 102,
       "id": 102,
       "jp": "ジャージ＆スパッツ（赤）",
       "en_original": "Jersey ＆ Spats (Red)",
-      "en": "Jersey ＆ Spats (Red)"
+      "en": "Tracksuit ＆ Spats (Red)"
     },
     {
       "index": 103,
       "id": 103,
       "jp": "ジャージ＆スパッツ（紫）",
       "en_original": "Jersey ＆ Spats (Purple)",
-      "en": "Jersey ＆ Spats (Purple)"
+      "en": "Tracksuit ＆ Spats (Purple)"
     },
     {
       "index": 104,
       "id": 104,
       "jp": "学ラン＆スパッツ（黒）",
       "en_original": "Jacket ＆ Spats (Black)",
-      "en": "Jacket ＆ Spats (Black)"
+      "en": "Gakuran ＆ Spats (Black)"
     },
     {
       "index": 105,
       "id": 105,
       "jp": "学ラン＆スパッツ（灰）",
       "en_original": "Jacket ＆ Spats (Gray)",
-      "en": "Jacket ＆ Spats (Gray)"
+      "en": "Gakuran ＆ Spats (Gray)"
     },
     {
       "index": 106,
       "id": 106,
       "jp": "ワンピース（白）",
       "en_original": "Girl's One-Piece (White)",
-      "en": "Girl's One-Piece (White)"
+      "en": "One-Piece Dress (White)"
     },
     {
       "index": 107,
       "id": 107,
       "jp": "ワンピース（桃）",
       "en_original": "Girl's One-Piece (Pink)",
-      "en": "Girl's One-Piece (Pink)"
+      "en": "One-Piece Dress (Pink)"
     },
     {
       "index": 108,
@@ -807,7 +807,7 @@
       "id": 113,
       "jp": "葛城の忍装束（青黄）",
       "en_original": "Katsuragi's Outfit (Bl./Yel.)",
-      "en": "Katsuragi's Shinobi Outfit (Bl./Yel.)"
+      "en": "Katsuragi's Shinobi Outfit (Blue/Yellow)"
     },
     {
       "index": 114,
@@ -975,7 +975,7 @@
       "id": 137,
       "jp": "美野里の忍装束（青紫）",
       "en_original": "Minori's Outfit (Bl./Pur.)",
-      "en": "Minori's Shinobi Outfit (Bl./Pur.)"
+      "en": "Minori's Shinobi Outfit (Blue/Purple)"
     },
     {
       "index": 138,
@@ -989,7 +989,7 @@
       "id": 139,
       "jp": "雅緋の忍装束（薄緑）",
       "en_original": "Miyabi's Outfit (Green)",
-      "en": "Miyabi's Shinobi Outfit (Green)"
+      "en": "Miyabi's Shinobi Outfit (Light Green)"
     },
     {
       "index": 140,
@@ -1017,7 +1017,7 @@
       "id": 143,
       "jp": "忌夢の忍装束（薄紫）",
       "en_original": "Imu's Outfit (Purple)",
-      "en": "Imu's Shinobi Outfit (Purple)"
+      "en": "Imu's Shinobi Outfit (Light Purple)"
     },
     {
       "index": 144,
@@ -1045,7 +1045,7 @@
       "id": 147,
       "jp": "両奈の忍装束（赤黒）",
       "en_original": "Ryōna's Outfit (Blk./Red)",
-      "en": "Ryouna's Shinobi Outfit (Blk./Red)"
+      "en": "Ryouna's Shinobi Outfit (Red/Black)"
     },
     {
       "index": 148,
@@ -1094,14 +1094,14 @@
       "id": 154,
       "jp": "メイド服（黒）",
       "en_original": "French Maid (Black)",
-      "en": "French Maid (Black)"
+      "en": "Maid Outfit (Black)"
     },
     {
       "index": 155,
       "id": 155,
       "jp": "メイド服（水色）",
       "en_original": "French Maid (Blue)",
-      "en": "French Maid (Blue)"
+      "en": "Maid Outfit (Light Blue)"
     },
     {
       "index": 156,
@@ -1150,28 +1150,28 @@
       "id": 162,
       "jp": "チャイナミニ（赤）",
       "en_original": "Cheongsam (Red)",
-      "en": "Cheongsam (Red)"
+      "en": "Mini Cheongsam (Red)"
     },
     {
       "index": 163,
       "id": 163,
       "jp": "チャイナミニ（青）",
       "en_original": "Cheongsam (Blue)",
-      "en": "Cheongsam (Blue)"
+      "en": "Mini Cheongsam (Blue)"
     },
     {
       "index": 164,
       "id": 164,
       "jp": "裸エプロン（白）",
       "en_original": "Naughty Apron (White)",
-      "en": "Naughty Apron (White)"
+      "en": "Naked Apron (White)"
     },
     {
       "index": 165,
       "id": 165,
       "jp": "裸エプロン（桃）",
       "en_original": "Naughty Apron (Pink)",
-      "en": "Naughty Apron (Pink)"
+      "en": "Naked Apron (Pink)"
     },
     {
       "index": 166,
@@ -1206,28 +1206,28 @@
       "id": 170,
       "jp": "幼稚園スモック（青）",
       "en_original": "Kindergarten Smock (Bl.)",
-      "en": "Kindergarten Smock (Bl.)"
+      "en": "Kindergarten Smock (Blue)"
     },
     {
       "index": 171,
       "id": 171,
       "jp": "幼稚園スモック（桃）",
       "en_original": "Kindergarten Smock (Pk.)",
-      "en": "Kindergarten Smock (Pk.)"
+      "en": "Kindergarten Smock (Pink)"
     },
     {
       "index": 172,
       "id": 172,
       "jp": "和服",
       "en_original": "Japanese Dress",
-      "en": "Japanese Dress"
+      "en": "Japanese Attire"
     },
     {
       "index": 173,
       "id": 173,
       "jp": "和服（色違い）",
       "en_original": "Japanese Dress (Yellow)",
-      "en": "Japanese Dress (Yellow)"
+      "en": "Japanese Attire (Yellow)"
     },
     {
       "index": 174,
@@ -1248,14 +1248,14 @@
       "id": 176,
       "jp": "ビキニアーマー（黄）",
       "en_original": "Armored Bikini (Yellow)",
-      "en": "Armored Bikini (Yellow)"
+      "en": "Bikini Armor (Yellow)"
     },
     {
       "index": 177,
       "id": 177,
       "jp": "ビキニアーマー（青）",
       "en_original": "Armored Bikini (Blue)",
-      "en": "Armored Bikini (Blue)"
+      "en": "Bikini Armor (Blue)"
     },
     {
       "index": 178,
@@ -1304,35 +1304,35 @@
       "id": 184,
       "jp": "花の髪飾り（赤）",
       "en_original": "Flower Headdress (Red)",
-      "en": "Flower Headdress (Red)"
+      "en": "Flower Hair Ornament (Red)"
     },
     {
       "index": 185,
       "id": 185,
       "jp": "花の髪飾り（黄）",
       "en_original": "Flower Headdress (Yel.)",
-      "en": "Flower Headdress (Yel.)"
+      "en": "Flower Hair Ornament (Yellow)"
     },
     {
       "index": 186,
       "id": 186,
       "jp": "女戦士の頭飾り（青）",
       "en_original": "Warrior's Headgear (Bl.)",
-      "en": "Warrior's Headgear (Bl.)"
+      "en": "Female Warrior Headgear (Blue)"
     },
     {
       "index": 187,
       "id": 187,
       "jp": "女戦士の頭飾り（黄）",
       "en_original": "Warrior's Headgear (Yel.)",
-      "en": "Warrior's Headgear (Yel.)"
+      "en": "Female Warrior Headgear (Yellow)"
     },
     {
       "index": 188,
       "id": 188,
       "jp": "魔法少女の頭飾り",
       "en_original": "Magical Girl's Hairpin",
-      "en": "Magical Girl's Hairpin"
+      "en": "Magical Girl Headpiece"
     },
     {
       "index": 189,
@@ -1416,7 +1416,7 @@
       "id": 200,
       "jp": "メイドカチューシャ",
       "en_original": "Maid Headdress",
-      "en": "Maid Headdress"
+      "en": "Maid Headband"
     },
     {
       "index": 201,
@@ -1430,7 +1430,7 @@
       "id": 202,
       "jp": "麦わら帽子",
       "en_original": "Sun Hat",
-      "en": "Sun Hat"
+      "en": "Straw Hat"
     },
     {
       "index": 203,
@@ -1444,7 +1444,7 @@
       "id": 204,
       "jp": "こけし",
       "en_original": "Wooden Doll",
-      "en": "Wooden Doll"
+      "en": "Kokeshi Doll"
     },
     {
       "index": 205,
@@ -1556,7 +1556,7 @@
       "id": 220,
       "jp": "インテリメガネ",
       "en_original": "Sophisticated Glasses",
-      "en": "Sophisticated Glasses"
+      "en": "Bookish Glasses"
     },
     {
       "index": 221,
@@ -1584,7 +1584,7 @@
       "id": 224,
       "jp": "ギャル風サングラス",
       "en_original": "Flashy Sunglasses",
-      "en": "Flashy Sunglasses"
+      "en": "Gyaru Sunglasses"
     },
     {
       "index": 225,
@@ -1598,7 +1598,7 @@
       "id": 226,
       "jp": "あごひげ",
       "en_original": "Beard",
-      "en": "Beard"
+      "en": "Goatee"
     },
     {
       "index": 227,
@@ -1654,7 +1654,7 @@
       "id": 234,
       "jp": "ランドセル",
       "en_original": "Backpack",
-      "en": "Backpack"
+      "en": "Randoseru"
     },
     {
       "index": 235,
@@ -1710,7 +1710,7 @@
       "id": 242,
       "jp": "チアのボンボン",
       "en_original": "Pom-Pom",
-      "en": "Pom-Pom"
+      "en": "Cheer Pom-Poms"
     },
     {
       "index": 243,
@@ -1724,7 +1724,7 @@
       "id": 244,
       "jp": "数珠",
       "en_original": "Beads",
-      "en": "Beads"
+      "en": "Juzu Prayer Beads"
     },
     {
       "index": 245,
@@ -1738,7 +1738,7 @@
       "id": 246,
       "jp": "肉球グローブ",
       "en_original": "Kitten Mittens",
-      "en": "Kitten Mittens"
+      "en": "Paw Gloves"
     },
     {
       "index": 247,
@@ -1752,7 +1752,7 @@
       "id": 248,
       "jp": "脱ぎ掛けパンツ",
       "en_original": "Dangling Lingerie",
-      "en": "Dangling Lingerie"
+      "en": "Half-Off Panties"
     },
     {
       "index": 249,
@@ -1773,7 +1773,7 @@
       "id": 251,
       "jp": "外ハネショートヘア",
       "en_original": "Pixie",
-      "en": "Pixie"
+      "en": "Flipped-Out Short Hair"
     },
     {
       "index": 252,
@@ -1815,28 +1815,28 @@
       "id": 257,
       "jp": "装飾品装備枠拡張１",
       "en_original": "Accessory Slot 1",
-      "en": "Accessory Slot 1"
+      "en": "Accessory Slot Expansion 1"
     },
     {
       "index": 258,
       "id": 258,
       "jp": "装飾品装備枠拡張２",
       "en_original": "Accessory Slot 2",
-      "en": "Accessory Slot 2"
+      "en": "Accessory Slot Expansion 2"
     },
     {
       "index": 259,
       "id": 259,
       "jp": "装飾品装備枠拡張３",
       "en_original": "Accessory Slot 3",
-      "en": "Accessory Slot 3"
+      "en": "Accessory Slot Expansion 3"
     },
     {
       "index": 260,
       "id": 260,
       "jp": "装飾品装備枠拡張４",
       "en_original": "Accessory Slot 4",
-      "en": "Accessory Slot 4"
+      "en": "Accessory Slot Expansion 4"
     },
     {
       "index": 261,
@@ -2088,7 +2088,7 @@
       "id": 296,
       "jp": "国立半蔵学院-校庭",
       "en_original": "Hanzō - Campus",
-      "en": "Hanzou - Campus"
+      "en": "Hanzou - Schoolyard"
     },
     {
       "index": 297,
@@ -2102,7 +2102,7 @@
       "id": 298,
       "jp": "秘立蛇女子学園-前庭",
       "en_original": "Hebijo - Garden",
-      "en": "Hebijo - Garden"
+      "en": "Hebijo - Front Garden"
     },
     {
       "index": 299,
@@ -2130,21 +2130,21 @@
       "id": 302,
       "jp": "死塾月閃女学館-前庭",
       "en_original": "Gessen - Garden",
-      "en": "Gessen - Garden"
+      "en": "Gessen - Front Garden"
     },
     {
       "index": 303,
       "id": 303,
       "jp": "大蛇山-雑木林",
       "en_original": "Mt. Orochi - Brush",
-      "en": "Mt. Orochi - Brush"
+      "en": "Mt. Orochi - Woods"
     },
     {
       "index": 304,
       "id": 304,
       "jp": "大蛇山-滝壺",
       "en_original": "Mt. Orochi - Fall",
-      "en": "Mt. Orochi - Fall"
+      "en": "Mt. Orochi - Waterfall Basin"
     },
     {
       "index": 305,
@@ -2158,35 +2158,35 @@
       "id": 306,
       "jp": "浅草商店街-雷門前",
       "en_original": "Shop District - Gate",
-      "en": "Shop District - Gate"
+      "en": "Asakusa Shopping District - Kaminarimon Gate"
     },
     {
       "index": 307,
       "id": 307,
       "jp": "浅草商店街-乳見世通り",
       "en_original": "Shop District - Street",
-      "en": "Shop District - Street"
+      "en": "Asakusa Shopping District - Chichimise Street"
     },
     {
       "index": 308,
       "id": 308,
       "jp": "浅草商店街-浅草寺",
       "en_original": "Shop District - Temple",
-      "en": "Shop District - Temple"
+      "en": "Asakusa Shopping District - Sensouji Temple"
     },
     {
       "index": 309,
       "id": 309,
       "jp": "雪山登山道-雪原",
       "en_original": "Snow Mountain - Field",
-      "en": "Snow Mountain - Field"
+      "en": "Snow Mountain Trail - Snowfield"
     },
     {
       "index": 310,
       "id": 310,
       "jp": "雪山登山道-山頂",
       "en_original": "Snow Mountain - Peak",
-      "en": "Snow Mountain - Peak"
+      "en": "Snow Mountain Trail - Summit"
     },
     {
       "index": 311,
@@ -2228,56 +2228,56 @@
       "id": 316,
       "jp": "下忍",
       "en_original": "Lesser",
-      "en": "Lesser"
+      "en": "Genin"
     },
     {
       "index": 317,
       "id": 317,
       "jp": "中忍",
       "en_original": "Middle",
-      "en": "Middle"
+      "en": "Chuunin"
     },
     {
       "index": 318,
       "id": 318,
       "jp": "上忍",
       "en_original": "Greater",
-      "en": "Greater"
+      "en": "Jounin"
     },
     {
       "index": 319,
       "id": 319,
       "jp": "隠密",
       "en_original": "Assassin",
-      "en": "Assassin"
+      "en": "Onmitsu"
     },
     {
       "index": 320,
       "id": 320,
       "jp": "特上忍",
       "en_original": "Special",
-      "en": "Special"
+      "en": "Tokujounin"
     },
     {
       "index": 321,
       "id": 321,
       "jp": "最上忍",
       "en_original": "Superior",
-      "en": "Superior"
+      "en": "Saijounin"
     },
     {
       "index": 322,
       "id": 322,
       "jp": "天上忍",
       "en_original": "Elite",
-      "en": "Elite"
+      "en": "Tenjounin"
     },
     {
       "index": 323,
       "id": 323,
       "jp": "極上忍",
       "en_original": "Major",
-      "en": "Major"
+      "en": "Gokujounin"
     },
     {
       "index": 324,
@@ -2361,7 +2361,7 @@
       "id": 335,
       "jp": "ガード弾き受付時間延長",
       "en_original": "Advanced Parry",
-      "en": "Advanced Parry"
+      "en": "Extended Parry Window"
     },
     {
       "index": 336,
@@ -2396,14 +2396,14 @@
       "id": 340,
       "jp": "連閃カウンター持続",
       "en_original": "Combo Counter",
-      "en": "Combo Counter"
+      "en": "Extended Combo Counter"
     },
     {
       "index": 341,
       "id": 341,
       "jp": "挑発で忍法ゲージ回復",
       "en_original": "NA Gauge Up w/Taunt",
-      "en": "NA Gauge Up w/Taunt"
+      "en": "Taunt Restores Ninja Art Gauge"
     },
     {
       "index": 342,
@@ -2445,14 +2445,14 @@
       "id": 347,
       "jp": "忍法ゲージ増加量アップ",
       "en_original": "NA Gauge Building +",
-      "en": "NA Gauge Building +"
+      "en": "Increased Ninja Art Gauge Gain"
     },
     {
       "index": 348,
       "id": 348,
       "jp": "ハイパーアーマー付加",
       "en_original": "Knockback Resistance",
-      "en": "Knockback Resistance"
+      "en": "Grants Hyper Armor"
     },
     {
       "index": 349,
@@ -2487,7 +2487,7 @@
       "id": 353,
       "jp": "朝の乾布摩擦",
       "en_original": "Morning Dry-Brush",
-      "en": "Morning Dry-Brush"
+      "en": "Morning Dry Towel Rubdown"
     },
     {
       "index": 354,
@@ -2508,7 +2508,7 @@
       "id": 356,
       "jp": "雲雀の瞳の秘密",
       "en_original": "The Secret in Her Eyes",
-      "en": "The Secret in Her Eyes"
+      "en": "The Secret of Hibari's Eyes"
     },
     {
       "index": 357,
@@ -2522,7 +2522,7 @@
       "id": 358,
       "jp": "飛鳥、舞い忍びます！",
       "en_original": "I Will Not Abide You!",
-      "en": "I Will Not Abide You!"
+      "en": "Asuka Dances Forth!"
     },
     {
       "index": 359,
@@ -2536,14 +2536,14 @@
       "id": 360,
       "jp": "黒影との出会い",
       "en_original": "Face Kurokage",
-      "en": "Face Kurokage"
+      "en": "Meeting Kurokage"
     },
     {
       "index": 361,
       "id": 361,
       "jp": "同郷の幼馴染",
       "en_original": "Hometown Friends ",
-      "en": "Hometown Friends "
+      "en": "Childhood Friends from Home"
     },
     {
       "index": 362,
@@ -2557,21 +2557,21 @@
       "id": 363,
       "jp": "美野里と追いかけっこ",
       "en_original": "Chasing Grandpa",
-      "en": "Chasing Grandpa"
+      "en": "Playing Chase with Minori"
     },
     {
       "index": 364,
       "id": 364,
       "jp": "たたずむ半蔵",
       "en_original": "The Great Hanzō ",
-      "en": "The Great Hanzou "
+      "en": "Hanzou Stands There"
     },
     {
       "index": 365,
       "id": 365,
       "jp": "復活の狼煙",
       "en_original": "Sending out a Signal",
-      "en": "Sending out a Signal"
+      "en": "Smoke Signal of Revival"
     },
     {
       "index": 366,
@@ -2592,21 +2592,21 @@
       "id": 368,
       "jp": "選抜メンバーの絆",
       "en_original": "Bonds of Friendship",
-      "en": "Bonds of Friendship"
+      "en": "Bonds of the Elite Team"
     },
     {
       "index": 369,
       "id": 369,
       "jp": "焔の帰路",
       "en_original": "Homura Returns ",
-      "en": "Homura Returns "
+      "en": "Homura Returns"
     },
     {
       "index": 370,
       "id": 370,
       "jp": "家電量販店にて執筆",
       "en_original": "Online Writing",
-      "en": "Online Writing"
+      "en": "Writing at an Electronics Store"
     },
     {
       "index": 371,
@@ -2620,21 +2620,21 @@
       "id": 372,
       "jp": "ツンデレというもの",
       "en_original": "...With a Heart of Gold",
-      "en": "...With a Heart of Gold"
+      "en": "The Nature of Tsundere"
     },
     {
       "index": 373,
       "id": 373,
       "jp": "Love&Peace",
       "en_original": "Love ＆ Peace",
-      "en": "Love ＆ Peace"
+      "en": "Love & Peace"
     },
     {
       "index": 374,
       "id": 374,
       "jp": "忍の道を舞い突き進む！",
       "en_original": "The Way of Shinobi!",
-      "en": "The Way of Shinobi!"
+      "en": "Dancing Forth Down the Path of the Shinobi!"
     },
     {
       "index": 375,
@@ -2648,21 +2648,21 @@
       "id": 376,
       "jp": "世直しの行く末",
       "en_original": "After Disciplining",
-      "en": "After Disciplining"
+      "en": "Where Setting the World Right Leads"
     },
     {
       "index": 377,
       "id": 377,
       "jp": "セクハラクイーン決定戦！",
       "en_original": "The Cop-A-Feel Queen!",
-      "en": "The Cop-A-Feel Queen!"
+      "en": "Sexual Harassment Queen Contest!"
     },
     {
       "index": 378,
       "id": 378,
       "jp": "女の戦い",
       "en_original": "Girl Fight",
-      "en": "Girl Fight"
+      "en": "A Battle Between Women"
     },
     {
       "index": 379,
@@ -2683,21 +2683,21 @@
       "id": 381,
       "jp": "パンがないなら……",
       "en_original": "Let Me Eat Cake",
-      "en": "Let Me Eat Cake"
+      "en": "If There's No Bread..."
     },
     {
       "index": 382,
       "id": 382,
       "jp": "トキメキのあるひととき",
       "en_original": "Happy Feelings",
-      "en": "Happy Feelings"
+      "en": "A Heart-Fluttering Moment"
     },
     {
       "index": 383,
       "id": 383,
       "jp": "戦国スーパーウォーズごっこ",
       "en_original": "Sengoku Super Wars ",
-      "en": "Sengoku Super Wars "
+      "en": "Playing Sengoku Super Wars"
     },
     {
       "index": 384,
@@ -2718,14 +2718,14 @@
       "id": 386,
       "jp": "お面の下の素顔",
       "en_original": "Her True Face ",
-      "en": "Her True Face "
+      "en": "Her True Face Beneath the Mask"
     },
     {
       "index": 387,
       "id": 387,
       "jp": "鉄拳は砕けない",
       "en_original": "Fists of Steel",
-      "en": "Fists of Steel"
+      "en": "The Iron Fist Never Breaks"
     },
     {
       "index": 388,
@@ -2767,14 +2767,14 @@
       "id": 393,
       "jp": "こうだったらいいのに……",
       "en_original": "I Wish I Were Like...",
-      "en": "I Wish I Were Like..."
+      "en": "I Wish It Were Like This..."
     },
     {
       "index": 394,
       "id": 394,
       "jp": "メス犬の遠吠え",
       "en_original": "Howling at the Moon",
-      "en": "Howling at the Moon"
+      "en": "A Bitch's Howl"
     },
     {
       "index": 395,
@@ -2788,7 +2788,7 @@
       "id": 396,
       "jp": "世界に平和をラブ＆ピース！",
       "en_original": "Love ＆ Peace!",
-      "en": "Love ＆ Peace!"
+      "en": "Peace to the World! Love & Peace!"
     },
     {
       "index": 397,
@@ -3355,7 +3355,7 @@
       "id": 477,
       "jp": "閃乱カグラSV OP",
       "en_original": "Opening Movie",
-      "en": "Opening Movie"
+      "en": "SENRAN KAGURA SHINOVI VERSUS Opening Movie"
     },
     {
       "index": 478,
@@ -3628,7 +3628,7 @@
       "id": 516,
       "jp": "忍の心得",
       "en_original": "The Shinobi Principle",
-      "en": "The Shinobi Principle"
+      "en": "Shinobi Principles"
     },
     {
       "index": 517,
@@ -3656,21 +3656,21 @@
       "id": 520,
       "jp": "試練の道",
       "en_original": "The Path of Challenges",
-      "en": "The Path of Challenges"
+      "en": "The Path of Trials"
     },
     {
       "index": 521,
       "id": 521,
       "jp": "暴れちゃダメだよ商店街",
       "en_original": "Shop District Rampage",
-      "en": "Shop District Rampage"
+      "en": "No Rampaging in the Shopping District"
     },
     {
       "index": 522,
       "id": 522,
       "jp": "雪山を行く",
       "en_original": "Snowy Mountain Climb",
-      "en": "Snowy Mountain Climb"
+      "en": "Across the Snowy Mountains"
     },
     {
       "index": 523,
@@ -3684,21 +3684,21 @@
       "id": 524,
       "jp": "少女達の証明",
       "en_original": "Proof of Strength",
-      "en": "Proof of Strength"
+      "en": "The Girls' Proof"
     },
     {
       "index": 525,
       "id": 525,
       "jp": "半蔵流を背負う",
       "en_original": "Successor of Hanzō",
-      "en": "Successor of Hanzou"
+      "en": "Carrying On the Hanzou Style"
     },
     {
       "index": 526,
       "id": 526,
       "jp": "飛燕使いの器",
       "en_original": "Hien's Caliber",
-      "en": "Hien's Caliber"
+      "en": "Worthy of Wielding Hien"
     },
     {
       "index": 527,
@@ -3733,14 +3733,14 @@
       "id": 531,
       "jp": "魂をmoyashiて",
       "en_original": "Sprouts of Fire",
-      "en": "Sprouts of Fire"
+      "en": "Moyashi Soul Ablaze!"
     },
     {
       "index": 532,
       "id": 532,
       "jp": "影に光",
       "en_original": "Shadow and Light",
-      "en": "Shadow and Light"
+      "en": "Light in the Shadows"
     },
     {
       "index": 533,
@@ -3754,7 +3754,7 @@
       "id": 534,
       "jp": "オトナの遊び",
       "en_original": "Fun for Adults",
-      "en": "Fun for Adults"
+      "en": "Adult Play"
     },
     {
       "index": 535,
@@ -3782,7 +3782,7 @@
       "id": 538,
       "jp": "イガイト・マジ",
       "en_original": "For Serious",
-      "en": "For Serious"
+      "en": "Surprisingly Serious"
     },
     {
       "index": 539,
@@ -3803,7 +3803,7 @@
       "id": 541,
       "jp": "傷への償い",
       "en_original": "For Your Scar",
-      "en": "For Your Scar"
+      "en": "Atonement for the Scar"
     },
     {
       "index": 542,
@@ -3817,14 +3817,14 @@
       "id": 543,
       "jp": "転じた訳",
       "en_original": "Wayward Thoughts",
-      "en": "Wayward Thoughts"
+      "en": "Why I Turned"
     },
     {
       "index": 544,
       "id": 544,
       "jp": "超★マゾヒズム",
       "en_original": "Super Duper Masochism",
-      "en": "Super Duper Masochism"
+      "en": "Super★Masochism"
     },
     {
       "index": 545,
@@ -3838,7 +3838,7 @@
       "id": 546,
       "jp": "凛として咲く",
       "en_original": "Blossom",
-      "en": "Blossom"
+      "en": "Rin Blooms with Dignity"
     },
     {
       "index": 547,
@@ -3852,7 +3852,7 @@
       "id": 548,
       "jp": "抜忍の隠れ家",
       "en_original": "Renegades' Hideout",
-      "en": "Renegades' Hideout"
+      "en": "Nukenin Hideout"
     },
     {
       "index": 549,
@@ -3873,35 +3873,35 @@
       "id": 551,
       "jp": "張り詰めた糸",
       "en_original": "Strained Strings",
-      "en": "Strained Strings"
+      "en": "A Taut Thread"
     },
     {
       "index": 552,
       "id": 552,
       "jp": "ウフフな話",
       "en_original": "Interesting Story",
-      "en": "Interesting Story"
+      "en": "A Saucy Story"
     },
     {
       "index": 553,
       "id": 553,
       "jp": "覚悟と向き合う",
       "en_original": "Determination",
-      "en": "Determination"
+      "en": "Facing One's Resolve"
     },
     {
       "index": 554,
       "id": 554,
       "jp": "炎に飛び込む",
       "en_original": "Jump in the Fire",
-      "en": "Jump in the Fire"
+      "en": "Into the Flames"
     },
     {
       "index": 555,
       "id": 555,
       "jp": "その先にあるもの",
       "en_original": "Things Ahead",
-      "en": "Things Ahead"
+      "en": "What Lies Beyond"
     },
     {
       "index": 556,
@@ -3929,14 +3929,14 @@
       "id": 559,
       "jp": "華々の覚悟（インスト）",
       "en_original": "Resolution of Blooms (Inst)",
-      "en": "Resolution of Blooms (Inst)"
+      "en": "Resolution of Blooms (Instrumental)"
     },
     {
       "index": 560,
       "id": 560,
       "jp": "華々の覚悟（歌入り）",
       "en_original": "Resolution of Blooms",
-      "en": "Resolution of Blooms"
+      "en": "Resolution of Blooms (Vocal)"
     },
     {
       "index": 561,
@@ -3957,7 +3957,7 @@
       "id": 563,
       "jp": "紅蓮の掟目",
       "en_original": "The Crimson Law",
-      "en": "The Crimson Law"
+      "en": "The Crimson Code"
     },
     {
       "index": 564,
@@ -6351,7 +6351,7 @@
       "id": 905,
       "jp": "紅蓮闘諍録",
       "en_original": "Crimson Squad Records",
-      "en": "Crimson Squad Records"
+      "en": "Crimson Squad Battle Records"
     },
     {
       "index": 906,
@@ -6365,7 +6365,7 @@
       "id": 907,
       "jp": "（色違い）",
       "en_original": "2",
-      "en": "2"
+      "en": "(Color Variant)"
     },
     {
       "index": 908,
@@ -6393,14 +6393,14 @@
       "id": 911,
       "jp": "真ん中分け",
       "en_original": "Parted Bangs",
-      "en": "Parted Bangs"
+      "en": "Center Part"
     },
     {
       "index": 912,
       "id": 912,
       "jp": "片結び",
       "en_original": "Side Tail",
-      "en": "Side Tail"
+      "en": "Side Ponytail"
     },
     {
       "index": 913,
@@ -6428,28 +6428,28 @@
       "id": 916,
       "jp": "目隠しヘア",
       "en_original": "Blind Cut",
-      "en": "Blind Cut"
+      "en": "Eye-Covering Hair"
     },
     {
       "index": 917,
       "id": 917,
       "jp": "花魁ヘア",
       "en_original": "Traditional Hair",
-      "en": "Traditional Hair"
+      "en": "Oiran Hairstyle"
     },
     {
       "index": 918,
       "id": 918,
       "jp": "三つ編み束ねヘア",
       "en_original": "Braided Bundle",
-      "en": "Braided Bundle"
+      "en": "Braided Updo"
     },
     {
       "index": 919,
       "id": 919,
       "jp": "二つ結び",
       "en_original": "Double Knot",
-      "en": "Double Knot"
+      "en": "Twin Tails"
     },
     {
       "index": 920,
@@ -6463,21 +6463,21 @@
       "id": 921,
       "jp": "片目隠しヘア",
       "en_original": "Emo Cut",
-      "en": "Emo Cut"
+      "en": "One-Eye-Covering Hair"
     },
     {
       "index": 922,
       "id": 922,
       "jp": "ゆるふわパッツン",
       "en_original": "Loose Crop",
-      "en": "Loose Crop"
+      "en": "Fluffy Blunt Bangs"
     },
     {
       "index": 923,
       "id": 923,
       "jp": "カリアゲヘア",
       "en_original": "Short Cut",
-      "en": "Short Cut"
+      "en": "Undercut"
     },
     {
       "index": 924,
@@ -6736,14 +6736,14 @@
       "id": 960,
       "jp": "セーラー＆スク水",
       "en_original": "Uniform ＆ Swimsuit",
-      "en": "Uniform ＆ Swimsuit"
+      "en": "Sailor Uniform ＆ School Swimsuit"
     },
     {
       "index": 961,
       "id": 961,
       "jp": "セーラー＆ニーソ",
       "en_original": "Uniform ＆ Thigh Highs",
-      "en": "Uniform ＆ Thigh Highs"
+      "en": "Sailor Uniform ＆ Thigh-Highs"
     },
     {
       "index": 962,
@@ -6946,14 +6946,14 @@
       "id": 990,
       "jp": "和服",
       "en_original": "Japanese Dress",
-      "en": "Japanese Dress"
+      "en": "Japanese Attire"
     },
     {
       "index": 991,
       "id": 991,
       "jp": "ワンピース",
       "en_original": "Girl's One-Piece",
-      "en": "Girl's One-Piece"
+      "en": "One-Piece Dress"
     },
     {
       "index": 992,
@@ -6974,14 +6974,14 @@
       "id": 994,
       "jp": "OLスーツ",
       "en_original": "Business Suit",
-      "en": "Business Suit"
+      "en": "Office Lady Suit"
     },
     {
       "index": 995,
       "id": 995,
       "jp": "ライダースーツ",
       "en_original": "Racing Outfit",
-      "en": "Racing Outfit"
+      "en": "Rider Suit"
     },
     {
       "index": 996,
@@ -6995,7 +6995,7 @@
       "id": 997,
       "jp": "忍者服",
       "en_original": "Traditional Shinobi",
-      "en": "Traditional Shinobi"
+      "en": "Ninja Outfit"
     },
     {
       "index": 998,
@@ -7023,7 +7023,7 @@
       "id": 1001,
       "jp": "ミニスカサンタ",
       "en_original": "Sexy Santa",
-      "en": "Sexy Santa"
+      "en": "Miniskirt Santa"
     },
     {
       "index": 1002,
@@ -7079,7 +7079,7 @@
       "id": 1009,
       "jp": "チョコ＆フルーツ",
       "en_original": "Fruits ＆ Chocolate",
-      "en": "Fruits ＆ Chocolate"
+      "en": "Chocolate ＆ Fruit"
     },
     {
       "index": 1010,
@@ -7289,14 +7289,14 @@
       "id": 1039,
       "jp": "ワンピース帽子",
       "en_original": "One-Piece Hat",
-      "en": "One-Piece Hat"
+      "en": "One-Piece Sun Hat"
     },
     {
       "index": 1040,
       "id": 1040,
       "jp": "ナース帽",
       "en_original": "Nurse's Cap",
-      "en": "Nurse's Cap"
+      "en": "Nurse Cap"
     },
     {
       "index": 1041,
@@ -7310,42 +7310,42 @@
       "id": 1042,
       "jp": "シングルなアホゲ",
       "en_original": "Stubborn Strand",
-      "en": "Stubborn Strand"
+      "en": "Single Ahoge"
     },
     {
       "index": 1043,
       "id": 1043,
       "jp": "ダブルなアホゲ",
       "en_original": "Antennae Strands",
-      "en": "Antennae Strands"
+      "en": "Double Ahoge"
     },
     {
       "index": 1044,
       "id": 1044,
       "jp": "ハートなアホゲ",
       "en_original": "Heart Strand",
-      "en": "Heart Strand"
+      "en": "Heart Ahoge"
     },
     {
       "index": 1045,
       "id": 1045,
       "jp": "マーベラスなアホ毛",
       "en_original": "Marvelous Strand",
-      "en": "Marvelous Strand"
+      "en": "Marvelous Ahoge"
     },
     {
       "index": 1046,
       "id": 1046,
       "jp": "紅兜",
       "en_original": "Red War Helmet",
-      "en": "Red War Helmet"
+      "en": "Crimson Kabuto"
     },
     {
       "index": 1047,
       "id": 1047,
       "jp": "蒼兜",
       "en_original": "Blue War Helmet",
-      "en": "Blue War Helmet"
+      "en": "Azure Kabuto"
     },
     {
       "index": 1048,
@@ -7366,7 +7366,7 @@
       "id": 1050,
       "jp": "サンタ帽子",
       "en_original": "Santa Bunny Hat",
-      "en": "Santa Bunny Hat"
+      "en": "Santa Hat"
     },
     {
       "index": 1051,
@@ -7408,28 +7408,28 @@
       "id": 1056,
       "jp": "ハートチョコ（カード）",
       "en_original": "Heart Chocolate w. Card",
-      "en": "Heart Chocolate w. Card"
+      "en": "Heart Chocolate (Card)"
     },
     {
       "index": 1057,
       "id": 1057,
       "jp": "ハートチョコ（バラ）",
       "en_original": "Heart Chocolate w. Rose",
-      "en": "Heart Chocolate w. Rose"
+      "en": "Heart Chocolate (Rose)"
     },
     {
       "index": 1058,
       "id": 1058,
       "jp": "ハートチョコ（ＬＯＶＥ）",
       "en_original": "Heart Chocolate w. Love",
-      "en": "Heart Chocolate w. Love"
+      "en": "Heart Chocolate (LOVE)"
     },
     {
       "index": 1059,
       "id": 1059,
       "jp": "プレゼントボックス",
       "en_original": "Present",
-      "en": "Present"
+      "en": "Gift Box"
     },
     {
       "index": 1060,
@@ -7450,7 +7450,7 @@
       "id": 1062,
       "jp": "サンタステッキ",
       "en_original": "Candy Cane",
-      "en": "Candy Cane"
+      "en": "Santa Wand"
     },
     {
       "index": 1063,
@@ -7478,7 +7478,7 @@
       "id": 1066,
       "jp": "婦警帽子",
       "en_original": "Officer's Hat",
-      "en": "Officer's Hat"
+      "en": "Policewoman's Hat"
     },
     {
       "index": 1067,
@@ -7499,7 +7499,7 @@
       "id": 1069,
       "jp": "みかん",
       "en_original": "Sliced Tangerines",
-      "en": "Sliced Tangerines"
+      "en": "Tangerine"
     },
     {
       "index": 1070,
@@ -7625,21 +7625,21 @@
       "id": 1087,
       "jp": "付けぼくろ",
       "en_original": "Mole",
-      "en": "Mole"
+      "en": "Beauty Mark"
     },
     {
       "index": 1088,
       "id": 1088,
       "jp": "黒目線",
       "en_original": "Censored",
-      "en": "Censored"
+      "en": "Censor Bar"
     },
     {
       "index": 1089,
       "id": 1089,
       "jp": "うずまき",
       "en_original": "Confused",
-      "en": "Confused"
+      "en": "Spiral Eyes"
     },
     {
       "index": 1090,
@@ -8003,7 +8003,7 @@
       "id": 1141,
       "jp": "お蔵入りの斧",
       "en_original": "Second-Rate Axe",
-      "en": "Second-Rate Axe"
+      "en": "Shelved Axe"
     },
     {
       "index": 1142,
@@ -8017,7 +8017,7 @@
       "id": 1143,
       "jp": "忍兎ぬいぐるみ",
       "en_original": "Ninto Plushie",
-      "en": "Nintou Plushie"
+      "en": "Nintou Plush"
     },
     {
       "index": 1144,
@@ -8976,7 +8976,7 @@
       "id": 1280,
       "jp": "対戦チケット（購入特典）",
       "en_original": "Battle Ticket (Bonus)",
-      "en": "Battle Ticket (Bonus)"
+      "en": "Battle Ticket (Purchase Bonus)"
     },
     {
       "index": 1281,
@@ -8997,35 +8997,35 @@
       "id": 1283,
       "jp": "あすかちゃんパンツ",
       "en_original": "Asuka Custom Panties",
-      "en": "Asuka-chan Custom Panties"
+      "en": "Asuka-chan Panties"
     },
     {
       "index": 1284,
       "id": 1284,
       "jp": "ほむらちゃんパンツ",
       "en_original": "Homura Custom Panties",
-      "en": "Homura-chan Custom Panties"
+      "en": "Homura-chan Panties"
     },
     {
       "index": 1285,
       "id": 1285,
       "jp": "雪泉さんパンツ",
       "en_original": "Yumi Custom Panties",
-      "en": "Yumi-san Custom Panties"
+      "en": "Yumi-san Panties"
     },
     {
       "index": 1286,
       "id": 1286,
       "jp": "週刊ファミ通特典下着",
       "en_original": "Famitsu Special",
-      "en": "Famitsu Special"
+      "en": "Weekly Famitsu Bonus Panties"
     },
     {
       "index": 1287,
       "id": 1287,
       "jp": "パーフェクトバイブル下着",
       "en_original": "Perfect Bible",
-      "en": "Perfect Bible"
+      "en": "Perfect Bible Panties"
     },
     {
       "index": 1288,

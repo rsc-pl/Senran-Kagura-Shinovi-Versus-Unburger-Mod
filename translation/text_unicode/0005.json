@@ -23,21 +23,21 @@
       "id": 1,
       "jp": "最近ひばりはお菓子ばかり……。\nそろそろ厳しくせねば。【柳生】",
       "en_original": "I should let Hibari know she's been\nsnacking too much. —Yagyū",
-      "en": "I should let Hibari know she's been\nsnacking too much. —Yagyuu"
+      "en": "Hibari's been eating nothing but sweets...\nIt's time I got strict with her. —Yagyuu"
     },
     {
       "index": 2,
       "id": 2,
       "jp": "アタイもそろそろ卒業試験だ！\n悩んでないで特訓特訓！【葛城】",
       "en_original": "Test soon. Less thinking, more\ntraining! —Katsuragi",
-      "en": "Test soon. Less thinking, more\ntraining! —Katsuragi"
+      "en": "My graduation exam's coming up!\nEnough worrying—time to train! —Katsuragi"
     },
     {
       "index": 3,
       "id": 3,
       "jp": "最近は平穏な日々が続いてますが\n何か不穏な気配が……。【斑鳩】",
       "en_original": "It's been too quiet lately... —Ikaruga",
-      "en": "It's been too quiet lately... —Ikaruga"
+      "en": "We've had peaceful days lately, but I\nsense something ominous... —Ikaruga"
     },
     {
       "index": 4,
@@ -58,7 +58,7 @@
       "id": 6,
       "jp": "怖いなぁ……ひばりの相手は\nどんな子なんだろう……？【雲雀】",
       "en_original": "I'm scared... Who is my opponent...?\n—Hibari",
-      "en": "I'm scared... Who is my opponent...?\n—Hibari"
+      "en": "I'm scared... What kind of girl will\nHibari's opponent be...? —Hibari"
     },
     {
       "index": 7,
@@ -79,28 +79,28 @@
       "id": 9,
       "jp": "私がみんなを守らなきゃ……。\n絶対、負けられない！【飛鳥】",
       "en_original": "I have to protect everyone.. I can't be\ndefeated! —Asuka",
-      "en": "I have to protect everyone.. I can't be\ndefeated! —Asuka"
+      "en": "I have to protect everyone...\nI absolutely can't lose! —Asuka"
     },
     {
       "index": 10,
       "id": 10,
       "jp": "なんとか月閃の攻撃を耐えたけど\n次は私たちの番か……。【飛鳥】",
       "en_original": "We survived Gessen, but our number's\nup now, huh? —Asuka",
-      "en": "We survived Gessen, but our number's\nup now, huh? —Asuka"
+      "en": "We somehow withstood Gessen's attack.\nNow it's our turn... —Asuka"
     },
     {
       "index": 11,
       "id": 11,
       "jp": "私がやらなきゃ半蔵学院が……。\nみんなの学校が……。【飛鳥】",
       "en_original": "What happens to Hanzō Academy if I\nlose here? —Asuka",
-      "en": "What happens to Hanzou Academy if I\nlose here? —Asuka"
+      "en": "I have to do this, or Hanzou Academy...\neveryone's school... —Asuka"
     },
     {
       "index": 12,
       "id": 12,
       "jp": "ニューカマーって奴か！いいね！\n楽しくなってきたぜ！【葛城】",
       "en_original": "Ooh, fresh meat! —Katsuragi",
-      "en": "Ooh, fresh meat! —Katsuragi"
+      "en": "Newcomers, huh? Nice! This is getting\nfun! —Katsuragi"
     },
     {
       "index": 13,
@@ -114,7 +114,7 @@
       "id": 14,
       "jp": "月閃に続き、蛇女まで……。\n新たな力をさずけねば。【霧夜】",
       "en_original": "Time for a whole new lesson. —Kiriya",
-      "en": "Time for a whole new lesson. —Kiriya"
+      "en": "After Gessen, now Hebijo too... I must\ngrant them new power. —Kiriya"
     },
     {
       "index": 15,
@@ -128,21 +128,21 @@
       "id": 16,
       "jp": "オレの相手は恐らく……。\n多分相変わらずだろう。【柳生】",
       "en_original": "So I will face... Hmph. What a surprise.\n—Yagyū",
-      "en": "So I will face... Hmph. What a surprise.\n—Yagyuu"
+      "en": "My opponent is probably... I doubt\nshe's changed. —Yagyuu"
     },
     {
       "index": 17,
       "id": 17,
       "jp": "この眼のせいでみんな……。\n何でひばりなんだろう？【雲雀】",
       "en_original": "It's always because of my eyes... Why\nme? —Hibari",
-      "en": "It's always because of my eyes... Why\nme? —Hibari"
+      "en": "Because of this eye, everyone... Why\ndid it have to be Hibari? —Hibari"
     },
     {
       "index": 18,
       "id": 18,
       "jp": "焔ちゃん達、無事だったんだ。\nまた本気で戦いたいな！【飛鳥】",
       "en_original": "I want to fight Homura for real again!\n—Asuka",
-      "en": "I want to fight Homura-chan for real again!\n—Asuka"
+      "en": "Homura-chan and the others are safe.\nI want to fight her for real again! —Asuka"
     },
     {
       "index": 19,
@@ -156,7 +156,7 @@
       "id": 20,
       "jp": "ひばり、戦いたくないな……。\nでも怖くても戦うんだ！【雲雀】",
       "en_original": "I don't wanna fight... But even if I'm\nscared, I gotta fight! —Hibari",
-      "en": "I don't wanna fight... But even if I'm\nscared, I gotta fight! —Hibari"
+      "en": "Hibari doesn't want to fight... But even\nif she's scared, she'll fight! —Hibari"
     },
     {
       "index": 21,
@@ -716,14 +716,14 @@
       "id": 100,
       "jp": "学炎祭前だけど、ちょっとくらい\n遊んだっていいよね？【美野里】",
       "en_original": "We can still squeeze a little play time\nin, right? —Minori",
-      "en": "We can still squeeze a little play time\nin, right? —Minori"
+      "en": "The Shinobi Battle Royale is close, but\na little playtime is okay, right? —Minori"
     },
     {
       "index": 101,
       "id": 101,
       "jp": "おもちゃを片づけない悪い子は\n厳しくお仕置きじゃ！【夜桜】",
       "en_original": "Kid or not, you slack on cleanup duty,\nyou get punished! —Yozakura",
-      "en": "Kid or not, you slack on cleanup duty,\nyou get punished! —Yozakura"
+      "en": "Bad kids who don't put their toys away\nget a strict punishment! —Yozakura"
     },
     {
       "index": 102,
@@ -737,14 +737,14 @@
       "id": 103,
       "jp": "悪は善をも蝕む存在だとは……。\n一刻も早く滅ぼさねば。【雪泉】",
       "en_original": "I must destroy evil before any trace of\nit can spread. —Yumi",
-      "en": "I must destroy evil before any trace of\nit can spread. —Yumi"
+      "en": "So evil can corrode even good...\nWe must destroy it at once. —Yumi"
     },
     {
       "index": 104,
       "id": 104,
       "jp": "みのりはちゃんと大人だから、\n忍ごっこできるもん！【美野里】",
       "en_original": "I'm so mature, I can play shinobi now!\n—Minori",
-      "en": "I'm so mature, I can play shinobi now!\n—Minori"
+      "en": "Minori is a proper adult, so she can\nplay shinobi! —Minori"
     },
     {
       "index": 105,
@@ -779,21 +779,21 @@
       "id": 109,
       "jp": "悪を知る必要など無い……。\n存在そのものが罪だから。【叢】",
       "en_original": "Evil exists, and it shouldn't exist. End\nof story. —Murakumo",
-      "en": "Evil exists, and it shouldn't exist. End\nof story. —Murakumo"
+      "en": "There's no need to understand evil...\nIts very existence is a sin. —Murakumo"
     },
     {
       "index": 110,
       "id": 110,
       "jp": "人を見た目で判断する奴って\nろくな奴じゃないよね。【四季】",
       "en_original": "People are, like, so judgmental. It's\ndouchey. —Shiki",
-      "en": "People are, like, so judgmental. It's\ndouchey. —Shiki"
+      "en": "People who judge others by appearance\nare never any good. —Shiki"
     },
     {
       "index": 111,
       "id": 111,
       "jp": "悪は悪い！　理屈じゃなく無くて\nそう決まってるんじゃ！【夜桜】",
       "en_original": "Evil's evil. You can't reason with it!\n—Yozakura",
-      "en": "Evil's evil. You can't reason with it!\n—Yozakura"
+      "en": "Evil is bad! It isn't about logic;\nthat's just how it is! —Yozakura"
     },
     {
       "index": 112,
@@ -807,21 +807,21 @@
       "id": 113,
       "jp": "悪を滅ぼす事が善の生きる道！\nその道を突き進むのみ！【雪泉】",
       "en_original": "I will advance the cause of good by\ndestroying evil! —Yumi",
-      "en": "I will advance the cause of good by\ndestroying evil! —Yumi"
+      "en": "Destroying evil is the path of good!\nI'll follow it to the end! —Yumi"
     },
     {
       "index": 114,
       "id": 114,
       "jp": "あたしって意外と本読むんだ♪\n漫画も小説も雑誌もね♪【四季】",
       "en_original": "I'll read anything you give me. Books,\ncomics, magazines... —Shiki",
-      "en": "I'll read anything you give me. Books,\ncomics, magazines... —Shiki"
+      "en": "Surprisingly, I read a lot♪ Manga, novels,\nand magazines too♪ —Shiki"
     },
     {
       "index": 115,
       "id": 115,
       "jp": "みのりと忍ごっこで遊ぶ人、\nこの指と～まれっ！【美野里】",
       "en_original": "Anyone wanna play shinobi with me?\nCome on! —Minori",
-      "en": "Anyone wanna play shinobi with me?\nCome on! —Minori"
+      "en": "Anyone who wants to play shinobi with\nMinori, come gather round! —Minori"
     },
     {
       "index": 116,
@@ -849,7 +849,7 @@
       "id": 119,
       "jp": "本当の大人……。\nみのりもなれるかな？【美野里】",
       "en_original": "I wanna be a grown up! —Minori",
-      "en": "I wanna be a grown up! —Minori"
+      "en": "A real adult... Can Minori become one\ntoo? —Minori"
     },
     {
       "index": 120,
@@ -863,7 +863,7 @@
       "id": 121,
       "jp": "自由な……生き方……。\nわしに自由なんて……。【夜桜】",
       "en_original": "Living freely, huh? Can't do that right\nnow... —Yozakura",
-      "en": "Living freely, huh? Can't do that right\nnow... —Yozakura"
+      "en": "A free... way of life...\nThere's no freedom for me... —Yozakura"
     },
     {
       "index": 122,
@@ -1430,7 +1430,7 @@
       "id": 202,
       "jp": "ボクの妹は昔から不登校でね。\n問題の多い奴さ……。【忌夢】",
       "en_original": "My sister is withdrawn, so to speak.\nShe has a lot of problems... —Imu",
-      "en": "My sister is withdrawn, so to speak.\nShe has a lot of problems... —Imu"
+      "en": "My little sister's always refused to go to school.\nShe's a troublesome one... —Imu"
     },
     {
       "index": 203,
@@ -1444,7 +1444,7 @@
       "id": 204,
       "jp": "次は両奈ちゃんの出番だよ～♪\n絶対絶対、イジメてね♪【両奈】",
       "en_original": "Okay, it's my turn! Please, please tease\nme, okay? —Ryōna",
-      "en": "Okay, it's my turn! Please, please tease\nme, okay? —Ryouna-chan"
+      "en": "Next it's Ryouna-chan's turn♪\nMake sure you bully me, okay?♪ —Ryouna"
     },
     {
       "index": 205,
@@ -1458,7 +1458,7 @@
       "id": 206,
       "jp": "両備は目的を果たすまで\n止まれないの……。【両備】",
       "en_original": "I can't stop until I accomplish my goal...\n—Ryōbi",
-      "en": "I can't stop until I accomplish my goal...\n—Ryoubi"
+      "en": "Ryoubi won't stop until she achieves\nher goal... —Ryoubi"
     },
     {
       "index": 207,
@@ -1479,7 +1479,7 @@
       "id": 209,
       "jp": "学生の決闘なんてただの遊びだ。\n忍の本当の敵とは……。【雅緋】",
       "en_original": "Fighting students is child's play. The\ntrue enemy is... —Miyabi",
-      "en": "Fighting students is child's play. The\ntrue enemy is... —Miyabi"
+      "en": "A duel between students is child's play.\nA shinobi's true enemy is... —Miyabi"
     },
     {
       "index": 210,
@@ -1500,7 +1500,7 @@
       "id": 212,
       "jp": "月閃に行くのは久しぶりだな～♪\n……みんな、元気かな？【両奈】",
       "en_original": "How's Gessen these days? We haven't\nbeen in a while. —Ryōna",
-      "en": "How's Gessen these days? We haven't\nbeen in a while. —Ryouna"
+      "en": "It's been so long since I visited Gessen♪\n...I wonder if everyone's well? —Ryouna"
     },
     {
       "index": 213,
@@ -1521,7 +1521,7 @@
       "id": 215,
       "jp": "やっと抜忍狩りの任務ね！\n穴だらけにしてやるわ！【両備】",
       "en_original": "Finally, time to turn those renegades\ninto Swiss cheese! —Ryōbi",
-      "en": "Finally, time to turn those renegades\ninto Swiss cheese! —Ryoubi"
+      "en": "Finally, a nukenin-hunting mission!\nI'll fill them with holes! —Ryoubi"
     },
     {
       "index": 216,
@@ -1535,7 +1535,7 @@
       "id": 217,
       "jp": "わたしは、信じない……。\n絆なんて、信じない……。【紫】",
       "en_original": "Do people ever really 'bond' with each\nother? I don't... —Murasaki",
-      "en": "Do people ever really 'bond' with each\nother? I don't... —Murasaki"
+      "en": "I don't believe... I don't believe in\nbonds... —Murasaki"
     },
     {
       "index": 218,
@@ -1556,14 +1556,14 @@
       "id": 220,
       "jp": "時計の針は、巻き戻せないの。\nどんな運命であれ……。【両奈】",
       "en_original": "You can't turn back the clock, even if\nthe clock is wrong... —Ryōna",
-      "en": "You can't turn back the clock, even if\nthe clock is wrong... —Ryouna"
+      "en": "The hands of a clock can't be turned\nback. No matter what fate awaits... —Ryouna"
     },
     {
       "index": 221,
       "id": 221,
       "jp": "今更、生き方は変えられない。\n引き金を引けば終わる。【両備】",
       "en_original": "I can't change my ways, but I can pull a\ntrigger... —Ryōbi",
-      "en": "I can't change my ways, but I can pull a\ntrigger... —Ryoubi"
+      "en": "It's too late to change how I live.\nOnce I pull the trigger, it's over. —Ryoubi"
     },
     {
       "index": 222,
@@ -1577,7 +1577,7 @@
       "id": 223,
       "jp": "忌夢……いままでありがとう。\n今度は私が救う番だ。【雅緋】",
       "en_original": "You've done so much for me, Imu. Time\nfor me to thank you. —Miyabi",
-      "en": "You've done so much for me, Imu. Time\nfor me to thank you. —Miyabi"
+      "en": "Imu... thank you for everything.\nNow it's my turn to save you. —Miyabi"
     },
     {
       "index": 224,
@@ -2116,14 +2116,14 @@
       "id": 300,
       "jp": "最近、みんなたるんでるぞ！\nそんな時こそ実戦訓練だ！【焔】",
       "en_original": "Everyone seems too soft lately! It's\ntime to do some training! —Homura",
-      "en": "Everyone seems too soft lately! It's\ntime to do some training! —Homura"
+      "en": "Everyone's been slacking lately!\nTime for some combat training! —Homura"
     },
     {
       "index": 301,
       "id": 301,
       "jp": "野草以外の料理が食べたければ、\nわたくしに勝つことですね！【詠】",
       "en_original": "Sick of wild grass? Too bad, unless you\nget past me! —Yomi",
-      "en": "Sick of wild grass? Too bad, unless you\nget past me! —Yomi"
+      "en": "If you want food besides wild plants,\nyou'll have to beat me! —Yomi"
     },
     {
       "index": 302,
@@ -2137,14 +2137,14 @@
       "id": 303,
       "jp": "また戦いの日々が始まるのね♪\nテンション上がるぅ♪【春花】",
       "en_original": "Such fearsome battles lie ahead. How\ninvigorating! —Haruka",
-      "en": "Such fearsome battles lie ahead. How\ninvigorating! —Haruka"
+      "en": "The days of battle are starting again♪\nI'm getting excited♪ —Haruka"
     },
     {
       "index": 304,
       "id": 304,
       "jp": "わしには身に覚えのない因縁が\n沢山あるんやね……。【日影】",
       "en_original": "I seem to have a lot of problems I\ndidn't even know about. —Hikage",
-      "en": "I seem to have a lot of problems I\ndidn't even know about. —Hikage"
+      "en": "I sure have a lot of grudges I don't\nremember... —Hikage"
     },
     {
       "index": 305,
@@ -2158,14 +2158,14 @@
       "id": 306,
       "jp": "日用品の買い出しはわたくしの役目。\n花嫁修業、楽しいですわ！【詠】",
       "en_original": "I'll take care of the shopping. Being a\ngood wife is fun! —Yomi",
-      "en": "I'll take care of the shopping. Being a\ngood wife is fun! —Yomi"
+      "en": "Shopping for daily necessities is my job.\nBridal training is fun! —Yomi"
     },
     {
       "index": 307,
       "id": 307,
       "jp": "私たちは惹かれあう……。\n磁石のSとMの様に。【春花】",
       "en_original": "We'll come together like steel and\nmagnets. S＆M, if you will. —Haruka",
-      "en": "We'll come together like steel and\nmagnets. S＆M, if you will. —Haruka"
+      "en": "We're drawn together... like the S and M\npoles of a magnet. —Haruka"
     },
     {
       "index": 308,
@@ -2179,7 +2179,7 @@
       "id": 309,
       "jp": "蛇女の刺客が迫っているようだ。\nそろそろ決着を付けねば。【焔】",
       "en_original": "We have to stop the Hebijo assassins.\n—Homura",
-      "en": "We have to stop the Hebijo assassins.\n—Homura"
+      "en": "Hebijo's assassins are closing in.\nIt's time to settle this. —Homura"
     },
     {
       "index": 310,
@@ -2193,21 +2193,21 @@
       "id": 311,
       "jp": "わし、会話っちゅうんが苦手や。\n話が噛み合わんくてな。【日影】",
       "en_original": "Conversations are hard for me. I just\ncan't read people. —Hikage",
-      "en": "Conversations are hard for me. I just\ncan't read people. —Hikage"
+      "en": "Conversations are hard for me. We never\nseem to understand each other. —Hikage"
     },
     {
       "index": 312,
       "id": 312,
       "jp": "最近の言葉って難しいよね。\n流行言葉とか意味不明！【未来】",
       "en_original": "I hate this modern slang. It's just a\nbunch of gibberish. —Mirai",
-      "en": "I hate this modern slang. It's just a\nbunch of gibberish. —Mirai"
+      "en": "Modern words are hard.\nTrendy expressions make no sense! —Mirai"
     },
     {
       "index": 313,
       "id": 313,
       "jp": "大人の遊びって楽しいわよ♪\nお子様には痛いかもね？【春花】",
       "en_original": "I love adult games, but they are best\nkept to adults. —Haruka",
-      "en": "I love adult games, but they are best\nkept to adults. —Haruka"
+      "en": "Adult games are fun♪\nThey might hurt a child, though. —Haruka"
     },
     {
       "index": 314,
@@ -2249,7 +2249,7 @@
       "id": 319,
       "jp": "抜忍の生き方は想像以上に辛い。\nそれでも誇りは失わない！【焔】",
       "en_original": "This lifestyle's tougher than I thought,\nbut I've got my pride. —Homura",
-      "en": "This lifestyle's tougher than I thought,\nbut I've got my pride. —Homura"
+      "en": "Life as a nukenin is harder than I\nthought. But I won't lose my pride! —Homura"
     },
     {
       "index": 320,
@@ -2263,7 +2263,7 @@
       "id": 321,
       "jp": "わしには戦う理由があるんや。\n阿呆の目、覚まさんと。【日影】",
       "en_original": "I've got a reason to fight. I need to\nwake up that dumbass. —Hikage",
-      "en": "I've got a reason to fight. I need to\nwake up that dumbass. —Hikage"
+      "en": "I have a reason to fight. Gotta make\nthat fool come to her senses. —Hikage"
     },
     {
       "index": 322,
@@ -2277,7 +2277,7 @@
       "id": 323,
       "jp": "私たちは求め合い、満たし合い…\nそして惹かれあう……。【春花】",
       "en_original": "When her desires meld with mine... Ah,\nsuch satisfaction... —Haruka",
-      "en": "When her desires meld with mine... Ah,\nsuch satisfaction... —Haruka"
+      "en": "We seek each other, satisfy each other...\nand are drawn together... —Haruka"
     },
     {
       "index": 324,
@@ -2816,7 +2816,7 @@
       "id": 400,
       "jp": "じっちゃんのお手伝いだよ！\n美味しい具材を集めなきゃ！",
       "en_original": "I'm helping my grandpa! I need to\ncollect delicious ingredients!",
-      "en": "I'm helping my grandpa! I need to\ncollect delicious ingredients!"
+      "en": "I'm helping Grandpa! I need to\ncollect delicious ingredients!"
     },
     {
       "index": 401,
@@ -2851,35 +2851,35 @@
       "id": 405,
       "jp": "最近、風紀が酷く乱れています！\nここはわたくしの出番のようですね！",
       "en_original": "I have to show these shinobi students\nthe meaning of morality!",
-      "en": "I have to show these shinobi students\nthe meaning of morality!"
+      "en": "Discipline has been in terrible disarray\nlately! It seems this is where I come in!"
     },
     {
       "index": 406,
       "id": 406,
       "jp": "まだまだ風紀は乱れています！\nわたくしは止まりませんわ！",
       "en_original": "Looks like they still need to be\n'corrected'...",
-      "en": "Looks like they still need to be\n'corrected'..."
+      "en": "Discipline is still in disarray!\nI won't stop now!"
     },
     {
       "index": 407,
       "id": 407,
       "jp": "海は風紀が乱れる場所！\n海がわたくしを呼んでいますわ！",
       "en_original": "The waves on the beach are like a\nsiren song. I must stand firm!",
-      "en": "The waves on the beach are like a\nsiren song. I must stand firm!"
+      "en": "The beach is a place where morals run\nwild! The sea is calling me!"
     },
     {
       "index": 408,
       "id": 408,
       "jp": "不登校も風紀の乱れ！\n登校は学生の義務ですわ！",
       "en_original": "Cutting class is a violation of a\nstudent's sacred duty!",
-      "en": "Cutting class is a violation of a\nstudent's sacred duty!"
+      "en": "Refusing to attend school is misconduct!\nGoing to school is every student's duty!"
     },
     {
       "index": 409,
       "id": 409,
       "jp": "わたくしこそが風紀！\nわたくしこそがルールなのです！",
       "en_original": "I am law and order!",
-      "en": "I am law and order!"
+      "en": "I am discipline itself!\nI am the rules!"
     },
     {
       "index": 410,
@@ -2921,14 +2921,14 @@
       "id": 415,
       "jp": "ひばりが行方不明になった……。\n少し厳しくしすぎたようだ……。",
       "en_original": "Hibari is missing in action... I think I\nwas a bit too hard on her...",
-      "en": "Hibari is missing in action... I think I\nwas a bit too hard on her..."
+      "en": "Hibari has gone missing...\nPerhaps I was a little too strict with her..."
     },
     {
       "index": 416,
       "id": 416,
       "jp": "ひばりが行きそうな所……。\nお菓子に関連した場所か？",
       "en_original": "Now, where would Hibari have gone?\nSomeplace that sells sweets...?",
-      "en": "Now, where would Hibari have gone?\nSomeplace that sells sweets...?"
+      "en": "Where would Hibari be likely to go...?\nSomewhere connected to sweets?"
     },
     {
       "index": 417,
@@ -2956,7 +2956,7 @@
       "id": 420,
       "jp": "ひばり、新しいお友達作りに\n行ってきま～す♪",
       "en_original": "I'm going to go make friends!",
-      "en": "I'm going to go make friends!"
+      "en": "Hibari's going to go make some\nnew friends♪"
     },
     {
       "index": 421,
@@ -2970,21 +2970,21 @@
       "id": 422,
       "jp": "他にもウサちゃんお菓子\n持ってる人居ないかなぁ～？",
       "en_original": "Where can I find more people that\nhave rabbit-shaped sweets...?",
-      "en": "Where can I find more people that\nhave rabbit-shaped sweets...?"
+      "en": "Isn't there anyone else who has\nUsa-chan sweets?"
     },
     {
       "index": 423,
       "id": 423,
       "jp": "忍兎が居なくなっちゃった！\nどこ行っちゃったんだろう……？",
       "en_original": "Ninto has gone somewhere! Where did\nhe go...?",
-      "en": "Nintou has gone somewhere! Where did\nhe go...?"
+      "en": "Nintou is gone!\nWhere could it have gone...?"
     },
     {
       "index": 424,
       "id": 424,
       "jp": "そろそろ半蔵学院に戻ろうかな。\n柳生ちゃん、探してたかな……？",
       "en_original": "Better go back to Hanzō. Maybe\nYagyū's been looking for me...?",
-      "en": "Better go back to Hanzou. Maybe\nYagyuu-chan's been looking for me...?"
+      "en": "Maybe it's time to head back to Hanzou\nAcademy. Was Yagyuu-chan looking for me...?"
     },
     {
       "index": 425,
@@ -2998,14 +2998,14 @@
       "id": 426,
       "jp": "下ネタじゃ参考にならん……。\nもっとまともなネタはないのか？",
       "en_original": "Nasty jokes aren't my type... Aren't\nthere any normal jokes I can use?",
-      "en": "Nasty jokes aren't my type... Aren't\nthere any normal jokes I can use?"
+      "en": "Dirty jokes aren't useful as reference...\nIsn't there any more decent material?"
     },
     {
       "index": 427,
       "id": 427,
       "jp": "ものまねはハードルが高すぎる！\nもっと流行のネタとか無いのか？",
       "en_original": "Impressions are hard! Couldn't I just do\npop culture references?",
-      "en": "Impressions are hard! Couldn't I just do\npop culture references?"
+      "en": "Impressions are way too hard!\nIsn't there some trendier material?"
     },
     {
       "index": 428,
@@ -3026,14 +3026,14 @@
       "id": 430,
       "jp": "最近みなさん、贅沢しすぎでは？\n贅沢はわたくしが取り締まりますわ！",
       "en_original": "You're too comfortable. Comfort\nequals vulnerability!",
-      "en": "You're too comfortable. Comfort\nequals vulnerability!"
+      "en": "Everyone has been living far too\nluxuriously lately! I'll crack down on it!"
     },
     {
       "index": 431,
       "id": 431,
       "jp": "質素倹約！\n欲しがりません、勝つまでは！",
       "en_original": "Simplicity is a virtue! Desires are\ndistractions!",
-      "en": "Simplicity is a virtue! Desires are\ndistractions!"
+      "en": "Frugality! We want nothing\nuntil victory!"
     },
     {
       "index": 432,
@@ -3047,7 +3047,7 @@
       "id": 433,
       "jp": "無駄無駄無駄無駄無駄無駄無駄\n無駄無駄無駄無駄ばかりですわ！",
       "en_original": "All you do is waste and waste! Don't\nyou ever save anything?",
-      "en": "All you do is waste and waste! Don't\nyou ever save anything?"
+      "en": "Waste, waste, waste, waste, waste, waste,\nwaste! Nothing but waste everywhere!"
     },
     {
       "index": 434,
@@ -3061,35 +3061,35 @@
       "id": 435,
       "jp": "わし、トキメキっちゅう素敵な\n感情を探しに行ってくるわ。",
       "en_original": "I need excitement. Something to make\nme...feel.",
-      "en": "I need excitement. Something to make\nme...feel."
+      "en": "I'm heading out to search for that\nwonderful heart-fluttering feeling."
     },
     {
       "index": 436,
       "id": 436,
       "jp": "う～ん……トキメキっちゅうんは\nどないな気持ちなんやろう……？",
       "en_original": "So... What's it like to feel excited?",
-      "en": "So... What's it like to feel excited?"
+      "en": "Hmm... What does it feel like\nto have your heart flutter...?"
     },
     {
       "index": 437,
       "id": 437,
       "jp": "トキメキってどこにあるんや？\nどっかに転がってへんかな？",
       "en_original": "Where can I find me a thrill? Are there\nany just lyin' around?",
-      "en": "Where can I find me a thrill? Are there\nany just lyin' around?"
+      "en": "Where can I find something that'll make my heart flutter?\nWonder if any is lying around somewhere."
     },
     {
       "index": 438,
       "id": 438,
       "jp": "わしのトキメキは一体、\nどこにあるんやろうなぁ……？",
       "en_original": "Where in the world could my thrill\nbe...?",
-      "en": "Where in the world could my thrill\nbe...?"
+      "en": "What in the world could\nmake my heart flutter...?"
     },
     {
       "index": 439,
       "id": 439,
       "jp": "トキメキっちゅうんは人それぞれ\n違うもんなんやなぁ……。",
       "en_original": "Different people get thrilled in\ndifferent ways, right?",
-      "en": "Different people get thrilled in\ndifferent ways, right?"
+      "en": "What makes your heart flutter is\ndifferent for everyone, huh..."
     },
     {
       "index": 440,
@@ -3103,7 +3103,7 @@
       "id": 441,
       "jp": "レアアイテムは誰にも渡さない！\n特にニワカファンなんかには！",
       "en_original": "I got the Rare! No one else gets it! Ha!",
-      "en": "I got the Rare! No one else gets it! Ha!"
+      "en": "I won't let anyone have this rare item!\nEspecially not some casual fan!"
     },
     {
       "index": 442,
@@ -3117,21 +3117,21 @@
       "id": 443,
       "jp": "次の聖地は人気の名所ね。\nなかなかの激戦になりそうだわ！",
       "en_original": "The next place is a popular one.\nProbably gonna get rough!",
-      "en": "The next place is a popular one.\nProbably gonna get rough!"
+      "en": "The next sacred site is a popular\nlandmark. Looks like it'll be a fierce battle!"
     },
     {
       "index": 444,
       "id": 444,
       "jp": "次のアイテムは誰にも渡さない！\n例え堕落サイドに落ちても……。",
       "en_original": "The next item's mine, even if I have to\ntake it by force!",
-      "en": "The next item's mine, even if I have to\ntake it by force!"
+      "en": "No one else is getting the next item!\nEven if I fall to the depraved side..."
     },
     {
       "index": 445,
       "id": 445,
       "jp": "新しいお薬が出来たわ！\n早く誰かで実験しなくちゃ♪",
       "en_original": "The new medicine is done! I should\ntest it on someone...",
-      "en": "The new medicine is done! I should\ntest it on someone..."
+      "en": "The new medicine is ready!\nI need to test it on someone soon♪"
     },
     {
       "index": 446,
@@ -3145,21 +3145,21 @@
       "id": 447,
       "jp": "もっと真面目な子で試したいわ。\nどこかに委員長的な子は……？",
       "en_original": "I need a reliable guinea pig. Like a class\nrep...",
-      "en": "I need a reliable guinea pig. Like a class\nrep..."
+      "en": "I want to test it on someone more\nserious. Is there a class-rep type around...?"
     },
     {
       "index": 448,
       "id": 448,
       "jp": "なかなかいい調子ね♪\n色んな子で遊びたいわ♪",
       "en_original": "So far, the tests are promising, but I\nneed more girl subjects...",
-      "en": "So far, the tests are promising, but I\nneed more girl subjects..."
+      "en": "It's working quite well♪\nI want to play with all sorts of girls♪"
     },
     {
       "index": 449,
       "id": 449,
       "jp": "もっとわたしを楽しませてくれる子は\n居ないのかしら……？",
       "en_original": "Isn't there anyone who can satisfy\nme...?",
-      "en": "Isn't there anyone who can satisfy\nme...?"
+      "en": "Isn't there anyone who can\nentertain me a little more...?"
     },
     {
       "index": 450,
@@ -3173,14 +3173,14 @@
       "id": 451,
       "jp": "正義の形は１つのはず……。\n私が信ずる正義はどこに……？",
       "en_original": "Where can I find the one true meaning\nof righteousness?",
-      "en": "Where can I find the one true meaning\nof righteousness?"
+      "en": "Righteousness should have only one form...\nWhere is the righteousness I believe in...?"
     },
     {
       "index": 452,
       "id": 452,
       "jp": "お金も色気も正義では無いはず！\n真の正義を探さなくては！",
       "en_original": "It isn't money or looks... Whatever it\nis, I need to find it!",
-      "en": "It isn't money or looks... Whatever it\nis, I need to find it!"
+      "en": "Neither money nor sex appeal is\nrighteousness! I must find true righteousness!"
     },
     {
       "index": 453,
@@ -3194,14 +3194,14 @@
       "id": 454,
       "jp": "私……正義というものが\nわからなくなってきました……。",
       "en_original": "Righteousness...is a most confusing\nconcept.",
-      "en": "Righteousness...is a most confusing\nconcept."
+      "en": "I'm starting to lose sight of\nwhat righteousness even is..."
     },
     {
       "index": 455,
       "id": 455,
       "jp": "我の面は弱き心を隠す鎧……。\n面なくしてはか弱き乙女なり。",
       "en_original": "My mask is like armor for my stupid,\nfragile heart...",
-      "en": "My mask is like armor for my stupid,\nfragile heart..."
+      "en": "My mask is armor that conceals my weak\nheart... Without it, I am but a fragile maiden."
     },
     {
       "index": 456,
@@ -3243,7 +3243,7 @@
       "id": 461,
       "jp": "飛び道具にも必ず隙はある！\nわしの拳を受けてみい！",
       "en_original": "Long-ranged weapons are weak\nagainst punching!",
-      "en": "Long-ranged weapons are weak\nagainst punching!"
+      "en": "Even ranged weapons always leave an\nopening! Now, face my fists!"
     },
     {
       "index": 462,
@@ -3257,7 +3257,7 @@
       "id": 463,
       "jp": "わしの拳と雅緋さんの妖刀……。\nどちらが強いか勝負じゃ！",
       "en_original": "My fists and Miyabi's magic sword...\nLet's do this!",
-      "en": "My fists and Miyabi-san's magic sword...\nLet's do this!"
+      "en": "My fists and Miyabi-san's demon blade...\nLet us see which is stronger!"
     },
     {
       "index": 464,
@@ -3271,28 +3271,28 @@
       "id": 465,
       "jp": "ブログのアクセス数アップの為、\n素敵で過激なネタ探しにゴ～♪",
       "en_original": "I need some clickbait for my blog. Any\nsuper-hot news?",
-      "en": "I need some clickbait for my blog. Any\nsuper-hot news?"
+      "en": "To boost my blog's traffic, I'm off to find\nsome cool, extreme material♪"
     },
     {
       "index": 466,
       "id": 466,
       "jp": "もっとバイオレンスでエッチな\nネタは無いかな～？",
       "en_original": "Isn't there any news that's more\nviolent and nasty?",
-      "en": "Isn't there any news that's more\nviolent and nasty?"
+      "en": "Isn't there any material that's more\nviolent and erotic?"
     },
     {
       "index": 467,
       "id": 467,
       "jp": "やっぱみんなキャラ濃いわ～！\nマジでリスペクトするわ～♪",
       "en_original": "Everybody is so cool! I seriously\nrespect them!",
-      "en": "Everybody is so cool! I seriously\nrespect them!"
+      "en": "Everyone's characters are so intense!\nI seriously respect them♪"
     },
     {
       "index": 468,
       "id": 468,
       "jp": "蛇女の雅緋ってイケメンだし、\n女子のアクセス数稼げるかも♪",
       "en_original": "Miyabi's so hunky, I can get the girls to\nclick all over her!",
-      "en": "Miyabi's so hunky, I can get the girls to\nclick all over her!"
+      "en": "Miyabi from Hebijo is such an ikemen.\nMaybe she'll bring in female readers♪"
     },
     {
       "index": 469,
@@ -3306,42 +3306,42 @@
       "id": 470,
       "jp": "みのりのお菓子が無いよ～！\nみんなにお菓子貰いに行こ～♪",
       "en_original": "I ran out of sweets! I'll have to go get\nsome from other people now.",
-      "en": "I ran out of sweets! I'll have to go get\nsome from other people now."
+      "en": "Minori's out of sweets!\nLet's go get some from everyone♪"
     },
     {
       "index": 471,
       "id": 471,
       "jp": "みのりお腹空いた～！\nもっといっぱいお菓子頂戴！",
       "en_original": "I'm hungry! Give me candy!",
-      "en": "I'm hungry! Give me candy!"
+      "en": "Minori's hungry!\nGive Minori lots more sweets!"
     },
     {
       "index": 472,
       "id": 472,
       "jp": "誰かウサちゃんキャンディーとか\n持ってる子いないかな～？",
       "en_original": "Does anyone have any rabbit-shaped\ncandies?",
-      "en": "Does anyone have any rabbit-shaped\ncandies?"
+      "en": "Doesn't anyone have any\nUsa-chan candies?"
     },
     {
       "index": 473,
       "id": 473,
       "jp": "甘い物って幸せだなぁ～♪\n虫歯が怖いけど……。",
       "en_original": "Eating sweets is like eating happiness!\nBut with cavities!",
-      "en": "Eating sweets is like eating happiness!\nBut with cavities!"
+      "en": "Sweet things make Minori so happy♪\nBut cavities are scary..."
     },
     {
       "index": 474,
       "id": 474,
       "jp": "もっとちゃんとした\n美味しいお菓子が食べたいよ～！",
       "en_original": "The best sweets are traditional AND\nyummy! Tradummy!",
-      "en": "The best sweets are traditional AND\nyummy! Tradummy!"
+      "en": "Minori wants some proper,\ndelicious sweets!"
     },
     {
       "index": 475,
       "id": 475,
       "jp": "最近、私をイケメンのように扱う\n女子が増えてきて困るのだ……。",
       "en_original": "Why do other girls think of me as\n'handsome'?",
-      "en": "Why do other girls think of me as\n'handsome'?"
+      "en": "More and more girls have started treating\nme like an ikemen. This is becoming a problem..."
     },
     {
       "index": 476,
@@ -3355,14 +3355,14 @@
       "id": 477,
       "jp": "私のどこが男なんだ！？\n忍学生は男に餓え過ぎだろ！",
       "en_original": "Do I LOOK like a man? How desperate\nARE you fools?",
-      "en": "Do I LOOK like a man? How desperate\nARE you fools?"
+      "en": "What part of me looks like a man?!\nShinobi students are far too starved for men!"
     },
     {
       "index": 478,
       "id": 478,
       "jp": "一体、どうすれば……。\n私は女になれるのだ……？",
       "en_original": "So, what do I do about it? How can I be\nmore feminine?",
-      "en": "So, what do I do about it? How can I be\nmore feminine?"
+      "en": "What on earth am I supposed to do...?\nHow can I become a woman...?"
     },
     {
       "index": 479,
@@ -3397,7 +3397,7 @@
       "id": 483,
       "jp": "……………………。\nわたしなんか、いらない……。",
       "en_original": "...I guess I'm just worthless...",
-      "en": "...I guess I'm just worthless..."
+      "en": "...No one needs someone like me..."
     },
     {
       "index": 484,
@@ -3418,7 +3418,7 @@
       "id": 486,
       "jp": "ボクももっとしなやかな動きで\n女子力を上げねば！",
       "en_original": "I should learn to move more like a\nlady.",
-      "en": "I should learn to move more like a\nlady."
+      "en": "I must improve my femininity\nwith more graceful movements!"
     },
     {
       "index": 487,
@@ -3432,7 +3432,7 @@
       "id": 488,
       "jp": "上目遣いに屈託のない笑顔……。\nもっと可愛さを教えてくれ！",
       "en_original": "That innocent glance... I need to learn\nhow to do that!",
-      "en": "That innocent glance... I need to learn\nhow to do that!"
+      "en": "An upward glance and an innocent smile...\nTeach me more about cuteness!"
     },
     {
       "index": 489,
@@ -3446,7 +3446,7 @@
       "id": 490,
       "jp": "どいつもこいつも爆乳ばっか！\nムカつくから撃ち抜いてやる！",
       "en_original": "All these giant boobs... I just want to\ndeflate them all!",
-      "en": "All these giant boobs... I just want to\ndeflate them all!"
+      "en": "Every last one of them has huge boobs!\nIt pisses me off, so I'll shoot right through them!"
     },
     {
       "index": 491,
@@ -3460,14 +3460,14 @@
       "id": 492,
       "jp": "まったく、乳のでかい奴は……。\nぷるぷる、ぷるぷる揺らして！",
       "en_original": "Good Lord, busty people are always\nshaking their boobs so shamelessly!",
-      "en": "Good Lord, busty people are always\nshaking their boobs so shamelessly!"
+      "en": "Honestly, people with huge boobs...\nAlways wobbling them, wobble, wobble!"
     },
     {
       "index": 493,
       "id": 493,
       "jp": "半蔵学院の飛鳥……。\nアイツなら豊胸術の極意を……？",
       "en_original": "Asuka... Does she know the Swelling\nMelon technique?",
-      "en": "Asuka... Does she know the Swelling\nMelon technique?"
+      "en": "Asuka from Hanzou Academy...\nCould she know the secret breast-enlargement technique...?"
     },
     {
       "index": 494,
@@ -3516,14 +3516,14 @@
       "id": 500,
       "jp": "長年世話になった半蔵学院……。\n我も去る時が来たようだ……。",
       "en_original": "I learned so much at Hanzō\nAcademy...but it's time to leave.",
-      "en": "I learned so much at Hanzou\nAcademy...but it's time to leave."
+      "en": "Hanzou Academy, which has cared for me\nall these years... It seems my time to leave has come."
     },
     {
       "index": 501,
       "id": 501,
       "jp": "雲雀！　柳生！　２人共なかなか\nいい面構えになったものだ！",
       "en_original": "Hibari! Yagyū!  You two have grown.\nIt's quite impressive!",
-      "en": "Hibari! Yagyuu!  You two have grown.\nIt's quite impressive!"
+      "en": "Hibari! Yagyuu! You both have such\nfine, determined looks now!"
     },
     {
       "index": 502,
@@ -3551,14 +3551,14 @@
       "id": 505,
       "jp": "教師として……忍として……。\n最後の戦いに挑む時が来たか。",
       "en_original": "As a teacher...and a shinobi...I must\novercome this final challenge.",
-      "en": "As a teacher...and a shinobi...I must\novercome this final challenge."
+      "en": "As a teacher...and as a shinobi...\nThe time has come to face my final battle."
     },
     {
       "index": 506,
       "id": 506,
       "jp": "未来！　詠！　抜忍になろうと\n忍としての誇りを忘れるな！",
       "en_original": "Mirai! Yomi! Renegades or not, hold\nyour heads high!",
-      "en": "Mirai! Yomi! Renegades or not, hold\nyour heads high!"
+      "en": "Mirai! Yomi! Even if you become nukenin,\nnever forget your pride as shinobi!"
     },
     {
       "index": 507,
@@ -3572,7 +3572,7 @@
       "id": 508,
       "jp": "焔！　お前のギラギラした圧力、\n若き頃の大道寺を思い出すぞ！",
       "en_original": "Homura! Your determination reminds\nme of a young Daidōji.",
-      "en": "Homura! Your determination reminds\nme of a young Daidouji."
+      "en": "Homura! Your blazing intensity reminds\nme of Daidouji in her youth!"
     },
     {
       "index": 509,
@@ -3621,14 +3621,14 @@
       "id": 515,
       "jp": "また戦おうって、約束したよね。\nだから……飛鳥、舞い忍びます！",
       "en_original": "We made a promise to fight again,\nright? So...I will not abide you!",
-      "en": "We made a promise to fight again,\nright? So...I will not abide you!"
+      "en": "We promised we would fight again, right?\nSo... Asuka dances forth!"
     },
     {
       "index": 516,
       "id": 516,
       "jp": "決着つけようって、約束したな。\nだから……焔、舞い殉じる！",
       "en_original": "We promised to fight again, huh? Well,\nthen...let's dance!",
-      "en": "We promised to fight again, huh? Well,\nthen...let's dance!"
+      "en": "We promised we would settle this, right?\nSo... Homura dances forth!"
     },
     {
       "index": 517,
@@ -3656,7 +3656,7 @@
       "id": 520,
       "jp": "特定の技で敵を吹き飛ばし、\n緑リングと同時に①で自動追尾、\n追尾後に③で飛翔乱舞",
       "en_original": "Chase a launched enemy with ①,\nthen perform an Aerial Rave with\n③.",
-      "en": "Chase a launched enemy with ①,\nthen perform an Aerial Rave with\n③."
+      "en": "Launch an enemy, then press ① as the green\nring appears to pursue automatically.\nPress ③ after catching up for an Aerial Rave."
     },
     {
       "index": 521,

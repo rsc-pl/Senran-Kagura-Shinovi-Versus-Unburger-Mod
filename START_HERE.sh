@@ -10,6 +10,7 @@ has_translation=0
 has_speaker_schema=0
 has_runtime=0
 has_build=0
+has_title_source=0
 [[ -f "$SCRIPT_DIR/workspace/tree_manifest.json" ]] && has_workspace=1
 manifest="$SCRIPT_DIR/translation/translation_manifest.json"
 if [[ -f "$manifest" ]]; then
@@ -25,10 +26,16 @@ PY
 fi
 [[ -f "$SCRIPT_DIR/.local/jimaku_asr_runtime.env" ]] && has_runtime=1
 [[ -d "$SCRIPT_DIR/build/rebuilt_game_tree" ]] && has_build=1
+[[ -f "$SCRIPT_DIR/workspace/original_assets/2D/title_2d_tex.cat" ]] && has_title_source=1
 
 printf '\nSENRAN KAGURA SHINOVI VERSUS — project workflow\n\n'
+if [[ -f "$SCRIPT_DIR/UNBURGER_VERSION" ]]; then
+  marker_version="$(tr -d '[:space:]' < "$SCRIPT_DIR/UNBURGER_VERSION")"
+  printf 'UNBURGER translation version: %s\n\n' "$marker_version"
+fi
 printf 'Current state:\n'
 (( has_workspace ))   && printf '  %s Game files imported into workspace/\n' "$ok" || printf '  %s Game files not imported yet\n' "$no"
+(( has_title_source )) && printf '  %s Canonical clean title footer source captured in workspace/\n' "$ok" || printf '  [!!] Canonical clean title footer source missing\n'
 if (( has_translation && has_speaker_schema )); then
   printf '  %s Translation JSON schema v2 with speaker context\n' "$ok"
 elif (( has_translation )); then
@@ -119,4 +126,6 @@ printf '  03  Configure Jimaku Qwen ASR once\n'
 printf '  04  Run/resume Jimaku ASR\n'
 printf '  05  Build translated game files\n'
 printf '  06  Export public diff-only patch\n'
-printf '  07  Apply public patch locally\n\n'
+printf '  07  Apply public patch locally\n'
+printf '  08  Probe the installed game for the AppVer marker source\n'
+printf '  09  Install, update, inspect or remove the title-screen UNBURGER marker\n\n'

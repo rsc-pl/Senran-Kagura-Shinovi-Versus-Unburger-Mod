@@ -32,7 +32,7 @@
       ],
       "jp": "あばしっ！\r\n我が人生に一片の悔いなし！",
       "en_original": "\"Abashiii...! I...have...like...no...regrets...urgh!\"",
-      "en": "\"Abashi! I have no regrets in my life!\""
+      "en": "\"Abashi! I have not a single regret in my life!\""
     },
     {
       "index": 1,
@@ -54,7 +54,7 @@
       ],
       "jp": "……礼を言うぞ四季。\r\nこれで良質なアクション場面が描けそうだ。",
       "en_original": "...Thank you, Shiki. I think I can draw the scene now.",
-      "en": "...Thank you, Shiki. I think I can draw the scene now."
+      "en": "...Thank you, Shiki. I should be able to draw a quality\naction scene now."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "ほんと？\r\nよかったー！",
       "en_original": "Yeah? Sweet!",
-      "en": "Yeah? Sweet!"
+      "en": "Really? Awesome!"
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "けど楽しかったー。\r\nこんな協力ならいつでもオッケーだよ！",
       "en_original": "Seriously, that was fun. I can do it anytime you want.",
-      "en": "Seriously, that was fun. I can do it anytime you want."
+      "en": "That was so much fun! Any time you need help like this,\njust ask!"
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "本当か？\r\n……実はもう１つ不安な場面があるのだ。",
       "en_original": "Are you sure? ...Actually, I have one more scene I'm\nworried about.",
-      "en": "Are you sure? ...Actually, I have one more scene I'm\nworried about."
+      "en": "Really? ...Actually, there is one other scene I'm\nstruggling with."
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "なになに？\r\n余裕で協力するよー。",
       "en_original": "I'm all over it. Whaddya need?",
-      "en": "I'm all over it. Whaddya need?"
+      "en": "What is it? I'll totally help!"
     },
     {
       "index": 6,
@@ -164,7 +164,7 @@
       ],
       "jp": "……我はラブシーンも描けないのだ。\r\n全くそういう経験がないからな。",
       "en_original": "...I can't draw love scenes either. I...have no experience.",
-      "en": "...I can't draw love scenes either. I...have no experience."
+      "en": "...I cannot draw love scenes either. I have no experience\nwith such things."
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "だから我とラブシーンをしてくれないか？\r\n何、軽く接吻をするくらいでいいのだ。",
       "en_original": "Would you play a certain scene out with me? A little kiss\nshould be enough.",
-      "en": "Then would you act out a love scene with me? A light\nkiss will be enough."
+      "en": "Then would you act out a love scene with me? Nothing much—\njust a light kiss."
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "ら、ラブシーン！？\r\n……ってか女の子同士じゃん！",
       "en_original": "L-love scenes?! Like, with you and me? Isn't that kinda...?",
-      "en": "A-a love scene?! But we're both girls!"
+      "en": "A-a love scene?! We're both girls!"
     },
     {
       "index": 9,
@@ -252,7 +252,7 @@
       ],
       "jp": "ちょ、ちょっとむらっち？\r\n目がマジなんだけど冗談だよね？",
       "en_original": "Y-You're starting to weird me out. I mean, you're joking,\nright?",
-      "en": "W-wait, Mura-cchi?\nYour eyes look serious. You are joking, right?"
+      "en": "W-wait, Mura-cchi! You're dead serious, aren't you? This is\na joke, right?"
     },
     {
       "index": 11,
@@ -296,7 +296,7 @@
       ],
       "jp": "ひ、ひえええええ！",
       "en_original": "Wh-whoooaaa!",
-      "en": "Wh-whoooaaa!"
+      "en": "E-Eeeek!"
     },
     {
       "index": 13,
@@ -318,7 +318,7 @@
       ],
       "jp": "漫画のためだ四季。\r\n１回だけ。１回だけでいいのだ。",
       "en_original": "For the comic, Shiki. For artistic integrity. I need this.",
-      "en": "It is for the manga, Shiki. Just once. Once is all I\nneed."
+      "en": "It is for the manga, Shiki. Just once. I only need to try\nit once."
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "電気も消すし、雰囲気も作る。\r\nなんなら映画も借りてこよう。",
       "en_original": "I can turn off the lights and set the mood. We can rent a\nvideo...",
-      "en": "I can turn off the lights and set the mood. We can rent a\nvideo..."
+      "en": "I'll turn off the lights and set the mood. We can even rent\na movie."
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "お願いだから１回だけ。\r\n１回だけやってみよう。",
       "en_original": "Please do it for me just once. Just one kiss, please.",
-      "en": "Please do it for me just once. Just one kiss, please."
+      "en": "Please, just once. Let's try it just once."
     },
     {
       "index": 16,
@@ -384,7 +384,7 @@
       ],
       "jp": "ご、ごめんね、むらっち！\r\nチュウの練習はお風呂場の蛇口で我慢して！",
       "en_original": "Uh, yeah, no, sorry, I-I can't. You can, you know, go find\nsomething to practice with in the bathroom or something.\nC-ya!",
-      "en": "S-sorry, Mura-cchi!\nYou will have to practice kissing on the bathroom faucet!"
+      "en": "S-sorry, Mura-cchi! You'll have to practice kissing on the\nbathroom faucet!"
     }
   ]
 }

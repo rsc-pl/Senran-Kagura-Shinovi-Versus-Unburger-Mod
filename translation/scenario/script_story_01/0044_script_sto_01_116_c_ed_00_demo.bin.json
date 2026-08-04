@@ -32,7 +32,7 @@
       ],
       "jp": "……我の勝ちだ。",
       "en_original": "...I win.",
-      "en": "...I win."
+      "en": "...I won."
     },
     {
       "index": 1,
@@ -54,7 +54,7 @@
       ],
       "jp": "……ええ。\r\nわたくしの負けです。",
       "en_original": "...Yes. You got me.",
-      "en": "...Yes. You got me."
+      "en": "...Yes. I have lost."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "……どうしてこうなったのだろうな。\r\n同じ場所で育った友達だったはずなのに。",
       "en_original": "...Why did it have to come to this? We were best friends.\nWe were raised in the same environment.",
-      "en": "...Why did it have to come to this?\nWe were friends who grew up in the same place."
+      "en": "...How did it come to this?\nWe were friends raised in the same place."
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "仕方ありませんわ。\r\n人にはそれぞれの道があるのですから。",
       "en_original": "It's a fact of life. Even best friends have to make their\nown choices.",
-      "en": "It's a fact of life. Even best friends have to make their\nown choices."
+      "en": "It cannot be helped. Everyone has their own path."
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "……でも。\r\nわたくしは今でも叢さんを友達だと思っています。",
       "en_original": "...But for my part, I still consider you a friend.",
-      "en": "...But I still consider Murakumo-san my friend."
+      "en": "...But I still think of Murakumo-san as my friend."
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "命懸けで戦っても……別々の道を行っても……\n悪でも善でも、友達は友達です。",
       "en_original": "No matter how we fought or what choices we made...good\nshinobi, evil shinobi...friends are friends.",
-      "en": "No matter how we fought or what choices we made...good\nshinobi, evil shinobi...friends are friends."
+      "en": "Even if we fight with our lives on the line...even if we walk\ndifferent paths...whether good or evil, friends are friends."
     },
     {
       "index": 6,
@@ -186,7 +186,7 @@
       ],
       "jp": "……なるほど。そうか。",
       "en_original": "...I see. I understand now.",
-      "en": "...I see. I understand now."
+      "en": "...I see. So that's it."
     },
     {
       "index": 8,
@@ -230,7 +230,7 @@
       ],
       "jp": "我もそう思う。本当にそう思います。\r\n友達は友達。悪も善も関係ありません。",
       "en_original": "I feel the same way. Friends are friends. It has nothing to\ndo with good or evil.",
-      "en": "I feel the same way. Friends are friends. It has nothing to\ndo with good or evil."
+      "en": "I feel the same way. I truly do. Friends are friends.\nGood or evil does not matter."
     },
     {
       "index": 10,
@@ -274,7 +274,7 @@
       ],
       "jp": "詠、ありがとう。\r\nあなたには大切なことを教えてもらいました。",
       "en_original": "Thank you, Yomi. I learned something important today.",
-      "en": "Thank you, Yomi. I learned something important today."
+      "en": "Thank you, Yomi. You taught me something important."
     }
   ]
 }

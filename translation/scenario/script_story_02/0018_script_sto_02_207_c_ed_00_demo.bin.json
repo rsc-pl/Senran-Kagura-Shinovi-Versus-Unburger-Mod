@@ -54,7 +54,7 @@
       ],
       "jp": "か、勝っちゃった……。\r\nでも……思っていたより弱かったような。",
       "en_original": "I...won...but...that was a lot easier than it should've been...",
-      "en": "I...won...but...that was a lot easier than it should've been..."
+      "en": "I-I won... But...you were weaker than I expected."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "……本当にこんな人に前の選抜チームはやられたの？",
       "en_original": "...Did you really beat the old Hebijo Elite class?",
-      "en": "...Did someone like you really defeat the previous elite team?"
+      "en": "...Did someone like you really defeat the former Elite team?"
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "その程度の腕しかないなら、\n恥ずかしくて抜忍になるのも仕方ないかも……。",
       "en_original": "I guess if I were that weak, I would go renegade too...",
-      "en": "If someone this weak defeated them, I can see why they were ashamed enough to become nukenin..."
+      "en": "If they lost to someone with only that much skill, I suppose\nit's no wonder they were too ashamed to stay and became nukenin..."
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "……抜忍？",
       "en_original": "...Renegade?",
-      "en": "...Renegade?"
+      "en": "...Nukenin?"
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "……前の選抜チームは抜忍になって……\nあちこち逃げ回っています。\nだから……わたしたちが始末する予定です。",
       "en_original": "...The old Hebijo's Elite are renegades now. They're\nruining our reputation. That's why...we have to...eliminate\nthem.",
-      "en": "...The previous elite team became nukenin and are fleeing from place to place. So...we plan to dispose of them."
+      "en": "...The former Elite team became nukenin and are running from\nplace to place. So...we plan to dispose of them."
     },
     {
       "index": 6,
@@ -164,7 +164,7 @@
       ],
       "jp": "……そ、そんな……詠さんたちが……。",
       "en_original": "...Th-that's... Yomi and the others are...",
-      "en": "...Th-that's... Yomi-san and the others are..."
+      "en": "...N-no... Yomi-san and the others..."
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "……く、悔しい。\r\n月閃の人たちと戦っていなければ……。",
       "en_original": "...How...unlucky. If we hadn't fought the girls from Gessen\njust before you came...",
-      "en": "...D-damn it. If we hadn't fought the Gessen girls first..."
+      "en": "...How frustrating. If we hadn't fought Gessen first..."
     },
     {
       "index": 8,
@@ -230,7 +230,7 @@
       ],
       "jp": "そっか。\r\nわたしと戦う前に別の学校の人と戦っていたんだね。",
       "en_original": "Oh. So you were fighting someone else before me...",
-      "en": "Oh. So you were fighting someone else before me..."
+      "en": "Oh. So you fought students from another school before me."
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "……それで意外と楽に勝てたんだ。",
       "en_original": "...That explains why you lost so easily.",
-      "en": "...That explains why you lost so easily."
+      "en": "...That's why I won so easily."
     },
     {
       "index": 11,
@@ -274,7 +274,7 @@
       ],
       "jp": "でも……勝ちは勝ちです。\r\nよかった。これで無事に任務を果たしました。",
       "en_original": "But...a win's a win. Thank goodness. I beat you. I carried\nout the mission.",
-      "en": "But...a win's a win. Thank goodness. I beat you. I carried\nout the mission."
+      "en": "Still...a win is a win. Thank goodness. I completed my mission."
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "お姉ちゃん、喜んでくれるかな。",
       "en_original": "I wonder if this will make Sis happy...",
-      "en": "I wonder if this will make onee-chan happy..."
+      "en": "I wonder if onee-chan will be happy..."
     },
     {
       "index": 13,
@@ -318,7 +318,7 @@
       ],
       "jp": "……それじゃ、これで失礼します。",
       "en_original": "...Now, then, please excuse me.",
-      "en": "...Now, then, please excuse me."
+      "en": "...Well then, please excuse me."
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "……くっ。\r\n…………む、無念です。",
       "en_original": "...Ugh... I'm...done for...",
-      "en": "...Damn it... How frustrating."
+      "en": "...Ngh. ...How humiliating."
     }
   ]
 }

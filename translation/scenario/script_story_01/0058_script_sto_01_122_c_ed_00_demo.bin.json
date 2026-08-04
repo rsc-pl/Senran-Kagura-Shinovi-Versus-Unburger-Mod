@@ -54,7 +54,7 @@
       ],
       "jp": "くっ……。\r\nまだ……まだ……。",
       "en_original": "Ugh... No... Not yet...",
-      "en": "Ugh... No... Not yet..."
+      "en": "Ugh... Not yet... Not yet..."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "私は負けるわけにはいかない。\r\n詠さんの故郷を守るためにも負けるわけには……。",
       "en_original": "I can't lose. I have to win this fight to protect Yomi's\nhometown...",
-      "en": "I can't lose. I have to win this fight to protect Yomi-san's\nhometown..."
+      "en": "I cannot afford to lose. I must protect Yomi-san's hometown..."
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "……。\r\n……斑鳩、もう充分だ。",
       "en_original": "...Ikaruga. That's enough.",
-      "en": "...Ikaruga. That's enough."
+      "en": "...Ikaruga. That is enough."
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "貧民街の再開発は中止にするよう父に頼んでみる。",
       "en_original": "I'll ask my father to stop the reconstruction project.",
-      "en": "I'll ask my father to stop the redevelopment project."
+      "en": "I will ask my father to cancel the redevelopment plan."
     },
     {
       "index": 5,
@@ -164,7 +164,7 @@
       ],
       "jp": "……あの場所は我にとっても故郷だ。",
       "en_original": "...The slums are my hometown as well.",
-      "en": "...The slums are my hometown as well."
+      "en": "...That place is my home as well."
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "それに言うことを聞かなければ、\nお前は死ぬまで立ち続けそうだしな。",
       "en_original": "Plus, if I don't give in, you won't stop fighting until you\ndie.",
-      "en": "Plus, if I don't give in, you won't stop fighting until you\ndie."
+      "en": "Besides, if I refuse, it seems you will keep standing until\nyou die."
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "我はお前を殺したくない。",
       "en_original": "And I don't want to kill you.",
-      "en": "And I don't want to kill you."
+      "en": "I do not want to kill you."
     },
     {
       "index": 9,
@@ -252,7 +252,7 @@
       ],
       "jp": "我はもっと戦ってみたいのだ。\r\nお前や詠ともっと戦ってみたいのだ。",
       "en_original": "I want to fight against you again. You and Yomi both.",
-      "en": "I want to fight more. I want to fight both you and Yomi\nagain."
+      "en": "I want to fight you again. Both you and Yomi."
     },
     {
       "index": 11,
@@ -274,7 +274,7 @@
       ],
       "jp": "……ええ。そうですね。\r\nわたくしも同じ気持ちです。",
       "en_original": "...Yes. I'd like that as well.",
-      "en": "...Yes. I'd like that as well."
+      "en": "...Yes. I feel the same way."
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "それに戦うだけじゃなく、たまには一緒に\n食事をしたり、ゆっくりお話もしたいです。",
       "en_original": "And I'd like not only to fight, but to join you both for\ndinner and conversation every now and again.",
-      "en": "And I'd like not only to fight, but to join you both for\ndinner and conversation every now and again."
+      "en": "And not only fight. Sometimes, I would like the three of us to\nshare a meal and talk at our leisure."
     },
     {
       "index": 13,
@@ -340,7 +340,7 @@
       ],
       "jp": "ダメですか？",
       "en_original": "Or is that too much to ask?",
-      "en": "Or is that too much to ask?"
+      "en": "Would you rather not?"
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "いいえ。ぜひお願いします。",
       "en_original": "No, it sounds lovely.",
-      "en": "No. Please, by all means."
+      "en": "No. I would be delighted."
     },
     {
       "index": 16,
@@ -406,7 +406,7 @@
       ],
       "jp": "善も悪も関係なく、同じ忍の友として、\n今度は３人で会\rいましょう。",
       "en_original": "Regardless of good or evil, we three should spend time\ntogether...as fellow shinobi!",
-      "en": "Good or evil doesn't matter. Next time, let's meet as three\nfriends who are all shinobi."
+      "en": "Good and evil aside, let us meet next time as three fellow\nshinobi—and friends."
     }
   ]
 }

@@ -32,7 +32,7 @@
       ],
       "jp": "\n\n\n\n\n\u0007v1771202光あるところに影があり。\u0007w045\n\r\n\n影あるところに光がある。\n\u0007w055\n□",
       "en_original": "\u0007v1771202Every light casts a shadow.\u0007w045\n\nYet within the depths of shadow, there is light.\n\u0007w055\n□",
-      "en": "\u0007v1771202Where there is light, there is shadow.\u0007w045\n\nWhere there is shadow, there is light.\n\u0007w055\n□"
+      "en": "\n\n\n\n\n\u0007v1771202Where there is light, there is shadow.\u0007w045\n\n\nWhere there is shadow, there is light.\n\u0007w055\n□"
     },
     {
       "index": 1,
@@ -76,7 +76,7 @@
       ],
       "jp": "\n\n\n\u0007v1771205切っ先に想いを乗せ、\u0007w030\n交差する閃乱の舞い。\u0007w045\n\n時に勝利し、\u0007w020\n時に敗北し、\u0007w020\n白と黒の美しき陰影を描く。\u0007w070\n忍の世界とは\u0007w055死の\u0007w005美である。\u0007w120\n\n\u0007v1771206それは忍学校でも同じだ。\u0007w040\n□",
       "en_original": "\u0007v1771205Still they fight through the ages with their very souls.\u0007w030\nWhirling like dancers in the fires of passion.\u0007w045\n\nSometimes, light wins.\u0007w020\nSometimes, shadow wins.\u0007w020\nYin and yang together in conflict.\u0007w070\nThe world of shinobi is beauty and death.\u0007w120\n\n\u0007v1771206And so it is in shinobi schools.\u0007w040\n□",
-      "en": "\u0007v1771205Their feelings carried on the tips of their blades,\u0007w030\nthey cross in a dance of flashing chaos.\u0007w045\n\nSometimes victorious,\u0007w020\nsometimes defeated,\u0007w020\nthey paint beautiful shades of white and black.\u0007w070\nThe world of shinobi is the beauty of death.\u0007w120\n\n\u0007v1771206The same is true in shinobi schools.\u0007w040\n□"
+      "en": "\n\n\n\u0007v1771205With their feelings carried on the tips of their blades,\u0007w030\nthey cross in a dance of flashing chaos.\u0007w045\n\nSometimes victorious,\u0007w020\nsometimes defeated,\u0007w020\nthey paint beautiful contrasts of white and black.\u0007w070\nThe shinobi world is death made beautiful.\u0007w120\n\n\u0007v1771206The same holds true in shinobi schools.\u0007w040\n□"
     },
     {
       "index": 3,
@@ -142,7 +142,7 @@
       ],
       "jp": "\n\n\n\u0007v1771209\n忍学校に代々伝わる決戦である。\u0007w060\n\n学校の存亡を懸け、\u0007w020\n忍学生が戦う祭が、\u0007w030\n平成の世に蘇ろうとしていた。\u0007w120\n□",
       "en_original": "\u0007v1771209\nThis dueling tradition has been passed down for generations\namong shinobi schools.\u0007w060\n\nA battle for the honor, and the life, of each shinobi student's\nschool. It began in the Warring States, and now, in the Heisei\nperiod, it still rages.\u0007w120\n□",
-      "en": "\u0007v1771209\nIt is a decisive battle passed down through generations\namong shinobi schools.\u0007w060\n\nA festival where shinobi students fight with their schools'\nsurvival at stake was about to be revived in the Heisei era.\u0007w120\n□"
+      "en": "\n\n\n\u0007v1771209\nIt is a decisive battle handed down through generations\namong shinobi schools.\u0007w060\n\nA festival where shinobi students fight with their schools'\nsurvival at stake was about to return in the Heisei era.\u0007w120\n□"
     },
     {
       "index": 6,
@@ -164,7 +164,7 @@
       ],
       "jp": "\n\n\n\u0007v1771210学炎祭というかつてない規模の戦いに、\u0007w030\n多くの忍学生が巻き込まれていく。\u0007w090\n\n\u0007v1771211彼女たちは、\u0007w020\n戦いの果てに、\u0007w020\n何を得て、\u0007w025\n何を失うのか。\u0007w060\n□",
       "en_original": "\u0007v1771210The Shinobi Battle Royale draws shinobi students of all kinds\nfrom across Japan.\u0007w090\n\n\u0007v1771211Who stands to gain,\u0007w020\nand who will lose everything?\u0007w105\n□",
-      "en": "\u0007v1771210Many shinobi students are drawn into the unprecedented\nstruggle known as the Shinobi Battle Royale.\u0007w090\n\n\u0007v1771211At the end of the battle,\u0007w020\nwhat will they gain, and what will they lose?\u0007w105\n□"
+      "en": "\n\n\n\u0007v1771210Many shinobi students are drawn into the unprecedented\nbattle known as the Shinobi Battle Royale.\u0007w090\n\n\u0007v1771211At the battle's end,\u0007w020\nwhat will they gain—and what will they lose?\u0007w105\n□"
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "\n\n\n\n\u0007v1771212これより始まる物語は、\u0007w040\n忍学校で日々鍛錬を重ねる、\u0007w045\n戦いの軌跡……\u0007w040\n\nそう。\u0007w030\nそれは\u0007w020彼女たちの生きている証である。\u0007w150\n",
       "en_original": "\u0007v1771212Witness the trials of these devoted students,\u0007w040 who push\nthemselves beyond all limits to become shinobi, growing\nstronger every day...\u0007w040\n\nAnd to prove that for this moment...\u0007w030they are alive.\u0007w150",
-      "en": "\u0007v1771212The story about to begin is a record of the battles\u0007w040\nfought by those who train day after day in shinobi schools...\u0007w040\n\nYes.\u0007w030\nIt is proof that they are alive.\u0007w150"
+      "en": "\n\n\n\n\u0007v1771212The story that follows traces the battles of those\u0007w040\nwho train day after day at shinobi schools...\u0007w040\n\nYes.\u0007w030\nIt is proof that they are alive.\u0007w150\n"
     }
   ]
 }

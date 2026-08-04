@@ -110,13 +110,12 @@ elif (( ! has_translation )); then
   printf '  ./02_create_translation_files.sh\n'
 elif (( ! has_speaker_schema )); then
   printf '  ./02_create_translation_files.sh --refresh-translation\n'
+elif (( asr_complete )); then
+  printf '  ./05_build_translated_game_files.sh\n'
 elif (( ! has_runtime )); then
   printf '  ./03_setup_jimaku_asr.sh\n'
-elif (( ! asr_complete )); then
-  printf '  ./04_run_jimaku_asr.sh --game-root "/path/to/Senran Kagura Shinovi Versus"\n'
 else
-  printf '  Jimaku mapping/ASR is complete. Continue editing translation/*.json.\n'
-  printf '  After editing, build with: ./05_build_translated_game_files.sh\n'
+  printf '  ./04_run_jimaku_asr.sh --game-root "/path/to/Senran Kagura Shinovi Versus"\n'
 fi
 
 printf '\nMain shortcuts:\n'
@@ -126,6 +125,5 @@ printf '  03  Configure Jimaku Qwen ASR once\n'
 printf '  04  Run/resume Jimaku ASR\n'
 printf '  05  Build translated game files\n'
 printf '  06  Export public diff-only patch\n'
-printf '  07  Apply public patch locally\n'
-printf '  08  Probe the installed game for the AppVer marker source\n'
-printf '  09  Install, update, inspect or remove the title-screen UNBURGER marker\n\n'
+printf '  07  Apply public patch locally (includes the generated title footer)\n'
+printf '      Title footer generation is integrated into 05/06; no separate marker step.\n\n'

@@ -32,7 +32,7 @@
       ],
       "jp": "温かい布団を抜け出して窓を開ける。\r\n目の前には雲１つない冬景色が広がっていた。▽\n\r\n遠くの稜線にかかる朝日がくっきりと見える。□",
       "en_original": "I get out of bed and open the window. It's a crisp, cloudless\nwinter day.▽\n\nThe golden morning sunlight radiates down from the\nmountains.□",
-      "en": "I leave my warm futon and open the window. A cloudless winter\nlandscape spreads out before me.▽\n\nThe morning sun is clearly visible over the distant ridgeline.□"
+      "en": "I slip out of my warm futon and open the window. A cloudless\nwinter landscape stretches out before me.▽\n\nThe morning sun hangs bright above the distant ridgeline.□"
     },
     {
       "index": 1,
@@ -54,7 +54,7 @@
       ],
       "jp": "冷たい空気が入り込んできて、\n部屋のよどんだ空気と混じり合う。▽\n\n２月の朝は寒い。\nでも、そんなことを言っていたら、\n一人前の忍にはなれない。□",
       "en_original": "An icy breeze floods in and refreshes the air in my room.▽\n\nThis February morning is especially chilly, but a true shinobi\nknows that danger can strike at any time, in any temperature.□",
-      "en": "Cold air flows in and mingles with the stale air in my room.▽\n\nFebruary mornings are cold. But if I complain about that,\nI'll never become a full-fledged shinobi.□"
+      "en": "Cold air pours in, mingling with the stale air in my room.▽\n\nFebruary mornings are cold. But if I let that stop me,\nI'll never become a full-fledged shinobi.□"
     },
     {
       "index": 2,
@@ -86,7 +86,7 @@
       ],
       "jp": "\u0007v1770431飛鳥「さーて、やるぞー！」▽\n\n私は窓を開けたまま、思い切ってパジャマを脱ぐ。\n下着姿で乾布摩擦だ。□",
       "en_original": "\u0007v1770431\"Okay! Let's do this!\"▽\n\nI keep my window open and quickly peel off my pajamas.\nGoosebumps rise on my skin, but it's nothing some dry brushing\ncan't take care of.□",
-      "en": "\u0007v1770431\"All right, let's do this!\"▽\n\nLeaving the window open, I steel myself and take off my pajamas.\nTime for a dry towel rubdown in my underwear.□"
+      "en": "\u0007v1770431\"All right, let's do this!\"▽\n\nLeaving the window open, I steel myself and strip off my pajamas.\nTime for a dry towel rubdown in my underwear.□"
     },
     {
       "index": 3,
@@ -130,7 +130,7 @@
       ],
       "jp": "\u0007y000n04半蔵学院は普通科の高校で、全校生徒は約１０００人。\nその１０００人の中に、私のような\u0007y005n03忍学生が紛れている。▽\n\nマンモス進学校と忍の養成機関……\n\u0007y000n04半蔵学院は２つの顔を持っているのだ。□",
       "en_original": "The \u0007y000n22Hanzō National Academy looks like an ordinary school, and\nhas roughly a thousand normal students. But hiding amongst\nthem are \u0007y005n16shinobi students, like me.▽\n\nOne of the biggest schools in the country, training shinobi\nunder everyone's noses... The \u0007y000n22Hanzō National Academy masks\nits identity well.□",
-      "en": "The \u0007y000n22Hanzou National Academy is an ordinary high school with\nroughly a thousand students. Hidden among them are \u0007y005n16shinobi\nstudents like me.▽\n\nIt is both a huge college-preparatory school and an institution\nthat trains shinobi. The \u0007y000n22Hanzou National Academy has two faces.□"
+      "en": "The \u0007y000n22Hanzou National Academy is a regular high school with\naround a thousand students. Mixed in among them are \u0007y005n16shinobi\nstudents like me.▽\n\nIt's both a massive college-prep school and a training ground for\nshinobi. The \u0007y000n22Hanzou National Academy has two faces.□"
     },
     {
       "index": 5,
@@ -152,7 +152,7 @@
       ],
       "jp": "この時代に忍なんているの？▽\r\n\r\nそんなことを思う人がいてもおかしくない。\r▽\n\n確かに忍と言えば、大昔の大名や領主といった主のもと、\n諜報\r活動や破壊活動、暗殺など、\n闇の世界を生きた歴史上の人たち\rのことだ。□",
       "en_original": "Of course, most people wouldn't believe there are still shinobi\nin modern times.▽\n\nShinobi once lived in the shadows of feudal castles,\ncommitting espionage, demolition and assassinations for the\nshōgun and daimyō of old.□",
-      "en": "Do shinobi really exist in this day and age?▽\n\nIt would be natural for people to wonder.▽\n\nHistorically, shinobi lived in the shadows under masters such as\ndaimyou and other feudal lords, carrying out espionage, sabotage,\nand assassinations.□"
+      "en": "Do shinobi really exist in this day and age?▽\n\nIt would be natural for people to wonder.▽\n\nIn the past, shinobi served masters such as daimyou and feudal\nlords, carrying out espionage, sabotage, and assassinations\nfrom the shadows.□"
     },
     {
       "index": 6,
@@ -174,7 +174,7 @@
       ],
       "jp": "でも、普通の人が知らないだけで、今も忍は存在している。▽\n\n時代が変わっても、政治家や企業といった大きな権力が、\n闇の世界に生きる者を必要とし続けているのだ。□",
       "en_original": "We live in new shadows now.▽\n\nTimes have changed, but the needs of the people — the needs\nof the most powerful people — are the same as ever.□",
-      "en": "But ordinary people simply do not know that shinobi still exist.▽\n\nEven as times change, powerful entities such as politicians and\ncorporations continue to need those who live in the shadows.□"
+      "en": "But shinobi still exist today—the public simply doesn't know it.▽\n\nTimes may have changed, but powerful forces like politicians and\ncorporations still need people who live in the shadows.□"
     },
     {
       "index": 7,
@@ -196,7 +196,7 @@
       ],
       "jp": "忍には２種類ある。\r\n国家に所属する\u0007y009n02善忍と、違法行為を犯す\u0007y010n02悪忍だ。▽\n\r\n同じ忍でありながら、この２者は反目し合い、\n戦う運命にある。□",
       "en_original": "There are two types of shinobi. \u0007y009n12Good shinobi work for the\npeople's government. \u0007y010n12Evil shinobi sell their skills to the\nhighest bidder.▽\n\nWe're the same in so many ways, and yet so different. We\ncome to blows whenever we meet. Maybe it's fate.□",
-      "en": "There are two types of shinobi. \u0007y009n12Good shinobi serve the state,\nwhile \u0007y010n12evil shinobi commit illegal acts.▽\n\nThough both are shinobi, the two sides oppose one another and\nare destined to fight.□"
+      "en": "There are two kinds of shinobi: \u0007y009n12good shinobi who serve the state,\nand \u0007y010n12evil shinobi who break the law.▽\n\nThough both are shinobi, the two sides stand opposed and are\ndestined to fight.□"
     },
     {
       "index": 8,
@@ -218,7 +218,7 @@
       ],
       "jp": "この間も大きな戦いがあった。\n私たち\u0007y009n02善忍の\u0007y005n03忍学生と、\u0007y001n07秘立蛇女子学園という\u0007y010n02悪忍育成学校の\n\u0007y005n03忍学生が、激しくぶつかり合ったのだ。□",
       "en_original": "Not long ago, there was a great struggle. We \u0007y005n08students of the\n\u0007y000n22Hanzō National Academy fought against the \u0007y010n12evil shinobi of the\n\u0007y001n33Hebijo Clandestine Girls' Academy.□",
-      "en": "Not long ago, there was a great battle. We \u0007y005n08students of the\n\u0007y000n22Hanzou National Academy, training as good shinobi, clashed\nfiercely with the \u0007y010n12evil shinobi students of\n\u0007y001n33Hebijo Clandestine Girls' Academy.□"
+      "en": "Not long ago, there was a major battle. We \u0007y005n08students of the\n\u0007y000n22Hanzou National Academy, training as good shinobi, clashed\nfiercely with the \u0007y010n12evil shinobi students of\n\u0007y001n33Hebijo Clandestine Girls' Academy.□"
     },
     {
       "index": 9,
@@ -240,7 +240,7 @@
       ],
       "jp": "私と、委員長タイプの斑鳩さん、姉御気質のかつ姉、\nクールな柳生ちゃん、そしてドジっ子のひばりちゃん。▽\n\nこの\u0007y004n03忍学科の５人で、蛇女を相手に命がけで戦った。□",
       "en_original": "Our class rep Ikaruga, big sister Kat, calm and deadly Yagyū,\nclumsy Hibari and I fought for our lives against the Hebijo.□",
-      "en": "There was me, class-rep type Ikaruga-san, big-sister type\nKatsu-nee, cool Yagyuu-chan, and clumsy Hibari-chan.▽\n\nThe five of us in the Shinobi Course fought Hebijo with our lives\non the line.□"
+      "en": "There was me, class-rep Ikaruga-san, big-sisterly Katsu-nee,\ncool Yagyuu-chan, and clumsy Hibari-chan.▽\n\nThe five of us in the Shinobi Course fought Hebijo with our lives\non the line.□"
     },
     {
       "index": 10,
@@ -284,7 +284,7 @@
       ],
       "jp": "辛い戦いだった。\n悲しい思いをたくさんした。▽\n\nそれでも、私たちは正々堂々と戦い抜いた。□",
       "en_original": "It was almost impossible. We had to make some heartbreaking\ndecisions.▽\n\nBut we fought with honor.□",
-      "en": "It was a grueling battle.\nWe went through a great deal of sorrow.▽\n\nEven so, we fought fair and square to the very end.□"
+      "en": "It was a hard battle.\nWe went through a lot of heartbreak.▽\n\nEven so, we fought fair and square to the very end.□"
     },
     {
       "index": 12,
@@ -306,7 +306,7 @@
       ],
       "jp": "あれからもう半年が経った。▽\r\n\r\nあの大きな戦いを乗り越えた自信を胸に、\n私たちは日々の修行\rに励んでいる。\r▽\n\n卒業して一人前の忍になれるよう、霧夜先生という\n厳しい先生\rに特訓してもらっている。□",
       "en_original": "It's been six months since then. ▽\n\nWe train hard every day, with the confidence we gained from\nwinning that battle.▽\n\nOur teacher, Master Kiriya, is hammering us with lessons on\nhow to live as shinobi after we graduate.□",
-      "en": "Six months have passed since then.▽\n\nWith the confidence we gained from overcoming that great battle,\nwe devote ourselves to training every day.▽\n\nKiriya-sensei puts us through strict special training so we can\ngraduate and become full-fledged shinobi.□"
+      "en": "Six months have passed since then.▽\n\nThe confidence we gained from overcoming that great battle\ndrives us to train hard every day.▽\n\nKiriya-sensei puts us through grueling drills so we can graduate\nand become full-fledged shinobi.□"
     },
     {
       "index": 13,
@@ -338,7 +338,7 @@
       ],
       "jp": "\u0007v1770432飛鳥「……乾布摩擦、完了！」□",
       "en_original": "\u0007v1770432\"Ahhh, finally done with my dry skin brushing!\"□",
-      "en": "\u0007v1770432\"Dry towel rubdown complete!\"□"
+      "en": "\u0007v1770432\"Dry towel rubdown—complete!\"□"
     },
     {
       "index": 14,
@@ -392,7 +392,7 @@
       ],
       "jp": "白い息を１つ吐き、大声で気合を入れる。▽\n\n\u0007v1770433飛鳥「よーし！　今日もがんばるぞ！」□",
       "en_original": "My breath is like white smoke in the fog. I raise my voice and\ntell myself...▽\n\n\u0007v1770433\"All right! Let's make the most of this day!\"□",
-      "en": "I exhale a single white breath and shout to fire myself up.▽\n\n\u0007v1770433\"All right! I'll do my best again today!\"□"
+      "en": "I let out one white puff of breath and shout to fire myself up.▽\n\n\u0007v1770433\"All right! Time to give it my all today!\"□"
     }
   ]
 }

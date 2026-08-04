@@ -42,7 +42,7 @@
       ],
       "jp": "\u0007v1770488葛城「はあ！　はあ！」\r▽\n\n沈みかけた夕陽が汗で滲んで見える。\r▽\n\nとっくに肉体の限界は超えていた。\r□",
       "en_original": "\u0007v1770488*pant* *pant*▽\n\nThe sweat in my eyes makes the sunset blurry.▽\n\nMy body won't take another step.□",
-      "en": "\u0007v1770488*pant* *pant*▽\n\nThe setting sun looks blurred through my sweat.▽\n\nMy body passed its limit long ago.□"
+      "en": "\u0007v1770488*pant* *pant*▽\n\nThe sweat in my eyes blurs the setting sun.▽\n\nMy body passed its limit long ago.□"
     },
     {
       "index": 1,
@@ -74,7 +74,7 @@
       ],
       "jp": "\u0007v1770489葛城「はあ！　はあ！」▽\n\n５０キロの山道マラソンを終えて、\nアタイは地面にへたり込んだ。□",
       "en_original": "\u0007v1770489*pant* *pant*▽\n\nMy 30-mile marathon through the mountains is done.\nI collapse.□",
-      "en": "\u0007v1770489*pant* *pant*▽\n\nAfter finishing a 50km marathon through the mountains,\nI collapse to the ground.□"
+      "en": "\u0007v1770489*pant* *pant*▽\n\nAfter a 50-kilometer run through the mountains, I collapse to\nthe ground.□"
     },
     {
       "index": 2,
@@ -106,7 +106,7 @@
       ],
       "jp": "\u0007v1770490葛城「どうした、葛城。アタイの力はこんなもんか」\r▽\n\nなんとか体を起こして額の汗を拭く。\r\n月閃との\u0007y007n03学炎祭は明日に迫っていた。\r□",
       "en_original": "\u0007v1770490\"Come on, Kat. What're you, a wuss?\"▽\n\nI manage to get up and wipe the sweat off my forehead. The\n\u0007y007n21Shinobi Battle Royale against Gessen is just a day away.□",
-      "en": "\u0007v1770490\"What's wrong, Katsuragi? Is that all you've got?\"▽\n\nI manage to sit up and wipe the sweat from my forehead.\nThe \u0007y007n21Shinobi Battle Royale against Gessen is tomorrow.□"
+      "en": "\u0007v1770490\"What's wrong, Katsuragi? Is that all you can do?\"▽\n\nI manage to sit up and wipe the sweat from my forehead.\nThe \u0007y007n21Shinobi Battle Royale against Gessen is tomorrow.□"
     },
     {
       "index": 3,
@@ -128,7 +128,7 @@
       ],
       "jp": "オーバーワークになるとわかっていても、\nアタイは自分を追い込まずにはいられなかった。▽\n\n\u0007y007n03学炎祭を勝ち抜かなければ、最終試験を迎えることはできない。\nアタイにとってそれは大問題だ。□",
       "en_original": "I know I'm overexerting myself, but I can't afford not to.▽\n\nIf we lose the \u0007y007n21Shinobi Battle Royale, I can't take the final\nexam. I know how that sounds, but for me, it's a major\nproblem.□",
-      "en": "Even though I know I'm overtraining, I can't stop pushing\nmyself.▽\n\nIf I don't make it all the way through the \u0007y007n21Shinobi Battle\nRoyale, I won't get to take the final exam. For me, that's\na serious problem.□"
+      "en": "I know I'm overdoing it, but I can't stop pushing myself.▽\n\nIf I don't make it through the \u0007y007n21Shinobi Battle Royale, I\nwon't reach the final exam. For me, that's a serious problem.□"
     },
     {
       "index": 4,
@@ -150,7 +150,7 @@
       ],
       "jp": "学校を卒業して忍になる。\nそして、現場で活躍して、優秀な忍と認められる。▽\n\nアタイがそれを成し遂げれば……。□",
       "en_original": "To graduate, to become a real shinobi, to be recognized as one\nof the best...▽\n\nI'm here because I need to do all that.□",
-      "en": "Graduate and become a shinobi. Prove myself in the field,\nand be recognized as an exceptional shinobi.▽\n\nIf I can accomplish that...□"
+      "en": "Graduate and become a shinobi. Prove myself in the field and be\nrecognized as one of the best.▽\n\nIf I can do all that...□"
     },
     {
       "index": 5,
@@ -204,7 +204,7 @@
       ],
       "jp": "犬の鳴き声が聞こえて、アタイは顔を上げた。\r▽\n\n今の声はチョコだ。\r\nアタイの家族、チョコの鳴き声だ。\r▽\n\n疲れを忘れて立ち上がると、アタイはチョコの声がした方へと\r\n駆けだした。□",
       "en_original": "Suddenly, I hear a bark and look up.▽\n\nSomewhere close by is Choco, the family pet. I'd know his bark\nanywhere.▽\n\nTired as I am, I make myself get up and start following the\nsound. I run.□",
-      "en": "I hear a dog bark and look up.▽\n\nThat's Choco. Choco is family. I know that bark.▽\n\nI forget my exhaustion, leap to my feet and run toward\nthe sound.□"
+      "en": "I hear a dog bark and look up.▽\n\nThat is Choco. Choco is family. I would know that bark anywhere.▽\n\nMy exhaustion forgotten, I leap to my feet and run toward the\nsound.□"
     },
     {
       "index": 7,
@@ -226,7 +226,7 @@
       ],
       "jp": "チョコは以前にもアタイの前に現れ、両親の元へと\n連れていっ\rてくれた。▽\n\r\nあのとき、アタイは両親が健康そうに暮らしているのだけを\n確\r認した。\r▽\n\n話しかけることなく帰った理由ははっきりしている。\r▽\n\n今はまだ会えない。\r\n会ってはいけないと思ったからだ。\r□",
       "en_original": "The last time I saw Choco, he took me to my parents.▽\n\nNot to talk to them. Just to look on from a distance and make\nsure they were okay.▽\n\nI'm not trying to be a stranger to them.▽\n\nBut I have to keep my distance. For a little while longer, at\nleast.□\n",
-      "en": "Choco appeared once before and led me to my parents.▽\n\nThat time, I only checked that they looked healthy.▽\n\nThe reason I left without speaking to them was clear.▽\n\nI believed I couldn't see them yet. I shouldn't.□"
+      "en": "Choco appeared before me once before and led me to my parents.▽\n\nThat time, I only watched from a distance to make sure they were\nhealthy.▽\n\nI left without speaking to them for one clear reason.▽\n\nIt wasn't time to see them yet. I felt that I shouldn't.□"
     },
     {
       "index": 8,
@@ -322,7 +322,7 @@
       ],
       "jp": "突然、チョコは腕からすり抜けると走り出した。\r▽\n\n\u0007v1770494葛城「チョコ、どうしたんだ？」\r▽\n\nチョコの走っていった方角には、\nアタイの両親が隠れ住む集落\rがある。▽\n\r\nなんだか嫌な胸騒ぎがして、\nアタイはチョコを追いかけた。\r□",
       "en_original": "Suddenly, he escapes from my arms and runs.▽\n\n\u0007v1770494\"Choco, what's wrong?\"▽\n\nHe takes off. I know where he's going: Toward the village\nwhere my parents are hiding.▽\n\nSomething feels wrong. I follow him.□",
-      "en": "Suddenly, Choco slips out of my arms and runs off.▽\n\n\u0007v1770494\"Choco, what's wrong?\"▽\n\nIn the direction Choco is running lies the village where\nmy parents live in hiding.▽\n\nA terrible feeling comes over me, and I chase after him.□"
+      "en": "Suddenly, Choco slips out of my arms and runs off.▽\n\n\u0007v1770494\"Choco, what's wrong?\"▽\n\nHe's heading toward the village where my parents live in\nhiding.▽\n\nA terrible feeling comes over me, and I race after him.□"
     },
     {
       "index": 11,
@@ -354,7 +354,7 @@
       ],
       "jp": "山を越え、谷をくだり、川を渡る。\r\nいつの間にか陽は落ちてしまった。▽\n\r\n月明かりを頼りに走り続けると、\nふいにチョコの姿を見失っ\rた。\r▽\n\n\u0007v1770495葛城「……チョコ？」\r▽\n\nアタイが周りを見渡したときだった。\r□",
       "en_original": "It's a long trek, up and down slopes and across a river. By the\ntime I get there, the sun's gone down.▽\n\nCounting on the moonlight, I keep running, but I lose sight of\nChoco.▽\n\n\u0007v1770495\"...Choco?\"▽\n\nI look around and feel something.□",
-      "en": "I cross a mountain, descend a valley and ford a river.\nBefore I realize it, the sun has set.▽\n\nI keep running by moonlight until I suddenly lose sight of\nChoco.▽\n\n\u0007v1770495\"...Choco?\"▽\n\nIt happens just as I look around.□"
+      "en": "I cross a mountain, descend into a valley, and ford a river.\nBefore I know it, the sun has set.▽\n\nI keep running by moonlight until Choco suddenly vanishes from\nsight.▽\n\n\u0007v1770495\"...Choco?\"▽\n\nThat is when I look around and sense them.□"
     },
     {
       "index": 12,
@@ -376,7 +376,7 @@
       ],
       "jp": "忍の気配が２つ。\r▽\n\n月閃かと思ったが、そうではない。\r\n学生レベルではない。\r▽\n\n大人の忍の気配だ。\r\nアタイは思わず身構える。□",
       "en_original": "I feel two shinobi watching me.▽\n\nAre they from Gessen? No. They're not students. They're older\nthan that.▽\n\nThese are adult shinobi. I take on a battle stance.□",
-      "en": "I sense two shinobi.▽\n\nI think they might be from Gessen, but they're not. Their\npresence is beyond student level.▽\n\nThey're adult shinobi. I instinctively take\na fighting stance.□"
+      "en": "Two shinobi presences.▽\n\nAt first I think they might be from Gessen, but no. These are\nnot students.▽\n\nThey are adult shinobi. I instinctively take a fighting stance.□"
     },
     {
       "index": 13,
@@ -430,7 +430,7 @@
       ],
       "jp": "目の前の茂みから、お父さんが姿を見せた。\r\nその後ろにはお母さんもいた。\r▽\n\n２人とも少しだけしわが増えたけど、\nアタイの記憶の中の両親そのものだった。\r□",
       "en_original": "My dad comes out of the brush in front of me. There's my\nmother behind him, too.▽\n\nThey're just as I remember them, except maybe a bit older.□",
-      "en": "Dad emerges from the bushes in front of me. Mom is behind\nhim.▽\n\nThey have a few more wrinkles, but otherwise they're\nexactly as I remember them.□"
+      "en": "Dad emerges from the brush in front of me, with Mom just behind\nhim.▽\n\nThey have gained a few wrinkles, but otherwise they are exactly\nas I remember them.□"
     },
     {
       "index": 15,
@@ -462,7 +462,7 @@
       ],
       "jp": "\u0007v1770496葛城「お父さん……お母さん……」\r▽\n\nお母さんが１歩２歩と近づいてくる。\r▽\n\nアタイは残りの距離を一気に縮めて抱きしめた。\r\nお母さんの懐かしい匂いがする。▽\r\n\r\n肩越しにお父さんの顔が見えた。\r\n強ばった表情からは戸惑いが感じられた。□",
       "en_original": "\u0007v1770496\"Dad... Mom...\"▽\n\nMy mother walks to me slowly, step by step.▽\n\nI run up and throw my arms around her. I haven't felt her\nwarmth in a long time.▽\n\nI see Dad's face over her shoulder. He looks nervous.□",
-      "en": "\u0007v1770496\"Dad... Mom...\"▽\n\nMom takes one step toward me, then another.▽\n\nI close the remaining distance at once and embrace her.\nShe has the familiar scent I remember.▽\n\nOver her shoulder, I see Dad's face. His stiff expression\nshows his uncertainty.□"
+      "en": "\u0007v1770496\"Dad... Mom...\"▽\n\nMom takes one step toward me, then another.▽\n\nI close the remaining distance and throw my arms around her. Her\nfamiliar scent fills my nose.▽\n\nOver her shoulder, I see Dad's face. His stiff expression betrays\nhis uncertainty.□"
     },
     {
       "index": 16,
@@ -484,7 +484,7 @@
       ],
       "jp": "お父さんの気配を察したように、\nお母さんがアタイの体を静かに離す。▽\n\n３人の間に言葉は生まれない。▽\n\nやはり、完璧な感動の再会とはならなかった。▽\n\n考えてみればそれもそうだ。\nアタイと両親が泣いて抱き合うのはまだ早いのだ。□",
       "en_original": "Mom sees Dad's face and pulls away from me.▽\n\nNone of us say anything.▽\n\nAnother awkward family reunion.▽\n\nAt least I haven't started crying yet. I figure that'll come later.□",
-      "en": "As if sensing Dad, Mom gently lets go of me.▽\n\nNo words pass between the three of us.▽\n\nAs expected, this isn't a perfect, emotional reunion.▽\n\nThinking about it, that's only natural. It is still too\nsoon for my parents and me to embrace and cry together.□"
+      "en": "As though sensing Dad's unease, Mom gently lets go of me.▽\n\nNo words pass between the three of us.▽\n\nAs expected, this isn't the perfect, tearful reunion I might\nhave imagined.▽\n\nAnd when I think about it, that's only natural. It's still too\nsoon for my parents and me to embrace and cry together.□"
     },
     {
       "index": 17,
@@ -538,7 +538,7 @@
       ],
       "jp": "両親のあとをついて歩き、小さな集落へとやってきた。▽\n\n田んぼと畑ばかりで他には何もない。\n隠れ家にするにはちょうどいい場所に思えた。□",
       "en_original": "I follow them to the tiny village.▽\n\nThere's nothing here but rice paddies and fields. No better\nplace to hide.□",
-      "en": "I follow my parents to a small village.▽\n\nThere's nothing but rice paddies and fields. It seems like\nthe perfect place to hide.□"
+      "en": "I follow my parents to a tiny village.▽\n\nThere is nothing here but rice paddies and fields. It seems like\nthe perfect place to hide.□"
     },
     {
       "index": 19,
@@ -570,7 +570,7 @@
       ],
       "jp": "小さなわらぶき屋根の家までくると、\nお父さんは黙って戸を開いた。▽\n\n\u0007v1771228葛城父「……入れ」□",
       "en_original": "With a somber look on his face, Dad leads us to a straw hut and\nopens the door.▽\n\n\u0007v1771228\"...Come in.\"□",
-      "en": "When we reach a small house with a thatched roof, Dad\nsilently opens the door.▽\n\n\u0007v1771228\"...Come in.\"□"
+      "en": "When we reach a small thatched-roof house, Dad silently opens\nthe door.▽\n\n\u0007v1771228\"...Come in.\"□"
     },
     {
       "index": 20,
@@ -592,7 +592,7 @@
       ],
       "jp": "家の中に入っていろりを囲む。\r\nお父さんとお母さんの顔がオレンジ色に照らされる。\r▽\n\n気まずい沈黙が流れ、パチパチと炎の音だけが響く。\r\nアタイは家に入ってしまったことを、少し後悔していた。□",
       "en_original": "We all sit around a brazier. My parents' faces flicker with the\norange light.▽\n\nI can almost feel the weight of the awkward silence. All I hear\nis the crackle of the fire. I start to think maybe I shouldn't\nhave come.□",
-      "en": "We sit around the irori (sunken hearth). Its orange light\nfalls across Mom and Dad's faces.▽\n\nAn awkward silence hangs over us. Only the fire crackles.\nI begin to regret coming inside.□"
+      "en": "We sit around the irori (sunken hearth), its orange light\nflickering across Mom and Dad's faces.▽\n\nAn awkward silence settles over us. Only the fire crackles. I\nbegin to regret coming inside.□"
     },
     {
       "index": 21,
@@ -624,7 +624,7 @@
       ],
       "jp": "\u0007v1771229葛城父「どうして私たちがお前の前から消えたのか……\n　　　　その理由を話そう」▽\n\nお父さんの言葉にアタイは小さく頷いた。□",
       "en_original": "\u0007v1771229\"You deserve to know why we disappeared. Why we left you\nalone.\"▽\n\nI give my dad a short nod.□",
-      "en": "\u0007v1771229\"I'll tell you why we vanished from your life.\"▽\n\nI give Dad a small nod.□"
+      "en": "\u0007v1771229\"I'll tell you why we disappeared from your life.\"▽\n\nI give Dad a small nod.□"
     },
     {
       "index": 22,
@@ -646,7 +646,7 @@
       ],
       "jp": "５年前のことだ。\r\n幹部クラスの\u0007y009n02善忍だったお父さんとお母さんに\n重要な任務が下\rされた。▽\n\r\nその任務とは、ある年老いた忍の暗殺であった。\r▽\n\n元は凄腕の\u0007y009n02善忍であったのだが、\n危険思想を持っていたために、本部から\n追放されたのだという。\r□",
       "en_original": "It was five years ago. My parents were two of the top \u0007y009n04good\n\u0007y009n07shinobi, and they received an important mission:▽\n\nTo assassinate an old shinobi.▽\n\nHe was one of the best \u0007y009n12good shinobi alive, but since he'd had\n\"dangerous thoughts,\" he'd been banished from headquarters.□\n",
-      "en": "It happened five years ago. Mom and Dad were\nexecutive-class \u0007y009n04good \u0007y009n07shinobi when they received\nan important mission.▽\n\nTheir mission was to assassinate an elderly shinobi.▽\n\nHe had once been a highly skilled \u0007y009n12good shinobi, but\nheadquarters banished him for holding dangerous ideas.□"
+      "en": "It happened five years ago. Mom and Dad were high-ranking\n\u0007y009n04good \u0007y009n07shinobi when they received an important mission.▽\n\nTheir mission was to assassinate an elderly shinobi.▽\n\nHe had once been a highly skilled \u0007y009n12good shinobi, but\nheadquarters banished him for holding dangerous beliefs.□"
     },
     {
       "index": 23,
@@ -710,7 +710,7 @@
       ],
       "jp": "お父さんとお母さんは与えられた任務は必ず成功させる\n忍だっ\rた。\r▽\n\n相手が凄腕の忍だったとしても、\n老人相手なら負ける要素は全\rくない。□",
       "en_original": "Mom and Dad were professionals. They carried out every\nmission perfectly.▽\n\nThe old man might've been dangerous once, but not at his age.\nHe didn't stand a chance.□",
-      "en": "Mom and Dad were shinobi who completed every mission\nthey were given.▽\n\nEven if their target was once highly skilled, they had\nno reason to lose against an old man.□"
+      "en": "Mom and Dad had never failed a mission.▽\n\nTheir target may once have been formidable, but against an old\nman, they had no reason to lose.□"
     },
     {
       "index": 25,
@@ -732,7 +732,7 @@
       ],
       "jp": "暗殺対象の老いた忍は、身寄りのない子供たちを\n引き取って育\rてていた。\r\r□",
       "en_original": "My parents scouted his house — and found that he was taking\ncare of orphans.□",
-      "en": "Their elderly target had taken in and was raising children\nwith nowhere else to go.□"
+      "en": "The elderly shinobi they had been sent to kill had taken in and\nwas raising children with nowhere else to go.□"
     },
     {
       "index": 26,
@@ -776,7 +776,7 @@
       ],
       "jp": "２人は忍になって初めて任務の遂行を迷った。▽\n\nそれでも心を鬼にして、暗殺を実行しようとしたときだった。\r□",
       "en_original": "For the first time in either of their careers, they hesitated.▽\n\nBut then they found their nerve and made their move.□",
-      "en": "For the first time, they hesitated to complete a mission.▽\n\nEven so, they hardened their hearts and attempted the\nassassination.□"
+      "en": "For the first time since becoming shinobi, they hesitated to\ncarry out a mission.▽\n\nEven so, they steeled themselves and moved to assassinate him.□"
     },
     {
       "index": 28,
@@ -830,7 +830,7 @@
       ],
       "jp": "２人は老いた忍が育てている少女に見つかってしまったのだ。\r□",
       "en_original": "One of the little girls had spotted them. Sloppy.□",
-      "en": "One of the girls the elderly shinobi was raising\nhad spotted them.□"
+      "en": "One of the girls the elderly shinobi was raising spotted them.□"
     },
     {
       "index": 30,
@@ -862,7 +862,7 @@
       ],
       "jp": "\u0007v1771044少女「おじいちゃんを殺さないで。\n　　　おじいちゃんがいなくなったら、\n　　　ここにいるみんなは生きていけん」□",
       "en_original": "\u0007v1771044\"Please don't kill our grandpa! We can't live here without him!\"□",
-      "en": "\u0007v1771044\"Please don't kill Grandpa. If he's gone, none of us\nhere will be able to survive.\"□"
+      "en": "\u0007v1771044\"Please don't kill Grandpa. None of us can survive here\nwithout him.\"□"
     },
     {
       "index": 31,
@@ -894,7 +894,7 @@
       ],
       "jp": "\u0007v1771231葛城父「少女を見て、お前の顔が思い浮かんだ。\n　　　　私の中の真実\rとは、子供が悲しむような真似は\n　　　　してはならないということだ。\n　　　　そう思ったら、もう暗殺はできなかった」\r□",
       "en_original": "\u0007v1771231\"When I saw the little girl, I thought about you. My own creed\nas a shinobi is not to do anything that would make a child cry.\nSo your mother and I left the man alive.\"□",
-      "en": "\u0007v1771231\"When I saw the girl, I thought of you. My truth is this:\nI must never do anything that would make a child grieve.\nOnce I realized that, I could no longer carry out the\nassassination.\"□"
+      "en": "\u0007v1771231\"When I saw that girl, I thought of you. My truth was that I\ncould never do anything that would make a child grieve. Once I\nrealized that, I could no longer carry out the assassination.\"□"
     },
     {
       "index": 32,
@@ -916,7 +916,7 @@
       ],
       "jp": "忍は重要な任務に失敗すると、\n命で責任を取らなければならな\rい。\r▽\n\nしかし、お父さんとお母さんは自害を選ばずに逃げた。\r\nいわゆる抜忍の道を選んだのだ。\r□",
       "en_original": "Shinobi who fail their missions must pay with their own lives.▽\n\nBut Mom and Dad ran away instead of killing themselves. In\nshort, they chose to be renegades.□",
-      "en": "Shinobi who fail an important mission must take\nresponsibility with their lives.▽\n\nBut Mom and Dad did not choose suicide. They fled instead,\nchoosing the path of nukenin (renegade shinobi).□"
+      "en": "Under shinobi law, anyone who fails an important mission must\npay with their life.▽\n\nRather than take their own lives, Mom and Dad fled, choosing the\npath of nukenin (renegade shinobi).□"
     },
     {
       "index": 33,
@@ -948,7 +948,7 @@
       ],
       "jp": "\u0007v1771232葛城父「黙って消えてしまって、お前には悪かったと\n　　　　思っている。しかし、忍の掟からお前を守るには、\n　　　　そうするしかなかっ\rたのだ」▽\n\r\nアタシは黙って首を横に振った。\r▽\n\nお父さんとお母さんの詳しい事情は、\n\u0007y000n04半蔵学院に入った後で、飛鳥のおじいちゃんから\n教えてもらった。\r□",
       "en_original": "\u0007v1771232\"We're so sorry we disappeared without saying anything. It was\nthe only way to protect you from the law of the shinobi.\"▽\n\nI don't say anything. I just shake my head.▽\n\nAsuka's grandpa had told me a bit about my parents after I\nentered \u0007y000n22Hanzō National Academy.□",
-      "en": "\u0007v1771232\"We feel terrible for disappearing without a word. But it\nwas the only way to protect you from shinobi law.\"▽\n\nI silently shake my head.▽\n\nAsuka's grandpa told me the full story after I entered\n\u0007y000n22Hanzou National Academy.□"
+      "en": "\u0007v1771232\"We are sorry we disappeared without a word. But it was the\nonly way to protect you from shinobi law.\"▽\n\nI silently shake my head.▽\n\nAsuka's grandpa told me the full story after I enrolled at\n\u0007y000n22Hanzou National Academy.□"
     },
     {
       "index": 34,
@@ -980,7 +980,7 @@
       ],
       "jp": "\u0007v1770498葛城「……アタイからも話があるんだ」▽\n\nアタイは\u0007y000n04半蔵学院を卒業することを話そうとしたが、\n急に思い直して口を閉ざした。□",
       "en_original": "\"\u0007v1770498...There's something I should tell you, too.\"\n\nI try to tell them I'm about to graduate, but I have second\nthoughts and shut my mouth.□",
-      "en": "\"\u0007v1770498...There's something I should tell you too.\"\n\nI am about to tell them that I will graduate from Hanzou\nNational Academy, but suddenly think better of it and\nfall silent.□"
+      "en": "\u0007v1770498\"...There's something I should tell you too.\"\n\nI'm about to tell them that I'll soon graduate from Hanzou\nNational Academy, but suddenly think better of it and fall\nsilent.□"
     },
     {
       "index": 35,
@@ -1012,7 +1012,7 @@
       ],
       "jp": "\u0007v1770499葛城「……ううん。いいや。なんでもない」▽\n\n両親はアタイが\u0007y000n04半蔵学院に入学したことなどしらない。▽\n\nやっぱり全てを話すのは、アタイが一流の忍になってからだ。□",
       "en_original": "\"\u0007v1770499...No. Nothing. Never mind.\"▽\n\nMy parents never heard that I enrolled at \u0007y000n14Hanzō National\n\u0007y000n07Academy.▽\n\nI'll tell them everything when I become a top-class shinobi.□",
-      "en": "\"\u0007v1770499...No. Never mind. It's nothing.\"▽\n\nMy parents do not even know that I enrolled at\n\u0007y000n14Hanzou National \u0007y000n07Academy.▽\n\nI will tell them everything once I have become\na first-rate shinobi.□"
+      "en": "\u0007v1770499\"...No. Never mind. It's nothing.\"▽\n\nMy parents don't even know that I enrolled at\n\u0007y000n14Hanzou National \u0007y000n07Academy.▽\n\nI'll tell them everything once I've become a first-rate\nshinobi.□"
     },
     {
       "index": 36,
@@ -1034,7 +1034,7 @@
       ],
       "jp": "アタイが一流の忍になれば、両親の失敗と逃亡も\n許してもらえ\rる可能性が高い。\r▽\n\nだから、アタイは\u0007y000n04半蔵学院を選んで進学したのだ。\r□",
       "en_original": "If I do become one, there's a very good chance that my honor\nwill cancel out their shame, and they'll be forgiven.▽\n\nThat's why I first chose to enroll.□",
-      "en": "If I become a first-rate shinobi, there's a good chance\nMom and Dad will be forgiven for failing their mission\nand fleeing.▽\n\nThat's why I chose to attend Hanzou National Academy.□"
+      "en": "If I become a first-rate shinobi, there is a good chance Mom and\nDad will be forgiven for failing their mission and fleeing.▽\n\nThat is why I chose to attend Hanzou National Academy.□"
     },
     {
       "index": 37,
@@ -1066,7 +1066,7 @@
       ],
       "jp": "部屋の隅で寝ていたチョコがふいに起き上がった。\r\n外に向かって低い唸り声を上げる。\r▽\n\n\u0007v1770500葛城「どうした、チョコ」\r▽\n\nアタイがチョコを抱き上げようとしたときだ。□",
       "en_original": "Choco, who's been sleeping in the corner, gets up and growls\nat the door.▽\n\n\u0007v1770500\"What's wrong, Choco?\"▽\n\nI try to hold him up.□",
-      "en": "Choco, who's been sleeping in the corner, gets up and growls\nat the door.▽\n\n\u0007v1770500\"What's wrong, Choco?\"▽\n\nI try to hold him up.□"
+      "en": "Choco, who has been sleeping in the corner, suddenly rises and\ngrowls low at the door.▽\n\n\u0007v1770500\"What's wrong, Choco?\"▽\n\nJust as I reach down to pick him up...□"
     },
     {
       "index": 38,
@@ -1088,7 +1088,7 @@
       ],
       "jp": "何人もの忍が家の中へと入ってきた。▽\n\n\u0007y005n03忍学生ではない。\r\n一般の忍……しかも上忍だ。\r▽\n\nまさか……アタイのあとをつけてきたのか。\r□",
       "en_original": "Suddenly, many shinobi storm the house.▽\n\nThey're not \u0007y005n16shinobi students. They graduated long ago. They're\ngreater shinobi now.▽\n\nOh, no... They followed me here.□",
-      "en": "Several shinobi enter the house.▽\n\nThey aren't \u0007y005n16shinobi students. They're regular shinobi...\nand Jounin at that.▽\n\nDon't tell me... Did they follow me here?□"
+      "en": "Several shinobi storm into the house.▽\n\nThey aren't \u0007y005n16shinobi students. They're full-fledged shinobi—\nJounin, no less.▽\n\nDon't tell me... Did they follow me here?□"
     },
     {
       "index": 39,
@@ -1162,7 +1162,7 @@
       ],
       "jp": "\u0007v1770502葛城「ま、待ってくれ！」▽\n\n両親たちに駆け寄ろうとすると、アタイも背後から\n上忍に押さえられた。▽\n\n首と腕を同時に締められて、全く身動きがとれない。□",
       "en_original": "\u0007v1770502\"W-wait! Please!\"▽\n\nI try to reach my parents, but one greater shinobi holds me\nfrom behind.▽\n\nShe uses a grip I've only read about. I can't move at all.□",
-      "en": "\u0007v1770502\"W-wait!\"▽\n\nI try to rush to my parents, but a Jounin restrains me\nfrom behind.▽\n\nMy neck and arm are locked at once, leaving me completely\nunable to move.□"
+      "en": "\u0007v1770502\"W-wait!\"▽\n\nI try to rush to my parents, but a Jounin restrains me from\nbehind.▽\n\nMy neck and arm are locked at once, leaving me completely unable\nto move.□"
     },
     {
       "index": 41,
@@ -1245,7 +1245,7 @@
       ],
       "jp": "\u0007v1770504葛城「お父さん！　お母さん！」▽\n\nアタイが激しく暴れると、隊長らしい上忍から一喝された。\r▽\n\n\u0007v1771242上忍「暴れるな！　お前は明日、\u0007y007n03学炎祭を控えた身のはず！」\r▽\n\n\u0007v1770505葛城「そうだよ！\n　　　アタイが頑張らなきゃ、\u0007y000n04半蔵学院は燃えちまうんだぞ！　\n　　　いいのか！　アタイがその気にならなくて！」▽\n\r\nアタイが必死に叫ぶと上忍は手をほどいた。\r□",
       "en_original": "\u0007v1770504\"Dad! Mom!\"▽\n\nWhen I try to wrench myself away, a shinobi who looks like\ntheir leader shouts at me.▽\n\n\u0007v1771242\"Stand down! You should be resting for the \u0007y007n14Shinobi Battle\n\u0007y007n06Royale tomorrow!\"▽\n\n\u0007v1770505\"That's right! And if I don't win, \u0007y000n22Hanzō National Academy'll get\nburned down! Are you okay with that?!\"▽\n\nI scream desperately. Finally, the greater shinobi lets me go.□",
-      "en": "\u0007v1770504\"Dad! Mom!\"▽\n\nAs I struggle, a Jounin who appears to be the captain\nbarks an order at me.▽\n\n\u0007v1771242\"Stop struggling! You have the \u0007y007n14Shinobi Battle\n\u0007y007n06Royale tomorrow!\"▽\n\n\u0007v1770505\"Exactly! If I don't do my best, \u0007y000n22Hanzou National\nAcademy will burn! Do you want me to lose my will\nto fight?!\"▽\n\nAt my desperate cry, the Jounin releases me.□"
+      "en": "\u0007v1770504\"Dad! Mom!\"▽\n\nAs I struggle violently, a Jounin who appears to be their leader\nbarks at me.▽\n\n\u0007v1771242\"Stop struggling! You have the \u0007y007n14Shinobi Battle\n\u0007y007n06Royale tomorrow!\"▽\n\n\u0007v1770505\"Exactly! If I don't fight my hardest, \u0007y000n22Hanzou National\nAcademy will burn! Do you really want me to lose my will to\nfight?!\"▽\n\nAt my desperate cry, the Jounin releases me.□"
     },
     {
       "index": 43,
@@ -1296,7 +1296,7 @@
       ],
       "jp": "\u0007v1770506葛城「取り引きだ！　アタイは必ず\u0007y007n03学炎祭で勝つ。\n　　　その代わり\rにアタイの両親を許してくれ！」▽\n\r\n上忍は黙ってじっとアタイの顔を見つめた。\r▽\n\n\u0007v1771243上忍「\u0007y007n03学炎祭を最後まで勝ち抜けば、本部と交渉する\n　　　余地も生\rまれるだろう」▽\n\r\n\u0007v1770507葛城「ほ、本当か！」\r▽\n\nアタイの問いに上忍は小さく頷いた。\r□",
       "en_original": "\u0007v1770506\"How about this?! I win the \u0007y007n21Shinobi Battle Royale for sure and\nin exchange, let my parents go!\"▽\n\nA greater shinobi stares at me quietly.▽\n\n\u0007v1771243\"Make it through the entire \u0007y007n21Shinobi Battle Royale, and HQ\nmight be open to negotiations.\"▽\n\n\u0007v1770507\"R-really?!\"▽\n\nThe greater shinobi gives a small nod.□",
-      "en": "\u0007v1770506\"Let's make a deal! I'll win the \u0007y007n21Shinobi Battle Royale.\nIn exchange, forgive my parents!\"▽\n\nThe Jounin silently studies my face.▽\n\n\u0007v1771243\"If you make it all the way through the \u0007y007n21Shinobi Battle\nRoyale, there may be room to negotiate with headquarters.\"▽\n\n\u0007v1770507\"R-really?!\"▽\n\nThe Jounin gives a small nod.□"
+      "en": "\u0007v1770506\"Let's make a deal! I'll win the \u0007y007n21Shinobi Battle Royale.\nIn exchange, forgive my parents!\"▽\n\nThe Jounin silently studies my face.▽\n\n\u0007v1771243\"If you fight your way through the entire \u0007y007n21Shinobi Battle\nRoyale, headquarters may be willing to negotiate.\"▽\n\n\u0007v1770507\"R-really?!\"▽\n\nThe Jounin gives a small nod.□"
     },
     {
       "index": 44,
@@ -1328,7 +1328,7 @@
       ],
       "jp": "\u0007v1771244上忍「ただし、\u0007y007n03学炎祭に敗れた場合は、\n　　　お前の両親は抜忍の掟に従って処刑だ」\r▽\n\nそう言うと上忍は家から出て行った。\r□",
       "en_original": "\"\u0007v1771244But if you lose, your parents will suffer the fate of all\nrenegades.\"▽\n\nWith that, the greater shinobi leaves the house.□",
-      "en": "\"\u0007v1771244But if you lose, your parents will be executed under\nthe law governing nukenin.\"▽\n\nWith that, the Jounin leaves the house.□"
+      "en": "\u0007v1771244\"But if you lose, your parents will be executed under the laws\ngoverning nukenin.\"▽\n\nWith that, the Jounin leaves the house.□"
     },
     {
       "index": 45,

@@ -32,7 +32,7 @@
       ],
       "jp": "……わたくしの勝ちですね。",
       "en_original": "...This fight is mine.",
-      "en": "...This fight is mine."
+      "en": "...It seems I have won."
     },
     {
       "index": 1,
@@ -54,7 +54,7 @@
       ],
       "jp": "……我が負けた。いやだ。こんなの。\nこんなの。いや\rだ。",
       "en_original": "...I lost. No, no, I can't lose. Not like this. No!",
-      "en": "...I lost. No, no, I can't lose. Not like this. No!"
+      "en": "...I lost. No. I don't want this. Not like this... No..."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "叢さん、あなたはわたくしを恨むより\n他にするべきことがあったはずです。",
       "en_original": "Murakumo, there's something you should have done.\nSomething far more important than coming after me.",
-      "en": "Murakumo-san, there's something you should have done.\nSomething far more important than coming after me."
+      "en": "Murakumo-san, instead of hating me, there was something else\nyou should have been doing. Something far more important."
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "……するべきこと？",
       "en_original": "...What are you talking about?",
-      "en": "...What are you talking about?"
+      "en": "...Something I should have been doing?"
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "それは大切な人と共に過ごすということです。",
       "en_original": "Spending time with your loved ones.",
-      "en": "Spending time with your loved ones."
+      "en": "Spending time with the people you love."
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "失った時間は取り戻せない。\r\n取り戻せないからこそ、残った時間を\n大切にしなくて\rは……。",
       "en_original": "Stolen or not, you can never get back the time you've lost.\nSo you have to use the rest as well as you can...",
-      "en": "Stolen or not, you can never get back the time you've lost.\nSo you have to use the rest as well as you can..."
+      "en": "You can never recover the time you have lost. That is precisely\nwhy you must cherish the time you still have..."
     },
     {
       "index": 6,
@@ -186,7 +186,7 @@
       ],
       "jp": "我は\u0007y014n02黒影おじいちゃんともっと一緒にいたい。\nそれだけが望みだったのに……。",
       "en_original": "I just wanted to spend more time with Grandpa \u0007y014n08Kurokage.\nThat was my only wish...",
-      "en": "I just wanted to spend more time with Grandpa \u0007y014n08Kurokage.\nThat was my only wish..."
+      "en": "All I ever wanted was to spend more time with Grandpa\n\u0007y014n08Kurokage... That was my only wish..."
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "……なんで、こうなっちゃったんだろう。",
       "en_original": "...Why did I end up like this?",
-      "en": "...Why did I end up like this?"
+      "en": "...How did it ever come to this?"
     },
     {
       "index": 9,
@@ -252,7 +252,7 @@
       ],
       "jp": "……我の負けです。\nこれ以上、長く戦っても意味ないよ。",
       "en_original": "...You're the winner. There's no point to this fight\nanymore.",
-      "en": "...I lost. There's no point in prolonging this fight."
+      "en": "...I lost. There is no point in dragging this fight out any longer."
     },
     {
       "index": 11,
@@ -274,7 +274,7 @@
       ],
       "jp": "……飛鳥さん。あとはあなただけ……。",
       "en_original": "...Asuka. You're the only one remaining...",
-      "en": "...Asuka-san. You're the only one remaining..."
+      "en": "...Asuka-san. You are the only one left..."
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "あなたが勝てば\u0007y000n04半蔵学院の勝利です。",
       "en_original": "If you win, \u0007y000n13Hanzō Academy will be declared the victor...",
-      "en": "If you win, \u0007y000n13Hanzou Academy will be declared the victor..."
+      "en": "If you win, \u0007y000n13Hanzou Academy will be victorious."
     }
   ]
 }

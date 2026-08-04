@@ -32,7 +32,7 @@
       ],
       "jp": "真剣と実弾を装備した木偶人形が襲いかかってくる。\r\nどの木偶の動きも手に取るように読める。\r▽\n\nいける！\r\n今度こそ楽勝です！▽\r\n\r\nそう思った瞬間だった。\r▽\n\nわたくしが振り返ると、\n背後から木偶が真剣を振り下ろしていた。\r□",
       "en_original": "Dummies armed with real swords and guns attack me. I can\nclearly see every move they make.▽\n\nI am prepared. I can do it this time!▽\n\nFor a moment, everything flows perfectly.▽\n\nThen, when I turn around, I see a dummy swinging down a\nsword at me.□",
-      "en": "Dummies armed with real swords and live ammunition attack me.\nI can read every one of their movements with ease.▽\n\nI can do this! This time, it will be easy!▽\n\nThe moment I think that...▽\n\nI turn around to find a dummy swinging a real sword down at me.□"
+      "en": "Dummies armed with real swords and live ammunition rush me.\nI can read every move they make.▽\n\nI can do this! This time, it will be easy!▽\n\nThe instant I think that...▽\n\nI turn around to find a dummy bringing a real sword down on me.□"
     },
     {
       "index": 1,
@@ -64,7 +64,7 @@
       ],
       "jp": "\u0007v1770800斑鳩「ダメです！　こんなことでは！」\r▽\n\nわたくしは大声をあげて瞑想を解いた。\r▽\n\n静まりかえった夜の修行部屋に、\nわたくしの荒い呼吸だけが響\rく。\r□",
       "en_original": "\u0007v1770800\"No! This isn't good at all!\"▽\n\nI curse myself and come out of meditation.▽\n\nThis late at night in the training room, the only sound is my\nown echoing breath.□",
-      "en": "\u0007v1770800\"No! This isn't good enough!\"▽\n\nI shout and break off my meditation.▽\n\nIn the silent training room at night, only my ragged breathing\nechoes.□"
+      "en": "\u0007v1770800\"No! This is not good enough!\"▽\n\nI shout and break my meditation.▽\n\nIn the silent training room, only my ragged breathing echoes\nthrough the night.□"
     },
     {
       "index": 2,
@@ -86,7 +86,7 @@
       ],
       "jp": "頭の中で何度シミュレーションしてもうまくいかなかった。\nさすがに卒業試験の難易度は高い。▽\n\n真剣と実弾を装備した木偶人形を無傷で全滅させるという\n卒業試験をクリアしなければ、一人前の忍として\n認められることはない。□",
       "en_original": "No matter how many times I try, I can't complete the final\nexam. Not even in my mind.▽\n\nI have to destroy all the armed dummies without taking a\nsingle scratch. Or I fail. And I just seem to keep failing.□",
-      "en": "No matter how many times I simulate it in my mind, it never goes\nwell. As expected, the graduation exam is difficult.▽\n\nUnless I pass by destroying every dummy armed with real swords\nand live ammunition without taking a single scratch, I will not\nbe recognized as a full-fledged shinobi.□"
+      "en": "No matter how many times I run through it in my head, I cannot\nmake it work. The graduation exam is as difficult as expected.▽\n\nTo pass, I must destroy every dummy armed with real swords and\nlive ammunition without taking a single scratch. Until I do, I\nwill not be recognized as a full-fledged shinobi.□"
     },
     {
       "index": 3,
@@ -108,7 +108,7 @@
       ],
       "jp": "不合格ならそこで忍への道が閉ざされる。\r\n今まで積み上げてきたものが全てムダになるのだ。▽\r\n\r\n卒業試験まであと少し。\r\nそんな大事なときなのに、わたくしの心は乱れ、\n雑念だらけになっていた。\r□",
       "en_original": "If I can't pass the real test, my walk along the Path of the\nShinobi ends. Everything I have established will have been\nwasted.▽\n\nThe test is coming. Very soon. I need to focus, but my heart is\nconfused and my mind distracted.□",
-      "en": "If I can't pass the real test, my walk along the Path of the\nShinobi ends. Everything I have established will have been\nwasted.▽\n\nThe test is coming. Very soon. I need to focus, but my heart is\nconfused and my mind distracted.□"
+      "en": "If I fail, my path to becoming a shinobi ends there. Everything\nI have worked for will go to waste.▽\n\nThe graduation exam is almost here. Yet at such a crucial time,\nmy heart is unsettled and my mind full of distractions.□"
     },
     {
       "index": 4,
@@ -140,7 +140,7 @@
       ],
       "jp": "\u0007v1770801斑鳩「……斑鳩、どうしたというのです」▽\n\nわたくしは自分に問うた。\n緊張なのか。焦りなのか。それとも……。□",
       "en_original": "\u0007v1770801\"...What's wrong with you, Ikaruga?\" I ask myself.▽\n\nAm I simply nervous, or is there some deeper frustration...?□",
-      "en": "\u0007v1770801\"...Ikaruga, what is wrong with you?\"▽\n\nI ask myself. Is it nervousness? Impatience? Or...?□"
+      "en": "\u0007v1770801\"...Ikaruga, what is wrong with you?\"▽\n\nI ask myself. Is it nerves? Impatience? Or perhaps...?□"
     },
     {
       "index": 5,
@@ -172,7 +172,7 @@
       ],
       "jp": "そのとき背後で気配を感じた。\r\nわたくしは飛燕の柄を握って振り返った。\r▽\n\n\u0007v1770802斑鳩「誰です？」\r□",
       "en_original": "All of a sudden, I feel someone behind me. I turn around,\ngripping Hien's hilt.▽\n\n\u0007v1770802\"Who's there?\"□",
-      "en": "All of a sudden, I feel someone behind me. I turn around,\ngripping Hien (our family heirloom sword) by the hilt.▽\n\n\u0007v1770802\"Who's there?\"□"
+      "en": "Just then, I sense someone behind me. I grip Hien's hilt and\nturn around.▽\n\n\u0007v1770802\"Who is there?\"□"
     },
     {
       "index": 6,
@@ -194,7 +194,7 @@
       ],
       "jp": "そこに立っていたのは……\n高級シルクの白装束と、腕に巻かれた鎖がま……\nこの独特の風貌を見間違えるはずもない。\r▽\n\nわたくしのお兄様だった。□\r",
       "en_original": "The person behind me wears an open, white suit made of high-\ngrade silk, with a chain sickle twisted around his body. I could\nnever mistake him.▽\n\nIt's my brother.□",
-      "en": "Standing there is a figure in white robes of high-grade silk,\nwith a chain sickle wrapped around his arm... There is no\nmistaking that unique appearance.▽\n\nIt is onii-sama.□"
+      "en": "Standing there is a figure in white robes of fine silk, with a\nchain sickle wrapped around his arm... I could never mistake\nthat distinctive appearance.▽\n\nIt is onii-sama.□"
     },
     {
       "index": 7,
@@ -235,7 +235,7 @@
       ],
       "jp": "\u0007v1771115村雨「……久しぶりだな、妹よ」▽\n\n\u0007v1771116村雨「……いや、正確には血の繋がっていない妹だったな」\r▽\n\n血の繋がっていない妹……。\r▽\n\nそうなのだ。\r\nわたくしはお父様とお母様の本当の子供ではない。\r\n忍の道を継ぐために名家へと迎えられた養女なのだ。□",
       "en_original": "\u0007v1771115\"It's been a while, hasn't it, my sister?\"▽\n\n\u0007v1771116\"...But should I really call you that? You aren't my real sister,\nafter all.\"▽\n\nNot a real one, he says...▽\n\nBut he's right. I am not my parents' biological daughter. My\nparents — his parents — adopted me to inherit their Path of\nthe Shinobi.□",
-      "en": "\u0007v1771115\"...It has been a while, little sister.\"▽\n\n\u0007v1771116\"...Or, to be precise, my little sister who is not related to me\nby blood.\"▽\n\nA little sister not related by blood...▽\n\nIt is true. I am not Father and Mother's biological child. I was\nadopted into their distinguished family to inherit its shinobi\nlegacy.□"
+      "en": "\u0007v1771115\"...It has been a while, sister.\"▽\n\n\u0007v1771116\"...Or, to be precise, my sister who is not related to me by\nblood.\"▽\n\nA sister not related by blood...▽\n\nIt is true. I am not Father and Mother's biological child. They\nadopted me into their distinguished family to carry on its\nshinobi legacy.□"
     },
     {
       "index": 8,
@@ -267,7 +267,7 @@
       ],
       "jp": "わたくしは立ち上がり、深々と頭を下げた。▽\n\n\u0007v1770803斑鳩「お久しぶりです。村雨お兄様」▽\n\n改めてお兄様のお顔を見つめる。▽\n\n髪の毛はぼさぼさに伸び、肌つやもよくない。\n会う度に不健康な風貌になっていく。□",
       "en_original": "I stand firm and bow deeply before him.▽\n\n\u0007v1770803\"It has been some time, Murasame.\"▽\n\nI look at his face once again.▽\n\nHis hair is untrimmed, and his skin looks dry.\nEvery time I see him, he looks even more unhealthy.□",
-      "en": "I rise and bow deeply.▽\n\n\u0007v1770803\"It has been some time, Murasame-oniisama.\"▽\n\nI look at onii-sama's face once again.▽\n\nHis hair has grown unkempt, and his complexion is poor. Every\ntime I see him, he looks even less healthy.□"
+      "en": "I rise and bow deeply.▽\n\n\u0007v1770803\"It has been some time, Murasame-oniisama.\"▽\n\nI take another look at onii-sama's face.▽\n\nHis hair has grown wild, and his complexion is poor. Every time\nI see him, he looks less healthy than before.□"
     },
     {
       "index": 9,
@@ -341,7 +341,7 @@
       ],
       "jp": "\u0007v1771118村雨「なめるな！」▽\n\nお兄様は目を剥いてわたくしを怒鳴りつけた。\r\n家ではいつもこんな風に怒られてばかりだった。\r□",
       "en_original": "\u0007v1771118\"Well, never underestimate me!\"▽\n\nHe yells with a glare in his eyes. When I was living at home, he\nalways got angry at me like this.□",
-      "en": "\u0007v1771118\"Don't underestimate me!\"▽\n\nOnii-sama glares and shouts at me. He was always scolding me\nlike this when I lived at home.□"
+      "en": "\u0007v1771118\"Do not underestimate me!\"▽\n\nOnii-sama's eyes widen as he shouts at me. He was always\nscolding me like this when I lived at home.□"
     },
     {
       "index": 11,
@@ -392,7 +392,7 @@
       ],
       "jp": "\u0007v1771119村雨「オレの家はこの学校にたくさん金を出しているんだ！\n　　　家の名前を出せば簡単に中に入れる。\n　　　決まっているだろ！」▽\n\n\u0007v1770805斑鳩「なるほど。確かにそうですね」▽\n\nわたくしはお兄様の興奮を治めるように静かにいった。▽\n\n\u0007v1771120村雨「わかればいい。わかれば」□",
       "en_original": "\u0007v1771119\"My family donates a lot of money to this school! All I had to\ndo is say my family name and they'll let me in anywhere I\nwant!\"▽\n\n\u0007v1770805\"I see. Of course. That's as it should be.\"▽\n\nI'm doing my best to calm him down.▽\n\n\u0007v1771120\"Well, as long as we understand each other...\"□",
-      "en": "\u0007v1771119\"My family gives this school a great deal of money! All I had to\ndo was give them my family name and they let me right in. That\nshould be obvious!\"▽\n\n\u0007v1770805\"I see. Indeed.\"▽\n\nI speak quietly, trying to calm onii-sama's excitement.▽\n\n\u0007v1771120\"Good. As long as you understand.\"□"
+      "en": "\u0007v1771119\"My family gives this school a great deal of money! All I had to\ndo was give them our name, and they let me right in. Obviously!\"▽\n\n\u0007v1770805\"I see. Of course.\"▽\n\nI answer quietly, hoping to calm onii-sama down.▽\n\n\u0007v1771120\"Good. As long as you understand.\"□"
     },
     {
       "index": 12,
@@ -414,7 +414,7 @@
       ],
       "jp": "本当は一人っ子のお兄様が忍の道に進むはずだった。\r▽\n\nしかし、お兄様は\u0007y000n04半蔵学院の入学適正検査で不合格となった。\r\n残念ながら忍の才能がなかったのだ。\r□",
       "en_original": "As my adoptive parents' only birth child, Murasame was\ninitially meant to take over the Path of the Shinobi.▽\n\nHowever, he failed the entrance exam for \u0007y000n14Hanzō National\n\u0007y000n07Academy. It seems his talent for the shinobi arts runs short.□",
-      "en": "As the family's only son, onii-sama was originally meant to\nfollow the Path of the Shinobi.▽\n\nBut he failed the aptitude test for admission to \u0007y000n14Hanzou National\n\u0007y000n07Academy. Regrettably, he had no talent for becoming a shinobi.□"
+      "en": "As the family's only child, onii-sama was originally meant to\nfollow the Path of the Shinobi.▽\n\nBut he failed the entrance aptitude test for \u0007y000n14Hanzou National\n\u0007y000n07Academy. Regrettably, he had no talent for the shinobi arts.□"
     },
     {
       "index": 13,
@@ -446,7 +446,7 @@
       ],
       "jp": "\u0007v1771249斑鳩父「村雨の代わりに、当家の忍を継いでもらいたい」▽\n\n今のお父様にそう言われて、養女に迎え入れられてから、\r\nわたくしは後ろめたい気持ちを抱き続けた。\r▽\n\nもし、わたくしがいなければ、お父様は養子を考えず、\r\nお兄様が傷つくこともなかった。\r▽\n\n劣等感のこもったお兄様の視線を感じる度に、\nやりきれなくなって心が痛んだ。\r□",
       "en_original": "\u0007v1771249\"I want you to walk the Path of the Shinobi in our family's\nname, and in Murasame's place.\"▽\n\nI've felt guilty ever since my adoptive father told me that.▽\n\nIf I hadn't had these skills, he wouldn't have thought of\nadopting me, and Murasame wouldn't have been hurt.▽\n\nWhenever Murasame looks at me, his eyes make it plain that he\nfeels inferior. I pity him and hurt for him at the same time.□",
-      "en": "\u0007v1771249\"I want you to inherit our family's shinobi legacy in Murasame's\nplace.\"▽\n\nEver since my adoptive father said that and took me into the\nfamily, I have carried a sense of guilt.▽\n\nIf I had not been there, Father would never have considered\nadoption, and onii-sama would not have been hurt.▽\n\nWhenever I felt onii-sama's gaze, filled with inferiority, I was\noverwhelmed by helplessness and pain.□"
+      "en": "\u0007v1771249\"I want you to inherit our family's shinobi legacy in\nMurasame's place.\"▽\n\nEver since my adoptive father said those words and welcomed me\ninto the family, I have carried a sense of guilt.▽\n\nHad I not been there, Father might never have considered\nadoption, and onii-sama would never have been hurt.▽\n\nWhenever I felt the inferiority in onii-sama's gaze, my heart\nached with helplessness.□"
     },
     {
       "index": 14,
@@ -478,7 +478,7 @@
       ],
       "jp": "\u0007v1770806斑鳩「そういえばお兄様、\n　　　ご卒業が決まったとお聞きしました」\r▽\n\nお兄様は名だたる大学の４年生だった。\r\n専攻は経営学。\r▽\n\n卒論も無事に完成し、単位も問題なし。\r\n今年の春に卒業予定なのだ。□",
       "en_original": "\u0007v1770806\"So, I hear you'll be graduating from school soon.\"▽\n\nHe's a fourth-year college student at a famous university,\nstudying business.▽\n\nHe's finished his thesis and has enough credits, so he should\ngraduate from college this spring.□",
-      "en": "\u0007v1770806\"Speaking of which, onii-sama, I hear you'll be graduating soon.\"▽\n\nOnii-sama is a fourth-year college student at a famous university,\nstudying business.▽\n\nHe's finished his thesis and has enough credits, so he should\ngraduate from college this spring.□"
+      "en": "\u0007v1770806\"Speaking of which, onii-sama, I hear your graduation has been\nconfirmed.\"▽\n\nOnii-sama is a fourth-year student at a prestigious university,\nmajoring in business administration.▽\n\nHis thesis is complete and his credits are in order, so he is\nset to graduate this spring.□"
     },
     {
       "index": 15,
@@ -519,7 +519,7 @@
       ],
       "jp": "\u0007v1771121村雨「……大学の話はいい。\n　　　お前よりちょっと頭脳が秀でているだけのこと」▽\n\nお兄様はふと視線を落とし、珍しく優しい声になった。▽\n\n\u0007v1771122村雨「実は、大学以外にもセミナーのようなものに\n　　　通っていてな。そっちのほうはこないだみんな\n　　　卒業したのだ。例えばコミュニケーション能力の\n　　　スキルアップ教室や、素直になる精神統一セミナー、\n　　　そして……」▽\n\nそこまで言うと、お兄様は口ごもった。□",
       "en_original": "\u0007v1771121\"Yes, it turns out I'm a little smarter than you.\"▽\n\nHe drops his eyes and begins speaking in a calmer voice.▽\n\n\u0007v1771122\"Actually, I went to a special seminar outside of school, and I\njust graduated the other day. It was about improving\ncommunication, and being honest with yourself, and...\"▽\n\nSuddenly, he starts hesitating.□",
-      "en": "\u0007v1771121\"Enough about university. I am merely a little more\nintellectually gifted than you.\"▽\n\nOnii-sama lowers his gaze and, unusually, speaks in a gentle\nvoice.▽\n\n\u0007v1771122\"Actually, I have also been attending several seminar-like\nclasses outside university, and I graduated from all of those\nthe other day. For example, a class to improve communication\nskills, a meditation seminar for learning to be honest, and...\"▽\n\nAt that point, onii-sama trails off.□"
+      "en": "\u0007v1771121\"Enough about university. I merely happen to be a little more\nintelligent than you.\"▽\n\nOnii-sama lowers his gaze and, unusually, speaks in a gentle\nvoice.▽\n\n\u0007v1771122\"Actually, I have been attending a few seminars outside\nuniversity as well. I graduated from all of them recently. There\nwas a course on communication skills, a meditation seminar on\nbeing honest with yourself, and...\"▽\n\nAt that point, onii-sama trails off.□"
     },
     {
       "index": 16,
@@ -561,7 +561,7 @@
       ],
       "jp": "\u0007v1771123村雨「……まあ、そんなところだ」\r▽\n\n\u0007v1770807斑鳩「おめでとうございます」▽\n\r\nわたくしは深々と頭を下げた。\r▽\n\n忍を諦めたお兄様は、お父様の跡継ぎとして経営の道を\n勉\r強中だ。▽\n\r\nわたくしには経営の世界はわからないが、\nコミュニケーション\r能力の教室などに通うことも\n必須とされるのだろう。\r\nなかなかに厳しい世界だ。□",
       "en_original": "\u0007v1771123\"...Well, something like that.\"▽\n\n\u0007v1770807\"Congratulations.\"▽\n\nSince he gave up being a shinobi, he's been studying to take\nover our family business.▽\n\nI have no idea what the world of business is like, but I do have\nsome idea of how hard it can be, and I suppose communication\nskills are necessary for success.□",
-      "en": "\u0007v1771123\"...Well, that is about it.\"▽\n\n\u0007v1770807\"Congratulations.\"▽\n\nI bow deeply.\n\nHaving given up on becoming a shinobi, onii-sama is studying\nbusiness so he can succeed Father.▽\n\nI know nothing of the business world, but perhaps attending\nclasses in communication skills is essential there. It must be a\ndemanding world indeed.□"
+      "en": "\u0007v1771123\"...Well, something like that.\"▽\n\n\u0007v1770807\"Congratulations.\"▽\n\nI bow deeply.\n\nHaving given up on becoming a shinobi, onii-sama is studying\nbusiness so he can succeed Father.▽\n\nI know nothing of the business world, but perhaps courses in\ncommunication are essential there. It must be demanding indeed.□"
     },
     {
       "index": 17,
@@ -603,7 +603,7 @@
       ],
       "jp": "\u0007v1771124村雨「……ところで、お前が卒業証書をもらうには、\n　　　何が必要なんだ？」▽\n\n\u0007v1770808斑鳩「卒業試験に合格することです」□",
       "en_original": "\u0007v1771124\"...So, what does it take to graduate from a 'shinobi school,'\nanyway?\"▽\n\n\u0007v1770808\"I just need to pass the graduation exam.\"□",
-      "en": "\u0007v1771124\"...By the way, what do you need in order to receive your\ngraduation certificate?\"▽\n\n\u0007v1770808\"I must pass the graduation exam.\"□"
+      "en": "\u0007v1771124\"...By the way, what do you need to do to graduate?\"▽\n\n\u0007v1770808\"I must pass the graduation exam.\"□"
     },
     {
       "index": 18,
@@ -686,7 +686,7 @@
       ],
       "jp": "\u0007v1771126村雨「まずお前に必要なのはオレとの決着だ！」▽\n\nお兄様は不敵に笑うと、１歩後ろに飛び退いて、\n腕の鎖がまを解き始めた。▽\n\n\u0007v1771127村雨「さあ、飛燕を抜け！\n　　　本来ならばオレが引き継ぐべきだった家宝を！」▽\n\r\nお兄様のギラギラした眼差しが突き刺さる。\r\nわたくしは渋々、飛燕を抜いて構えた。\r□",
       "en_original": "\u0007v1771126\"What you need to do is fight me. That will settle things!\"▽\n\nHe smiles audaciously, steps back and starts untying his chain\nsickle.▽\n\n\u0007v1771127\"Draw Hien. Let me see how MY family's treasure looks in YOUR\nhands!\"▽\n\nHis murderous stare pierces through me.\nI reluctantly draw Hien and take a fighting stance.□",
-      "en": "\u0007v1771126\"What you need first is to settle things with me!\"▽\n\nOnii-sama smiles fearlessly, leaps one step back and begins\nunwrapping the chain sickle from his arm.▽\n\n\u0007v1771127\"Now, draw Hien! The family heirloom that I should have\ninherited!\"▽\n\nOnii-sama's blazing gaze pierces me. Reluctantly, I draw Hien\nand take my stance.□"
+      "en": "\u0007v1771126\"First, you need to settle things with me!\"▽\n\nOnii-sama grins boldly, leaps back, and begins unwinding the\nchain sickle from his arm.▽\n\n\u0007v1771127\"Now draw Hien—the family treasure I should have inherited!\"▽\n\nOnii-sama's fierce gaze pierces me. Reluctantly, I draw Hien\nand take my stance.□"
     },
     {
       "index": 20,
@@ -718,7 +718,7 @@
       ],
       "jp": "お兄様は嬉しそうにの鎖がまの分銅を振り回し始める。▽\n\n\u0007v1771128村雨「妹よ！　オレが今までどんな気持ちでいたか\n　　　知っているか！」▽\n\r\nわたくしは頷くことも、首を横に振ることもできなかった。\r\nどちらにしてもお兄様を傷付けると思ったからだ。\r□",
       "en_original": "He happily starts swinging his chain sickle.▽\n\n\u0007v1771128\"I have a question for you, 'Sister.' Can you guess what it is?\"▽\n\nI don't nod or shake my head. Anything I do will just fuel this\nfire.□",
-      "en": "Onii-sama happily starts swinging his chain sickle.▽\n\n\u0007v1771128\"Little sister! Do you know how I've felt all this time?!\"▽\n\nI do not nod or shake my head. I thought either answer would\nhurt onii-sama.□"
+      "en": "Onii-sama begins swinging his chain sickle with obvious delight.▽\n\n\u0007v1771128\"Sister! Do you know how I have felt all this time?!\"▽\n\nI can neither nod nor shake my head. Either answer, I fear,\nwould only hurt him.□"
     },
     {
       "index": 21,
@@ -750,7 +750,7 @@
       ],
       "jp": "\u0007v1771129村雨「オレの気持ちはただ１つ。\n　　　お前が本当に飛燕に見合う器なのか。\n　　　それを身をもって感じたいのだ！」▽\n\n分銅のスピードが増して、うなり始めた。▽\n\nそれはまるで、お兄様の気持ちの高まりを\n表現しているかのようだった。□",
       "en_original": "\u0007v1771129\"The question is, 'What gives you the right to carry that\nsword?' You think you've earned it? Prove it to me!\"▽\n\nHis sickle's weight picks up speed and starts roaring.▽\n\nLike the storm in his heart made manifest...□",
-      "en": "\u0007v1771129\"I have only one desire: to feel for myself whether you are\ntruly worthy of Hien!\"▽\n\nThe weight spins faster and begins to howl.▽\n\nIt is as though it is expressing the surge of emotion within\nonii-sama.□"
+      "en": "\u0007v1771129\"I want only one thing—to find out for myself whether you are\ntruly worthy of Hien!\"▽\n\nThe weight spins faster and begins to howl.▽\n\nIt is as though the weapon itself is giving voice to the surge\nof emotion within onii-sama.□"
     },
     {
       "index": 22,
@@ -782,7 +782,7 @@
       ],
       "jp": "\u0007v1771130村雨「行くぞ、妹よ！　鳳凰財閥の次期当主、\n　　　村雨からの卒業試験だ！」□",
       "en_original": "\u0007v1771130\"Prepare yourself! Here's the real graduation exam, from the\nnext family head of the Houou Organization, Murasame!\"□",
-      "en": "\u0007v1771130\"Prepare yourself, little sister! This is your graduation exam,\nfrom Murasame, the next head of the Houou Zaibatsu!\"□"
+      "en": "\u0007v1771130\"Come, sister! This is your graduation exam, administered by\nMurasame, the next head of the Houou Zaibatsu!\"□"
     },
     {
       "index": 23,
@@ -814,7 +814,7 @@
       ],
       "jp": "お兄様はわたくし目がけて分銅を投げた。\r▽\n\n\u0007v1771131村雨「これが町内鎖がま大会６位の実力だああああ！」\r□",
       "en_original": "He throws the weight at me.▽\n\n\u0007v1771131\"Witness the power of the sixth-place contender in the town\nchain sickle competition!!\"□",
-      "en": "Onii-sama hurls the weight at me.▽\n\n\u0007v1771131\"This is the power of sixth place in the town chain sickle\ncompetition!\"□"
+      "en": "Onii-sama hurls the weight at me.▽\n\n\u0007v1771131\"This is the power that earned me sixth place in the town chain\nsickle competition!\"□"
     },
     {
       "index": 24,
@@ -836,7 +836,7 @@
       ],
       "jp": "鎖がわたくしの体に巻き付いた。▽\n\nわたくしは黙ってお兄様の目を見つめた。\nいつになく真面目で、透き通り、純粋な眼差しだった。▽\n\nその目を見て、心が決まった。▽\n\nわたくしは両腕に力を入れて鎖を緩めると、\nそのまま高々と跳躍した。□",
       "en_original": "The chain wraps around my body.▽\n\nI stare into his face, saying nothing. He is as serious and clear\nas he is naive.▽\n\nWhen I gaze into his eyes, I finally make up my mind.▽\n\nI gather strength into my arms to loosen the chain and jump\ninto the air.□",
-      "en": "The chain wraps around my body.▽\n\nI stare silently into onii-sama's eyes. They are more serious\nthan ever, clear and pure.▽\n\nSeeing them, I make my decision.▽\n\nI put strength into both arms, loosen the chain and leap high\ninto the air.□"
+      "en": "The chain wraps around my body.▽\n\nI stare silently into onii-sama's eyes. They are more serious\nthan ever—clear and pure.▽\n\nThe sight of them makes up my mind.▽\n\nI tense both arms, loosen the chain, and leap high into the air.□"
     },
     {
       "index": 25,
@@ -858,7 +858,7 @@
       ],
       "jp": "飛燕を握り直し、空中で一閃。▽\n\n着地と同時に鞘に収めた。□",
       "en_original": "I grasp Hien's hilt, draw quickly and cut the air with one keen\nslash.▽\n\nI sheathe the blade when I land.□",
-      "en": "I adjust my grip on Hien and slash once in midair.▽\n\nI return it to its sheath the instant I land.□"
+      "en": "I tighten my grip on Hien and slash once in midair.▽\n\nThe instant I land, I return it to its sheath.□"
     },
     {
       "index": 26,
@@ -890,7 +890,7 @@
       ],
       "jp": "\u0007v1771132村雨「……妹よ。いつオレの鎖から抜け出した？」▽\n\nお兄様はポカンとした顔をしている。\nやはり、わたくしの動きを目で追えてはいないようだ。▽\n\nお兄様は脂汗を浮かべながら、鎖をたぐり寄せ、\nまた分銅を回し始めた。□",
       "en_original": "\u0007v1771132\"...Wait. Exactly when did you escape from my chain?\"▽\n\nHe holds his ground, trying to stare me down. As I think, he\ntries to track my movements, but I'm too quick.▽\n\nHe breaks out in a nervous sweat, then pulls back the chain and\nstarts swinging the weight again.□",
-      "en": "\u0007v1771132\"...Little sister, when did you escape from my chain?\"▽\n\nOnii-sama stares blankly. As expected, he still cannot follow my\nmovements with his eyes.▽\n\nSweating nervously, onii-sama reels in the chain and begins\nswinging the weight again.□"
+      "en": "\u0007v1771132\"...Sister, when did you escape from my chain?\"▽\n\nOnii-sama stares blankly. Just as I thought, his eyes could not\nfollow my movements.▽\n\nBeads of nervous sweat forming on his brow, he reels in the\nchain and begins swinging the weight again.□"
     },
     {
       "index": 27,
@@ -950,7 +950,7 @@
       ],
       "jp": "\u0007v1771133村雨「逃げ足は速いようだが、\n　　　これは鎖から逃れる勝負ではな\rいぞ！」▽\n\r\n\u0007v1770810斑鳩「お兄様、もうありません」\r▽\n\n\u0007v1771134村雨「えっ？　何が」\r▽\n\n\u0007v1770811斑鳩「振り回すものがありません」\r□",
       "en_original": "\u0007v1771133\"You're a slippery one, but you can't just keep running away!\"▽\n\n\u0007v1770810\"There's nothing to run away from.\"▽\n\n\u0007v1771134\"Huh? What?\"▽\n\n\u0007v1770811\"Your weapon is gone now.\"□",
-      "en": "\u0007v1771133\"You may be quick to flee, but this is not a contest to escape\nmy chain!\"▽\n\n\u0007v1770810\"Onii-sama, it is already gone.\"▽\n\n\u0007v1771134\"What is?\"▽\n\n\u0007v1770811\"You have nothing left to swing.\"□"
+      "en": "\u0007v1771133\"You may be quick on your feet, but this is not a contest to see\nwho can escape my chain!\"▽\n\n\u0007v1770810\"Onii-sama, there is no chain left.\"▽\n\n\u0007v1771134\"What?\"▽\n\n\u0007v1770811\"You have nothing left to swing.\"□"
     },
     {
       "index": 28,
@@ -972,7 +972,7 @@
       ],
       "jp": "お兄様は自分の頭上を眺めて目を丸くした。▽\n\n\u0007s3735577わたくしの一閃で砕かれた鎖が、粉々になって\nお兄様の頭上に降っていく。▽\n\nお兄様は唖然としながら、腕だけをクルクルと回していた。□",
       "en_original": "He looks up with his eyes wide open, shocked.▽\n\n\u0007s3735577I had already destroyed the chain with a swing from Hien.\nMetal shards fly everywhere and rain down on my brother.▽\n\nThe shock is too much; he's still swinging his arm.□",
-      "en": "Onii-sama looks above himself, his eyes widening.▽\n\n\u0007s3735577The chain shattered by my slash falls in pieces over his head.▽\n\nStunned, onii-sama continues rotating only his arm in circles.□"
+      "en": "Onii-sama looks above his head, eyes wide.▽\n\n\u0007s3735577The chain I shattered with that single slash rains down around\nhim in pieces.▽\n\nStunned, onii-sama keeps circling his empty arm.□"
     },
     {
       "index": 29,
@@ -1004,7 +1004,7 @@
       ],
       "jp": "\u0007v1771135村雨「……ハハハッ！　ハハハハハハハハハハハッ！」\r▽\n\n血の気が引いたような顔で、お兄様は大笑いし始めた。\r\nふとお兄様の顔を見ると、目には大粒の涙が浮かんでいた。\r▽\n\nわたくしはハンカチを取り出すと、急いでお兄様に手渡した。□",
       "en_original": "\u0007v1771135\"...Ha. Ha ha ha! Ah ha ha ha ha ha ha!\"▽\n\nHe bursts into uncontrollable laughter. His face is deathly\nwhite. His eyes fill with tears.▽\n\nI pull my handkerchief out of my pocket and quickly hand it to\nhim.□",
-      "en": "\u0007v1771135\"...Ha. Ha ha ha! Ah ha ha ha ha ha ha!\"▽\n\nOnii-sama bursts into uncontrollable laughter. His face is\ndeathly white. When I look at onii-sama, his eyes are full of\ntears.▽\n\nI pull my handkerchief out of my pocket and quickly hand it to\nonii-sama.□"
+      "en": "\u0007v1771135\"...Ha. Ha ha ha! Ah ha ha ha ha ha ha!\"▽\n\nOnii-sama bursts into uncontrollable laughter, his face drained\nof color. Then I notice large tears welling in his eyes.▽\n\nI pull out my handkerchief and quickly offer it to him.□"
     },
     {
       "index": 30,
@@ -1036,7 +1036,7 @@
       ],
       "jp": "\u0007v1770812斑鳩「お兄様、これを」▽\n\nお兄様はハンカチを手にするなり、思い切り鼻を２回かんだ。▽\n\nぐちゃぐちゃになったハンカチを、お兄様は無造作に懐へと\n突っ込んだ。\r□",
       "en_original": "\u0007v1770812\"Please, use this.\"▽\n\nHe takes it and blows his nose hard, twice.▽\n\nHe tucks the wrinkled handkerchief into his pocket.□",
-      "en": "\u0007v1770812\"Onii-sama, take this.\"▽\n\nThe moment he receives the handkerchief, onii-sama blows his\nnose hard into it twice.▽\n\nHe carelessly stuffs the mangled handkerchief into his breast\npocket.□"
+      "en": "\u0007v1770812\"Onii-sama, please use this.\"▽\n\nThe moment he takes the handkerchief, onii-sama blows his nose\nhard into it twice.▽\n\nHe then stuffs the crumpled handkerchief carelessly into his\nbreast pocket.□"
     },
     {
       "index": 31,
@@ -1068,7 +1068,7 @@
       ],
       "jp": "\u0007v1771136村雨「……町内の鎖がま大会で６位。\n　　　８人しか参加していない世界からくり屋敷大会で７位。\n　　　子どもしか参加できない手裏剣大会に無理矢理出場して\n　　　１２位……それがオレだ」▽\n\n真っ赤な目をして、お兄様は鼻をすすった。□",
       "en_original": "\u0007v1771136\"...I took sixth place in the town chain sickle contest. I took\nseventh out of eight in the world ninja house competition. I\nforcibly joined the Little Ninjas' Safe Shuriken Toss and placed\ntwelfth... That's right. That's me.\"▽\n\nHe sniffs and blinks his big red eyes.□",
-      "en": "\u0007v1771136\"...Sixth place in the town chain sickle competition. Seventh in\nthe world trick-house competition, which had only eight\nentrants. Twelfth after forcing my way into a shuriken\ncompetition open only to children... That is who I am.\"▽\n\nHis eyes bright red, onii-sama sniffs.□"
+      "en": "\u0007v1771136\"...Sixth place in the town chain sickle competition. Seventh in\nthe world trick-house competition, out of only eight entrants.\nTwelfth after forcing my way into a shuriken competition open\nonly to children... That is who I am.\"▽\n\nHis eyes bright red, onii-sama sniffs.□"
     },
     {
       "index": 32,
@@ -1100,7 +1100,7 @@
       ],
       "jp": "\u0007v1771137村雨「無名の大会で小さな満足をむさぼる。\n　　　そんな哀れな日々を過ごしてきたオレと、\n　　　一流の忍育成所を卒業しようというお\r前とでは、\n　　　違って当然。全く別の生き物なのだろう」\r▽\n\nお兄様の頬を大量の涙が伝った。\r□",
       "en_original": "\u0007v1771137\"I have to settle for those dumb little contests. You're about to\ngraduate at the top of a shinobi school. You and me, we're like\nnight and day.\"▽\n\nTears flow down his cheeks.□",
-      "en": "\u0007v1771137\"I have spent my pitiful days devouring small satisfactions in\nobscure contests. Compared with you, about to graduate from a\nfirst-rate shinobi training institution, of course I am\ndifferent. We must be entirely different creatures.\"▽\n\nTears stream down onii-sama's cheeks.□"
+      "en": "\u0007v1771137\"I have spent my pitiful days scraping together scraps of\nsatisfaction from obscure contests. Of course someone like me\nis different from you, about to graduate from a first-rate\nshinobi academy. We may as well be different creatures.\"▽\n\nTears stream down onii-sama's cheeks.□"
     },
     {
       "index": 33,
@@ -1132,7 +1132,7 @@
       ],
       "jp": "わたくしがティッシュを渡すと、\nお兄様はまた大きな音を立てて鼻をかんだ。▽\n\n\u0007v1771138村雨「……それを認めようとせずに、オレはお前を恨み妬む\n　　　ことで安いプライドを保っていたんだ。情けない。\n　　　情けない男だよ、オレは」□",
       "en_original": "I hand him some tissues, and he blows his nose hard again.▽\n\n\u0007v1771138\"...I hated you, you know? Like you took something from me.\nBut I never had it in the first place. Look at me. I'm so\npathetic.\"□",
-      "en": "I hand onii-sama some tissues, and he blows his nose loudly\nagain.▽\n\n\u0007v1771138\"...Rather than admit it, I preserved my cheap pride by\nresenting and envying you. Pathetic. What a pathetic man I am.\"□"
+      "en": "I hand onii-sama some tissues, and he loudly blows his nose\nagain.▽\n\n\u0007v1771138\"...Rather than admit the truth, I propped up my cheap pride by\nresenting and envying you. Pathetic. I am a pathetic man.\"□"
     },
     {
       "index": 34,
@@ -1174,7 +1174,7 @@
       ],
       "jp": "わたくしは正直、驚いていた。\r\nお兄様がここまで心情を吐露したことはなかったからだ。\r▽\n\n\u0007v1770813斑鳩「お兄様、何かあったのですか？」\r▽\n\nまるで別人のようになったお兄様にわたくしは困惑していた。\r▽\n\n\u0007v1771139村雨「何もない。これが本来のオレだ」\r▽\n\n頼りなさげな足取りで、お兄様は部屋の扉へと向かった。\r\nそして、髪をなびかせて振り返ると、\nぎこちない笑みを浮かべ\rた。\r□",
       "en_original": "I'm astonished. He's never spoken his mind like this.▽\n\n\u0007v1770813\"What happened to you?\"▽\n\nIt's as if he's become a completely different person.▽\n\n\u0007v1771139\"Nothing happened. This is who I really am.\"▽\n\nHe drags himself toward the door. As he looks back, his hair\nfalls in his face, and he gives me a thin smile.□",
-      "en": "To be honest, I am surprised. Onii-sama has never revealed his\nfeelings so openly.▽\n\n\u0007v1770813\"Onii-sama, did something happen?\"▽\n\nI am bewildered by how completely different he seems.▽\n\n\u0007v1771139\"Nothing happened. This is who I truly am.\"▽\n\nOnii-sama walks toward the door on unsteady feet. Then he turns,\nhis hair fluttering, and gives me an awkward smile.□"
+      "en": "I am honestly astonished. Onii-sama has never laid his feelings\nbare like this.▽\n\n\u0007v1770813\"Onii-sama, did something happen?\"▽\n\nHe seems like a completely different person, and I do not know\nwhat to make of it.▽\n\n\u0007v1771139\"Nothing happened. This is who I truly am.\"▽\n\nOnii-sama walks toward the door on unsteady feet. Then he turns,\nhis hair fluttering, and gives me an awkward smile.□"
     },
     {
       "index": 35,
@@ -1206,7 +1206,7 @@
       ],
       "jp": "\u0007v1771140村雨「……妹よ。オレの子どものころからの夢……\n　　　忍になるという夢は、お前がかなえてくれ」▽\n\nお兄様はそれだけ言うと、部屋から静かに出て行った。□",
       "en_original": "\u0007v1771140\"...My dear sister, my childhood dream was to be a shinobi...but\nI'll leave that to you. Please, make my dream a reality.\"▽\n\nWith that, he quietly leaves the room.□",
-      "en": "\u0007v1771140\"...Little sister, my childhood dream was to be a shinobi...but\nI'll leave that to you. Please, make my dream a reality.\"▽\n\nWith that, onii-sama quietly leaves the room.□"
+      "en": "\u0007v1771140\"...Sister, my childhood dream was to become a shinobi. I want\nyou to make that dream come true for me.\"▽\n\nWith that, onii-sama quietly leaves the room.□"
     },
     {
       "index": 36,
@@ -1238,7 +1238,7 @@
       ],
       "jp": "\u0007v1770814斑鳩「……お兄様」▽\r\n\r\n何気なくお兄様のいた床を見ると、\n折りたたまれたＡ４用紙が\r落ちていた。\r▽\n\nそれは「シスターラブ！　妹と仲良くする秘訣！」\nというセミナーの卒業証書だった。\r▽\n\nお兄様の態度が違ったのは、これが理由だったのだ。□",
       "en_original": "\u0007v1770814\"...Murasame.\"▽\n\nI look at the floor where my brother was standing, and I find a\nfolded sheet of A4 paper.▽\n\nIt's a graduation certificate from a seminar called, \"Love your\nsister! The key to being friends with her!\"▽\n\nI see why his attitude has changed.□",
-      "en": "\u0007v1770814\"...Onii-sama.\"▽\n\nGlancing at the floor where he stood, I find a folded sheet of\nA4 paper.▽\n\nIt is a graduation certificate from a seminar titled, \"Sister\nLove! The Secret to Getting Along with Your Little Sister!\"▽\n\nThat explains why onii-sama was acting differently.□"
+      "en": "\u0007v1770814\"...Onii-sama.\"▽\n\nI glance at the floor where he stood and find a folded sheet of\nA4 paper.▽\n\nIt is a certificate from a seminar titled, \"Sister Love! The\nSecret to Getting Along with Your Younger Sister!\"▽\n\nSo that was why onii-sama had been acting differently.□"
     },
     {
       "index": 37,
@@ -1270,7 +1270,7 @@
       ],
       "jp": "\u0007v1770815斑鳩「お兄様が……わたくしと仲良くしたいと思っている」▽\n\n出かけた涙をわたくしはぐっと堪えた。\nお兄様にあげてしまって、\nハンカチもティッシュもなかったからだ。▽\n\nわたくしが忍になれば、お兄様は怒り悲しむだろう。\nふたりの間にも決定的な溝が生まれるに違いない。\nそれがわたくしの心に迷いを生んでいたのだ。□",
       "en_original": "\u0007v1770815\"He actually wanted to be my friend...\"▽\n\nI try to hold back the tears as they threaten to flow. Since I\ngave Murasame my handkerchief and tissues, I have nothing to\nwipe my eyes with.▽\n\nI thought if I became a shinobi, he would be angry and sad. I\nthought it would further the gap between us. That's the\nmental block that's been holding me back in my practice.□",
-      "en": "\u0007v1770815\"Onii-sama... wanted to get along with me.\"▽\n\nI firmly hold back the tears threatening to spill. I have no\nhandkerchief or tissues left, having given them all to\nonii-sama.▽\n\nI had believed that if I became a shinobi, onii-sama would be\nangry and saddened, and that an irreparable rift would open\nbetween us. That was the source of the doubt in my heart.□"
+      "en": "\u0007v1770815\"Onii-sama... wanted us to get along.\"▽\n\nI hold back the tears threatening to spill. I have no\nhandkerchief or tissues left after giving them all to onii-sama.▽\n\nI had believed that becoming a shinobi would anger and sadden\nhim, opening an irreparable rift between us. That fear was the\nsource of the doubt in my heart.□"
     },
     {
       "index": 38,
@@ -1292,7 +1292,7 @@
       ],
       "jp": "でも、今はもう違う。\r\nお兄様は言った。\r▽\n\n忍への夢を代わりにかなえてくれ、と。□",
       "en_original": "But not anymore.▽\n\nHe said he's counting on me to make his dream a reality.□",
-      "en": "But now things are different. Onii-sama said...▽\n\nThat I should fulfill his dream of becoming a shinobi in his\nplace.□"
+      "en": "But things are different now. Onii-sama told me...▽\n\nTo fulfill his dream of becoming a shinobi in his place.□"
     },
     {
       "index": 39,
@@ -1324,7 +1324,7 @@
       ],
       "jp": "わたくしは飛燕を鞘から抜き、一振りしてみた。▽\n\nもう心に雑念はない。\n一直線に最終試験に向かっていける。▽\n\n\u0007v1770816斑鳩「ありがとう。お兄様」▽\n\nわたくしの心はかつてないほど澄み切っていた。□",
       "en_original": "I draw Hien.▽\n\nI won't be distracted. I will focus on the graduation exam from\nnow on.▽\n\n\u0007v1770816\"Thank you, Murasame.\"▽\n\nMy mind is clearer than ever before.□",
-      "en": "I draw Hien from its sheath and give it a swing.▽\n\nThere are no longer any distracting thoughts in my heart. I can\nhead straight toward the final exam.▽\n\n\u0007v1770816\"Thank you, onii-sama.\"▽\n\nMy heart is clearer than ever before.□"
+      "en": "I draw Hien and give it a single swing.▽\n\nMy heart is free of distractions now. I can face the final exam\nwithout hesitation.▽\n\n\u0007v1770816\"Thank you, onii-sama.\"▽\n\nMy heart has never felt clearer.□"
     }
   ]
 }

@@ -32,7 +32,7 @@
       ],
       "jp": "……どうしてオレの相手がお前なんだ。",
       "en_original": "How did I get stuck with you?",
-      "en": "...Why are you my opponent?"
+      "en": "...Why did I get paired with you?"
     },
     {
       "index": 1,
@@ -76,7 +76,7 @@
       ],
       "jp": "せっかく付き合ってあげるってのに、\nなんて言い草なの！",
       "en_original": "I'm here to help you, and that's what you say to me?!",
-      "en": "I'm here to help you, and that's what you say to me?!"
+      "en": "I went out of my way to help you, and that's what you say?!"
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "オレは以前より成長しているぞ。\r\nお前の方はどうなんだ？",
       "en_original": "I've grown since the last time we met. Have you?",
-      "en": "I've grown since the last time we met. Have you?"
+      "en": "I've grown since last time. What about you?"
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "え？　成長って、お、大きくなったの！？\r\nどうやって？　何したのよ！？",
       "en_original": "Oh, you mean y-you've 'gotten bigger'? How? What'd you\ndo?",
-      "en": "Oh, you mean y-you've 'gotten bigger'? How? What'd you\ndo?"
+      "en": "G-grown? You got bigger?! How? What did you do?!"
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "何か飲んでるの！？　マッサージ？　ヨガ？\r\nおとなしくあたしに教えなさい！",
       "en_original": "You're drinking something, right?! Or...getting massages,\nor yoga? What? Tell me your secret!",
-      "en": "You're drinking something, right?! Or...getting massages,\nor yoga? What? Tell me your secret!"
+      "en": "Are you drinking something?! Massages? Yoga? Tell me your\nsecret!"
     },
     {
       "index": 6,
@@ -186,7 +186,7 @@
       ],
       "jp": "そうやってしらばっくれる気ね！",
       "en_original": "I knew it. I knew you'd hold out on me.",
-      "en": "So you're going to play dumb!"
+      "en": "Don't pretend you don't know!"
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "ふん、まあいいわ。\r\nあたしだって毎日牛乳飲んでキャベツ\n食べてるんだから。",
       "en_original": "Hmph, whatever. I'm drinking milk and eating cabbage\nevery day.",
-      "en": "Hmph, whatever. I'm drinking milk and eating cabbage\nevery day."
+      "en": "Hmph, fine. I drink milk and eat cabbage every day, you know."
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "あんたなんかすぐに追い越しちゃうもんね！",
       "en_original": "Pretty soon, mine'll be bigger than yours!",
-      "en": "Pretty soon, mine'll be bigger than yours!"
+      "en": "I'll overtake you in no time!"
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "よくわからないが……お前も忍として成長している、\nと\rいうことだな？",
       "en_original": "...Is this some odd way of saying you've been growing as a\nshinobi?",
-      "en": "...Is this some odd way of saying you've been growing as a\nshinobi?"
+      "en": "I don't understand, but...you're saying you've grown as a\nshinobi too?"
     },
     {
       "index": 11,
@@ -296,7 +296,7 @@
       ],
       "jp": "ならば修行相手として不足なし。\r\n相手をしてやろう。",
       "en_original": "Then you're a worthy opponent. Come. I'll fight you.",
-      "en": "Then you're a worthy opponent. Come. I'll fight you."
+      "en": "Then you are worthy as a training partner. I shall face you."
     },
     {
       "index": 13,
@@ -340,7 +340,7 @@
       ],
       "jp": "ま、いいわ。\r\nその代わり、勝負に何か賭けない？",
       "en_original": "And I'll let you slide for holding out on me. ...Actually,\nhow about a bet?",
-      "en": "Fine. In exchange, how about we bet something\non this match?"
+      "en": "Fine. But let's put something on this match."
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "賭ける？",
       "en_original": "What kind?",
-      "en": "What kind?"
+      "en": "A wager?"
     },
     {
       "index": 16,
@@ -406,7 +406,7 @@
       ],
       "jp": "くだらん。",
       "en_original": "Foolish.",
-      "en": "Foolish."
+      "en": "Ridiculous."
     },
     {
       "index": 18,
@@ -428,7 +428,7 @@
       ],
       "jp": "あれれ、あたしに負けるのが怖いの？\r\n自信家のあんたにしては弱気じゃない。",
       "en_original": "Ohhh,  I see. You're scared you're gonna lose, huh?\nWhere'd all that confidence go? Can't back it up?",
-      "en": "Oh? Are you scared of losing to me? You're awfully\ntimid for someone so confident."
+      "en": "Oh? Are you scared I'll beat you? That's rather timid for\nsomeone so confident."
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "怖いわけがあるか。\r\nよし。その賭け、受けて立とう。",
       "en_original": "Scared of you? Hardly. I accept.",
-      "en": "Scared of you? Hardly. I accept."
+      "en": "As if I could be afraid. Fine. I accept your wager."
     },
     {
       "index": 20,
@@ -494,7 +494,7 @@
       ],
       "jp": "……あたしが勝ったら……胸を大きくする方法を\n話してもらう！",
       "en_original": "And if I win...you've gotta tell me the secret to bigger\nboobs!",
-      "en": "And if I win...you've gotta tell me the secret to bigger\nboobs!"
+      "en": "...When I win, you're telling me how to make my chest bigger!"
     }
   ]
 }

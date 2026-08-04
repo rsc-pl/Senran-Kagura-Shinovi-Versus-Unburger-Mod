@@ -54,7 +54,7 @@
       ],
       "jp": "どうやら\u0007y016n06絶・秘伝忍法の習得は成功のようですわね。",
       "en_original": "I believe that would be your \u0007y016n25Ultimate Secret Ninja Art.",
-      "en": "It looks like you've successfully mastered your \u0007y016n25Ultimate\nSecret Ninja Art."
+      "en": "It seems you have successfully mastered your \u0007y016n25Ultimate\nSecret Ninja Art."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "……ええ。\r\n詠さん、ありがとうございました。",
       "en_original": "...Yes. Yomi, thank you very much.",
-      "en": "...Yes. Yomi-san, thank you very much."
+      "en": "...Yes. Thank you very much, Yomi-san."
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "どうしたのですか？\r\n\u0007y016n06絶・秘伝忍法を手に入れたというのに\n浮かない顔をして……。",
       "en_original": "What's wrong? You mastered an \u0007y016n25Ultimate Secret Ninja Art.\nThat should make you at least a little happy...",
-      "en": "What's wrong? You mastered an \u0007y016n25Ultimate Secret Ninja Art,\nyet you look so downcast..."
+      "en": "What's wrong? You've mastered an \u0007y016n25Ultimate Secret Ninja Art,\nyet you look so troubled..."
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "月閃の叢さんはわたくしに個人的な恨みを\n持っているよ\rうなのです。",
       "en_original": "It's Murakumo, of Gessen. It seems she has a personal\ngrudge against me.",
-      "en": "It's Murakumo-san, of Gessen. It seems she has a personal\ngrudge against me."
+      "en": "Murakumo-san of Gessen seems to hold a personal grudge\nagainst me."
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "……なるほど。\r\nそれで戦いにくいというのですね。",
       "en_original": "...I see. So you have mixed feelings about fighting her?",
-      "en": "...I see. So you have mixed feelings about fighting her?"
+      "en": "...I see. And that makes it difficult for you to fight her."
     },
     {
       "index": 6,
@@ -186,7 +186,7 @@
       ],
       "jp": "……でしたら思い出してください。",
       "en_original": "...Well, remember this.",
-      "en": "...Well, remember this."
+      "en": "...Then remember this."
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "わたくしもかつて同じような感情を\n斑鳩さんにぶつけていました。",
       "en_original": "I used to hate you just the way she does.",
-      "en": "I once directed those same feelings at you, Ikaruga-san."
+      "en": "I once turned those same feelings against you, Ikaruga-san."
     },
     {
       "index": 9,
@@ -252,7 +252,7 @@
       ],
       "jp": "……叢さんともわかり合えるのでしょうか。",
       "en_original": "You think it'll be the same way with me and her?",
-      "en": "...Do you think I can come to understand Murakumo-san too?"
+      "en": "...Do you think Murakumo-san and I can come to understand\neach other as well?"
     },
     {
       "index": 11,
@@ -274,7 +274,7 @@
       ],
       "jp": "まずぶつかること。\r\nそれから考えることです。",
       "en_original": "Fighing comes first. Worrying comes after that.",
-      "en": "First, face her head-on. Then think about it."
+      "en": "First, clash with her. Think about the rest afterward."
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "そうですね。\r\n詠さんの言う通りです。",
       "en_original": "Hmm. You're absolutely right.",
-      "en": "Yes. Yomi-san is right."
+      "en": "Yes. You're right, Yomi-san."
     },
     {
       "index": 13,
@@ -318,7 +318,7 @@
       ],
       "jp": "わたくし、まずぶつかってみます！",
       "en_original": "I'll act first and think later!",
-      "en": "Then I'll start by facing her head-on!"
+      "en": "Then I'll start by clashing with her!"
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "それで、もし叢さんとの勝負に負けて、\n路頭に迷うことになっても心配はなさらずに。",
       "en_original": "And even if you lose and end up homeless, it'll still work\nout.",
-      "en": "And even if you lose to Murakumo-san and wind up homeless,\nplease do not worry."
+      "en": "And should you lose to Murakumo-san and find yourself\nhomeless, do not worry."
     },
     {
       "index": 15,
@@ -384,7 +384,7 @@
       ],
       "jp": "わたくしが、どんな場所でも生きていけるサバイバル術\rを\nレクチャーいたしますわ。",
       "en_original": "I'll teach you to survive in any circumstances.",
-      "en": "I'll teach you to survive in any circumstances."
+      "en": "I shall teach you survival skills that will let you live\nanywhere."
     },
     {
       "index": 17,
@@ -406,7 +406,7 @@
       ],
       "jp": "古今東西の食べれる野草をはじめ、\nゴミ集積所での効率的な立ち回り方、\n１年を彩るもやし３６５日の調理方法……。",
       "en_original": "I can show you all kinds of edible wild grass, and the most\nefficient way to search the dump — oh, and I know 365\ndifferent recipes for sprouts...",
-      "en": "I can teach you about edible wild plants from every\nregion, how to navigate garbage collection points, and\n365 bean-sprout recipes—one for every day of the year..."
+      "en": "Edible wild plants from every corner of the world, the most\nefficient way to scavenge at garbage collection sites, 365\nways to cook bean sprouts..."
     },
     {
       "index": 18,
@@ -428,7 +428,7 @@
       ],
       "jp": "わ、わかりました。\r\nそ、それなら安心して戦えそうです。",
       "en_original": "U-understood. Then it seems I can fight without a single\nworry.",
-      "en": "U-understood. Then it seems I can fight without a single\nworry."
+      "en": "U-understood. Th-then I can face her without a single worry."
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "頑張ってくださいね。\r\n斑鳩さん。",
       "en_original": "All the best, Ikaruga.",
-      "en": "All the best, Ikaruga-san."
+      "en": "Do your best, Ikaruga-san."
     }
   ]
 }

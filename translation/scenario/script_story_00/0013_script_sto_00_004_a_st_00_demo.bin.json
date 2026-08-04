@@ -54,7 +54,7 @@
       ],
       "jp": "\u0007y007n03学炎祭とは\u0007y006n03忍学校に伝わる、学校対抗の決戦のことだ。",
       "en_original": "Ah, the \u0007y007n21Shinobi Battle Royale is an old \u0007y006n14shinobi school\ntradition, once known as the School Flame Festival.",
-      "en": "The \u0007y007n21Shinobi Battle Royale is a decisive battle between\nschools, a tradition passed down through \u0007y006n14shinobi schools."
+      "en": "The \u0007y007n21Shinobi Battle Royale is a decisive interschool battle,\na tradition handed down among \u0007y006n14shinobi schools."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "決戦？",
       "en_original": "What kind of festival?",
-      "en": "A decisive battle?"
+      "en": "A battle?"
     },
     {
       "index": 3,
@@ -120,7 +120,7 @@
       ],
       "jp": "\u0007y007n03学炎祭を申し込まれた学校は、\n自分の陣地に\u0007y008n03忍結界を張って、申し込んだ側を\n迎え撃つ。",
       "en_original": "The challenged school creates a number of \u0007y008n07shinobi\n\u0007y008n08barriers on campus and defends those barriers from the\nchallengers.",
-      "en": "The challenged school raises \u0007y008n07shinobi \u0007y008n08barriers in its own\nterritory and meets the challenger there."
+      "en": "The challenged school raises \u0007y008n07shinobi \u0007y008n08barriers across its\nown territory and meets the challenger there."
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "つまり、お前たちは\u0007y000n04半蔵学院に\u0007y008n03忍結界を張り、\n攻め込ん\rでくる月閃と戦うわけだ。",
       "en_original": "So the five of you will build \u0007y008n16shinobi barriers on \u0007y000n05Hanzō\n\u0007y000n16National Academy grounds and fight against Gessen.",
-      "en": "So the five of you will build \u0007y008n16shinobi barriers on \u0007y000n05Hanzou\n\u0007y000n16National Academy grounds and fight against Gessen."
+      "en": "In other words, the five of you will raise \u0007y008n16shinobi barriers\nthroughout \u0007y000n05Hanzou\n\u0007y000n16National Academy and fight off Gessen."
     },
     {
       "index": 6,
@@ -164,7 +164,7 @@
       ],
       "jp": "最終的に全ての\u0007y008n03忍結界が破られれば、\n\u0007y000n04半蔵学院の校舎に\rは火が放たれ、廃校に追い込まれる\nことになる。",
       "en_original": "If they manage to destroy all of our barriers, \u0007y000n05Hanzō\n\u0007y000n16National Academy will be burned to the ground.",
-      "en": "If all the barriers are broken, the building of\n\u0007y000n05Hanzou \u0007y000n16National Academy will be set on fire,\nforcing the school to close."
+      "en": "If every barrier is broken, \u0007y000n05Hanzou \u0007y000n16National Academy will be\nset ablaze and forced to close."
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "\u0007y000n04半蔵学院が廃校……。",
       "en_original": "Burned to the... What?!",
-      "en": "Hanzou National Academy will be closed down..."
+      "en": "Hanzou National Academy... shut down..."
     },
     {
       "index": 8,
@@ -230,7 +230,7 @@
       ],
       "jp": "なんなの……そのお祭り。\r\nお祭りって言ったら、もっと楽しいもののはずなのに。",
       "en_original": "Wait, so we destroy their school or they destroy ours?\nWhy would anybody want to do that? Aren't festivals\nsupposed to fun?",
-      "en": "What kind of festival is that...?\nFestivals are supposed to be more fun."
+      "en": "What kind of festival is that...?\nFestivals are supposed to be fun."
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "わたあめとかチョコバナナとか\nソースせんべいとか……。",
       "en_original": "You know, with cotton candy, and chocolate bananas, and\nrice crackers with that one kind of sauce...",
-      "en": "You know, with cotton candy, chocolate bananas, sauce\nsenbei (rice crackers)..."
+      "en": "They should have cotton candy, chocolate bananas, sauce senbei\n(rice crackers)..."
     },
     {
       "index": 11,
@@ -296,7 +296,7 @@
       ],
       "jp": "でも、\u0007y007n03学炎祭なんて初めて聞きました。",
       "en_original": "So why have we never heard of this before?",
-      "en": "But this is the first time I've ever heard of the\nShinobi Battle Royale."
+      "en": "But this is the first I've ever heard of a\nShinobi Battle Royale."
     },
     {
       "index": 13,
@@ -340,7 +340,7 @@
       ],
       "jp": "でも、なんでそんな決戦があるんですか？\r\n学校同士で潰し合う意味がわかりません。",
       "en_original": "But what's the point of it? Schools destroying each other?\nFor what?",
-      "en": "But why does a battle like that exist?\nI don't understand why schools have to destroy each other."
+      "en": "But why does a battle like that even exist?\nI don't understand why schools have to destroy one another."
     },
     {
       "index": 15,
@@ -384,7 +384,7 @@
       ],
       "jp": "まず、下忍、中忍、上忍、隠密……それから、\r\nええと……特上忍、最上忍、天上忍、極上忍……\r\nですね。",
       "en_original": "Yes. First of all, lesser shinobi, then acolyte shinobi,\ngreater shinobi, anointed shinobi, major shinobi, high\nshinobi, superior shinobi and elite shinobi...right?",
-      "en": "First come Genin (low), Chuunin (middle), Jounin (high),\nand Onmitsu (covert)... then Tokujounin (special),\nSaijounin (highest), Tenjounin (heavenly),\nand Gokujounin (supreme)... right?"
+      "en": "First come Genin (low), Chuunin (middle), Jounin (high), and\nOnmitsu (covert)... Then Tokujounin (special), Saijounin\n(highest), Tenjounin (heavenly), and Gokujounin (supreme)...\nright?"
     },
     {
       "index": 17,
@@ -406,7 +406,7 @@
       ],
       "jp": "あとは一般的に知られていないランクとして……餓忍、\r\n絶忍、轟忍、虚忍、影忍、殱忍、卍忍、朧忍、\r\n秘忍……。",
       "en_original": "Oh, and then the secret ranks...Ganin, Zetsunin, Gounin,\nKyonin, Kagenin, Sennin, Manjinin, Oboronin and Hinin...",
-      "en": "Then there are ranks rarely known to the public... Ganin,\nZetsunin, Gounin, Kyonin, Kagenin, Sennin, Manjinin,\nOboronin, and Hinin (literally Hunger, Severance, Roar,\nVoid, Shadow, Annihilation, Manji, Haze, and Secret)..."
+      "en": "Then there are ranks rarely known to the public... Ganin,\nZetsunin, Gounin, Kyonin, Kagenin, Sennin, Manjinin, Oboronin,\nand Hinin—Hunger, Severance, Roar, Void, Shadow, Annihilation,\nManji, Haze, and Secret..."
     },
     {
       "index": 18,
@@ -494,7 +494,7 @@
       ],
       "jp": "カグラだ。",
       "en_original": "It's called Kagura.",
-      "en": "It's called Kagura (the highest shinobi title)."
+      "en": "Kagura."
     },
     {
       "index": 22,
@@ -538,7 +538,7 @@
       ],
       "jp": "\u0007y007n03学炎祭はカグラを養成するために考案されたものだと\n言\rわれている。",
       "en_original": "It's said that the \u0007y007n21Shinobi Battle Royale was created to find\nand elevate Kagura.",
-      "en": "It's said that the \u0007y007n21Shinobi Battle Royale was devised to\ntrain Kagura."
+      "en": "It is said that the \u0007y007n21Shinobi Battle Royale was devised to\ntrain future Kagura."
     },
     {
       "index": 24,
@@ -560,7 +560,7 @@
       ],
       "jp": "……でも、月閃の人たちはカグラになることが目的って\r\nわけじゃなさそうだったけど。",
       "en_original": "...But do the Gessen students even want to be Kagura? I'm\nnot so sure that they do...",
-      "en": "...But becoming Kagura didn't seem to be the Gessen\nstudents' goal."
+      "en": "...But becoming Kagura didn't seem to be Gessen's goal."
     },
     {
       "index": 25,
@@ -582,7 +582,7 @@
       ],
       "jp": "そうだな。\r\nそもそも月閃は\u0007y009n02善忍を養成する学校だ。",
       "en_original": "Good question. For one thing, Gessen Academy only trains\n\u0007y009n12good shinobi.",
-      "en": "That's true. To begin with, Gessen is a school that trains\n\u0007y009n12good shinobi."
+      "en": "True. Gessen is, first and foremost, a school for training\n\u0007y009n12good shinobi."
     },
     {
       "index": 26,
@@ -604,7 +604,7 @@
       ],
       "jp": "同じ\u0007y009n02善忍を養成する\u0007y000n04半蔵学院に\u0007y007n03学炎祭を仕掛けてくる\n理\r由はない。",
       "en_original": "They have no good reason to declare a \u0007y007n14Shinobi Battle\n\u0007y007n06Royale on \u0007y000n22Hanzō National Academy, which trains \u0007y009n04good\n\u0007y009n07shinobi as well.",
-      "en": "They have no reason to declare a \u0007y007n14Shinobi Battle\n\u0007y007n06Royale on \u0007y000n22Hanzou National Academy, which also trains \u0007y009n04good\n\u0007y009n07shinobi."
+      "en": "They have no reason to declare a \u0007y007n14Shinobi Battle\n\u0007y007n06Royale against \u0007y000n22Hanzou National Academy, which also trains\n\u0007y009n04good \u0007y009n07shinobi."
     },
     {
       "index": 27,
@@ -670,7 +670,7 @@
       ],
       "jp": "学校を燃やされた側の生徒は、永久に忍の資格習得が\n不\r可能になる。",
       "en_original": "Incidentally, students of the losing school in this contest\ncan never train to become shinobi again in their lives.",
-      "en": "Students whose school is set on fire can never earn shinobi\nqualifications."
+      "en": "Any student whose school is burned down loses the right to ever\nqualify as a shinobi."
     },
     {
       "index": 30,
@@ -736,7 +736,7 @@
       ],
       "jp": "斑鳩、葛城。今は最終試験のことは忘れて、\n月閃を迎え撃ってくれ。",
       "en_original": "Ikaruga. Katsuragi. Forget about the final exam. Focus all\nyour efforts on preparing our defense against Gessen.",
-      "en": "Ikaruga, Katsuragi. Forget the final exam for now.\nRepel Gessen's attack."
+      "en": "Ikaruga, Katsuragi—forget the final exam for now and focus on\nrepelling Gessen."
     },
     {
       "index": 33,
@@ -890,7 +890,7 @@
       ],
       "jp": "大丈夫だよ！\r\nひばりちゃんだって強くなってるんだから！",
       "en_original": "It'll be all right, Hibari! You're way stronger than before!",
-      "en": "It'll be all right, Hibari-chan! You're way stronger than before!"
+      "en": "It'll be all right, Hibari-chan!\nYou've gotten stronger too!"
     },
     {
       "index": 40,
@@ -912,7 +912,7 @@
       ],
       "jp": "そうそう。\r\nどしーんとかまえてりゃいいんだって。",
       "en_original": "She's right. You just need be calm and make yourself\nready.",
-      "en": "Yeah, yeah. Just stay calm and stand your ground."
+      "en": "Exactly. Just keep your cool and stand your ground."
     },
     {
       "index": 41,
@@ -956,7 +956,7 @@
       ],
       "jp": "だから、ひばりはみんなを守りたい。\r\n守られてばかりじゃなくて守りたいの。",
       "en_original": "And I don't want you to have to protect me. Not this time.\nI wanna protect you for a change.",
-      "en": "That's why Hibari wants to protect everyone. She doesn't\nwant to be protected all the time; she wants to protect them."
+      "en": "That's why Hibari wants to protect everyone. She doesn't want\nto keep being protected—she wants to protect all of you."
     },
     {
       "index": 43,
@@ -978,7 +978,7 @@
       ],
       "jp": "でも、ひばりにはまだそんな力がなくて……。",
       "en_original": "I just wish I were strong enough for that...",
-      "en": "But Hibari isn't strong enough for that yet..."
+      "en": "But Hibari isn't strong enough to do that yet..."
     },
     {
       "index": 44,
@@ -1044,7 +1044,7 @@
       ],
       "jp": "急に体が……。",
       "en_original": "My body... I can't...",
-      "en": "All of a sudden, my body..."
+      "en": "My body suddenly..."
     },
     {
       "index": 47,
@@ -1088,7 +1088,7 @@
       ],
       "jp": "ど、どうなってんだよ！\r\nこれ！？",
       "en_original": "Wh-what am I doing to myself?!",
-      "en": "Wh-what's happening?!"
+      "en": "Wh-what's happening to us?!"
     },
     {
       "index": 49,
@@ -1132,7 +1132,7 @@
       ],
       "jp": "あれ？\r\nひばりちゃんだけは無事なの？",
       "en_original": "Hmm? You can still move?",
-      "en": "Huh? Is Hibari-chan the only one who's unharmed?"
+      "en": "Huh? Is Hibari-chan the only one unaffected?"
     },
     {
       "index": 51,
@@ -1242,7 +1242,7 @@
       ],
       "jp": "かつ姉、ごめん！\r\n体が誰かに操られてるみたいで！",
       "en_original": "I'm sorry! I'm not in control here!",
-      "en": "Katsu-nee, sorry!\nIt feels like someone is controlling my body!"
+      "en": "Katsu-nee, I'm sorry!\nIt feels like someone else is controlling my body!"
     },
     {
       "index": 56,
@@ -1264,7 +1264,7 @@
       ],
       "jp": "わ、わたくしもです！\r\nこのままでは飛燕でみなさんを攻撃して\nしまうかも……。",
       "en_original": "Me neither! No, Hien, listen to me. Don't hurt them!",
-      "en": "M-me too!\nAt this rate, I might attack everyone with Hien..."
+      "en": "M-me too!\nAt this rate, I may attack everyone with Hien..."
     },
     {
       "index": 57,
@@ -1308,7 +1308,7 @@
       ],
       "jp": "そうしないとこの術は解けないんだ。",
       "en_original": "It's the only way to break this Secret Ninja Art.",
-      "en": "It's the only way to break this technique."
+      "en": "Otherwise, this technique won't break."
     },
     {
       "index": 59,

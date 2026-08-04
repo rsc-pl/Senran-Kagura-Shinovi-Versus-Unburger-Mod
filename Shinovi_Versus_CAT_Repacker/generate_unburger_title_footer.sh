@@ -162,7 +162,11 @@ fi
 if [[ -n "$METADATA" ]]; then
   METADATA="$(realpath -m -- "$METADATA")"
   mkdir -p -- "$(dirname -- "$METADATA")"
-  python3 - "$METADATA" "$version" "$text" "$FONT_PATTERN" "$font_family" "$font_style" "$FONT_FILE" "$source_sha" "$output_sha" "$footer_offset" <<'PY'
+  font_report_path="$FONT_FILE"
+  if [[ "$FONT_FILE" == "$PROJECT_ROOT/"* ]]; then
+    font_report_path="${FONT_FILE#"$PROJECT_ROOT/"}"
+  fi
+  python3 - "$METADATA" "$version" "$text" "$FONT_PATTERN" "$font_family" "$font_style" "$font_report_path" "$source_sha" "$output_sha" "$footer_offset" <<'PY'
 import json, pathlib, sys
 path = pathlib.Path(sys.argv[1])
 data = {

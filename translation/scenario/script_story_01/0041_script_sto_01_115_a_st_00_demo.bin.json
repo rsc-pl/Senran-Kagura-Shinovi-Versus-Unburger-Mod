@@ -32,7 +32,7 @@
       ],
       "jp": "あははははー！\r\nひかげちゃんまてまてまてー！",
       "en_original": "Aha ha ha ha! Hikage, waity waitwaitwait!",
-      "en": "Aha ha ha ha! Hikage-chan, waity waitwaitwait!"
+      "en": "Aha ha ha ha! Hikage-chan, wait, wait, waaait!"
     },
     {
       "index": 1,
@@ -54,7 +54,7 @@
       ],
       "jp": "わしはまたんでー。\r\nすたこらさっさー。",
       "en_original": "No dice! I'm outta here!",
-      "en": "I'm not waiting! I'm outta here!"
+      "en": "I ain't waiting! I'm outta here!"
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "たあっち！\r\nつかまえたー！",
       "en_original": "Tag! You're it!",
-      "en": "Tag! You're it!"
+      "en": "Tag! Caught you!"
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "はぁはぁ……。\r\n鬼ごっこ楽しいね！",
       "en_original": "*pant* I love tag. How 'bout you?",
-      "en": "*pant* I love tag. How 'bout you?"
+      "en": "*pant* Tag is so much fun!"
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "なるほどなー。\r\n今のは鬼ごっこやったんやね。",
       "en_original": "...We were playing tag? Okay.",
-      "en": "...We were playing tag? Okay."
+      "en": "Oh, so that was tag."
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "なんやようわからんけど、\n追いかけられたから逃げてし\rもうたわ。",
       "en_original": "I had no idea. I just ran because you were chasing me.",
-      "en": "I had no idea. I just ran because you were chasing me."
+      "en": "Didn't really know what was going on.\nYou chased me, so I ran."
     },
     {
       "index": 6,
@@ -164,7 +164,7 @@
       ],
       "jp": "みのり、鬼ごっこ得意なんだよ！\r\nくろかげおじいちゃんにも褒められたんだ！",
       "en_original": "I'm the tag master! Grandpa Kurokage even said so!",
-      "en": "Minori's good at tag! Grandpa Kurokage even praised\nher for it!"
+      "en": "Minori's really good at tag! Grandpa Kurokage praised Minori\nfor it too!"
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "そうかー、美野里さんは足が速いもんな。\r\nちっこいのに大したもんや。",
       "en_original": "I see. Gotta say, you're fast. I'm surprised you can move\nlike that on those tiny little legs.",
-      "en": "I see. Minori-san is fast. That is impressive for someone so\nsmall."
+      "en": "I see. Minori-san sure is fast.\nPretty impressive for someone so small."
     },
     {
       "index": 8,
@@ -230,7 +230,7 @@
       ],
       "jp": "ようわからんけど別にええで。\r\n好きにしたらええやん。",
       "en_original": "I don't really get you, but sure, I guess. What do you want\nto play?",
-      "en": "I don't really get it, but sure. Do whatever you like."
+      "en": "Don't really get it, but sure. Do what you like."
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "じゃあ次はひかげちゃんが鬼ね。\r\nみのりをつかまえてー！",
       "en_original": "I wanna play...tag! And this time you're it! So come catch\nme!",
-      "en": "Then Hikage-chan is it next! Come catch Minori!"
+      "en": "Then you're it next, Hikage-chan! Come catch Minori!"
     },
     {
       "index": 11,
@@ -296,7 +296,7 @@
       ],
       "jp": "待て待て待てー。",
       "en_original": "I'm coming tooo geeet yooou...",
-      "en": "I'm coming tooo geeet yooou..."
+      "en": "Wait, wait, waaait."
     },
     {
       "index": 13,
@@ -318,7 +318,7 @@
       ],
       "jp": "はっ……！\r\nひかげちゃんストップストップ！",
       "en_original": "Oops...! Hikage, stop, stop!",
-      "en": "Oops...! Hikage-chan, stop, stop!"
+      "en": "Ah...! Hikage-chan, stop, stop!"
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "ん？\r\nどしたん？",
       "en_original": "Hmm? What's wrong?",
-      "en": "Hmm? What's wrong?"
+      "en": "Hm? What is it?"
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "みのり、戦わなくちゃいけないんだった！",
       "en_original": "I just remembered we're s'posed to fight!",
-      "en": "Minori just remembered she has to fight!"
+      "en": "Minori forgot we were supposed to fight!"
     },
     {
       "index": 16,
@@ -384,7 +384,7 @@
       ],
       "jp": "あっ、そうやったんか。",
       "en_original": "Oh, really?",
-      "en": "Oh, so that's what this was about."
+      "en": "Oh, so that is what this was about."
     },
     {
       "index": 17,
@@ -406,7 +406,7 @@
       ],
       "jp": "ほな戦おうか？",
       "en_original": "Did you want to fight now?",
-      "en": "Did you want to fight now?"
+      "en": "Then shall we fight?"
     },
     {
       "index": 18,
@@ -450,7 +450,7 @@
       ],
       "jp": "なんや、戦いたくないんか？",
       "en_original": "Huh? So you don't want to fight?",
-      "en": "Huh? So you don't want to fight?"
+      "en": "What, you don't wanna fight?"
     },
     {
       "index": 20,
@@ -472,7 +472,7 @@
       ],
       "jp": "みのりはもっと……ひかげちゃんと遊びたい。",
       "en_original": "Well...I want to play with you some more!",
-      "en": "Minori wants to play with Hikage-chan some more..."
+      "en": "Minori wants to play with Hikage-chan more..."
     },
     {
       "index": 21,
@@ -494,7 +494,7 @@
       ],
       "jp": "ほなら戦った後に遊べばええやん。",
       "en_original": "After the fight, then.",
-      "en": "After the fight, then."
+      "en": "Then we can play after the fight."
     },
     {
       "index": 22,
@@ -538,7 +538,7 @@
       ],
       "jp": "遊びたいなら遊べばええやん。\r\nなんか問題あるかのう？",
       "en_original": "Sure, if you want to. Does that sound all right?",
-      "en": "If you want to play, then play. Is there some kind of problem?"
+      "en": "If you wanna play, then play. What's the problem?"
     },
     {
       "index": 24,
@@ -560,7 +560,7 @@
       ],
       "jp": "ないない！\r\nじゃあ早く戦おう！",
       "en_original": "Sounds spiffy! Let's fight right now!",
-      "en": "No, no! Then let's hurry up and fight!"
+      "en": "None! Then let's hurry up and fight!"
     },
     {
       "index": 25,
@@ -582,7 +582,7 @@
       ],
       "jp": "ほないくで。",
       "en_original": "Get ready, then.",
-      "en": "Get ready, then."
+      "en": "All right, here I come."
     }
   ]
 }

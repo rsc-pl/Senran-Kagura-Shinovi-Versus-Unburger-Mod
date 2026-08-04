@@ -32,7 +32,7 @@
       ],
       "jp": "……斑鳩、だな。",
       "en_original": "...You are Ikaruga, are you not?",
-      "en": "...You are Ikaruga, are you not?"
+      "en": "...You are Ikaruga, correct?"
     },
     {
       "index": 1,
@@ -76,7 +76,7 @@
       ],
       "jp": "……。\r\n何をジロジロ見ている？",
       "en_original": "...What are you looking at?",
-      "en": "...What are you looking at?"
+      "en": "...Why are you staring at me?"
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "……以前どこかでお会いしてませんか？",
       "en_original": "...We've met before, haven't we?",
-      "en": "...We've met before, haven't we?"
+      "en": "...Have we met somewhere before?"
     },
     {
       "index": 4,
@@ -164,7 +164,7 @@
       ],
       "jp": "我に面識はない。\r\nお前とは今日がはじめましてだ。",
       "en_original": "I've never seen you. Today is the first time I've met you.",
-      "en": "I've never seen you. Today is the first time I've met you."
+      "en": "I do not know you. Today is the first time we have met."
     },
     {
       "index": 7,
@@ -230,7 +230,7 @@
       ],
       "jp": "……あっ！\r\n思い出しました！",
       "en_original": "...Aha! I remember!",
-      "en": "...Aha! I remember!"
+      "en": "...Ah! I remember now!"
     },
     {
       "index": 10,
@@ -274,7 +274,7 @@
       ],
       "jp": "財閥の交流パーティーでおみかけしたんです！\r\n綺麗なドレスなのにそのお面をかぶってて……。",
       "en_original": "At that company ball! You were wearing this beautiful\ndress, and that...ogre mask.",
-      "en": "I saw you at a zaibatsu social party! You wore a beautiful\ndress, but kept that mask on..."
+      "en": "I saw you at a zaibatsu social gathering! You wore a beautiful\ndress, but you still had that mask on..."
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "そんな者はどこにでもいる。",
       "en_original": "There are plenty of people who wear them.",
-      "en": "There are plenty of people who wear them."
+      "en": "You can find people like that anywhere."
     },
     {
       "index": 13,
@@ -340,7 +340,7 @@
       ],
       "jp": "どんなパーティーでもお面をはずさない\n伝説のご令嬢……。",
       "en_original": "The corporate princess who never takes her mask off,\never...",
-      "en": "The legendary heiress who never takes off her mask,\neven at parties..."
+      "en": "The legendary heiress who never takes off her mask, no matter\nwhat kind of party she attends..."
     },
     {
       "index": 15,
@@ -406,7 +406,7 @@
       ],
       "jp": "確か大狼財閥のご令嬢だったと思います。\r\nそうですよね？",
       "en_original": "You're the daughter of the Tairō family corporation, yes?",
-      "en": "You're the heiress of the Tairou Zaibatsu, correct?"
+      "en": "I believe you are the heiress of the Tairou Zaibatsu. Is that\ncorrect?"
     },
     {
       "index": 18,
@@ -494,7 +494,7 @@
       ],
       "jp": "最後にはシャンパンタワーに突っ込んで、\nお尻が丸見え\rになった大狼財閥のご令嬢……。",
       "en_original": "Then you crashed into a champagne tower, flipped upside-\ndown, and exposed your rear!",
-      "en": "The heiress of the Tairou Zaibatsu who crashed into the\nchampagne tower and exposed her rear..."
+      "en": "Then you crashed into a champagne tower and exposed your\nrear..."
     },
     {
       "index": 22,
@@ -538,7 +538,7 @@
       ],
       "jp": "や、やめろ。\r\n思い出したくもない。",
       "en_original": "Enough! I'd rather not remember...",
-      "en": "Enough! I'd rather not remember..."
+      "en": "S-stop. I do not even want to remember it."
     },
     {
       "index": 24,
@@ -582,7 +582,7 @@
       ],
       "jp": "今のは違う。",
       "en_original": "I was thinking of something else.",
-      "en": "That was different."
+      "en": "That was not what I meant."
     },
     {
       "index": 26,
@@ -626,7 +626,7 @@
       ],
       "jp": "さ、させぬぞ！",
       "en_original": "You...will...NOT!",
-      "en": "You...will...NOT!"
+      "en": "I-I won't allow it!"
     }
   ]
 }

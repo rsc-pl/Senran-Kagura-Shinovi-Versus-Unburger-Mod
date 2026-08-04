@@ -54,7 +54,7 @@
       ],
       "jp": "いえ、帰ります。\r\nわたしは帰ります。",
       "en_original": "N-no, I have to go home... I definitely have to go home.",
-      "en": "No... I'm going home.\nI'm going home."
+      "en": "No. I'm going home.\nI'm going home now."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "だめだよー！！\r\nまだカエルさんも鳴いてないのに帰っちゃだめ！",
       "en_original": "Nuh-uh! I didn't hear any froggies croak to tell you it's\ntime to hop away!",
-      "en": "No! The frogs haven't even croaked yet, so you can't go\nhome!"
+      "en": "Nooo!\nThe frogs haven't even started croaking yet! You can't go home!"
     },
     {
       "index": 3,
@@ -120,7 +120,7 @@
       ],
       "jp": "あっ！　カエルさんのモノマネ？\r\nみのりもやるー！",
       "en_original": "Oh, you're playing froggie? I wanna play!",
-      "en": "Oh! Are you imitating a frog?\nMinori will do it too!"
+      "en": "Oh! Was that a frog impression?\nMinori wants to try too!"
     },
     {
       "index": 5,
@@ -164,7 +164,7 @@
       ],
       "jp": "あはははははー！",
       "en_original": "Hee hee hee!",
-      "en": "Hee hee hee!"
+      "en": "Ahahahahaha!"
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "あはは……お上手ですね。\r\nでは、帰ります。",
       "en_original": "Ha ha... You're quite good. Now then, I'll be on my way.",
-      "en": "Ha ha... You're quite good. Now then, I'll be on my way."
+      "en": "Ha ha... You're very good.\nWell then, I'll be going home."
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "だめだって！\r\nまだ遊ぶの！",
       "en_original": "No, you can't go home! You still need to play with me!",
-      "en": "No, you can't go home! You still need to play with me!"
+      "en": "I said no!\nWe're still playing!"
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "わたしはただ帰りたいだけなのに……。\r\nべべたん、どうしよう？",
       "en_original": "I really want to go... What should I do, Bebeby?",
-      "en": "I really want to go... What should I do, Bebe-tan?"
+      "en": "All I want is to go home...\nWhat should I do, Bebe-tan?"
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "あっ！　クマさんだー！\r\nかっわいいー！",
       "en_original": "Ah! It's a bear! He's cute!",
-      "en": "Ah! It's a bear! He's cute!"
+      "en": "Oh! A bear!\nSo cuuute!"
     },
     {
       "index": 11,
@@ -274,7 +274,7 @@
       ],
       "jp": "みのりもぬいぐるみいっぱい持ってるんだ！\r\nだから一緒に遊ぼ？",
       "en_original": "I have a lot of stuffed toys too! So let's play, okay?",
-      "en": "Minori has lots of stuffed toys too! So let's play, okay?"
+      "en": "Minori has lots of stuffed animals too!\nSo let's play together!"
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "……ぬいぐるみ好きなんですか？\r\nそれなら……少しくらいなら……。",
       "en_original": "...You like stuffed animals? Then...maybe just a bit...",
-      "en": "...You like stuffed animals? Then...maybe just a bit..."
+      "en": "...You like stuffed animals?\nIn that case... I suppose I can stay a little..."
     },
     {
       "index": 13,
@@ -318,7 +318,7 @@
       ],
       "jp": "やったー！\r\nじゃあクマさんが悪者ね！",
       "en_original": "Yaaaay! Okay, your bear is gonna be the bad guy!",
-      "en": "Yaaaay! Okay, your bear is gonna be the bad guy!"
+      "en": "Yaaay!\nThen the bear gets to be the bad guy!"
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "みのりのお姫様がクマさんをやっつけるの！\r\n毛とか全部ひんむいちゃうの！",
       "en_original": "And my princess doll is gonna beat him up and rip off all\nhis fur!",
-      "en": "Minori's princess doll is gonna beat him up and rip off\nall his fur!"
+      "en": "Minori's princess will beat the bear up!\nShe'll strip off every last bit of fur!"
     },
     {
       "index": 15,
@@ -384,7 +384,7 @@
       ],
       "jp": "だったらダメ！\r\nべべたんには触れさせない！",
       "en_original": "No way! Don't you touch my Bebeby!",
-      "en": "No way! Don't you touch my Bebe-tan!"
+      "en": "Then no!\nI won't let you touch Bebe-tan!"
     },
     {
       "index": 17,
@@ -406,7 +406,7 @@
       ],
       "jp": "もー、わがままなんだから！\r\nだったら、人形遊びは終わり！",
       "en_original": "Argh, you're so selfish! Fine, no more playing dolls!",
-      "en": "Geez, you're so selfish!\nFine, we're done playing with dolls!"
+      "en": "Geez, you're so selfish!\nFine, no more playing with dolls!"
     },
     {
       "index": 18,
@@ -428,7 +428,7 @@
       ],
       "jp": "今度はプロレスごっこだよー！",
       "en_original": "We're gonna play pro-wrestlers instead!",
-      "en": "We're gonna play pro-wrestlers instead!"
+      "en": "Now we're playing pro wrestling!"
     }
   ]
 }

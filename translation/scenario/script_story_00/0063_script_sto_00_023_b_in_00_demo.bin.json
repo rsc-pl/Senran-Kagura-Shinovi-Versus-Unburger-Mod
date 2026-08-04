@@ -76,7 +76,7 @@
       ],
       "jp": "……どうして？\r\n……いくら攻めても倒せない。",
       "en_original": "...Why? ...No matter how much I attack, she keeps getting\nback up.",
-      "en": "...Why? ...No matter how much I attack, she keeps getting\nback up."
+      "en": "...Why? No matter how many times I strike her,\nshe won't go down."
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "戦う意思が折れぬ限り、私に敗北の文字はなし！",
       "en_original": "As long as I have my conviction, the word 'defeat' means\nnothing to me!",
-      "en": "As long as I have my conviction, the word 'defeat' means\nnothing to me!"
+      "en": "As long as my will to fight remains unbroken,\nI cannot be defeated!"
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "おじい様のために忍の世界を統一する！\r\nそれまで私は負けられません！",
       "en_original": "I WILL unify the world of shinobi! Until then, I cannot lose!",
-      "en": "I will unite the shinobi world for Grandfather!\nI cannot lose until I do!"
+      "en": "I will unite the shinobi world for Grandfather!\nUntil I do, I cannot afford to lose!"
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "やっぱ、雪泉ちんだな。",
       "en_original": "Just as I thought, Yu-and-mi.",
-      "en": "Just as I thought, Yumi-chin."
+      "en": "That's Yumi-chin for you."
     },
     {
       "index": 6,
@@ -186,7 +186,7 @@
       ],
       "jp": "雪泉ちんだけは絶対に心が折れないって思ってた。",
       "en_original": "You've got that unbending will thingy going on, as always.",
-      "en": "I thought Yumi-chin's spirit would never break."
+      "en": "I knew Yumi-chin's spirit would never break."
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "あたしはダメだった。\r\n心が折れて負けちゃった。",
       "en_original": "You're, like, way tougher than me. I totally gave up back\nthere. ",
-      "en": "I couldn't do it. My spirit broke, and I lost."
+      "en": "But mine did. I lost because I gave up."
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "四季さんは気にしないでいい。\r\nあなたの代わりに私が最後まで戦い抜きます。",
       "en_original": "Not to worry, Shiki. I shall win for all of us.",
-      "en": "Not to worry, Shiki-san. I shall win for all of us."
+      "en": "Do not worry about it, Shiki-san.\nI will fight to the very end in your place."
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "さすがはみんなのリーダーだね。",
       "en_original": "That's our big sis!",
-      "en": "That's our leader for you!"
+      "en": "That's our leader!"
     },
     {
       "index": 11,
@@ -296,7 +296,7 @@
       ],
       "jp": "……正直、わしは何が正しいのか\nわからなくなってしまいました。",
       "en_original": "...Honestly, I don't know what's right anymore.",
-      "en": "...Honestly, I don't know what's right anymore."
+      "en": "...Honestly, I no longer know what is right."
     },
     {
       "index": 13,
@@ -340,7 +340,7 @@
       ],
       "jp": "だから、この勝負、雪泉に全て預けます。",
       "en_original": "So, we're leaving it all up to you.",
-      "en": "So we entrust this entire battle to Yumi."
+      "en": "So we are entrusting this battle entirely to you, Yumi."
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "さあ、我らの力を使って！",
       "en_original": "Now, use our power!",
-      "en": "Now, use our power!"
+      "en": "Now, take our strength!"
     },
     {
       "index": 16,
@@ -406,7 +406,7 @@
       ],
       "jp": "……みのりたちの思いを受け取って！",
       "en_original": "...Take all our dreams with you!",
-      "en": "...Take all of Minori and the others' feelings with you!"
+      "en": "...Take Minori's feelings—and everyone else's—with you!"
     },
     {
       "index": 18,
@@ -428,7 +428,7 @@
       ],
       "jp": "雪泉ちんにこの勝負まかせた！",
       "en_original": "Putting everything on you, Yumi!",
-      "en": "Putting everything on you, Yumi-chin!"
+      "en": "We're leaving this battle to you, Yumi-chin!"
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "雪泉の出す結果に、わしらはついていきます。",
       "en_original": "Whatever happens, we'll follow you.",
-      "en": "We'll follow whatever result you bring us."
+      "en": "Whatever answer you reach, we'll follow you."
     },
     {
       "index": 20,
@@ -516,7 +516,7 @@
       ],
       "jp": "わかりました。\r\nあなたたちの力を貸してもらいます！",
       "en_original": "Understood. I'll gladly borrow your power!",
-      "en": "Understood. I'll gladly borrow your power!"
+      "en": "Understood. Then lend me your strength!"
     },
     {
       "index": 23,
@@ -538,7 +538,7 @@
       ],
       "jp": "……全てはおじい様のため！\r\nおじい様に受けた恩を返すため！",
       "en_original": "...To repay all that we owe our grandfather!",
-      "en": "...Everything is for Grandfather!\nTo repay all that he has done for us!"
+      "en": "...Everything is for Grandfather!\nTo repay the kindness he has shown us!"
     },
     {
       "index": 24,
@@ -560,7 +560,7 @@
       ],
       "jp": "そのためなら、この命、惜しくはない！",
       "en_original": "Even if it costs my life!",
-      "en": "Even if it costs my life!"
+      "en": "For that, I would gladly give my life!"
     },
     {
       "index": 25,
@@ -648,7 +648,7 @@
       ],
       "jp": "怒りも哀しみも、喜びも楽しみも１つに。\r\n私たちの理想の証明のため……。",
       "en_original": "I unseal everything... Anger, sorrow, pleasure, joy... To\nforge his world!",
-      "en": "Anger and sorrow, joy and pleasure, all become one.\nTo prove our ideal..."
+      "en": "Anger, sorrow, joy, and happiness—all as one.\nTo prove our ideal..."
     },
     {
       "index": 29,
@@ -670,7 +670,7 @@
       ],
       "jp": "飛鳥！\r\n私は負けられない！",
       "en_original": "Asuka! I cannot lose! I cannot falter!",
-      "en": "Asuka! I cannot lose! I cannot falter!"
+      "en": "Asuka! I cannot lose!"
     },
     {
       "index": 30,
@@ -692,7 +692,7 @@
       ],
       "jp": "忍の世界を統べるまでは！",
       "en_original": "Until we stand united!",
-      "en": "Until I rule the shinobi world!"
+      "en": "Not until I have united the shinobi world!"
     },
     {
       "index": 31,
@@ -714,7 +714,7 @@
       ],
       "jp": "あ、ああ……。\r\nものすごい力が雪泉ちゃんに……。",
       "en_original": "S-so much power is coming from Yumi...",
-      "en": "S-so much power is coming from Yumi-chan..."
+      "en": "S-so much power is pouring into Yumi-chan..."
     },
     {
       "index": 32,
@@ -736,7 +736,7 @@
       ],
       "jp": "飛鳥さん！　弱気になってはいけません！",
       "en_original": "Asuka! You cannot be discouraged!",
-      "en": "Asuka-san! You cannot be discouraged!"
+      "en": "Asuka-san! You must not lose heart!"
     },
     {
       "index": 33,
@@ -802,7 +802,7 @@
       ],
       "jp": "ここまできたんだ！\r\n負けたらモミモミじゃすまないぜ！",
       "en_original": "We've come too far to back down. You lose now, and I\nWILL kick your ass and make you like it!",
-      "en": "We've come this far! If you lose now,\nyou won't get off with just a little groping!"
+      "en": "We've come this far! Lose now, and a little groping\nwill be the least of your worries!"
     },
     {
       "index": 36,
@@ -868,7 +868,7 @@
       ],
       "jp": "だから、月閃のみんなを救ってあげて！\r\nそれができるのは飛鳥ちゃんだけだよ！",
       "en_original": "So please save them! You're the only one who can do it!",
-      "en": "So please save everyone from Gessen! Asuka-chan is the only one\nwho can do it!"
+      "en": "So please save them! You're the only one who can, Asuka-chan!"
     },
     {
       "index": 39,
@@ -912,7 +912,7 @@
       ],
       "jp": "わかった！\r\nみんなの秘伝忍法書の力を借りるよ！",
       "en_original": "All right! I'll borrow the power of the Scrolls!",
-      "en": "All right! I'll borrow the power of the Scrolls!"
+      "en": "All right! I'll borrow everyone's strength through the Scrolls!"
     },
     {
       "index": 41,
@@ -956,7 +956,7 @@
       ],
       "jp": "面白い！\r\nこれで力は五分と五分！",
       "en_original": "Well, now! Equally strong, are we?",
-      "en": "Well, now! Equally strong, are we?"
+      "en": "Interesting! Now our strength is evenly matched!"
     },
     {
       "index": 43,
@@ -978,7 +978,7 @@
       ],
       "jp": "勝負を決めるのは想いの強さです！",
       "en_original": "Let us settle this battle with the strength of our wills!",
-      "en": "Let us settle this battle with the strength of our wills!"
+      "en": "Then the strength of our convictions will decide this!"
     },
     {
       "index": 44,
@@ -1000,7 +1000,7 @@
       ],
       "jp": "いくよ！　雪泉ちゃん！\r\n想いの強さなら、私も負けない！",
       "en_original": "Here I come, Yumi! If it's a battle of wills, I can't lose!",
-      "en": "Here I come, Yumi-chan! If it's a battle of wills, I can't lose!"
+      "en": "Here I come, Yumi-chan! When it comes to conviction,\nI won't lose either!"
     },
     {
       "index": 45,

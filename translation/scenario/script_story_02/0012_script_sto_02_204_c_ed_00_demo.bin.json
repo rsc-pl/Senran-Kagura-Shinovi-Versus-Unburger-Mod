@@ -32,7 +32,7 @@
       ],
       "jp": "はい。勝ちました～。\r\nこれでテストには絶対合格ですね。",
       "en_original": "Yay! I won. That should be a guaranteed pass.",
-      "en": "Yay! I won. That should be a guaranteed pass."
+      "en": "Yay, I won~! That means I'm guaranteed to pass the test."
     },
     {
       "index": 1,
@@ -76,7 +76,7 @@
       ],
       "jp": "じゃあ、これで両奈ちゃんも仲間だね～。\r\nみんな、絶対仲良くしてね～。",
       "en_original": "So I'm on the team too, right? It'll be nice to work with\nALL of you.",
-      "en": "So Ryouna-chan is on the team too, right? Everyone, let's all\nget along~."
+      "en": "So Ryouna-chan is one of you now~. Everyone, let's make sure\nwe all get along~."
     },
     {
       "index": 3,
@@ -120,7 +120,7 @@
       ],
       "jp": "なんだか納得できないけど、これでメンバーは５人だ。\r\n戦力は揃ってきたみたいだね。",
       "en_original": "Well, that does make it five. At least we don't have to go\nlooking for MORE freaks.",
-      "en": "I'm not entirely convinced, but that makes five members. It looks like our forces are finally assembled."
+      "en": "I'm still not entirely convinced, but that makes five of us.\nLooks like we've got a full fighting force now."
     },
     {
       "index": 5,
@@ -186,7 +186,7 @@
       ],
       "jp": "だって、あなたと雅緋って、\n飼い犬と飼い主の関係にしか見えないから。",
       "en_original": "Why? It's true. You're just Miyabi's attack dog, and she\nknows it.",
-      "en": "Because you and Miyabi look exactly like a pet dog and her owner."
+      "en": "Because you and Miyabi look like nothing more than a dog and\nher owner."
     },
     {
       "index": 8,
@@ -230,7 +230,7 @@
       ],
       "jp": "幼なじみ？",
       "en_original": "Oh, really?",
-      "en": "Oh, really?"
+      "en": "Childhood friends?"
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "そうだ！\r\nお互いに両親が忍で、子供の頃からよく遊んでいた！",
       "en_original": "Yeah! We both had shinobi parents. We used to play\ntogether every day!",
-      "en": "That's right! Both our parents were shinobi, and we often played together as children!"
+      "en": "That's right! Both our parents were shinobi, so we played\ntogether all the time as kids!"
     },
     {
       "index": 11,
@@ -318,7 +318,7 @@
       ],
       "jp": "わっ？\r\nな、何、あなた？",
       "en_original": "Whoa?! What the...?",
-      "en": "Whoa?! What the...?"
+      "en": "Wha?! W-who are you?"
     },
     {
       "index": 14,
@@ -362,7 +362,7 @@
       ],
       "jp": "そいつは紫。私たちの仲間だ。",
       "en_original": "Meet Murasaki. She's on our team.",
-      "en": "Meet Murasaki. She's on our team."
+      "en": "That's Murasaki. She's one of us."
     },
     {
       "index": 16,
@@ -406,7 +406,7 @@
       ],
       "jp": "よろしくね、紫ちゃん。\r\nおっぱい見たいなら見せてあげるよ。",
       "en_original": "Nice to meet you, Murasaki. Do you like boobs? I'll show\nyou mine!",
-      "en": "Nice to meet you, Murasaki-chan. Do you like boobs? I'll show\nyou mine!"
+      "en": "Nice to meet you, Murasaki-chan. If you want to see my boobs,\nI'll show you~."
     },
     {
       "index": 18,
@@ -428,7 +428,7 @@
       ],
       "jp": "えっ？　ええっ？\r\nけ、け、け、け、結構です。",
       "en_original": "Wha? What? I-I-I... No, thanks...",
-      "en": "Wha? What? I-I-I... No, thanks..."
+      "en": "Wha? Whaaat? N-n-n-no, thank you!"
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "そんな遠慮しないで、ほれ、ほれ、ほれ、ほれ～。",
       "en_original": "Don't be shy. See, see, see, see...",
-      "en": "Don't be shy. See, see, see, see..."
+      "en": "Don't be so shy. Here, here, here, here~."
     },
     {
       "index": 20,
@@ -516,7 +516,7 @@
       ],
       "jp": "……雅緋。\r\n本当にいいのか？　この５人のメンバーで。",
       "en_original": "...Miyabi. You're sure you want THIS PARTICULAR team?",
-      "en": "...Miyabi. Are you really sure about these five members?"
+      "en": "...Miyabi. Are you really sure about this five-person team?"
     },
     {
       "index": 23,
@@ -538,7 +538,7 @@
       ],
       "jp": "ああ。\r\n実力が確かなら性格などなんでもいい。",
       "en_original": "We only need their skills. Their...quirks are irrelevant.",
-      "en": "We only need their skills. Their...quirks are irrelevant."
+      "en": "If their skills are sound, their personalities don't matter."
     },
     {
       "index": 24,
@@ -582,7 +582,7 @@
       ],
       "jp": "それじゃ、とりあえずどこから手をつける？",
       "en_original": "So where do you want to start?",
-      "en": "So where do you want to start?"
+      "en": "So where do we start?"
     },
     {
       "index": 26,
@@ -604,7 +604,7 @@
       ],
       "jp": "まだ抜忍の足取りが掴めていない以上、\n先に半蔵の連中に借りを返すことにしよう。",
       "en_original": "Well, we have yet to find any leads on the renegades.\nSuppose we pay Hanzō a visit first?",
-      "en": "Well, we have yet to find any leads on the renegades.\nSuppose we pay Hanzou a visit first?"
+      "en": "Until we find a lead on the nukenin, we'll settle our score\nwith Hanzou first."
     },
     {
       "index": 27,
@@ -626,7 +626,7 @@
       ],
       "jp": "確かに。\r\n校舎の城を失ったのも、元はといえば半蔵のせいだしね。",
       "en_original": "Yeah! Hanzō's the reason we lost our castle.",
-      "en": "Yeah! Hanzou's the reason we lost our castle."
+      "en": "True. Hanzou is the reason we lost our castle in the first\nplace."
     },
     {
       "index": 28,
@@ -714,7 +714,7 @@
       ],
       "jp": "はいはい。",
       "en_original": "Sure, sounds good.",
-      "en": "Sure, sounds good."
+      "en": "Yeah, yeah."
     },
     {
       "index": 32,
@@ -758,7 +758,7 @@
       ],
       "jp": "なんなの。これ。\r\n転入生２人の匂い……これって……。",
       "en_original": "What's...this? The scent of these two transfer\nstudents...is...",
-      "en": "What's...this? The scent of these two transfer\nstudents...is..."
+      "en": "What...is this? Those two transfer students' scent...\nThis is..."
     }
   ]
 }

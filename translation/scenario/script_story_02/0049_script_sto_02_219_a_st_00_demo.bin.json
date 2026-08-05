@@ -76,7 +76,7 @@
       ],
       "jp": "お前の最終目標はなんだ。",
       "en_original": "Question: What's your end goal?",
-      "en": "What is your ultimate goal?"
+      "en": "What is your final goal?"
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "どうして、そんな話を？\r\n今は戦いに集中したいのですが。",
       "en_original": "What's this, all of a sudden? I have a battle straight ahead,\nif you wouldn't mind...",
-      "en": "What's this, all of a sudden? I have a battle straight ahead,\nif you wouldn't mind..."
+      "en": "Why are you asking me that now?\nI'd like to focus on the battle ahead."
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "カグラとなって\u0007y011n02妖魔を倒す……\nそれが最終目標か？",
       "en_original": "To become a Kagura and defeat \u0007y011n04yōma... Is that it?",
-      "en": "To become a Kagura and defeat \u0007y011n04Youma... Is that it?"
+      "en": "To become a Kagura and defeat \u0007y011n04Youma...\nIs that your final goal?"
     },
     {
       "index": 5,
@@ -186,7 +186,7 @@
       ],
       "jp": "どういう意味です？",
       "en_original": "Excuse me?",
-      "en": "Excuse me?"
+      "en": "What do you mean?"
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "お前は\u0007y011n02妖魔をわかっていない。",
       "en_original": "You think you understand \u0007y011n04yōma, but you don't.",
-      "en": "You think you understand \u0007y011n04Youma, but you don't."
+      "en": "You don't understand \u0007y011n04Youma."
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "いくら鈴音先生でも言っていいことと\n悪いことがある。",
       "en_original": "...I'm sorry, Master Suzune, but even you don't have the\nright to say that. Not to me.",
-      "en": "There are some things even you shouldn't say, Suzune-sensei."
+      "en": "Even you can go too far, Suzune-sensei."
     },
     {
       "index": 10,
@@ -274,7 +274,7 @@
       ],
       "jp": "これでも\u0007y011n02妖魔のことは普通の忍よりは\n知っているつもりだ。",
       "en_original": "No shinobi on my level knows more about \u0007y011n04yōma than I do.",
-      "en": "I believe I know more about \u0007y011n04Youma than an ordinary shinobi."
+      "en": "Even so, I know more about \u0007y011n04Youma than most shinobi."
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "それは\u0007y011n02妖魔を見たというだけにすぎない。",
       "en_original": "Yes. You've seen them. That doesn't make you an expert.",
-      "en": "That only means you've seen one."
+      "en": "All you've done is see one."
     },
     {
       "index": 13,
@@ -318,7 +318,7 @@
       ],
       "jp": "私のように戦った者からすれば、\n見ただけなど何も知らないと同じだ。",
       "en_original": "In fact, it barely puts you above the ignorant masses, and\nthis is coming from someone who's fought them before.",
-      "en": "To someone like me, who has fought them,\nmerely seeing one is the same as knowing nothing."
+      "en": "To someone like me, who's fought them,\nmerely seeing one means you know nothing."
     },
     {
       "index": 14,
@@ -362,7 +362,7 @@
       ],
       "jp": "\u0007y011n02妖魔と戦ったことがあるのですか！？",
       "en_original": "You've fought against \u0007y011n04yōma?!",
-      "en": "You've fought against \u0007y011n04Youma?!"
+      "en": "You've fought \u0007y011n04Youma?!"
     },
     {
       "index": 16,
@@ -406,7 +406,7 @@
       ],
       "jp": "……その話、詳しく聞かせてもらえませんか？",
       "en_original": "...Then would you tell me what you know?",
-      "en": "...Then would you tell me what you know?"
+      "en": "...Then please, tell me what happened."
     },
     {
       "index": 18,
@@ -428,7 +428,7 @@
       ],
       "jp": "ああ。\r\nそのために私はここにきたんだ。",
       "en_original": "Of course. That's why I'm here.",
-      "en": "Of course. That's why I'm here."
+      "en": "That's why I came."
     }
   ]
 }

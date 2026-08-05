@@ -54,7 +54,7 @@
       ],
       "jp": "葛城はわしのもんや。",
       "en_original": "Katsuragi. She's mine.",
-      "en": "Katsuragi. She's mine."
+      "en": "Katsuragi is mine."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "ほう。\r\nずいぶんと仲が良いみたいですね。",
       "en_original": "Oh, I see. You two must be close, then.",
-      "en": "Oh, I see. You two must be close, then."
+      "en": "Oh? You two seem rather close."
     },
     {
       "index": 3,
@@ -120,7 +120,7 @@
       ],
       "jp": "葛城はわしのもんやけど、わしは葛城のもんやないで。\r\nわしが葛城のもんやったら好き放題されるからな。",
       "en_original": "Katsuragi's mine, but I'm not hers. If I were, she'd probably\ndo all sorts of stuff to me.",
-      "en": "Katsuragi's mine, but I'm not hers. If I were, she'd probably\ndo all sorts of stuff to me."
+      "en": "Katsuragi's mine, but I'm not hers. If I belonged to her, she'd do\nwhatever she wanted with me."
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "ということは、葛城ももしかしたらわしのもんやないん\r\nかもしれん。",
       "en_original": "But I guess...that means Katsuragi's not really mine either,\ncome to think of it.",
-      "en": "But I guess...that means Katsuragi's not really mine either,\ncome to think of it."
+      "en": "Then again, maybe Katsuragi isn't mine either."
     },
     {
       "index": 6,
@@ -252,7 +252,7 @@
       ],
       "jp": "なんやじゃないでしょう。\r\nそれで、どうしようというのですか？",
       "en_original": "Don't \"what's up\" me. I'm asking you what you want.",
-      "en": "Don't \"what's up\" me. I'm asking you what you want."
+      "en": "Don't 'what's up' me. What do you intend to do?"
     },
     {
       "index": 11,
@@ -274,7 +274,7 @@
       ],
       "jp": "何が？",
       "en_original": "What I...want?",
-      "en": "What I...want?"
+      "en": "About what?"
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "だからこれからどうするのかと聞いているのです。",
       "en_original": "I'm asking you what you want to do.",
-      "en": "I'm asking you what you want to do."
+      "en": "I am asking what you plan to do now."
     },
     {
       "index": 13,
@@ -318,7 +318,7 @@
       ],
       "jp": "ああそうやね。\r\nとりあえず葛城とはもう１回戦ってみたいと思っとる\r\nよ。",
       "en_original": "Oh, that. I just want to fight Katsuragi one more time.",
-      "en": "Oh, that. I just want to fight Katsuragi one more time."
+      "en": "Oh, that.\nFor now, I want to fight Katsuragi one more time."
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "違います。\r\n今です。",
       "en_original": "No, I mean HERE. Right now.",
-      "en": "No, I mean HERE. Right now."
+      "en": "That is not what I mean.\nI mean now."
     },
     {
       "index": 15,
@@ -428,7 +428,7 @@
       ],
       "jp": "では相手になりましょう。",
       "en_original": "Then I'll be your opponent.",
-      "en": "Then I'll be your opponent."
+      "en": "Then I shall be your opponent."
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "そうか。",
       "en_original": "Is that so?",
-      "en": "Is that so?"
+      "en": "All right."
     },
     {
       "index": 20,
@@ -516,7 +516,7 @@
       ],
       "jp": "……始めますよ？",
       "en_original": "...Are...you ready?",
-      "en": "...Are...you ready?"
+      "en": "...Shall we begin?"
     },
     {
       "index": 23,
@@ -538,7 +538,7 @@
       ],
       "jp": "何を？",
       "en_original": "Ready for what?",
-      "en": "Ready for what?"
+      "en": "Begin what?"
     },
     {
       "index": 24,
@@ -560,7 +560,7 @@
       ],
       "jp": "……ふざけているのですか？",
       "en_original": "...What, are you mocking me now?!",
-      "en": "...What, are you mocking me now?!"
+      "en": "...Are you making fun of me?"
     },
     {
       "index": 25,
@@ -604,7 +604,7 @@
       ],
       "jp": "きちんと会話をしてください！\r\nいくら敵同士とはいえ失礼ですよ！",
       "en_original": "Pay attention! Enemies or no, we're talkin' here!",
-      "en": "Please have a proper conversation!\nEven if we are enemies, that's rude!"
+      "en": "Please have a proper conversation!\nEnemies or not, this is rude!"
     },
     {
       "index": 27,
@@ -626,7 +626,7 @@
       ],
       "jp": "会話やったら今してるやん。",
       "en_original": "I'm not tuning you out, you know. We're having a\nconversation.",
-      "en": "I'm not tuning you out, you know. We're having a\nconversation."
+      "en": "But we are talking right now."
     },
     {
       "index": 28,
@@ -648,7 +648,7 @@
       ],
       "jp": "し、してますけど！\r\n全然キャッチボールになっていません。",
       "en_original": "So you say, but we ain't exactly playing catchball here!",
-      "en": "W-we are talking!\nBut this conversation isn't exactly a game of catch."
+      "en": "W-we are, but this is not a game of catch at all!"
     },
     {
       "index": 29,
@@ -692,7 +692,7 @@
       ],
       "jp": "……もういいです。\r\nどうやら話が通じる相手ではないようですね。",
       "en_original": "...I give up. This is impossible. YOU'RE impossible.",
-      "en": "...Enough.\nIt seems you're not someone I can reason with."
+      "en": "...Enough.\nIt seems there is no getting through to you."
     },
     {
       "index": 31,
@@ -714,7 +714,7 @@
       ],
       "jp": "割とそう言われるな。\r\nなんでかはわからんけど。",
       "en_original": "That's that, then. It's not like I can understand what you're\nsaying, anyway.",
-      "en": "People tell me that fairly often.\nI don't know why, though."
+      "en": "People tell me that fairly often.\nNot sure why, though."
     },
     {
       "index": 32,
@@ -736,7 +736,7 @@
       ],
       "jp": "もう気にする必要もないですよ。\r\n話などできなくなるくらいぶちのめしてやるけーのー。",
       "en_original": "Not that it matters. When I'm through with you, that\nmouth of yours is gonna be nice 'n' shut for good!",
-      "en": "It doesn't matter anymore.\nI'll beat you so badly you won't be able to talk."
+      "en": "No need to worry about it anymore. I'll beat you so badly you won't be able to talk."
     },
     {
       "index": 33,
@@ -758,7 +758,7 @@
       ],
       "jp": "そうか。\r\nそれは楽しみや。",
       "en_original": "Now, that sounds like fun. Count me in.",
-      "en": "Now, that sounds like fun. Count me in."
+      "en": "That sounds like fun."
     }
   ]
 }

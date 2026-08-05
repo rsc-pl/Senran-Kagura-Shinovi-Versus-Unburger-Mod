@@ -32,7 +32,7 @@
       ],
       "jp": "あなたが柳生にちょっかい出した忍ね！\r\nあたしがやっつけてあげるから覚悟しなさい！",
       "en_original": "So, you're the one who messed with Yagyū, are you? Well,\nI'm going to be the one to take you down, so watch out!",
-      "en": "So, you're the one who messed with Yagyuu, are you? Well,\nI'm going to be the one to take you down, so watch out!"
+      "en": "So you're the shinobi who picked a fight with Yagyuu! Prepare\nyourself—I'm taking you down!"
     },
     {
       "index": 1,
@@ -54,7 +54,7 @@
       ],
       "jp": "うんうんうーん。\r\nそれって鬼やばくない？",
       "en_original": "Yeah, totally. Isn't that, like, super crazy?",
-      "en": "Yeah, totally. Isn't that, like, super crazy?"
+      "en": "Mm-hmm, totally. Isn't that, like, insanely bad?"
     },
     {
       "index": 2,
@@ -98,7 +98,7 @@
       ],
       "jp": "あっ、ごめん今メグと電話してるんだー。\r\nちょい待っててね。",
       "en_original": "Oh, sorry, I'm talking with Meg right now. Just, like, one\nsec...?",
-      "en": "Oh, sorry, I'm talking with Meg right now. Just, like, one\nsec...?"
+      "en": "Oh, sorry, I'm on the phone with Meg right now. Hang on a sec."
     },
     {
       "index": 4,
@@ -186,7 +186,7 @@
       ],
       "jp": "……この忍、外国の人なのかな？\r\nそういえばどことなくそんな感じもするけど。",
       "en_original": "...Is this shinobi a foreigner? She does kind of seem like\none...",
-      "en": "...Is this shinobi a foreigner? She does kind of seem like\none..."
+      "en": "...Is this shinobi a foreigner? Come to think of it, she does seem\nkind of foreign..."
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "うーん、じゃあとりまメールしてみる。\r\nあとーんす！",
       "en_original": "Okay, so I'll text you back. Laters!",
-      "en": "Okay, I'll send you an email for now.\nThanks!"
+      "en": "Okay, I'll email you for now.\nThaaanks!"
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "はーい、ごめんねー。\r\n待たせちゃった？",
       "en_original": "...Hey, sorry, were you waiting long?",
-      "en": "...Hey, sorry, were you waiting long?"
+      "en": "Okay, sorry!\nDid I keep you waiting?"
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "ノープロブレムよ！\r\nユーが月閃のニンジャね。",
       "en_original": "N-no problem! You...are Gessen ninja!",
-      "en": "N-no problem! You...are Gessen ninja!"
+      "en": "N-no problem!\nYou Gessen ninja, yes?"
     },
     {
       "index": 11,
@@ -274,7 +274,7 @@
       ],
       "jp": "アイアムスーパーニンジャミライ！\r\nアイデストロイユー！",
       "en_original": "I...am Super Ninja Mirai! I...destroy you!",
-      "en": "I...am Super Ninja Mirai! I...destroy you!"
+      "en": "I am Super Ninja Mirai!\nI destroy you!"
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "何それ。\r\nめっちゃウケルんだけど。",
       "en_original": "Ha ha ha! What? No, seriously, what? You are so hilarious!",
-      "en": "Ha ha ha! What? No, seriously, what? You are so hilarious!"
+      "en": "What was that?\nThat's freaking hilarious."
     },
     {
       "index": 13,
@@ -340,7 +340,7 @@
       ],
       "jp": "ってかあたしを倒すつもりなのかなー？\r\nそれちょっとチョズいてるんじゃない？",
       "en_original": "Okay, so like, you think you can beat me? Aren't you, like,\nbeing totally bumptious?",
-      "en": "So, like, are you planning to beat me?\nAren't you getting a little chozui?"
+      "en": "So, like, are you actually planning to beat me?\nAren't you getting a little chozui?"
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "チョズいてるって、何よ！\r\n日本語を話しなさいよ！",
       "en_original": "What the hell are you even saying?! Speak like a normal\nperson, dammit!",
-      "en": "What does 'chozui' mean?!\nSpeak Japanese!"
+      "en": "What does 'chozui' even mean?!\nSpeak Japanese!"
     },
     {
       "index": 16,
@@ -406,7 +406,7 @@
       ],
       "jp": "も、もういいわ！\r\nこれ以上話をしてるとこっちまでおかしくなりそうよ！",
       "en_original": "D-dammit! TALK NORMALLY! You're gonna drive me nuts!",
-      "en": "E-enough!\nIf we keep talking, I might start going strange too!"
+      "en": "E-enough!\nIf I keep talking to you, I'm going to start losing it too!"
     },
     {
       "index": 18,
@@ -428,7 +428,7 @@
       ],
       "jp": "未来ちゃんどいひー。\r\nそんなこと言うならあたしちょっとガチでいっちゃお。",
       "en_original": "Whoa, Mirai. That's like, totally uncalled for. Like, oh my\ngod, I might have to, like, totally get serious.",
-      "en": "Mirai-chan, that's so mean.\nIf you're going to say that, maybe I'll get serious."
+      "en": "Mirai-chan, that's so mean.\nSay that and maybe I'll get serious."
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "日本語の乱れは心の乱れ！\r\nあたし、絶対に負けないんだから！",
       "en_original": "Stop committing crimes against our language! It's bad for\nall of us! Especially you!",
-      "en": "Disorder in language reflects disorder in the heart!\nI refuse to lose!"
+      "en": "Disorder in language reflects disorder in the heart!\nI absolutely refuse to lose!"
     }
   ]
 }

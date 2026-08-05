@@ -54,7 +54,7 @@
       ],
       "jp": "あいかわらず嫌な奴ね。\r\nせっかくあんたに稽古でもつけてあげようと思ったの\rに。",
       "en_original": "You haven't changed a bit, have you? And here, I came all\nthis way to train you...",
-      "en": "You haven't changed a bit, have you? And here, I came all\nthis way to train you..."
+      "en": "Still as unpleasant as ever.\r\nAnd here I was thinking I'd give you some training."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "無用だ。\r\nさらば。",
       "en_original": "That was wasted effort on your part. Goodbye.",
-      "en": "I don't need it.\nFarewell."
+      "en": "No need.\r\nFarewell."
     },
     {
       "index": 3,
@@ -142,7 +142,7 @@
       ],
       "jp": "あ、あんたはあたしのことをどう思ってるのよ！？",
       "en_original": "W-well...what do you think of me?",
-      "en": "W-well...what do you think of me?"
+      "en": "W-what do you think of me?!"
     },
     {
       "index": 6,
@@ -208,7 +208,7 @@
       ],
       "jp": "そうだな……。\n眼帯がかぶってて不快だ。",
       "en_original": "All right. For starters, I find your wearing of an eyepatch\ndistasteful.",
-      "en": "For one thing, I find it irritating that we both wear eyepatches."
+      "en": "Let's see...\r\nIt annoys me that we both wear eyepatches."
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "なっ！？\r\nなんてこというの！！",
       "en_original": "What?! Hey!",
-      "en": "What?! Hey!"
+      "en": "What?!\r\nHow can you say that?!"
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "お前が思ってることを言えと言ったからだ。",
       "en_original": "I say this only because you asked.",
-      "en": "I say this only because you asked."
+      "en": "You told me to say what I thought."
     },
     {
       "index": 11,
@@ -274,7 +274,7 @@
       ],
       "jp": "そ、それはそうだけど……。\r\nあたしだってキャラが被って迷惑だと思ってたわ！",
       "en_original": "O-okay, I guess I did...but I feel the same way too, you\nknow! This town isn't big enough for two of the same\ncharacter type!",
-      "en": "I-I suppose that's true...but I thought the overlap in our\ncharacter types was a nuisance too!"
+      "en": "W-well, that's true...\r\nBut I thought the overlap in our character types was annoying too!"
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "ならお前がはずせばいい。\r\nオレにははずせない理由がある。",
       "en_original": "Then take yours off. I have a reason for wearing mine.",
-      "en": "Then take yours off. I have a reason for wearing mine."
+      "en": "Then take yours off.\r\nI have a reason I can't take mine off."
     },
     {
       "index": 13,
@@ -318,7 +318,7 @@
       ],
       "jp": "理由って……何よ？\r\n超秘伝忍法の力を封じているとかじゃないの？",
       "en_original": "A reason, huh? You got some Super-Secret Ninja Art\nsealed in there or something?",
-      "en": "A reason, huh? You got some Super-Secret Ninja Art\nsealed in there or something?"
+      "en": "A reason...?\r\nWhat, is it sealing away the power of some Super-Secret Ninja Art?"
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "それは忍になってからのことだ。\r\nもともとは別の理由だ。眼帯をしたのは。",
       "en_original": "Ever since I became a shinobi, yes. But the reason for\nwearing it in the first place dates back even farther.",
-      "en": "Ever since I became a shinobi, yes. But the reason for\nwearing it in the first place dates back even farther."
+      "en": "That only came after I became a shinobi.\r\nI had another reason for wearing it in the first place."
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "それよ。\r\nその理由を教えなさいよ。",
       "en_original": "All right. And that reason is?",
-      "en": "All right. And that reason is?"
+      "en": "That's what I mean.\r\nTell me why."
     },
     {
       "index": 16,
@@ -384,7 +384,7 @@
       ],
       "jp": "聞きたければまずはお前から話すがいい。\r\nそれが礼儀というものだ。",
       "en_original": "You tell me yours first. That's only fair, no?",
-      "en": "You tell me yours first. That's only fair, no?"
+      "en": "If you want to know, tell me your reason first.\r\nThat's proper etiquette."
     },
     {
       "index": 17,
@@ -406,7 +406,7 @@
       ],
       "jp": "そんなのずるいよ！\r\nどうせあんたはあたしが話しても言わないだろうし！",
       "en_original": "No, it's totally not! I bet you won't say a word even if I\nspill my whole life's story!",
-      "en": "That's not fair! Even if I tell you, I bet you still won't tell me!"
+      "en": "That's not fair!\r\nI bet even if I tell you, you still won't tell me yours!"
     },
     {
       "index": 18,
@@ -428,7 +428,7 @@
       ],
       "jp": "そんなことはない。\r\nさあ、話すがいい。",
       "en_original": "Of course I will. Now, let's hear it.",
-      "en": "Of course I will. Now, let's hear it."
+      "en": "That's not true.\r\nNow, go on."
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "ちょ、ちょっと待って！\r\nじゃあ勝負して負けたほうから話すってのはどう？",
       "en_original": "H-hang on! How about we fight, and whoever loses talks\nfirst?",
-      "en": "H-hang on! How about we fight, and whoever loses talks\nfirst?"
+      "en": "W-wait!\r\nHow about we fight, and the loser has to talk first?"
     },
     {
       "index": 20,
@@ -472,7 +472,7 @@
       ],
       "jp": "かまわんぞ。\r\nどうせオレが勝つからな。",
       "en_original": "That seems fair. Especially since I'm certain to win.",
-      "en": "That seems fair. Especially since I'm certain to win."
+      "en": "Fine.\r\nI'll win anyway."
     },
     {
       "index": 21,
@@ -494,7 +494,7 @@
       ],
       "jp": "むっか！\r\n今の言葉、忘れないでよね！",
       "en_original": "Oh, you are, are you? We'll just see about that!",
-      "en": "Oh, you are, are you? We'll just see about that!"
+      "en": "Grr!\r\nDon't forget you said that!"
     }
   ]
 }

@@ -54,7 +54,7 @@
       ],
       "jp": "あなたが両奈ちゃんの相手ですね？\r\nきゃ～、よろしくお願いします～。",
       "en_original": "So you're the one I'm after? Yaaay! It's a pleasure to meet\nyou.",
-      "en": "So you're Ryouna-chan's opponent? Yaaay! It's a pleasure to\nmeet you~."
+      "en": "So you're Ryouna-chan's opponent?\nYaaay! It's nice to meet you~."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "あんた、蛇女の追っ手やろ？\r\nなんで、そないにヘラヘラしてるんや？",
       "en_original": "You seem pretty laid back for a Hebijo assassin. What's\nyour deal?",
-      "en": "You seem pretty laid back for a Hebijo assassin. What's\nyour deal?"
+      "en": "You're one of Hebijo's pursuers, right?\nWhy're you grinning like that?"
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "ダメですか？\r\nダメだったらやめますけど。",
       "en_original": "Does that make you uncomfortable? I can change it up, if\nyou want.",
-      "en": "Does that make you uncomfortable? I can change it up, if\nyou want."
+      "en": "Is that bad?\nIf it is, I'll stop."
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "せやな。\r\n好きにしたらええんちゃうの。",
       "en_original": "Nah, I don't care. You can act however you feel like.",
-      "en": "Nah, I don't care. You can act however you feel like."
+      "en": "Nah. Do whatever you want."
     },
     {
       "index": 5,
@@ -164,7 +164,7 @@
       ],
       "jp": "あ、でもでも～どういう風に接するのがいいか、\n一応言ってください。",
       "en_original": "Oh, though you're free to say something different, too, as\nlong as it's mean! Give it a try!",
-      "en": "Ah, but first, tell me how you'd like me to act around you."
+      "en": "Oh, but first, tell me how you'd like me to treat you~."
     },
     {
       "index": 7,
@@ -230,7 +230,7 @@
       ],
       "jp": "両奈ちゃんのことをどう思っているかは、\nいくら敵さんとは言っても絶対に\n気になりますね～。",
       "en_original": "You may be the enemy, but I still want to know exactly\nhow you feel. I need to know!",
-      "en": "Even if you're the enemy, Ryouna-chan still has to know exactly\nwhat you think of her~."
+      "en": "Even if you're the enemy, Ryouna-chan absolutely has to know\nwhat you think of her~."
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "あと、感情表現がヘタクソそうだから\n一緒に気持ち剥き出しにしよう！　\n楽しいよ～。",
       "en_original": "And you seem kind of bottled up, so maybe we can both\nget something out of this. It'll be fun!",
-      "en": "And you seem bad at expressing your feelings,\nso let's bare them together! It'll be fun~."
+      "en": "And you seem terrible at expressing emotion,\nso let's bare our feelings together! It'll be fun~."
     },
     {
       "index": 11,
@@ -274,7 +274,7 @@
       ],
       "jp": "だから、どんな感じがいいか言ってください、\n言って～。",
       "en_original": "Come on. Tell me what you think of me, really. Let it all\nout!",
-      "en": "So tell me how you want me to act.\nTell me~."
+      "en": "So tell me how you want me to act.\nTell me, tell me~."
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "そのままでええんちゃうの。\r\n別にわしは楽しいとかそんなん気にせーへんから。",
       "en_original": "Eh. I'm good with whatever. I don't really care about\nhaving fun or any of that.",
-      "en": "Eh. I'm good with whatever. I don't really care about\nhaving fun or any of that."
+      "en": "Just stay the way you are.\nI don't care about having fun or anything like that."
     },
     {
       "index": 13,
@@ -362,7 +362,7 @@
       ],
       "jp": "ならこのままのノリで戦ってもいいですか？",
       "en_original": "Let's just fight! That'll get a rise out of both of us!",
-      "en": "Then is it okay if I fight you like this?"
+      "en": "Then can I keep this same energy when we fight?"
     },
     {
       "index": 16,
@@ -384,7 +384,7 @@
       ],
       "jp": "ええって言ってるやん。",
       "en_original": "That's what I've been trying to get to.",
-      "en": "I already said you could."
+      "en": "I already said that's fine."
     },
     {
       "index": 17,
@@ -406,7 +406,7 @@
       ],
       "jp": "う～ん。\r\nだったら、あなたも両奈ちゃんのノリに\n合わせてください。",
       "en_original": "Okay, then. But you've gotta show some enthusiasm!",
-      "en": "Hmm. Then you'll have to match Ryouna-chan's enthusiasm."
+      "en": "Hmm... Then you'll have to match Ryouna-chan's energy too."
     },
     {
       "index": 18,
@@ -472,7 +472,7 @@
       ],
       "jp": "それじゃ、はい！\r\n両奈ちゃんと戦ってもいいかな～！",
       "en_original": "All right! You ready for this? You good?",
-      "en": "All right! May Ryouna-chan fight you~?"
+      "en": "All right, then!\nMay Ryouna-chan fight you~?"
     },
     {
       "index": 21,
@@ -516,7 +516,7 @@
       ],
       "jp": "じゃあ、いきま～す！",
       "en_original": "Then let's have some fun!",
-      "en": "Then here I go~!"
+      "en": "Then here I come~!"
     }
   ]
 }

@@ -54,7 +54,7 @@
       ],
       "jp": "ううう……。",
       "en_original": "Uuunghh...",
-      "en": "Uuunghh..."
+      "en": "Ugh..."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "忌夢、しっかりしろ！\r\n目を開けてくれ！",
       "en_original": "Imu, hey, Imu! Open your eyes!",
-      "en": "Imu, hey, Imu! Open your eyes!"
+      "en": "Imu, stay with me!\nOpen your eyes!"
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "たとえ……死んでも……。\r\n死んでも……守る……。",
       "en_original": "Even...if I die...if I die...I'll protect...you.",
-      "en": "Even...if I die...if I die...I'll protect...you."
+      "en": "Even...if I die...\nEven if I die...I'll protect you..."
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "バカ！\r\n死んでもなんて言うな！",
       "en_original": "You fool! Stop saying that!",
-      "en": "You fool! Stop saying that!"
+      "en": "Idiot!\nDon't say you'll die!"
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "いつまでも私と一緒にいるとお前は言ったじゃないか！\r\n私を……私を１人にしないでくれ！",
       "en_original": "You told me you'd always be right next to me! Don't...\nDon't leave me!",
-      "en": "You told me you'd always be right next to me! Don't...\nDon't leave me!"
+      "en": "You said you'd stay with me forever!\nPlease...don't leave me alone!"
     },
     {
       "index": 6,
@@ -230,7 +230,7 @@
       ],
       "jp": "……そうか。\r\n禍魂の力がこんなときに出てしまったのか……。",
       "en_original": "...I never thought I had that power in me. It felt like I was\nburning up...",
-      "en": "...So the Power of Calamity awakened now, of all times..."
+      "en": "...So the Power of Calamity emerged now, of all times..."
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "……ボクは雅緋に助けられたんだね。",
       "en_original": "...and you saved me.",
-      "en": "...Miyabi saved me, didn't she?"
+      "en": "...You saved me, Miyabi."
     },
     {
       "index": 11,
@@ -274,7 +274,7 @@
       ],
       "jp": "いや、助けてもらったのは私だ。",
       "en_original": "No, you're the one who saved me.",
-      "en": "No, you're the one who saved me."
+      "en": "No. I'm the one you saved."
     },
     {
       "index": 12,
@@ -318,7 +318,7 @@
       ],
       "jp": "私はまたお前に助けられた。",
       "en_original": "You did. You saved me yet again.",
-      "en": "You did. You saved me yet again."
+      "en": "You saved me again."
     },
     {
       "index": 14,
@@ -362,7 +362,7 @@
       ],
       "jp": "私はお前のお陰で、忍にとって本当に必要なものを\n手に入れることができた。",
       "en_original": "You showed me the key to becoming a true shinobi. The\nmost important thing.",
-      "en": "You showed me the key to becoming a true shinobi. The\nmost important thing."
+      "en": "Because of you, I finally found what a shinobi truly needs."
     },
     {
       "index": 16,
@@ -406,7 +406,7 @@
       ],
       "jp": "仲間だ。\r\n力や技だけではない。",
       "en_original": "Comrades. Not just power and skill.",
-      "en": "Comrades. Not just power and skill."
+      "en": "Comrades.\nPower and technique alone aren't enough."
     },
     {
       "index": 18,
@@ -428,7 +428,7 @@
       ],
       "jp": "忍として強くなるためには仲間が必要なんだ。",
       "en_original": "Shinobi can only reach their peak when their comrades are\nbeside them.",
-      "en": "A shinobi needs comrades in order to grow stronger."
+      "en": "A shinobi needs comrades to grow stronger."
     },
     {
       "index": 19,
@@ -472,7 +472,7 @@
       ],
       "jp": "忌夢。お前はそれを私に気付かせてくれた。",
       "en_original": "I needed you to show me that.",
-      "en": "Imu. You made me realize that."
+      "en": "Imu. You're the one who made me realize that."
     },
     {
       "index": 21,
@@ -516,7 +516,7 @@
       ],
       "jp": "……み、雅緋。\r\n……雅緋、雅緋。",
       "en_original": "...Mi...Miyabi... Miyabi...\n...Miyabi...",
-      "en": "...Mi...Miyabi... Miyabi...\n...Miyabi..."
+      "en": "...Mi...Miyabi...\n...Miyabi...Miyabi..."
     },
     {
       "index": 23,
@@ -538,7 +538,7 @@
       ],
       "jp": "……こっちこそ、ありがとう。",
       "en_original": "...Thank you...too...",
-      "en": "...Thank you...too..."
+      "en": "...No...thank you."
     },
     {
       "index": 24,
@@ -560,7 +560,7 @@
       ],
       "jp": "ボク、生きていて本当によかった。",
       "en_original": "I'm so glad to be alive.",
-      "en": "I'm so glad to be alive."
+      "en": "I'm truly glad to be alive."
     }
   ]
 }

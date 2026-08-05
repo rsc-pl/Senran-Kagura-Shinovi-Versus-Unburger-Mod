@@ -32,7 +32,7 @@
       ],
       "jp": "……雅緋は完全に油断している。\r\n今なら必ず計画はうまくいくはずよ。",
       "en_original": "...Miyabi's completely off guard. Now's our best shot.",
-      "en": "...Miyabi's completely off guard. Now's our best shot."
+      "en": "...Miyabi is completely off guard.\nIf we act now, the plan is sure to work."
     },
     {
       "index": 1,
@@ -76,7 +76,7 @@
       ],
       "jp": "……両奈ちゃんは忌夢ちゃんをやればいいんだね。",
       "en_original": "...Then I should take out Imu.",
-      "en": "...So Ryouna-chan should take out Imu-chan."
+      "en": "...So Ryouna-chan should take out Imu-chan, right?"
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "そう。うまくやってよね。",
       "en_original": "Yeah. Make sure you finish her off, good and hard.",
-      "en": "Yeah. Make sure you do it right."
+      "en": "Right. Make sure it goes smoothly."
     },
     {
       "index": 4,
@@ -164,7 +164,7 @@
       ],
       "jp": "どうしたんですか～？",
       "en_original": "Is something wrong?",
-      "en": "Is something wrong?"
+      "en": "What brings you here~?"
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "よく雅緋とともに任務を達成した。\nこれでお前たちも雅\r緋という人間が\n少しはわかったことだろう。",
       "en_original": "You did well completing your mission with Miyabi. And\nlearned a little about what it's like for her in the process, I\ntrust.",
-      "en": "You did well completing the mission with Miyabi.\nYou should understand her a little better now."
+      "en": "You both did well completing the mission with Miyabi.\nBy now, you should understand her a little better."
     },
     {
       "index": 8,
@@ -230,7 +230,7 @@
       ],
       "jp": "その上で、お前たちに話しておくべきことがある。",
       "en_original": "Well, there's something I need to discuss with you.",
-      "en": "Well, there's something I need to discuss with you."
+      "en": "With that in mind, there's something I need to tell you."
     },
     {
       "index": 10,
@@ -340,7 +340,7 @@
       ],
       "jp": "\u0007y011n02妖魔？\r\n何、それ？",
       "en_original": "Huh? What's a \u0007y011n04yōma?",
-      "en": "A \u0007y011n04Youma? What is that?"
+      "en": "A \u0007y011n04Youma? What's that?"
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "どうして雅緋が暴走してしまったのか。\r\nその理由を雅緋はお前たちに話したか？",
       "en_original": "It's the reason why Miyabi went berserk. Did she tell you\nanything about it?",
-      "en": "It's the reason why Miyabi went berserk. Did she tell you\nanything about it?"
+      "en": "Did Miyabi tell you why she went berserk?"
     },
     {
       "index": 16,
@@ -406,7 +406,7 @@
       ],
       "jp": "任務の現場に突然、\u0007y011n02妖魔という化け物が現れ、\n\u0007y009n02善忍も悪忍も関係なく殺されていった。",
       "en_original": "During a mission, a \u0007y011n04yōma — a demon — came out of\nnowhere and killed everything in sight, good and evil.",
-      "en": "A monster called a \u0007y011n04Youma suddenly appeared at the mission site and\nkilled good and evil shinobi alike."
+      "en": "A monster called a \u0007y011n04Youma suddenly appeared at the mission site,\nkilling good and evil shinobi alike."
     },
     {
       "index": 18,
@@ -450,7 +450,7 @@
       ],
       "jp": "……そ、それじゃ、雅緋ちゃんが暴走したときには、\nすでにお姉ちゃんは\u0007y011n02妖魔ってのに殺されてたの？",
       "en_original": "...S-so she went berserk after our sis was already dead?\nAfter the...\u0007y011n04yōma killed her, you mean?",
-      "en": "...S-so when Miyabi-chan went berserk, onee-chan had already\nbeen killed by the...\u0007y011n04Youma?"
+      "en": "...S-so by the time Miyabi-chan went berserk, Onee-chan had already\nbeen killed by that...\u0007y011n04Youma?"
     },
     {
       "index": 20,
@@ -494,7 +494,7 @@
       ],
       "jp": "嘘だ！\r\nそんな話、信じられない！",
       "en_original": "No. You're lying. Why should I believe you?",
-      "en": "That's a lie! I can't believe that!"
+      "en": "You're lying! I don't believe you!"
     },
     {
       "index": 22,
@@ -516,7 +516,7 @@
       ],
       "jp": "だいたい、どうしてそんな話を鈴音先生が\n知っているんですか！？",
       "en_original": "How the hell would you even know that story?!",
-      "en": "How does Suzune-sensei know that story?!"
+      "en": "Then how do you know all this, Suzune-sensei?!"
     },
     {
       "index": 23,
@@ -538,7 +538,7 @@
       ],
       "jp": "雅緋が封印した記憶を知るために、\n催眠療法を行ったことがあるからだ。",
       "en_original": "I used a little hypnosis to pull it out of Miyabi's repressed\nmemories.",
-      "en": "I once used hypnotherapy to recover Miyabi's sealed memories."
+      "en": "Because I once used hypnotherapy to uncover the memories Miyabi had\nsealed away."
     },
     {
       "index": 24,
@@ -582,7 +582,7 @@
       ],
       "jp": "伝えればお前たちはすぐにでも\u0007y011n02妖魔討伐に\n向かっただろう。",
       "en_original": "If I'd told you before, you would've gone out to kill the\nbeast yourselves.",
-      "en": "If I'd told you before, you would've gone out to kill the\nbeast yourselves."
+      "en": "If I had told you, you would have gone straight after it."
     },
     {
       "index": 26,
@@ -604,7 +604,7 @@
       ],
       "jp": "そもそも\u0007y011n02妖魔のことは\u0007y006n03忍学校を\n卒業した者にしか教えない決まりになっている。",
       "en_original": "More than that, all information on \u0007y011n04yōma is strictly\nconfidential until a student graduates from \u0007y006n14shinobi school.",
-      "en": "More than that, all information on \u0007y011n04Youma is strictly\nconfidential until a student graduates from \u0007y006n14shinobi school."
+      "en": "Besides, information about \u0007y011n04Youma is only revealed to shinobi\nafter they graduate from \u0007y006n14shinobi school."
     },
     {
       "index": 27,
@@ -626,7 +626,7 @@
       ],
       "jp": "未熟な忍を\u0007y011n02妖魔の元へ向かわせる訳には\nいかないからな。",
       "en_original": "No amateur shinobi stands a chance against a \u0007y011n04yōma. Period.",
-      "en": "I couldn't send inexperienced shinobi after a \u0007y011n04Youma."
+      "en": "We can't allow inexperienced shinobi to go after \u0007y011n04Youma."
     },
     {
       "index": 28,
@@ -648,7 +648,7 @@
       ],
       "jp": "しかし、抜忍狩りの任務を成功させたお前たちなら、\nこ\rの真実を伝えても大丈夫だと思ったのだ。",
       "en_original": "But since you successfully completed the renegade\nmission, I thought it might be all right to let you in on the\ntruth.",
-      "en": "But after you successfully completed the nukenin-hunting mission,\nI decided you were ready to hear the truth."
+      "en": "But after you completed the nukenin-hunting mission,\nI decided you were ready to learn the truth."
     },
     {
       "index": 29,
@@ -692,7 +692,7 @@
       ],
       "jp": "……信じない。\r\n……今更、そんな話、信じない。",
       "en_original": "...No. No, she's covering for Miyabi, and I'm NOT going to\nbelieve her.",
-      "en": "...I won't believe it.\n...Not now, after all this."
+      "en": "...I don't believe it.\nNot now, after all this."
     },
     {
       "index": 31,
@@ -714,7 +714,7 @@
       ],
       "jp": "仮に本当だとしても、もう後戻りはできないんだ！",
       "en_original": "Even if it were true, it's way too late to turn back now!",
-      "en": "Even if it were true, it's way too late to turn back now!"
+      "en": "Even if it is true, it's too late to turn back now!"
     },
     {
       "index": 32,
@@ -780,7 +780,7 @@
       ],
       "jp": "まさか……もう雅緋ちゃんのところに？\r\nだったら、両奈ちゃんも急がないと……。",
       "en_original": "Could she... Could she have gone after Miyabi? I've got to\nhurry...",
-      "en": "Could she...have gone after Miyabi-chan already? Then\nRyouna-chan has to hurry..."
+      "en": "Could she already be on her way to Miyabi-chan?\nThen Ryouna-chan has to hurry..."
     },
     {
       "index": 35,
@@ -802,7 +802,7 @@
       ],
       "jp": "……どこへ行くつもりですか？",
       "en_original": "...Hurry where?",
-      "en": "...Where do you think you're going?"
+      "en": "...Where are you going?"
     },
     {
       "index": 36,
@@ -846,7 +846,7 @@
       ],
       "jp": "わたし……気づいてました……。\r\nあなたたちからはずっと危険な匂いがしてましたから。",
       "en_original": "I... I could tell from the start. You smelled like danger.",
-      "en": "I... I could tell from the start. You smelled like danger."
+      "en": "...I...noticed...\nThere was always a scent of danger around you two."
     },
     {
       "index": 38,
@@ -868,7 +868,7 @@
       ],
       "jp": "……雅緋さんとお姉ちゃんを殺す気なんですね。",
       "en_original": "...You're planning on...killing Miyabi. And Sis.",
-      "en": "...You're planning on...killing Miyabi-san. And onee-chan."
+      "en": "...You're planning to kill Miyabi-san...and Onee-chan."
     },
     {
       "index": 39,
@@ -890,7 +890,7 @@
       ],
       "jp": "……。\r\n……だったらどうするの？",
       "en_original": "...What are you going to do about it?",
-      "en": "...What are you going to do about it?"
+      "en": "...And what will you do about it?"
     },
     {
       "index": 40,
@@ -912,7 +912,7 @@
       ],
       "jp": "お姉ちゃんはわたしが守る！",
       "en_original": "Protect Sis, that's what...!",
-      "en": "I'll protect onee-chan!"
+      "en": "I'll protect Onee-chan!"
     },
     {
       "index": 41,
@@ -978,7 +978,7 @@
       ],
       "jp": "……できる……できるよ。",
       "en_original": "...Yes...I can do it.",
-      "en": "...Yes...I can do it."
+      "en": "...I can... I can do it."
     },
     {
       "index": 44,
@@ -1000,7 +1000,7 @@
       ],
       "jp": "わたし……今、はっきりとわかった。\r\nわたしの力がなんのためにあったのか。",
       "en_original": "I get it now. I finally know...what my power is for.",
-      "en": "I get it now. I finally know...what my power is for."
+      "en": "I understand now... I finally know what my power was meant for."
     },
     {
       "index": 45,
@@ -1022,7 +1022,7 @@
       ],
       "jp": "わたしの力はお姉ちゃんを守るための力だ。",
       "en_original": "It's for protecting the one person I love.",
-      "en": "My power exists to protect onee-chan."
+      "en": "This power exists to protect Onee-chan."
     },
     {
       "index": 46,
@@ -1044,7 +1044,7 @@
       ],
       "jp": "お姉ちゃんの心を傷付けた力で、\n今度はお姉ちゃんを守ってみせる。",
       "en_original": "This power scarred her once...but now, it's going to keep\nher alive.",
-      "en": "This power once hurt onee-chan's heart...but now I'll use it to\nprotect onee-chan."
+      "en": "The same power that once hurt Onee-chan's heart...\nI'll use it to protect her this time."
     },
     {
       "index": 47,
@@ -1066,7 +1066,7 @@
       ],
       "jp": "そうしたら……わたしとお姉ちゃんは昔みたいに……\n小\rさかった頃みたいに仲良くなれるはずだ。",
       "en_original": "And then, we'll be close again...like we were when we\nwere little.",
-      "en": "Then onee-chan and I can be close again...like we were when\nwe were little."
+      "en": "Then...Onee-chan and I can be close again...\nlike when we were little."
     },
     {
       "index": 48,
@@ -1088,7 +1088,7 @@
       ],
       "jp": "……わたし、頑張る。\r\n両奈ちゃんを止めてみせる。",
       "en_original": "I won't let you hurt her, Ryōna. No matter what.",
-      "en": "...I'll do it.\nI'll stop you, Ryouna-chan!"
+      "en": "...I'll do my best.\nI'll stop you, Ryouna-chan."
     },
     {
       "index": 49,
@@ -1132,7 +1132,7 @@
       ],
       "jp": "……もう遅いんだね。\r\n歯車はもう回り出しちゃったんだね。",
       "en_original": "I guess we're too late. The wheel of fate is already in mid-\nspin.",
-      "en": "...It's already too late.\nThe gears have already started turning."
+      "en": "...It's too late now.\nThe gears are already turning."
     },
     {
       "index": 51,
@@ -1154,7 +1154,7 @@
       ],
       "jp": "……何…言ってるの？",
       "en_original": "...W-what are you saying?",
-      "en": "...W-what are you saying?"
+      "en": "...What...are you talking about?"
     },
     {
       "index": 52,
@@ -1176,7 +1176,7 @@
       ],
       "jp": "紫ちゃんが忌夢ちゃんを大事なように、\n両奈ちゃんも両備ちゃんのことが大事なんだよ。",
       "en_original": "The way you feel about Imu? That's how I feel about\nRyōbi.",
-      "en": "The way Murasaki-chan cares about Imu-chan, Ryouna-chan cares\nabout Ryoubi-chan too."
+      "en": "Just as Murasaki-chan treasures Imu-chan,\nRyouna-chan treasures Ryoubi-chan."
     },
     {
       "index": 53,
@@ -1198,7 +1198,7 @@
       ],
       "jp": "だから、ごめんね！",
       "en_original": "So all I can say is...I'm sorry!",
-      "en": "So all I can say is...I'm sorry!"
+      "en": "So...I'm sorry!"
     },
     {
       "index": 54,
@@ -1220,7 +1220,7 @@
       ],
       "jp": "わたしは、やってみせる！",
       "en_original": "Yeah...well, I'm not!",
-      "en": "I will! I'll stop you!"
+      "en": "I'll stop you!"
     }
   ]
 }

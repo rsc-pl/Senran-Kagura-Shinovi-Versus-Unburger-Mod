@@ -32,7 +32,7 @@
       ],
       "jp": "みんなに報告がある。\r\nあまりいい知らせではないが……。",
       "en_original": "I have news. But it's not especially good.",
-      "en": "I have news. But it's not especially good."
+      "en": "I have something to tell everyone. It's not exactly good news..."
     },
     {
       "index": 1,
@@ -54,7 +54,7 @@
       ],
       "jp": "えっ。なんですの？",
       "en_original": "Oh. What is it?",
-      "en": "Oh. What is it?"
+      "en": "Huh? What is it?"
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "\u0007y002n05月閃女学館が\u0007y000n04半蔵学院に\u0007y007n03学炎祭を仕掛けた。",
       "en_original": "\u0007y002n21Gessen Girls' Academy declared a \u0007y007n21Shinobi Battle Royale\nagainst \u0007y000n22Hanzō National Academy.",
-      "en": "\u0007y002n21Gessen Girls' Academy declared a \u0007y007n21Shinobi Battle Royale\nagainst \u0007y000n22Hanzou National Academy."
+      "en": "\u0007y002n21Gessen Girls' Academy has declared a \u0007y007n21Shinobi Battle Royale\nagainst \u0007y000n22Hanzou National Academy."
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "えっ？\r\n半蔵のみんながあの\u0007y007n03学炎祭を戦うの？",
       "en_original": "What? The Hanzō are fighting in a \u0007y007n21Shinobi Battle Royale?!",
-      "en": "What? The Hanzou are fighting in a \u0007y007n21Shinobi Battle Royale?!"
+      "en": "What? The Hanzou girls are fighting in a \u0007y007n21Shinobi Battle Royale?!"
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "ああ。まだ確認は取れていないが、すでに半蔵の連中は\r\nやられてしまったという情報もある。",
       "en_original": "That's right. And I haven't confirmed this part, but word\nis they've already lost.",
-      "en": "That's right. And I haven't confirmed this part, but word\nis they've already lost."
+      "en": "Yeah. I haven't confirmed it yet, but there are reports that Hanzou\nhas already been defeated."
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "……ということは……斑鳩さんも？",
       "en_original": "...You mean...even Ikaruga?",
-      "en": "...You mean...even Ikaruga-san?"
+      "en": "...Does that mean...Ikaruga-san too?"
     },
     {
       "index": 6,
@@ -164,7 +164,7 @@
       ],
       "jp": "まったく！　この間の蛇女のときもそうだが、飛鳥たち\r\nは何をやってるんだ！",
       "en_original": "They just lost that fight against Hebijo, too. Makes you\nwonder what the hell Asuka and the others are doing!",
-      "en": "They just lost that fight against Hebijo, too. Makes you\nwonder what the hell Asuka and the others are doing!"
+      "en": "First Hebijo, and now this! What the hell are Asuka and the others\ndoing?!"
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "とにかくこうなったら月閃に乗り込むぞ！",
       "en_original": "At any rate, we're going to invade Gessen!",
-      "en": "At any rate, we're going to invade Gessen!"
+      "en": "Then we're storming Gessen!"
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "わかったわ。また半蔵の敵討ちね。",
       "en_original": "I see. Another bit of vengeance for Hanzō, then?",
-      "en": "I see. Another bit of vengeance for Hanzou, then?"
+      "en": "I see. So we're avenging Hanzou again, then?"
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "ち、違う！\r\nなんで私たちが半蔵の敵討ちをしなきゃならないんだ！",
       "en_original": "N-no! Why do we have to exact revenge for Hanzō?!",
-      "en": "N-no! Why do we have to exact revenge for Hanzou?!"
+      "en": "N-no! Why should we have to avenge Hanzou?!"
     },
     {
       "index": 10,
@@ -274,7 +274,7 @@
       ],
       "jp": "強い忍と戦えば、私たちも強くなれる！\r\nこれも修行の一環だ！",
       "en_original": "If we fight strong shinobi, we become stronger ourselves!\nIt's practically the basics of training!",
-      "en": "If we fight strong shinobi, we become stronger ourselves!\nThis is part of our training too!"
+      "en": "Fighting strong shinobi will make us stronger too! This is part of\nour training!"
     },
     {
       "index": 12,
@@ -318,7 +318,7 @@
       ],
       "jp": "まあ、そういうことにしとこ。",
       "en_original": "I guess we can leave it at that for now.",
-      "en": "I guess we can leave it at that for now."
+      "en": "Sure. Let's go with that."
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "うん。\r\nいつまで経っても出発できないしね。",
       "en_original": "Yeah. If we put too fine a point on it, we'll be here\nforever.",
-      "en": "Yeah. Otherwise we'll never get going."
+      "en": "Yeah. Otherwise we'll never leave."
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "よし、それじゃ行くぞ！",
       "en_original": "Right. So let's go!",
-      "en": "Right. So let's go!"
+      "en": "All right, let's move!"
     },
     {
       "index": 16,
@@ -384,7 +384,7 @@
       ],
       "jp": "……月閃ということは……叢ちゃんも……。",
       "en_original": "...Gessen... Which means Murakumo is...",
-      "en": "...Gessen... Which means Murakumo-chan is..."
+      "en": "...Gessen... Then Murakumo-chan will be there too..."
     },
     {
       "index": 17,
@@ -428,7 +428,7 @@
       ],
       "jp": "……詠。\r\n……何しにきた？",
       "en_original": "...Yomi... What are you doing here?",
-      "en": "...Yomi... What are you doing here?"
+      "en": "...Yomi. Why are you here?"
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "\u0007y000n04半蔵学院との\u0007y007n03学炎祭ですが……もしや、黒髪の忍と戦い\r\nましたか？",
       "en_original": "It's about your \u0007y007n21Shinobi Battle Royale against Hanzō. I\nwanted to know if...you happened to fight against a black-\nhaired shinobi.",
-      "en": "It's about your \u0007y007n21Shinobi Battle Royale against Hanzou. I\nwanted to know if...you happened to fight against a black-\nhaired shinobi."
+      "en": "It's about your \u0007y007n21Shinobi Battle Royale against Hanzou. I\nwanted to know whether...you fought a black-haired shinobi."
     },
     {
       "index": 20,
@@ -472,7 +472,7 @@
       ],
       "jp": "……お前に話す必要はない。",
       "en_original": "...I have nothing to say to you.",
-      "en": "...I have nothing to say to you."
+      "en": "...I have no reason to tell you."
     },
     {
       "index": 21,
@@ -494,7 +494,7 @@
       ],
       "jp": "……わかりました。わたくしも忍同士の戦いの結果をと\r\nやかく言うつもりはありません。",
       "en_original": "I understand. I'd be hesitant to divulge the results of my\nshinobi battles, too.",
-      "en": "I understand. I have no intention of questioning the outcome of a\nbattle between shinobi."
+      "en": "I understand. I have no intention of disputing the outcome of a battle between\nshinobi."
     },
     {
       "index": 22,
@@ -516,7 +516,7 @@
       ],
       "jp": "斑鳩さんが叢ちゃんに負けたというのなら、それも忍と\r\nして受け入れるつもりです。",
       "en_original": "I suppose even if you did defeat Ikaruga, I'll just have to\naccept that.",
-      "en": "If Ikaruga-san lost to Murakumo-chan, I intend to accept that as a\nshinobi."
+      "en": "If Ikaruga-san lost to Murakumo-chan, I will accept that as a shinobi."
     },
     {
       "index": 23,
@@ -560,7 +560,7 @@
       ],
       "jp": "……ですから……叢ちゃんがどうして忍になっているの\rか。\nそれもあえて聞きません。",
       "en_original": "...And...I won't ask why you became a shinobi.",
-      "en": "...And so...I won't ask why you became a shinobi either."
+      "en": "...So...I will not ask why you became a shinobi either."
     },
     {
       "index": 25,
@@ -582,7 +582,7 @@
       ],
       "jp": "わたくしもここまでくるのにいろいろな事情がありました\nか\rら。",
       "en_original": "I'm sure you have your reasons, just as I do.",
-      "en": "I'm sure you have your reasons, just as I do."
+      "en": "It took all kinds of circumstances for me to reach this point too."
     },
     {
       "index": 26,
@@ -604,7 +604,7 @@
       ],
       "jp": "そうだな。\r\n忍に過去を聞くのは野暮だ。",
       "en_original": "Asking a shinobi about her past is tasteless indeed.",
-      "en": "Asking a shinobi about her past is tasteless indeed."
+      "en": "Indeed. Asking a shinobi about her past is tactless."
     },
     {
       "index": 27,
@@ -626,7 +626,7 @@
       ],
       "jp": "でも１つだけお願いを聞いてもらえますか？",
       "en_original": "Still, I'd like...to ask a favor.",
-      "en": "Still, I'd like...to ask a favor."
+      "en": "But would you grant me one request?"
     },
     {
       "index": 28,
@@ -714,7 +714,7 @@
       ],
       "jp": "……わたくしたちが育った場所が潰されようとしてい\r\nるんですよ？",
       "en_original": "I mean, they're trying to get rid of our childhood home...",
-      "en": "I mean, they're trying to get rid of our childhood home..."
+      "en": "...They are about to destroy the place where we grew up."
     },
     {
       "index": 32,
@@ -736,7 +736,7 @@
       ],
       "jp": "断る……と言ったらどうする？",
       "en_original": "...And if I...refuse?",
-      "en": "...And if I...refuse?"
+      "en": "...What will you do if I refuse?"
     },
     {
       "index": 33,
@@ -758,7 +758,7 @@
       ],
       "jp": "……忍同士は戦ってこそ、わかり合える。\r\nわたくしはそう思っています。",
       "en_original": "Then we'll come to an understanding through battle. It's\nthe only way.",
-      "en": "...I believe shinobi can understand each other through battle."
+      "en": "...I believe shinobi can only truly understand each other through battle."
     },
     {
       "index": 34,
@@ -780,7 +780,7 @@
       ],
       "jp": "いいだろう！\r\n我に勝てればお前の願い聞いてやる！",
       "en_original": "Fine. Best me, and I'll listen.",
-      "en": "Very well!\nDefeat me, and I'll grant your request!"
+      "en": "Very well!\nDefeat me, and I will grant your request!"
     },
     {
       "index": 35,
@@ -802,7 +802,7 @@
       ],
       "jp": "さあ、こい！\r\n……詠！",
       "en_original": "Now, come...Yomi!",
-      "en": "Now, come...Yomi!"
+      "en": "Now, come, Yomi!"
     },
     {
       "index": 36,

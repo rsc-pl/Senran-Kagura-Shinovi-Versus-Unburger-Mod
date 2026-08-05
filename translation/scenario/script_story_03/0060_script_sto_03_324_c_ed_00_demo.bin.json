@@ -32,7 +32,7 @@
       ],
       "jp": "……ぐっ。\r\n……負けだ。",
       "en_original": "...I... I lost...",
-      "en": "...I... I lost..."
+      "en": "Ghh...\n...I lost."
     },
     {
       "index": 1,
@@ -54,7 +54,7 @@
       ],
       "jp": "雅緋、父親のことが心配だったのはわかる。\r\nしかし、お前はそれでも道元に立ち向かうべきだったん\r\nだ。",
       "en_original": "I know you were just worried about your father, Miyabi.\nBut standing up to Dōgen was the right thing to do.",
-      "en": "Miyabi, I understand that you were worried about your father.\nBut even so, you should have stood against Dougen."
+      "en": "Miyabi, I understand why you were worried about your father.\nBut even so, you should've stood up to Dougen."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "本当に蛇女のことを思っていたならな。",
       "en_original": "And if you really, truly cared about Hebijo, you should've\ndone the same.",
-      "en": "And if you really, truly cared about Hebijo, you should've\ndone the same."
+      "en": "If you truly cared about Hebijo, that is."
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "……。\r\n……確かにお前の言う通りかもな。",
       "en_original": "...You may be speaking the truth after all.",
-      "en": "...You may be speaking the truth after all."
+      "en": "...Maybe you're right."
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "蛇女を立て直すのは、お前の方が適任かもしれん。",
       "en_original": "Perhaps you're a better choice to rebuild Hebijo than I.",
-      "en": "Perhaps you're a better choice to rebuild Hebijo than I."
+      "en": "Maybe you'd be better suited to rebuilding Hebijo than I am."
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "焔、蛇女に戻ってこないか？",
       "en_original": "Homura, why not come back to us?",
-      "en": "Homura, why not come back to us?"
+      "en": "Homura, will you come back to Hebijo?"
     },
     {
       "index": 6,
@@ -164,7 +164,7 @@
       ],
       "jp": "道元の野望が明らかになった今、お前たちが抜忍である\r\n必要もない。",
       "en_original": "Once Dōgen's ambitions are revealed publicly, there will\nno longer be any need for you to exist as a renegade.",
-      "en": "Now that Dougen's ambitions have come to light, there is no\nreason for you to remain nukenin."
+      "en": "Now that Dougen's ambitions have been exposed, you no longer\nhave any reason to remain nukenin."
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "嬉しい言葉だが、気持ちだけ受け取っておくよ。",
       "en_original": "I appreciate the offer, but I'm going to have to pass.",
-      "en": "I appreciate the offer, but I'm going to have to pass."
+      "en": "I'm glad to hear that, but the thought is enough."
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "覚悟を持って抜けた身だ。\r\nおいそれと自分の意思は曲げないさ。",
       "en_original": "It was my decision to leave. I believe it was the right\nchoice for me at the time...and still is now.",
-      "en": "I left with full resolve. I won't bend my will so easily."
+      "en": "I knew what I was doing when I left. I won't go back on that decision so easily."
     },
     {
       "index": 9,
@@ -252,7 +252,7 @@
       ],
       "jp": "それに私は目的を見つけたんだ。",
       "en_original": "Besides, I have a new goal now.",
-      "en": "Besides, I have a new goal now."
+      "en": "Besides, I've found a purpose of my own."
     },
     {
       "index": 11,
@@ -274,7 +274,7 @@
       ],
       "jp": "目的？",
       "en_original": "A new goal?",
-      "en": "A new goal?"
+      "en": "A purpose?"
     },
     {
       "index": 12,
@@ -296,7 +296,7 @@
       ],
       "jp": "\u0007y012n03カグラとなって\u0007y011n02妖魔を倒す。\r\nそれが私が見つけた紅蓮の道だ。",
       "en_original": "I'm going to becoma a \u0007y012n06Kagura and defeat \u0007y011n04yōma. That...is\nmy path. My road of crimson.",
-      "en": "I'm going to become a \u0007y012n06Kagura and defeat \u0007y011n04Youma. That is\nthe crimson path I've found."
+      "en": "I'll become a \u0007y012n06Kagura and defeat \u0007y011n04Youma.\nThat's the crimson path I've found."
     },
     {
       "index": 13,
@@ -318,7 +318,7 @@
       ],
       "jp": "……そうか。\r\nその道なら私もいつかは辿り着くはずだ。",
       "en_original": "...I see. In that case, perhaps we'll meet somewhere along\nthat road one day.",
-      "en": "...I see. Then I should one day reach that same path."
+      "en": "...I see.\nThen I should reach that same path someday."
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "お前も\u0007y012n03カグラを目指すか。",
       "en_original": "You're out to become a \u0007y012n06Kagura too?",
-      "en": "You're out to become a \u0007y012n06Kagura too?"
+      "en": "So you'll aim to become a \u0007y012n06Kagura as well?"
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "もちろん。\r\nそのときはともに\u0007y011n02妖魔と戦おう。",
       "en_original": "Of course. And when the time comes, I hope we can fight\ntogether against \u0007y011n04yōma.",
-      "en": "Of course. And when the time comes, I hope we can fight\ntogether against \u0007y011n04Youma."
+      "en": "Of course.\nWhen that day comes, let us fight the \u0007y011n04Youma together."
     },
     {
       "index": 16,
@@ -384,7 +384,7 @@
       ],
       "jp": "わかった。約束だ。",
       "en_original": "We will. I give you my word.",
-      "en": "We will. I give you my word."
+      "en": "All right. It's a promise."
     },
     {
       "index": 17,
@@ -406,7 +406,7 @@
       ],
       "jp": "ああ。約束だ。\r\n楽しみにしているぞ。",
       "en_original": "I'll be eagerly awaiting that day.",
-      "en": "Yes. It's a promise. I look forward to that day."
+      "en": "Yes. It's a promise.\nI'll look forward to that day."
     },
     {
       "index": 18,
@@ -428,7 +428,7 @@
       ],
       "jp": "……では、そのときまで……。\r\n……さらばだ！",
       "en_original": "...Until we meet again. Farewell!",
-      "en": "...Until we meet again. Farewell!"
+      "en": "...Until then...\nFarewell!"
     }
   ]
 }

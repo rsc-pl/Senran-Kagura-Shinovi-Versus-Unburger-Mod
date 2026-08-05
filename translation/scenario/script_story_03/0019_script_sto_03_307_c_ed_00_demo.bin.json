@@ -54,7 +54,7 @@
       ],
       "jp": "ハアハアハアハア……！\r\nもっと！　もっとお願いします！",
       "en_original": "*huff* *huff* *huff* *huff* Yes! More, please! I beg of you!",
-      "en": "*huff* *huff* *huff* *huff* Yes! More, please! I beg of you!"
+      "en": "*huff* *huff* *huff* *huff* More! Please, give me more!"
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "いいわよ両奈ちゃん！\r\nこのままどこまでも行っちゃいましょう！",
       "en_original": "Fine by me. Let's see how far we can take this!",
-      "en": "Fine, Ryouna-chan! Let us see how far we can take this!"
+      "en": "That's it, Ryouna-chan! Let's keep going as far as we can!"
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "どこまでも！　どこまでもね！\r\n両奈ちゃん、おかしくなっちゃいそうだよ！",
       "en_original": "Yes! I'll go wherever you go! I may just go mad right now!",
-      "en": "As far as we can! Ryouna-chan feels like she might go crazy!"
+      "en": "As far as we can! As far as we can! Ryouna-chan feels like she's losing her mind!"
     },
     {
       "index": 4,
@@ -252,7 +252,7 @@
       ],
       "jp": "なかなか帰ってこないと思ったら……。\r\nお、お前たちはこんな人前で何をやっているんだ！",
       "en_original": "I was wondering why you were so late getting back. What\ndo you think you're doing in front of so many people?!",
-      "en": "I was wondering why you were so late getting back. What\ndo you think you're doing in front of so many people?!"
+      "en": "I wondered why you weren't coming back... W-what are you two doing\nin front of all these people?!"
     },
     {
       "index": 11,
@@ -296,7 +296,7 @@
       ],
       "jp": "こんなでたらめな戦いがあるか！\r\nあはんとか、うふんとか……この恥知らずめ！",
       "en_original": "You call that fighting? All I heard was moaning and heavy\nbreathing! Don't you have any shame?!",
-      "en": "You call that fighting? All I heard was moaning and heavy\nbreathing! Don't you have any shame?!"
+      "en": "What kind of ridiculous fight is this?! All that 'aah' and 'ooh'...\nHave you no shame?!"
     },
     {
       "index": 13,
@@ -318,7 +318,7 @@
       ],
       "jp": "くう～ん。\r\n焔ちゃんも一緒に楽しもうよ～。",
       "en_original": "Oooh. Come play with us, Homura!",
-      "en": "Oooh. Come play with us, Homura-chan!"
+      "en": "*whine* Homura-chan, come have fun with us too~."
     },
     {
       "index": 14,
@@ -384,7 +384,7 @@
       ],
       "jp": "残念ね。\r\nまだまだこれからだったのに。",
       "en_original": "I'm so sorry, Ryōna. And just when it was about to get\ngood, too!",
-      "en": "What a shame.\nWe were only just getting started."
+      "en": "What a shame.\nWe were only getting started."
     },
     {
       "index": 17,
@@ -428,7 +428,7 @@
       ],
       "jp": "両奈ちゃん、お楽しみはまた今度ね。\r\nそれまで……我慢してなさい。",
       "en_original": "Let's be sure to have some real fun next time. But until\nthen...try to keep yourself under control, all right?",
-      "en": "Ryouna-chan, we will have more fun next time. Until then...hold\nyourself back."
+      "en": "Ryouna-chan, we'll have more fun next time. Until then...you'll have\nto be patient."
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "おあずけですか？\r\n放置ですか？",
       "en_original": "Are you really coming back? Or are you leaving me alone\nwith my desire?",
-      "en": "Are you making me wait?\nAre you leaving me all alone?"
+      "en": "Are you making me wait?\nAre you just leaving me here?"
     },
     {
       "index": 20,
@@ -472,7 +472,7 @@
       ],
       "jp": "いいこと？\r\nわたし抜きで楽しんだら、二度と遊んであげないから\rね。",
       "en_original": "Perish the thought. In fact, you'd better not go out and\nhave any fun without me, or I will NEVER play with you\nagain!",
-      "en": "Perish the thought. In fact, you'd better not go out and\nhave any fun without me, or I will NEVER play with you\nagain!"
+      "en": "Listen carefully. If you have fun without me, I'll never play with\nyou again."
     },
     {
       "index": 21,
@@ -494,7 +494,7 @@
       ],
       "jp": "きゃいん！　そんなのイヤです！\r\nわかりました、我慢します。",
       "en_original": "OH! No, I don't want that! You have my word, I'll be good!",
-      "en": "Yip! I don't want that!\nAll right, I'll hold myself back."
+      "en": "Yip! I don't want that!\nAll right, I'll be patient."
     },
     {
       "index": 22,
@@ -516,7 +516,7 @@
       ],
       "jp": "両奈ちゃん、絶対絶対我慢しますから！\r\nだから次も遊んでください！",
       "en_original": "I won't do anything without you, Haruka. So PLEASE, come\nplay with me again soon!",
-      "en": "Ryouna-chan will absolutely hold back! So please play with her\nagain next time!"
+      "en": "Ryouna-chan will absolutely, absolutely be patient! So please play\nwith her again next time!"
     },
     {
       "index": 23,
@@ -538,7 +538,7 @@
       ],
       "jp": "いい子ね。\r\nじゃあまた今度。",
       "en_original": "That's a good girl. I'll see you in due time.",
-      "en": "That's a good girl. I'll see you in due time."
+      "en": "Good girl. Then, until next time."
     },
     {
       "index": 24,
@@ -560,7 +560,7 @@
       ],
       "jp": "だからいい加減にしろ！",
       "en_original": "Sheesh, give it a rest already!",
-      "en": "I said enough already!"
+      "en": "I told you, enough already!"
     }
   ]
 }

@@ -32,7 +32,7 @@
       ],
       "jp": "あたしの勝ちね！\r\nさ、あなたはここから消えなさい！",
       "en_original": "I win! Now get out of my sight!",
-      "en": "I win! Now leave this place!"
+      "en": "I win! Now get out of here!"
     },
     {
       "index": 1,
@@ -54,7 +54,7 @@
       ],
       "jp": "ううう……。\r\n勇気を出してせっかく外に出たっていうのに。",
       "en_original": "Oooogh...And it's so rare...for me to have...the\ncourage...to step outside...",
-      "en": "Oooogh...And it's so rare...for me to have...the\ncourage...to step outside..."
+      "en": "Ugh... I finally worked up the courage to come outside..."
     },
     {
       "index": 2,
@@ -76,7 +76,7 @@
       ],
       "jp": "大事な約束が……大事な約束が……。",
       "en_original": "I made a promise...and I don't want...to break it...",
-      "en": "I made a promise...and I don't want...to break it..."
+      "en": "My important promise... My important promise..."
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "え？\r\nあたしを襲いにきたんじゃないの？",
       "en_original": "Wait, are you saying you didn't come to attack me?",
-      "en": "Wait, are you saying you didn't come to attack me?"
+      "en": "Huh? You didn't come here to attack me?"
     },
     {
       "index": 4,
@@ -142,7 +142,7 @@
       ],
       "jp": "ご、ごめんなさい。\r\nあたし、なんだか緊張しちゃってて……。",
       "en_original": "I... I'm sorry. I was just kind of nervous, and...",
-      "en": "I... I'm sorry. I was just kind of nervous, and..."
+      "en": "I-I'm sorry. I was just so nervous..."
     },
     {
       "index": 6,
@@ -164,7 +164,7 @@
       ],
       "jp": "もういいです……帰ります。\r\nこんなボロボロの格好じゃ約束の人に会えません。",
       "en_original": "It doesn't matter anymore. I'm going home. I can't meet\nsomeone...looking like this...",
-      "en": "Forget it... I'm going home. I can't meet the person I'm waiting for\nlooking like this."
+      "en": "I've had enough... I'm going home. I can't meet the person I'm\nsupposed to see looking like this."
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "くんくん……それになんだかあなた……臭いです。",
       "en_original": "*sniff* *sniff*...Besides, you...smell.",
-      "en": "*sniff* *sniff*...Besides, you...smell."
+      "en": "*sniff* *sniff*...And besides...you smell."
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "臭い？　あたしが？\r\n春花様にもらった香水がいけなかったの！？",
       "en_original": "I smell?! What, you mean Mistress Haruka's perfume?",
-      "en": "I smell?! What, you mean Haruka-sama's perfume?"
+      "en": "I smell? Me? Was there something wrong with the perfume\nHaruka-sama gave me?!"
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "……違う。生活臭。\r\nなんか貧乏臭い。ゴミ箱の臭い。",
       "en_original": "...No, it's...your living habits. You smell poor. Like...a\ngarbage can.",
-      "en": "...No, it's...your living habits. You smell poor. Like...a\ngarbage can."
+      "en": "...No. It's the way you live. You smell kind of poor.\nLike a garbage can."
     },
     {
       "index": 10,
@@ -252,7 +252,7 @@
       ],
       "jp": "抜忍の生活って大変なんですね。",
       "en_original": "Living as a renegade must be...pretty tough.",
-      "en": "Living as a renegade must be...pretty tough."
+      "en": "Life as a nukenin must be...pretty hard."
     },
     {
       "index": 11,
@@ -296,7 +296,7 @@
       ],
       "jp": "ううう……どっちにしても、次に会うときは容赦しま\r\nせんから。",
       "en_original": "Rrrg... Next time we meet...I won't go so easy on you.",
-      "en": "Rrrg... Next time we meet...I won't go so easy on you."
+      "en": "Ugh... Either way, next time we meet...I won't show you any mercy."
     },
     {
       "index": 13,
@@ -318,7 +318,7 @@
       ],
       "jp": "……この……オタンコナス。",
       "en_original": "...You...ignorant oaf.",
-      "en": "...You...ignorant oaf."
+      "en": "...You...blockhead."
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "オ、オタンコナス！？\r\nあたしのどこがオタンコナスだって言うのよ！",
       "en_original": "Ignorant oaf?! Just what part of me is an ignorant oaf?!",
-      "en": "Ignorant oaf?! Just what part of me is an ignorant oaf?!"
+      "en": "B-blockhead?! Just what part of me is a blockhead?!"
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "……あたしも帰ろう。\r\n臭いままファンの子に会ったらきっと嫌われちゃう。",
       "en_original": "...I should just go home. If I smell that bad, I'm sure my fan\nwould be disgusted with me.",
-      "en": "...I should just go home. If I smell that bad, I'm sure my fan\nwould be disgusted with me."
+      "en": "...I should go home too. If I meet my fan smelling like this,\nthey'll definitely hate me."
     },
     {
       "index": 16,
@@ -384,7 +384,7 @@
       ],
       "jp": "はぁ……。\r\nファンの子に会いたかったな。",
       "en_original": "*sigh*...I really did want to meet cute_shutin in person,\nthough...",
-      "en": "*sigh*...I really did want to meet my fan in person, though..."
+      "en": "*sigh*...I really wanted to meet my fan..."
     }
   ]
 }

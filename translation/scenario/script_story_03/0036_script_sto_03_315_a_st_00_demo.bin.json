@@ -76,7 +76,7 @@
       ],
       "jp": "月閃に負けるとは情けない！\r\nあいつらは私たちが倒したぞ！",
       "en_original": "I hear you lost to Gessen. Kind of sad, considering how\neasily we crushed them.",
-      "en": "Pathetic, losing to Gessen!\nWe defeated them ourselves!"
+      "en": "You lost to Gessen? Pathetic!\r\nWe took them down ourselves!"
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "な、なんで焔ちゃんたちが月閃のみんなを？\r\n……もしかして、私たちの敵討ちとか？",
       "en_original": "Wh-why would you go against Gessen? ...Was it for us?",
-      "en": "Wh-why did Homura-chan and the others fight everyone from\nGessen? ...Was it to avenge us?"
+      "en": "W-why did you and the others fight Gessen?\r\n...Were you avenging us?"
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "ち、違う！\r\n私の獲物を横取りした奴らが気に食わなかっただけだ！",
       "en_original": "N-no! I just didn't like them taking my prey!",
-      "en": "N-no! I just didn't like them taking my prey!"
+      "en": "N-no! I just couldn't stand them stealing my prey!"
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "ふーん。\nでも、私たちだって月閃には勝ったけど。",
       "en_original": "Huh, I see. But we actually won against Gessen. ",
-      "en": "Huh, I see. But we actually won against Gessen. "
+      "en": "Hmm. But we beat Gessen too, you know."
     },
     {
       "index": 6,
@@ -164,7 +164,7 @@
       ],
       "jp": "何！？",
       "en_original": "Wh-what?!",
-      "en": "Wh-what?!"
+      "en": "What?!"
     },
     {
       "index": 7,
@@ -186,7 +186,7 @@
       ],
       "jp": "負けたのは前哨戦の話だよ。\r\n\u0007y007n03学炎祭の本番ではちゃんと勝ったもん。",
       "en_original": "We lost during a skirmish, but won the \u0007y007n14Shinobi Battle\n\u0007y007n06Royale itself.",
-      "en": "We lost during a skirmish, but won the \u0007y007n14Shinobi Battle\n\u0007y007n06Royale itself."
+      "en": "We only lost the preliminary skirmish.\r\nWe won the \u0007y007n14Shinobi Battle \u0007y007n06Royale itself."
     },
     {
       "index": 8,
@@ -208,7 +208,7 @@
       ],
       "jp": "ええい！　言い訳がましい！\r\n素直にありがとうとはいえんのか！",
       "en_original": "Damn it, I don't care about the technicalities! Can't you\njust be grateful?!",
-      "en": "Damn it, I don't care about the technicalities! Can't you\njust be grateful?!"
+      "en": "Damn it! Enough with the excuses!\r\nCan't you just say thank you?!"
     },
     {
       "index": 9,
@@ -230,7 +230,7 @@
       ],
       "jp": "なんで焔ちゃんにお礼を言わないといけないの？\r\nだって月閃と戦ったのは私たちのためじゃないんで\r\nしょ？",
       "en_original": "For what, though? You said yourself that you didn't fight\nthem for us.",
-      "en": "Why should I thank Homura-chan? She didn't fight Gessen for\nour sake, did she?"
+      "en": "Why should I thank you, Homura-chan?\r\nYou didn't fight Gessen for us, did you?"
     },
     {
       "index": 10,
@@ -296,7 +296,7 @@
       ],
       "jp": "そうですよ。\r\n久しぶりの再会なのですから。",
       "en_original": "No sense spoiling the fun. It's been a while since our last\nreunion, after all.",
-      "en": "That's right.\nIt's been a while since we last met."
+      "en": "Exactly.\r\nIt's been so long since we've all seen each other."
     },
     {
       "index": 13,
@@ -340,7 +340,7 @@
       ],
       "jp": "ええ。\r\n元気でやっています。",
       "en_original": "Quite well, thank you.",
-      "en": "Quite well, thank you."
+      "en": "Yes. I've been doing well."
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "最近は忍法だけではなく、料理の腕前もあがりましたわ。",
       "en_original": "In addition to honing my shinobi skills, I've also been\nworking on my latent cooking talents recently.",
-      "en": "In addition to honing my shinobi skills, I've also been\nworking on my latent cooking talents recently."
+      "en": "Lately, I've been improving not only my shinobi arts, but my cooking as well."
     },
     {
       "index": 16,
@@ -384,7 +384,7 @@
       ],
       "jp": "それは凄いですね。\r\nでも、わたくしも料理に関しては負けませんよ。",
       "en_original": "That sounds lovely. But I'm not going to lose when it\ncomes to cooking.",
-      "en": "That sounds lovely. But I'm not going to lose when it\ncomes to cooking."
+      "en": "That's impressive.\r\nThough I don't intend to lose when it comes to cooking."
     },
     {
       "index": 17,
@@ -428,7 +428,7 @@
       ],
       "jp": "はい。\r\n……何か？",
       "en_original": "It is. ...Is there a problem?",
-      "en": "It is. ...Is there a problem?"
+      "en": "Yes.\r\n...Is something wrong?"
     },
     {
       "index": 19,
@@ -450,7 +450,7 @@
       ],
       "jp": "いえ、風の噂で斑鳩さんの料理は……すさまじいと聞い\r\nていましたから。",
       "en_original": " No, it's just...your cooking is renowned for being a\nbit...well...unique.",
-      "en": "No. I had heard rumors that Ikaruga-san's cooking was...\nquite something."
+      "en": "No, it's just... I've heard rumors that your cooking is...quite extraordinary."
     },
     {
       "index": 20,
@@ -472,7 +472,7 @@
       ],
       "jp": "なんでも、ラーメンとお寿司とスルメを一緒に煮込んだ\r\nとか……。",
       "en_original": "I hear you once prepared a dish containing ramen, sushi\nand dried squid, all mixed together.",
-      "en": "I hear you once prepared a dish containing ramen, sushi\nand surume, all mixed together."
+      "en": "Something about boiling ramen, sushi, and surume together..."
     },
     {
       "index": 21,
@@ -494,7 +494,7 @@
       ],
       "jp": "ああ、スルメラーメン太巻きエディションのことです\r\nね。なつかしいですわね。",
       "en_original": "Oh, my Sweet Squid Ramen Roll! I had no idea its influence\nhad spread so far and wide. How nostalgic.",
-      "en": "Oh, you mean the Surume Ramen Futomaki Edition.\nHow nostalgic."
+      "en": "Ah, you mean the Surume Ramen Futomaki Edition.\r\nHow nostalgic."
     },
     {
       "index": 22,
@@ -516,7 +516,7 @@
       ],
       "jp": "……美味しくなさそう。",
       "en_original": "...It sounds rather awful.",
-      "en": "...It sounds rather awful."
+      "en": "...It doesn't sound very appetizing."
     },
     {
       "index": 23,
@@ -560,7 +560,7 @@
       ],
       "jp": "い、いえ別に。",
       "en_original": "N-nothing. Never mind.",
-      "en": "N-nothing. Never mind."
+      "en": "N-nothing."
     },
     {
       "index": 25,
@@ -582,7 +582,7 @@
       ],
       "jp": "まさか、わたくしの作る料理がおいしくないとでも？\r\n食べもしないで判断するのはおやめください！",
       "en_original": "Are you saying that my cuisine is unappetizing? You\nmustn't judge that which you've never tried!",
-      "en": "Are you saying that my cuisine is unappetizing? You\nmustn't judge that which you've never tried!"
+      "en": "Are you saying my cooking isn't delicious?\r\nPlease don't judge it without even tasting it!"
     },
     {
       "index": 26,
@@ -604,7 +604,7 @@
       ],
       "jp": "でも……どう考えても人の食べ物とは思えません。\r\n食材に対して不誠実です。",
       "en_original": "I don't think I need to try it to judge it. It doesn't even\nsound edible. It's an insult to its ingredients.",
-      "en": "I don't think I need to try it to judge it. It doesn't even\nsound edible. It's an insult to its ingredients."
+      "en": "But...no matter how I think about it, that doesn't sound fit for human consumption.\r\nIt's disrespectful to the ingredients."
     },
     {
       "index": 27,
@@ -626,7 +626,7 @@
       ],
       "jp": "な、なんですって！？\r\nでは今この場で作って差し上げます！",
       "en_original": "Wh-what?! All right, that does it! I'm preparing some right\nhere and now!",
-      "en": "Wh-what?! All right, that does it! I'm preparing some right\nhere and now!"
+      "en": "Wh-what did you say?!\r\nThen I'll make it for you right here and now!"
     },
     {
       "index": 28,
@@ -648,7 +648,7 @@
       ],
       "jp": "ちゃんと食べてから判断なさってください！",
       "en_original": "Taste first, then critique!",
-      "en": "Taste first, then critique!"
+      "en": "Please judge it only after you've tasted it!"
     },
     {
       "index": 29,
@@ -670,7 +670,7 @@
       ],
       "jp": "いやです！\r\nそんな食材を冒涜した料理は頂きません！",
       "en_original": "Don't bother! For the sake of the ingredients' integrity, I\nwill not allow even one bite to touch these lips!",
-      "en": "Don't bother! For the sake of the ingredients' integrity, I\nwill not allow even one bite to touch these lips!"
+      "en": "No!\r\nI refuse to eat a dish that profanes its ingredients!"
     },
     {
       "index": 30,
@@ -692,7 +692,7 @@
       ],
       "jp": "ちょ、ちょっと、斑鳩さん落ち着いて……。",
       "en_original": "C-come on, Ikaruga. Just let it go.",
-      "en": "C-come on, Ikaruga-san. Just let it go."
+      "en": "H-hang on, Ikaruga-san. Calm down..."
     },
     {
       "index": 31,
@@ -714,7 +714,7 @@
       ],
       "jp": "詠、お前も少し冷静に……。",
       "en_original": "Yomi, really, you need to cool down too...",
-      "en": "Yomi, really, you need to cool down too..."
+      "en": "Yomi, you need to calm down too..."
     },
     {
       "index": 32,
@@ -736,7 +736,7 @@
       ],
       "jp": "ならば無理やりにでも食べていただきます！\r\nわたくしの名誉のために！　いざ！",
       "en_original": "If that's how it's to be, then I shall force you to eat it! I\nswear on my honor!",
-      "en": "Then I'll force you to eat it!\nFor my honor—have at you!"
+      "en": "Then I'll make you eat it by force!\r\nFor the sake of my honor! Have at you!"
     },
     {
       "index": 33,
@@ -758,7 +758,7 @@
       ],
       "jp": "全力で抵抗させていただきます！",
       "en_original": "And I will resist with every fiber of my being!",
-      "en": "And I will resist with every fiber of my being!"
+      "en": "Then I shall resist with all my strength!"
     }
   ]
 }

@@ -32,7 +32,7 @@
       ],
       "jp": "ちょっとどうしたの？\r\nみんなそんなに慌てちゃって。",
       "en_original": "Hey, what's going on? Why is everyone on edge?",
-      "en": "Hey, what's going on? Why is everyone on edge?"
+      "en": "What happened? Why is everyone in such a panic?"
     },
     {
       "index": 1,
@@ -98,7 +98,7 @@
       ],
       "jp": "ど、どうして私たちが助けねばならん！",
       "en_original": "W-wait...why?!",
-      "en": "W-wait...why?!"
+      "en": "Wh-why should we have to help them?!"
     },
     {
       "index": 4,
@@ -142,7 +142,7 @@
       ],
       "jp": "心配などしていない。\r\nあいつらは簡単にやられるタマではないしな。",
       "en_original": "Not at all. It's not like there's much likelihood of them\nlosing.",
-      "en": "Not at all. It's not like there's much likelihood of them\nlosing."
+      "en": "I'm not worried. They're not the sort to go down easily."
     },
     {
       "index": 6,
@@ -164,7 +164,7 @@
       ],
       "jp": "大丈夫に……決まっているさ。",
       "en_original": "They'll...be just fine on their own.",
-      "en": "They'll...be just fine on their own."
+      "en": "They'll be...fine. Of course they will."
     },
     {
       "index": 7,
@@ -208,7 +208,7 @@
       ],
       "jp": "じゃあ、わたしはみんなを誘って様子を見てくるわ。\r\n焔ちゃんはここで待ってて。",
       "en_original": "Then I guess we'll just go scope out the situation. Homura,\nyou wait here.",
-      "en": "Then I guess we'll just go scope out the situation. Homura-chan,\nyou wait here."
+      "en": "Then I'll gather everyone and go see what's happening.\nYou can wait here, Homura-chan."
     },
     {
       "index": 9,
@@ -252,7 +252,7 @@
       ],
       "jp": "みんなが行くのなら……私もついていく。",
       "en_original": "If everyone else is going, then...I guess I am too.",
-      "en": "If everyone else is going, then...I guess I am too."
+      "en": "If everyone's going...then I'm coming too."
     },
     {
       "index": 11,
@@ -340,7 +340,7 @@
       ],
       "jp": "ち、違う！　そうではない！　み、みんなが行くのに私\r\nだけ行かないのも変ではないか……。",
       "en_original": "N-no, I'm not! That's not it! It's...just weird for everybody\nelse to go and me to stay behind. We're a team!",
-      "en": "N-no! That's not it! I-it would be strange if everyone else\nwent and I was the only one who stayed behind..."
+      "en": "N-no! That's not it! I-it'd be strange if everyone went and I stayed here alone..."
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "はいはい。\r\nほんとに素直じゃないんだから。",
       "en_original": "Yes, yes. You keep telling yourself that.",
-      "en": "Yes, yes.\nYou're really not honest with yourself."
+      "en": "Yes, yes. You really can't be honest with yourself."
     },
     {
       "index": 16,
@@ -384,7 +384,7 @@
       ],
       "jp": "さあ、早くみんなで行きましょう。",
       "en_original": "Come on, everyone. Let's move out.",
-      "en": "Come on, everyone. Let's move out."
+      "en": "Come on. Let's all hurry."
     },
     {
       "index": 17,
@@ -406,7 +406,7 @@
       ],
       "jp": "これは……。\r\n半蔵のみんなが……やられてる。",
       "en_original": "It can't be...\nThe Hanzō are...beaten!",
-      "en": "This is...\nEveryone from Hanzou...they've been beaten."
+      "en": "This is...\nEveryone from Hanzou has been beaten..."
     },
     {
       "index": 18,
@@ -494,7 +494,7 @@
       ],
       "jp": "情けないぞ、飛鳥！\r\n私以外の人間にやられるなんて！",
       "en_original": "What the hell, Asuka?! Losing to someone other than me...\nIt's pitiful!",
-      "en": "This is pathetic, Asuka!\nYou lost to someone other than me!"
+      "en": "Pathetic, Asuka!\nHow could you let someone other than me beat you?!"
     },
     {
       "index": 22,
@@ -538,7 +538,7 @@
       ],
       "jp": "バ、バカ！\r\nそんな体で動くな！　",
       "en_original": "Y-you idiot! Don't even think about moving with those\nwounds!",
-      "en": "Y-you idiot! Don't even think about moving with those\nwounds!"
+      "en": "Y-you idiot! Don't move in that condition!"
     },
     {
       "index": 24,
@@ -560,7 +560,7 @@
       ],
       "jp": "情けないって言ったり動くなって言ったり……。\r\n焔ちゃんは忙しいわね。",
       "en_original": "Good old Homura. Calling them out one minute, then\nconcerned for their safety the next.",
-      "en": "First you call her pathetic, then tell her not to move...\nYou sure are busy, Homura-chan."
+      "en": "First you call her pathetic, then tell her not to move...\nYou certainly keep busy, Homura-chan."
     },
     {
       "index": 25,
@@ -582,7 +582,7 @@
       ],
       "jp": "う、うるさいぞ、春花！",
       "en_original": "Sh-shut up!",
-      "en": "Sh-shut up!"
+      "en": "S-shut up, Haruka!"
     },
     {
       "index": 26,
@@ -712,7 +712,7 @@
       ],
       "jp": "まんまと誘き出しに乗ってきたな。\r\n愚かな抜忍め。",
       "en_original": "Hard to believe you could be baited this easily... Foolish\nrenegades.",
-      "en": "Hard to believe you could be baited this easily... Foolish\nrenegades."
+      "en": "You fell for the bait exactly as planned. Foolish nukenin."
     },
     {
       "index": 32,
@@ -734,7 +734,7 @@
       ],
       "jp": "日影だ！　日影がいる！\r\n日影がとうとうボクの前に！　はははははー！",
       "en_original": "It's Hikage! Hikage's right there! Hikage has finally\nappeared before me! Ha ha ha ha!",
-      "en": "It's Hikage! Hikage's right there! Hikage has finally\nappeared before me! Ha ha ha ha!"
+      "en": "It's Hikage! Hikage is here! Hikage has finally appeared before me! Hahahaha!"
     },
     {
       "index": 33,
@@ -756,7 +756,7 @@
       ],
       "jp": "なんやあの人、わしの名前を連呼して笑い出したで。\r\nわしも笑おうかな。ははははははー。",
       "en_original": "What's up with her, calling my name and laughing? Maybe I\nshould laugh too. Ha ha ha ha ha haaa.",
-      "en": "What's up with her, calling my name and laughing? Maybe I\nshould laugh too. Ha ha ha ha ha haaa."
+      "en": "What's with her? She's shouting my name and laughing.\nMaybe I should laugh too. Hahahahaha!"
     },
     {
       "index": 34,
@@ -778,7 +778,7 @@
       ],
       "jp": "……帰りたい。\r\nわたしの相手の人……陰険そうだし……。",
       "en_original": "...I just want...to go home. My opponent looks...unsavory.",
-      "en": "...I just want...to go home. My opponent looks...unsavory."
+      "en": "...I want to go home. My opponent...looks so devious..."
     },
     {
       "index": 35,
@@ -800,7 +800,7 @@
       ],
       "jp": "陰険！？　あ、あ、あ、あたしのこと！？\r\n何であんたにそんなこと言われなきゃならないのよ！",
       "en_original": "Unsavory? A-a-are you talking about me?! Who the hell do\nyou think you are?!",
-      "en": "Devious?! A-a-are you talking about me?!\nWhy do I have to hear that from you?!"
+      "en": "Devious?! A-a-are you talking about me?!\nWhy should I have to hear that from you?!"
     },
     {
       "index": 36,
@@ -822,7 +822,7 @@
       ],
       "jp": "両備の相手はおとなしそうなお嬢様ですか。\r\nイジメがいはありそうですね。",
       "en_original": "The quiet princess is mine, then? Seems I have a new toy\nto play with.",
-      "en": "Ryoubi gets the quiet ojou-sama (young lady), then?\nShe seems worth bullying."
+      "en": "So Ryoubi gets the quiet ojou-sama?\nShe looks like she'd be fun to bully."
     },
     {
       "index": 37,
@@ -844,7 +844,7 @@
       ],
       "jp": "わたくしのことでしょうか？\r\nそんな風に油断されてると危険ですよ。",
       "en_original": "I'd watch my tongue if I were you. That kind of careless\nunderestimation could easily spell your doom.",
-      "en": "Are you referring to me?\nIf you underestimate me like that, you may find yourself in danger."
+      "en": "Are you referring to me?\nUnderestimating me like that could prove dangerous."
     },
     {
       "index": 38,
@@ -910,7 +910,7 @@
       ],
       "jp": "あら、わたしをご指名？",
       "en_original": "Well! Seems I've been requested.",
-      "en": "Well! Seems I've been requested."
+      "en": "Oh? Have you chosen me?"
     },
     {
       "index": 41,
@@ -932,7 +932,7 @@
       ],
       "jp": "仕方ないな。\r\n少しだけなら遊んでもいいぞ。",
       "en_original": "All right. You're free to play for a little while.",
-      "en": "All right. You're free to play for a little while."
+      "en": "Fine. You may play for a little while."
     },
     {
       "index": 42,
@@ -954,7 +954,7 @@
       ],
       "jp": "ありがとう、雅緋ちゃん。\r\nじゃあいっぱい痛くしてもらおっと！",
       "en_original": "Thanks, Miyabi! I can't wait! Oh, this is going to be such\nlovely torment!",
-      "en": "Thanks, Miyabi-chan! I can't wait! Oh, this is going to be such\nlovely torment!"
+      "en": "Thanks, Miyabi-chan! Then I'll have her hurt me lots and lots!"
     },
     {
       "index": 43,
@@ -976,7 +976,7 @@
       ],
       "jp": "ふふふ。きなさい、お嬢ちゃん。\r\nお望み通り、痛くして……あ、げ、る。",
       "en_original": "Tee hee hee. Come and get me, then! If you really want me\nto, I will hurt...you...so...much.",
-      "en": "Tee hee hee. Come and get me, then! If you really want me\nto, I will hurt...you...so...much."
+      "en": "Hee hee. Come along, little girl.\nJust as you asked, I'll make it...hurt."
     }
   ]
 }

@@ -72,9 +72,15 @@ sha256_file() {
 
 list_items() {
   cat <<'EOF'
+glossary_controls     All production glossary-link controls pass structural and semantic validation.
 build_footer          Build metadata, marker text and generated CAT are valid.
 export_manifest       Public patch runtime manifest, size and SHA-256 are valid.
 game_boot             Game starts normally from the QA installation.
+fix_glossary_hanzou_split Opening narration: the full word Hanzou links correctly before National Academy.
+fix_glossary_students Opening narration: shinobi students appears once and links as one phrase.
+fix_glossary_hanzou_full Opening narration: full Hanzou National Academy links correctly.
+fix_layout_towel      Ikaruga's dry-towel-rubdown line stays inside the dialogue frame.
+glossary_nukenin_024 New Nukenin entry opens from the first occurrence, fits, lists and persists after reload.
 fix_arcade_oneechan   Arcade 0032 record 7: "Onee-chan opens my closet..."
 fix_story02_o_oneechan Story 02/0005 record 5: "...O-Onee-chan?"
 fix_jimaku_o_oneechan Jimaku 0038 record 74: "O-Onee-chan...!" maps to the correct audio.
@@ -102,6 +108,7 @@ preflight() {
   [[ -x "$SCRIPT_DIR/05_build_translated_game_files.sh" ]] || die '05_build_translated_game_files.sh is missing or not executable.'
   [[ -x "$SCRIPT_DIR/06_export_public_patch.sh" ]] || die '06_export_public_patch.sh is missing or not executable.'
   [[ -f "$TRANSLATION_MANIFEST" ]] || die "missing translation manifest: $TRANSLATION_MANIFEST"
+  [[ -f "$TOOL_DIR/sv_glossary_validator.py" ]] || die "missing glossary validator: $TOOL_DIR/sv_glossary_validator.py"
   python3 - "$TRANSLATION_MANIFEST" "$SCRIPT_DIR/translation" "$EXPECTED_UNITS" "$EXPECTED_RECORDS" <<'PY'
 import json
 import pathlib
@@ -126,6 +133,7 @@ if len(actual) != expected_units:
     raise SystemExit(f"ERROR: found {len(actual)} unit JSON files, expected {expected_units}")
 print(f"[OK] Translation manifest: {expected_units} units, {expected_records} records")
 PY
+  python3 "$TOOL_DIR/sv_glossary_validator.py" "$SCRIPT_DIR/translation"
 
   [[ -f "$TITLE_SOURCE" ]] || die "missing canonical clean title CAT: $TITLE_SOURCE"
   [[ -f "$FONT_FILE" ]] || die "missing local footer font: $FONT_FILE"
@@ -243,9 +251,15 @@ paths = {
     "runtime_cat": pathlib.Path(sys.argv[8]),
 }
 items = [
+    ("glossary_controls", "All production glossary-link controls pass structural and semantic validation."),
     ("build_footer", "Build metadata, marker text and generated CAT are valid."),
     ("export_manifest", "Public patch runtime manifest, size and SHA-256 are valid."),
     ("game_boot", "Game starts normally from the QA installation."),
+    ("fix_glossary_hanzou_split", "Opening narration: the full word Hanzou links correctly before National Academy."),
+    ("fix_glossary_students", "Opening narration: shinobi students appears once and links as one phrase."),
+    ("fix_glossary_hanzou_full", "Opening narration: full Hanzou National Academy links correctly."),
+    ("fix_layout_towel", "Ikaruga's dry-towel-rubdown line stays inside the dialogue frame."),
+    ("glossary_nukenin_024", "New Nukenin entry opens from the first occurrence, fits, lists and persists after reload."),
     ("fix_arcade_oneechan", "Arcade 0032 record 7: Onee-chan opens my closet..."),
     ("fix_story02_o_oneechan", "Story 02/0005 record 5: ...O-Onee-chan?"),
     ("fix_jimaku_o_oneechan", "Jimaku 0038 record 74: O-Onee-chan...! maps to the correct audio."),
@@ -285,6 +299,7 @@ state = {
         for item_id, description in items
     },
 }
+state["items"]["glossary_controls"].update(status="pass", note="Automatically verified by the QA runner.", updated_at=now)
 state["items"]["build_footer"].update(status="pass", note="Automatically verified by the QA runner.", updated_at=now)
 state["items"]["export_manifest"].update(status="pass", note="Automatically verified by the QA runner.", updated_at=now)
 state_path.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

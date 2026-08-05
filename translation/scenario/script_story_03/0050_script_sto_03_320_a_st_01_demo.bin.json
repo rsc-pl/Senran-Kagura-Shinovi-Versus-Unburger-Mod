@@ -32,7 +32,7 @@
       ],
       "jp": "私は蛇女を辞めて、\u0007y011n02妖魔との戦いに参戦する。\r\nそれが私の選んだ道だ。",
       "en_original": "I'm leaving Hebijo to join the fight against \u0007y011n04yōma. That is\nthe path I've chosen.",
-      "en": "I am leaving Hebijo to join the fight against \u0007y011n04Youma. That is\nthe path I have chosen."
+      "en": "I am leaving Hebijo to join the fight against \u0007y011n05Youma. That is\nthe path I have chosen."
     },
     {
       "index": 1,
@@ -120,7 +120,7 @@
       ],
       "jp": "焔も雅緋も私にとっては教え子だ。\r\nだから、どちらにも肩入れはしない。",
       "en_original": "You and Miyabi are both dear students of mine. I can't\npossibly choose one of you over the other.",
-      "en": "You and Miyabi are both my students. I will not take either side."
+      "en": "You and Miyabi are both my students. I will not take either\nside."
     },
     {
       "index": 5,
@@ -142,7 +142,7 @@
       ],
       "jp": "ただ、勝ち残ってきた者とは、\u0007y011n02妖魔を倒すために、共に\r\n行動したいと思っている。",
       "en_original": "Whoever emerges the victor, she will be the one I would\nlike to work with to defeat that \u0007y011n04yōma.",
-      "en": "But I intend to join forces with whoever emerges victorious, so that we may\ndefeat \u0007y011n04Youma together."
+      "en": "But I intend to join forces with whoever emerges victorious,\nso that we may defeat \u0007y011n05Youma together."
     },
     {
       "index": 6,
@@ -318,7 +318,7 @@
       ],
       "jp": "見た目は元通りになっても、内情が酷くなっては仕方あ\r\nりません。",
       "en_original": "It may not look different on the outside, but it is where it\ncounts. Don't forget that.",
-      "en": "Restoring the outside means nothing if everything inside has only\ngrown worse."
+      "en": "Restoring the outside means nothing if everything inside has\nonly grown worse."
     },
     {
       "index": 14,
@@ -340,7 +340,7 @@
       ],
       "jp": "全くその通りだ。\r\n\u0007y011n02妖魔を戦争の道具に使うなど、許すわけにはいかん。",
       "en_original": "You're absolutely right. Using that \u0007y011n04yōma as a tool of war\nis...unforgivable.",
-      "en": "Exactly. Using \u0007y011n04Youma as\nweapons of war is unforgivable."
+      "en": "Exactly. Using \u0007y011n05Youma as\nweapons of war is unforgivable."
     },
     {
       "index": 15,
@@ -362,7 +362,7 @@
       ],
       "jp": "いいか、みんな。\r\n道元を叩き斬って、蛇女を元に戻すぞ。",
       "en_original": "Come on, everyone. We're going to kill Dōgen and get our\nHebijo back.",
-      "en": "Listen up, everyone. We're going to cut Dougen down and restore\nHebijo!"
+      "en": "Listen up, everyone. We're going to cut Dougen down and\nrestore Hebijo!"
     },
     {
       "index": 16,
@@ -450,7 +450,7 @@
       ],
       "jp": "道元に洗脳されていいように使われている方が情けない\r\nさ。お前の意思はどこにいった！",
       "en_original": "You're one to talk! How does it feel to be completely\nunder Dōgen's control? Do you have ANY self-respect?\nAny sense of free will?!",
-      "en": "You are the pathetic one, letting Dougen brainwash you and use you\nas he pleases! What happened to your own will?!"
+      "en": "You are the pathetic one, letting Dougen brainwash you and\nuse you as he pleases! What happened to your own will?!"
     },
     {
       "index": 20,
@@ -472,7 +472,7 @@
       ],
       "jp": "道元はお前を\u0007y011n02妖魔を呼び出すためのエサだとしか思って\r\nいないのだぞ！",
       "en_original": "Dōgen sees nothing in you but bait for \u0007y011n04yōma!",
-      "en": "Dougen sees nothing in you but bait for \u0007y011n04Youma!"
+      "en": "Dougen sees nothing in you but bait for \u0007y011n05Youma!"
     },
     {
       "index": 21,
@@ -802,7 +802,7 @@
       ],
       "jp": "あなたは自分のことなど省みず、人に優しく接するので\r\nしょう！？",
       "en_original": "You disregard yourself in favor of others!",
-      "en": "You show others kindness without a single thought for yourself,\ndon't you?!"
+      "en": "You show others kindness without a single thought for\nyourself, don't you?!"
     },
     {
       "index": 36,
@@ -824,7 +824,7 @@
       ],
       "jp": "そして、突然、目の前からいなくなるのよ！\r\n残された者のことなど考えずに！",
       "en_original": "And then without a word, they just go, right out from\nunder you! Without ever once thinking about who they\nleft behind!",
-      "en": "And then you suddenly disappear without sparing a thought for\nthe people you leave behind!"
+      "en": "And then you suddenly disappear without sparing a thought\nfor the people you leave behind!"
     },
     {
       "index": 37,
@@ -1000,7 +1000,7 @@
       ],
       "jp": "お姉ちゃんを思い出させるお前は、今日ここで始末す\r\nる！",
       "en_original": "I don't want to remember anymore! I'm going to end you.\nRight here, right now!",
-      "en": "You made me remember Onee-chan, so I will finish you here and\nnow!"
+      "en": "You made me remember Onee-chan, so I will finish you here\nand now!"
     },
     {
       "index": 45,
@@ -1044,7 +1044,7 @@
       ],
       "jp": "わかりました。行き場のない思いなら、わたくしが全力\r\nで受け止めてあげましょう！",
       "en_original": "Okay. If there's something you don't want to remember\nhere, I'll be sure to put it right out of your mind!",
-      "en": "Very well. If those feelings have nowhere else to go, I will take\nthem all on with everything I have!"
+      "en": "Very well. If those feelings have nowhere else to go, I will\ntake them all on with everything I have!"
     }
   ]
 }

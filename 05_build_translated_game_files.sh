@@ -18,14 +18,17 @@ METADATA="$SCRIPT_DIR/build/title_footer_build.json"
   exit 1
 }
 
-printf '%s\n' '[1/2] Rebuilding translated text archives from local workspace.'
+printf '%s\n' '[1/3] Validating glossary-link controls.'
+python3 "$TOOL_DIR/sv_glossary_validator.py" "$TRANSLATION"
+
+printf '\n%s\n' '[2/3] Rebuilding translated text archives from local workspace.'
 printf '%s\n' '[INFO] --allow-stale is intentional: repeated builds leave previously imported EN in workspace.'
 bash "$TOOL_DIR/import_translation_jsons.sh" \
   "$WORKSPACE" "$TRANSLATION" --allow-stale
 bash "$TOOL_DIR/build_local_text_tree.sh" \
   "$WORKSPACE" "$OUTPUT"
 
-printf '\n%s\n' '[2/2] Generating versioned UNBURGER title footer from canonical local original.'
+printf '\n%s\n' '[3/3] Generating versioned UNBURGER title footer from canonical local original.'
 bash "$TOOL_DIR/generate_unburger_title_footer.sh" \
   --source-cat "$ORIGINAL_TITLE" \
   --output-cat "$OUTPUT/2D/title_2d_tex.cat" \

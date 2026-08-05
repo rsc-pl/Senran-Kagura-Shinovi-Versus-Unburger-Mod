@@ -42,7 +42,7 @@
       ],
       "jp": "雪泉ちゃんの体が前のめりに傾いた。\r▽\n\n私は咄嗟に手を伸ばして、雪泉ちゃんの体を支えた。\r▽\n\n\u0007v1770457飛鳥「……ねえ雪泉ちゃん。どういうこと？\n　　　生きているうちに見せてあげたいって……」□",
       "en_original": "Yumi leans forward.▽\n\nI quickly reach out and catch her in my arms.▽\n\n\u0007v1770457\"...Yumi, what did you mean? You said you wanted to show him\nwhile he's still alive...\"□",
-      "en": "Yumi-chan pitches forward.▽\n\nI instinctively reach out and catch her.▽\n\n\u0007v1770457\"...Yumi-chan, what do you mean? You said you wanted to show him\nwhile he's still alive...\"□"
+      "en": "Yumi-chan pitches forward.▽\n\nI instinctively reach out and catch her.▽\n\n\u0007v1770457\"...Yumi-chan, what do you mean? You said you wanted to\nshow him while he's still alive...\"□"
     },
     {
       "index": 1,
@@ -74,7 +74,7 @@
       ],
       "jp": "\u0007v1770614雪泉「……離せ」\r▽\n\n雪泉ちゃんは私の体を突き放し、ふらふらとしながらも、\n自分の足で立った。▽\n\r\n冷たい目にはまだ闘志の残り火があった。□",
       "en_original": "\u0007v1770614\"...Let go of me.\"▽\n\nYumi pushes me away and stumbles to her feet.▽\n\nHer cold eyes smolder with the embers of her spirit.□",
-      "en": "\u0007v1770614\"...Let go of me.\"▽\n\nYumi-chan pushes me away and, despite swaying on her feet,\nstands under her own power.▽\n\nHer cold eyes still hold the embers of her fighting spirit.□"
+      "en": "\u0007v1770614\"...Let go of me.\"▽\n\nYumi-chan pushes me away and, despite swaying on her\nfeet, stands under her own power.▽\n\nHer cold eyes still hold the embers of her fighting spirit.□"
     },
     {
       "index": 2,
@@ -106,7 +106,7 @@
       ],
       "jp": "\u0007v1770615雪泉「おじい様は重い病気を患っていて……\n　　　春まで持つかどうか……」▽\n\n雪泉ちゃんは唇を震わせながら言った。□",
       "en_original": "\u0007v1770615\"Grandfather's suffering from a terminal disease. He might not\nmake it through the winter...\"▽\n\nHer lips quiver as she speaks.□",
-      "en": "\u0007v1770615\"Grandfather is gravely ill... He may not live until spring...\"▽\n\nYumi-chan says, her lips trembling.□"
+      "en": "\u0007v1770615\"Grandfather is gravely ill... He may not live until\nspring...\"▽\n\nYumi-chan says, her lips trembling.□"
     },
     {
       "index": 3,
@@ -138,7 +138,7 @@
       ],
       "jp": "\u0007v1770616雪泉「今年に入ってからは病は悪化するばかり……\n　　　すでに寝たきりの状態なのです。\n　　　だから、私は……私たちは見せてあげたかった。\n　　　おじい様がずっと想い描いていた世界を」▽\n\r\n雪泉ちゃんは目に涙を浮かべながら、\nぼんやりと夜空を眺めた。□",
       "en_original": "\u0007v1770616\"His condition has grown worse and worse since the start of\nthe year... He is already bedridden. That is why I... That's why\nwe wanted to show him the world he's been dreaming of.\"▽\n\nYumi looks back up at me with tears in her eyes.□",
-      "en": "\u0007v1770616\"His illness has only worsened since the beginning of the year...\nHe is already bedridden. That is why I... why we wanted to show\nhim the world he had always dreamed of.\"▽\n\nTears in her eyes, Yumi-chan gazes blankly up at the night sky.□"
+      "en": "\u0007v1770616\"His illness has only worsened since the beginning of the\nyear... He is already bedridden. That is why I... why we\nwanted to show him the world he had always dreamed\nof.\"▽\n\nTears in her eyes, Yumi-chan gazes blankly up at the\nnight sky.□"
     },
     {
       "index": 4,
@@ -160,7 +160,7 @@
       ],
       "jp": "親代わりのおじいちゃんがもうすぐ死ぬ……\n私はようやく雪泉ちゃんの勝利への執念が理解できた。▽\n\nもし、私が同じ立場だったとしたら、\nやっぱり負けを認めないような気がする。□",
       "en_original": "Her grandfather, who loved her in her parents' place, will die\nsoon. I finally understand why she's so desperate for victory.▽\n\nIf I were in her shoes, I don't think I would ever admit defeat.□",
-      "en": "The grandfather who raised her in place of her parents will soon die...\nAt last, I understand why Yumi-chan was so desperate to win.▽\n\nIf I were in her place, I don't think I could accept defeat either.□"
+      "en": "The grandfather who raised her in place of her parents\nwill soon die... At last, I understand why Yumi-chan was\nso desperate to win.▽\n\nIf I were in her place, I don't think I could accept defeat\neither.□"
     },
     {
       "index": 5,
@@ -202,7 +202,7 @@
       ],
       "jp": "\u0007v1770458飛鳥「……これで\u0007y007n03学炎祭は終わりだけど、\n　　　私たちは月閃の校舎\rは燃やさないから」▽\n\r\n\u0007v1770617雪泉「えっ？」\r▽\n\nそれは最終決戦の前に、\nみんなで話し合って決めたことだった。▽\r\n\n勝利校が権利を放棄する分には、ルール違反ではないことも、\r\n霧夜先生に確認済みだ。\r□",
       "en_original": "\u0007v1770458\"...The \u0007y007n21Shinobi Battle Royale is over now. But we won't burn\nyour school.\"▽\n\n\u0007v1770617\"What?\"▽\n\nIt's what the five of us decided before the battle began.▽\n\nWe confirmed with Master Kiriya that declining our 'prize' is\nnot against the rules.□",
-      "en": "\u0007v1770458\"...The \u0007y007n21Shinobi Battle Royale is over, but we aren't going\nto burn down Gessen's school.\"▽\n\n\u0007v1770617\"What?\"▽\n\nThat was what the five of us had decided before the final battle.▽\n\nKiriya-sensei had already confirmed that the winning school was\nfree to waive its right without breaking the rules.□"
+      "en": "\u0007v1770458\"...The \u0007y007n21Shinobi Battle Royale is over, but we aren't going\nto burn down Gessen's school.\"▽\n\n\u0007v1770617\"What?\"▽\n\nThat was what the five of us had decided before the final\nbattle.▽\n\nKiriya-sensei had already confirmed that the winning\nschool was free to waive its right without breaking the\nrules.□"
     },
     {
       "index": 6,
@@ -253,7 +253,7 @@
       ],
       "jp": "\u0007v1770459飛鳥「それじゃ、納得できないって言うのなら……\n　　　校庭でキャ\rンプファイヤーでもやろうよ。\n　　　みんなでたき火でもしよう」\r▽\n\n\u0007v1770618雪泉「キャンプファイヤー？」\r▽\n\n雪泉ちゃんが目を丸くする。▽\r\n\r\n\u0007v1770460飛鳥「そう。みんなでキャンプファイヤー。\n　　　楽しいよ、きっと」□\r",
       "en_original": "\u0007v1770459\"Well, if you NEED us to light a fire...let's make a campfire on\nthe school grounds together.\"▽\n\n\u0007v1770618\"A campfire?\"▽\n\nYumi seems confused.▽\n\n\u0007v1770460\"Yeah! We'll all gather around it together. It'll be fun!\"□",
-      "en": "\u0007v1770459\"If that still doesn't sit right with you... let's have a campfire\nin the schoolyard instead. We can all sit around the fire together.\"▽\n\n\u0007v1770618\"A campfire?\"▽\n\nYumi-chan's eyes widen.▽\n\n\u0007v1770460\"Yeah. A campfire with everyone. I'm sure it'll be fun.\"□"
+      "en": "\u0007v1770459\"If that still doesn't sit right with you... let's have a\ncampfire in the schoolyard instead. We can all sit around\nthe fire together.\"▽\n\n\u0007v1770618\"A campfire?\"▽\n\nYumi-chan's eyes widen.▽\n\n\u0007v1770460\"Yeah. A campfire with everyone. I'm sure it'll be fun.\"□"
     },
     {
       "index": 7,
@@ -275,7 +275,7 @@
       ],
       "jp": "雪泉ちゃんは呆れた顔で苦笑した。▽\n\n苦笑いではあるけれど、私は初めて、\n雪泉ちゃんの笑顔を見た。□",
       "en_original": "Yumi laughs bitterly, amazement in her eyes.▽\n\nIt's the first time I see her smile. A wry smile, but it counts.□",
-      "en": "Yumi-chan gives me an exasperated little smile.▽\n\nIt may be wry, but it's the first smile I've ever seen from her.□"
+      "en": "Yumi-chan gives me an exasperated little smile.▽\n\nIt may be wry, but it's the first smile I've ever seen from\nher.□"
     },
     {
       "index": 8,
@@ -361,7 +361,7 @@
       ],
       "jp": "私が振り返ると雪泉ちゃんが刀を手にしていた。▽\n\n立っているのもやっとのはずなのに、\n決死の形相で私を睨みつけている。□",
       "en_original": "I look back at her and find her holding a katana.▽\n\nThe look in her eyes is still fierce and determined, though\nshe's struggling to stay on her feet.□",
-      "en": "I turn around to find Yumi-chan holding a katana.▽\n\nShe can barely stand, yet she glares at me with a look of grim resolve.□"
+      "en": "I turn around to find Yumi-chan holding a katana.▽\n\nShe can barely stand, yet she glares at me with a look of\ngrim resolve.□"
     },
     {
       "index": 11,
@@ -393,7 +393,7 @@
       ],
       "jp": "\u0007v1770620雪泉「……飛鳥さん、あなたはいい人です……\n　　　それは痛いほどわかりました。\n　　　でも！　それでも！　私は！　\n　　　私は負けるわけにはいかない！」□",
       "en_original": "\u0007v1770620\"...Asuka. You are a good person. I clearly see that now. But...\nBut still! I cannot lose!\"□",
-      "en": "\u0007v1770620\"...Asuka-san, you are a good person... I understand that painfully\nwell now. But! Even so! I... I cannot allow myself to lose!\"□"
+      "en": "\u0007v1770620\"...Asuka-san, you are a good person... I understand that\npainfully well now. But! Even so! I... I cannot allow\nmyself to lose!\"□"
     },
     {
       "index": 12,
@@ -415,7 +415,7 @@
       ],
       "jp": "雪泉ちゃんが得意とする武器は剣術ではない。\n刀で斬り合えば、おそらく私が勝つ。▽\n\nそれは雪泉ちゃんもわかっているはずだ。▽\n\nでも、わかっていてもくる。\r\nわかっていても戦う。\r▽\n\n雪泉ちゃんはそういう子なんだ。\r□",
       "en_original": "She's not a person who can wield a katana.  If we both use\nkatana, I would most likely win.▽\n\nI'm sure Yumi knows that too.▽\n\nBut even if she knows it, she fights. She doesn't give up, no\nmatter the odds.▽\n\nShe's that kind of person.□",
-      "en": "Swordsmanship isn't Yumi-chan's specialty. If we fight with blades,\nI'll probably win.▽\n\nYumi-chan must know that too.▽\n\nBut even knowing it, she comes at me. Even knowing it, she fights.▽\n\nThat's simply who Yumi-chan is.□"
+      "en": "Swordsmanship isn't Yumi-chan's specialty. If we fight\nwith blades, I'll probably win.▽\n\nYumi-chan must know that too.▽\n\nBut even knowing it, she comes at me. Even knowing it,\nshe fights.▽\n\nThat's simply who Yumi-chan is.□"
     },
     {
       "index": 13,
@@ -479,7 +479,7 @@
       ],
       "jp": "雪泉ちゃんが決死の覚悟で突っ込んでくる。▽\n\n私も脇差しを構えるしかなかった。□",
       "en_original": "Yumi runs toward me with a death wish.▽\n\nI have no other choice but to raise my wakizashi.□",
-      "en": "Yumi-chan charges at me, ready to die.▽\n\nI have no choice but to ready my wakizashi.□"
+      "en": "Yumi-chan charges at me, ready to die.▽\n\nI have no choice but to ready my \u0007y028n09wakizashi.□"
     },
     {
       "index": 15,
@@ -533,7 +533,7 @@
       ],
       "jp": "雪泉ちゃんの刀と私の脇差しがぶつかる寸前のことだった。\r□",
       "en_original": "Our weapons are just about to clash. This could be the end for\none of us. But then...□",
-      "en": "Just before Yumi-chan's katana and my wakizashi collide...□"
+      "en": "Just before Yumi-chan's katana and my \u0007y028n09wakizashi\ncollide...□"
     },
     {
       "index": 17,
@@ -555,7 +555,7 @@
       ],
       "jp": "私の目の前に大きな背中が現れた。\r▽\n\n忍装束を着た男の人が、私と雪泉ちゃんの間に\n割り込んだのだ。□",
       "en_original": "A large man appears in front of me, his back turned.▽\n\nA shinobi has placed himself between us.□",
-      "en": "A broad back suddenly appears before me.▽\n\nA man in shinobi garb has stepped between Yumi-chan and me.□"
+      "en": "A broad back suddenly appears before me.▽\n\nA man in shinobi garb has stepped between Yumi-chan\nand me.□"
     },
     {
       "index": 18,
@@ -597,7 +597,7 @@
       ],
       "jp": "\u0007v1770464飛鳥「くっ！」\r▽\n\n\u0007v1770622雪泉「えっ？」\r▽\n\n私と雪泉ちゃんは同時に腕を止めた。\r\nもう少しで私たちは割り込んできた人を\n斬ってしまうところだ\rった。□",
       "en_original": "\u0007v1770464\"Ahh!\"▽\n\n\u0007v1770622\"What?!\"▽\n\nYumi and I freeze at the same time. We almost cut down the\nman in the middle.□",
-      "en": "\u0007v1770464\"Gah!\"▽\n\n\u0007v1770622\"What?!\"▽\n\nYumi-chan and I stop at the same time. We nearly cut down the\nman who stepped between us.□"
+      "en": "\u0007v1770464\"Gah!\"▽\n\n\u0007v1770622\"What?!\"▽\n\nYumi-chan and I stop at the same time. We nearly cut\ndown the man who stepped between us.□"
     },
     {
       "index": 19,
@@ -715,7 +715,7 @@
       ],
       "jp": "\u0007y014n02黒影さんは小さな声で言うと、雪泉ちゃんを抱き締めた。\n体が折れそうになるほどに、きつくきつく抱き締めた。▽\n\nすると雪泉ちゃんの目から大粒の涙がポロポロとこぼれた。□",
       "en_original": "He rasps the words in a weak little voice. But when he holds\nher, his grip is like iron.▽\n\nI see big tears stream down from Yumi's eyes.□",
-      "en": "Kurokage-san speaks in a soft voice, then pulls Yumi-chan into an\nembrace. He holds her so tightly it seems her body might break.▽\n\nThen large tears begin spilling from Yumi-chan's eyes.□"
+      "en": "Kurokage-san speaks in a soft voice, then pulls\nYumi-chan into an embrace. He holds her so tightly it\nseems her body might break.▽\n\nThen large tears begin spilling from Yumi-chan's eyes.□"
     },
     {
       "index": 23,
@@ -737,7 +737,7 @@
       ],
       "jp": "雪泉ちゃんは\u0007y014n02黒影さんのことを寝たきり状態だと言っていた。▽\n\nきっと黒影さんは力を振り絞ってここまできたのだろう。\n雪泉ちゃんのために……。▽\n\n\u0007y002n05月閃女学館のみんなのために……。□",
       "en_original": "\u0007y014n08Kurokage was bedridden. That's what Yumi said.▽\n\nHe must have used all his strength to be here for her...▽\n\nTo be here for all the members of \u0007y002n14Gessen Academy...□",
-      "en": "Yumi-chan said \u0007y014n08Kurokage-san was bedridden.▽\n\nHe must have summoned every last bit of strength to come here.\nFor Yumi-chan...▽\n\nFor everyone at \u0007y002n14Gessen Girls' Academy...□"
+      "en": "Yumi-chan said \u0007y014n08Kurokage-san was bedridden.▽\n\nHe must have summoned every last bit of strength to\ncome here. For Yumi-chan...▽\n\nFor everyone at \u0007y002n21Gessen Girls' Academy...□"
     },
     {
       "index": 24,
@@ -820,7 +820,7 @@
       ],
       "jp": "\u0007v1771112半蔵「……\u0007y014n02黒影」▽\n\nじっちゃんが声をかけると、黒影さんが静かに振り返った。▽\n\n青白い顔には無数の刀傷が残っていた。\nそれは数え切れないほどの死線を潜り抜けた忍の顔だった。□",
       "en_original": "\u0007v1771112\"...\u0007y014n08Kurokage.\"▽\n\nWhen Grandpa calls him, he turns around slowly.▽\n\nHis face is pale, with countless scars. It's the face of a shinobi\nwho has seen far too much death.□",
-      "en": "\u0007v1771112\"...\u0007y014n08Kurokage.\"▽\n\nWhen Grandpa calls his name, Kurokage-san quietly turns around.▽\n\nCountless sword scars cross his pallid face. It is the face of a shinobi\nwho has survived more brushes with death than anyone could count.□"
+      "en": "\u0007v1771112\"...\u0007y014n08Kurokage.\"▽\n\nWhen Grandpa calls his name, Kurokage-san quietly\nturns around.▽\n\nCountless sword scars cross his pallid face. It is the face\nof a shinobi who has survived more brushes with death\nthan anyone could count.□"
     },
     {
       "index": 26,
@@ -894,7 +894,7 @@
       ],
       "jp": "\u0007v1771114半蔵「……善だけの世界はあったな。\n　　　ほら、お前の腕の中に」▽\n\r\nじっちゃんは\u0007y014n02黒影さんに抱かれた雪泉ちゃんを指差した。\r▽\n\nすると、黒影さんの傷だらけの頬に一筋の涙が伝わった。□",
       "en_original": "\u0007v1771114\"...There is a world where only good exists. Look in your arms.\"▽\n\nGrandpa points at Yumi, still in \u0007y014n10Kurokage's embrace.▽\n\nA single tear winds its way over \u0007y014n10Kurokage's scars.□",
-      "en": "\u0007v1771114\"...A world of nothing but good did exist after all.\nLook—it's right there in your arms.\"▽\n\nGrandpa points to Yumi-chan in \u0007y014n10Kurokage-san's embrace.▽\n\nA single tear trails down \u0007y014n10Kurokage-san's scarred cheek.□"
+      "en": "\u0007v1771114\"...A world of nothing but good did exist after all.\nLook—it's right there in your arms.\"▽\n\nGrandpa points to Yumi-chan in \u0007y014n08Kurokage-san's embrace.▽\n\nA single tear trails down \u0007y014n08Kurokage-san's scarred cheek.□"
     },
     {
       "index": 28,
@@ -916,7 +916,7 @@
       ],
       "jp": "\u0007y014n02黒影さんにとって雪泉ちゃんたちは光なのだ。\r▽\n\n影なんて一切ない。\r\n本当に光だけの存在なのだ。▽\n\r\n雪泉ちゃん、黒影さん、じっちゃん……３人の姿を見ながら、\r\n私は全てが終わったんだと実感した。□",
       "en_original": "For him, Yumi and her sisters are a light.▽\n\nShining brightly, with no shadow.▽\n\nLooking at Yumi, \u0007y014n08Kurokage and Grandpa, I realize the battle is\ntruly over now.□",
-      "en": "To Kurokage-san, Yumi-chan and the others are light.▽\n\nThere isn't a trace of shadow in them. They truly are nothing but light.▽\n\nAs I look at Yumi-chan, \u0007y014n08Kurokage-san, and Grandpa,\nit finally sinks in that everything is over.□"
+      "en": "To Kurokage-san, Yumi-chan and the others are light.▽\n\nThere isn't a trace of shadow in them. They truly are\nnothing but light.▽\n\nAs I look at Yumi-chan, \u0007y014n08Kurokage-san, and Grandpa,\nit finally sinks in that everything is over.□"
     },
     {
       "index": 29,
@@ -958,7 +958,7 @@
       ],
       "jp": "\u0007v1770466飛鳥「……あ、そういえば……焔ちゃんたちは大丈夫かな？」▽\n\n心配が口からこぼれると、\n誰かが私の背中を思い切り叩いた。▽\n\n\u0007v1771306焔「私たちが負けるわけないだろう！」□",
       "en_original": "\u0007v1770466\"...By the way, you think Homura and the others are all right?\"▽\n\nRight after I ask that, someone slaps me hard in the back.▽\n\n\u0007v1771306\"Who do you think you're talking to?! There's no way I'd ever\nlose!\"□",
-      "en": "\u0007v1770466\"...By the way... I wonder if Homura-chan and the others are okay.\"▽\n\nThe moment the worry slips out, someone slaps me hard on the back.▽\n\n\u0007v1771306\"There's no way we would lose!\"□"
+      "en": "\u0007v1770466\"...By the way... I wonder if Homura-chan and the others\nare okay.\"▽\n\nThe moment the worry slips out, someone slaps me hard\non the back.▽\n\n\u0007v1771306\"There's no way we would lose!\"□"
     },
     {
       "index": 30,
@@ -1000,7 +1000,7 @@
       ],
       "jp": "\u0007v1770467飛鳥「焔ちゃん！」▽\n\n私が慌てて振り返ると、傷だらけの焔ちゃんが立っていた。▽\n\n\u0007v1771307焔「私たちは完全勝利だ。もちろん、全員無事だ」□",
       "en_original": "\u0007v1770467\"Homura!\"▽\n\nI turn around fast and see Homura, scarred all over, but\nsmiling.▽\n\n\u0007v1771307\"We rolled right over them. And we're all safe and sound.\"□",
-      "en": "\u0007v1770467\"Homura-chan!\"▽\n\nI spin around to find Homura-chan standing there, covered in wounds.▽\n\n\u0007v1771307\"We won across the board. And of course, everyone made it back safely.\"□"
+      "en": "\u0007v1770467\"Homura-chan!\"▽\n\nI spin around to find Homura-chan standing there,\ncovered in wounds.▽\n\n\u0007v1771307\"We won across the board. And of course, everyone made\nit back safely.\"□"
     },
     {
       "index": 31,
@@ -1042,7 +1042,7 @@
       ],
       "jp": "\u0007v1770468飛鳥「そっか、よかった」▽\n\n\u0007v1771308焔「……というわけで、飛鳥、次はお前との決着をつけるぞ」▽\n\nそう言うと焔ちゃんは刀を構えた。\nまだまだやる気満々という表情だ。□",
       "en_original": "\u0007v1770468\"Nice work!\"▽\n\n\u0007v1771308\"And with that out of the way...how about that showdown?!\"▽\n\nAs soon as she finishes saying that, she raises her katana. She\nlooks ready right now.□",
-      "en": "\u0007v1770468\"Oh, good.\"▽\n\n\u0007v1771308\"...Now then, Asuka, you're next. It's time we settled our score.\"▽\n\nWith that, Homura-chan draws her swords. She still looks raring to go.□"
+      "en": "\u0007v1770468\"Oh, good.\"▽\n\n\u0007v1771308\"...Now then, Asuka, you're next. It's time we settled our\nscore.\"▽\n\nWith that, Homura-chan draws her swords. She still\nlooks raring to go.□"
     },
     {
       "index": 32,
@@ -1102,7 +1102,7 @@
       ],
       "jp": "\u0007v1770469飛鳥「ええっ？　ちょっと待ってよ！」▽\n\n\u0007v1771309焔「いいや、待たない」▽\n\n\u0007v1770470飛鳥「今、戦いが終わったばっかりなんだよ。\n　　　ちょっとお風呂でも入ってゆっくりしようよ」▽\n\n\u0007v1771310焔「……お風呂か」▽\n\nお風呂と聞くなり、焔ちゃんは少し考え、刀を全て収めた。□",
       "en_original": "\u0007v1770469\"Whaaat?! Wait a second!\"▽\n\n\u0007v1771309\"Not a chance.\"▽\n\n\u0007v1770470\"We just finished the fight of our lives! Let's at least take a\nbath first.\"▽\n\n\u0007v1771310\"...Hmm, a bath, huh?\"▽\n\nShe thinks it over, then puts away all her swords.□",
-      "en": "\u0007v1770469\"Whaaat?! Wait a second!\"▽\n\n\u0007v1771309\"No. I won't.\"▽\n\n\u0007v1770470\"We only just finished fighting! Let's take a bath and relax\nfor a while.\"▽\n\n\u0007v1771310\"...A bath, huh?\"▽\n\nAt the word bath, Homura-chan pauses to think, then sheaths all her swords.□"
+      "en": "\u0007v1770469\"Whaaat?! Wait a second!\"▽\n\n\u0007v1771309\"No. I won't.\"▽\n\n\u0007v1770470\"We only just finished fighting! Let's take a bath and\nrelax for a while.\"▽\n\n\u0007v1771310\"...A bath, huh?\"▽\n\nAt the word bath, Homura-chan pauses to think, then\nsheaths all her swords.□"
     },
     {
       "index": 33,
@@ -1198,7 +1198,7 @@
       ],
       "jp": "私の返事を聞いて焔ちゃんが手を挙げた。▽\n\nすると遠くの方から焔ちゃんの仲間たちが走ってくる。\nよく見ると\u0007y000n04半蔵学院のみんなも一緒だ。□",
       "en_original": "Homura raises her arm, signaling to the others.▽\n\nHer friends wave back in the distance and come toward us.▽\n\nLooking closely, I see my friends running with them too.□",
-      "en": "At my answer, Homura-chan raises a hand.▽\n\nHer friends come running from far off.▽\n\nLooking closely, I see everyone from Hanzou running with them.□"
+      "en": "At my answer, Homura-chan raises a hand.▽\n\nHer friends come running from far off.▽\n\nLooking closely, I see everyone from Hanzou running\nwith them.□"
     },
     {
       "index": 36,
@@ -1230,7 +1230,7 @@
       ],
       "jp": "\u0007v1770472飛鳥「お風呂ってみんなで入るともっと楽しくなるよね」▽\n\nそう言ったとき、私はあることを思いついた。□",
       "en_original": "\u0007v1770472\"The more people you take a bath with, the more fun it gets.\"▽\n\nAnd I come up with a brilliant idea.□",
-      "en": "\u0007v1770472\"Baths are even more fun when everyone gets in together.\"▽\n\nAs I say it, an idea comes to me.□"
+      "en": "\u0007v1770472\"Baths are even more fun when everyone gets in\ntogether.\"▽\n\nAs I say it, an idea comes to me.□"
     },
     {
       "index": 37,
@@ -1281,7 +1281,7 @@
       ],
       "jp": "\u0007v1770473飛鳥「ねえ、焔ちゃん？」\r▽\n\n\u0007v1771313焔「なんだ？」\r▽\n\n\u0007v1770474飛鳥「お風呂なんだけどさ……\n　　　月閃の子たちも誘っちゃダメかな？」\r□",
       "en_original": "\u0007v1770473\"Hey, Homura?\"▽\n\n\u0007v1771313\"Huh?\"▽\n\n\u0007v1770474\"Do you mind if I invite the Gessen girls to come with us too?\"□",
-      "en": "\u0007v1770473\"Hey, Homura-chan?\"▽\n\n\u0007v1771313\"Huh?\"▽\n\n\u0007v1770474\"Do you mind if I invite the Gessen girls to come with us too?\"□"
+      "en": "\u0007v1770473\"Hey, Homura-chan?\"▽\n\n\u0007v1771313\"Huh?\"▽\n\n\u0007v1770474\"Do you mind if I invite the Gessen girls to come with us\ntoo?\"□"
     },
     {
       "index": 38,
@@ -1377,7 +1377,7 @@
       ],
       "jp": "\u0007v1770475飛鳥「あ、焔ちゃんは雅緋ちゃんたちも呼んでね！」\r▽\n\n\u0007v1771315焔「……しかし、本当に敵も味方もない女だな。お前は」\r▽\n\n焔ちゃんの溜め息混じりの声が聞こえたので、\n私は振り返ると大きな笑顔で答えた。\r□",
       "en_original": "\u0007v1770475\"How about you go invite the Hebijo members, okay?!\"▽\n\n\u0007v1771315\"...You really don't care WHO your friends are, do you?\"▽\n\nI turn around and answer with a big, cheerful smile.□",
-      "en": "\u0007v1770475\"Oh, and invite Miyabi-chan and the others too, Homura-chan!\"▽\n\n\u0007v1771315\"...You really don't care who's an enemy and who's an ally,\ndo you?\"▽\n\nI hear Homura-chan's exasperated sigh behind me, so I turn around\nand answer with a huge smile.□"
+      "en": "\u0007v1770475\"Oh, and invite Miyabi-chan and the others too,\nHomura-chan!\"▽\n\n\u0007v1771315\"...You really don't care who's an enemy and who's an\nally, do you?\"▽\n\nI hear Homura-chan's exasperated sigh behind me, so I\nturn around and answer with a huge smile.□"
     },
     {
       "index": 41,

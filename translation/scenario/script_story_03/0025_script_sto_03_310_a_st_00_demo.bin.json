@@ -32,7 +32,7 @@
       ],
       "jp": "みんなに報告がある。\r\nあまりいい知らせではないが……。",
       "en_original": "I have news. But it's not especially good.",
-      "en": "I have something to tell everyone. It's not exactly good news..."
+      "en": "I have something to tell everyone. It's not exactly good\nnews..."
     },
     {
       "index": 1,
@@ -76,7 +76,7 @@
       ],
       "jp": "\u0007y002n05月閃女学館が\u0007y000n04半蔵学院に\u0007y007n03学炎祭を仕掛けた。",
       "en_original": "\u0007y002n21Gessen Girls' Academy declared a \u0007y007n21Shinobi Battle Royale\nagainst \u0007y000n22Hanzō National Academy.",
-      "en": "\u0007y002n21Gessen Girls' Academy has declared a \u0007y007n21Shinobi Battle Royale\nagainst \u0007y000n22Hanzou National Academy."
+      "en": "\u0007y002n21Gessen Girls' Academy has declared a \u0007y007n21Shinobi Battle Royale\nagainst \u0007y000n23Hanzou National Academy."
     },
     {
       "index": 3,
@@ -98,7 +98,7 @@
       ],
       "jp": "えっ？\r\n半蔵のみんながあの\u0007y007n03学炎祭を戦うの？",
       "en_original": "What? The Hanzō are fighting in a \u0007y007n21Shinobi Battle Royale?!",
-      "en": "What? The Hanzou girls are fighting in a \u0007y007n21Shinobi Battle Royale?!"
+      "en": "What? The Hanzou girls are fighting in a\n\u0007y007n21Shinobi Battle Royale?!"
     },
     {
       "index": 4,
@@ -120,7 +120,7 @@
       ],
       "jp": "ああ。まだ確認は取れていないが、すでに半蔵の連中は\r\nやられてしまったという情報もある。",
       "en_original": "That's right. And I haven't confirmed this part, but word\nis they've already lost.",
-      "en": "Yeah. I haven't confirmed it yet, but there are reports that Hanzou\nhas already been defeated."
+      "en": "Yeah. I haven't confirmed it yet, but there are reports that\nHanzou has already been defeated."
     },
     {
       "index": 5,
@@ -164,7 +164,7 @@
       ],
       "jp": "まったく！　この間の蛇女のときもそうだが、飛鳥たち\r\nは何をやってるんだ！",
       "en_original": "They just lost that fight against Hebijo, too. Makes you\nwonder what the hell Asuka and the others are doing!",
-      "en": "First Hebijo, and now this! What the hell are Asuka and the others\ndoing?!"
+      "en": "First Hebijo, and now this! What the hell are Asuka and the\nothers doing?!"
     },
     {
       "index": 7,
@@ -274,7 +274,7 @@
       ],
       "jp": "強い忍と戦えば、私たちも強くなれる！\r\nこれも修行の一環だ！",
       "en_original": "If we fight strong shinobi, we become stronger ourselves!\nIt's practically the basics of training!",
-      "en": "Fighting strong shinobi will make us stronger too! This is part of\nour training!"
+      "en": "Fighting strong shinobi will make us stronger too! This is\npart of our training!"
     },
     {
       "index": 12,
@@ -494,7 +494,7 @@
       ],
       "jp": "……わかりました。わたくしも忍同士の戦いの結果をと\r\nやかく言うつもりはありません。",
       "en_original": "I understand. I'd be hesitant to divulge the results of my\nshinobi battles, too.",
-      "en": "I understand. I have no intention of disputing the outcome of a battle between\nshinobi."
+      "en": "I understand. I have no intention of disputing the outcome of\na battle between shinobi."
     },
     {
       "index": 22,
@@ -516,7 +516,7 @@
       ],
       "jp": "斑鳩さんが叢ちゃんに負けたというのなら、それも忍と\r\nして受け入れるつもりです。",
       "en_original": "I suppose even if you did defeat Ikaruga, I'll just have to\naccept that.",
-      "en": "If Ikaruga-san lost to Murakumo-chan, I will accept that as a shinobi."
+      "en": "If Ikaruga-san lost to Murakumo-chan, I will accept that as a\nshinobi."
     },
     {
       "index": 23,
@@ -582,7 +582,7 @@
       ],
       "jp": "わたくしもここまでくるのにいろいろな事情がありました\nか\rら。",
       "en_original": "I'm sure you have your reasons, just as I do.",
-      "en": "It took all kinds of circumstances for me to reach this point too."
+      "en": "It took all kinds of circumstances for me to reach this point\ntoo."
     },
     {
       "index": 26,
@@ -670,7 +670,7 @@
       ],
       "jp": "大狼財閥が進めている再開発計画に手を貸すのはやめて\r\nください。",
       "en_original": "I would like you to stop assisting Tairō Corporation with\ntheir restructuring plans.",
-      "en": "Please stop assisting the Tairou Zaibatsu with its\nredevelopment project."
+      "en": "Please stop assisting the Tairou \u0007y047n08Zaibatsu with its\nredevelopment project."
     },
     {
       "index": 30,
@@ -758,7 +758,7 @@
       ],
       "jp": "……忍同士は戦ってこそ、わかり合える。\r\nわたくしはそう思っています。",
       "en_original": "Then we'll come to an understanding through battle. It's\nthe only way.",
-      "en": "...I believe shinobi can only truly understand each other through battle."
+      "en": "...I believe shinobi can only truly understand each other\nthrough battle."
     },
     {
       "index": 34,

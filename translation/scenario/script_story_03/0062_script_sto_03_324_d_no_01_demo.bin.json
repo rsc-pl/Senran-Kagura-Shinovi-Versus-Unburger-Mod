@@ -32,7 +32,7 @@
       ],
       "jp": "抜き身の刀を握り締め、私は周囲の気配を探る。\r▽\n\n聞こえてくるのは木々のざわめきのみ。\r▽\n\nこれほど大きな森ならば、鳥のさえずりくらい聞こえても\nいい\rはずなのに、今は一匹として生き物の気配を感じることは\nでき\rない。\r□",
       "en_original": "I tighten my grasp on the sword in my hand and examine my\nsurroundings.▽\n\nAll I can hear is the rustling of the trees.▽\n\nIn a forest this large, I should hear birds chirping as well, but\nthere are no signs of any living creatures anywhere.□",
-      "en": "I tighten my grip on my drawn sword and search the area for any\nsign of movement.▽\n\nAll I hear is the rustle of the trees.▽\n\nA forest this vast should be alive with birdsong, yet I cannot\nsense a single living creature.□"
+      "en": "I tighten my grip on my drawn sword and search the\narea for any sign of movement.▽\n\nAll I hear is the rustle of the trees.▽\n\nA forest this vast should be alive with birdsong, yet I\ncannot sense a single living creature.□"
     },
     {
       "index": 1,
@@ -64,7 +64,7 @@
       ],
       "jp": "\u0007s3670023前方で枯れ枝が折れる音がした。▽\r\n\r\n\u0007v1967818焔「……きたか」▽\r\n\r\n私は息を潜め気配を完全に断った。\r\nこれより事を成すまでは、たった一度の呼吸さえ命取りに\nな\rる。\r□",
       "en_original": "\u0007s3670023Suddenly, I hear the breaking of branches up ahead.▽\n\n\u0007v1967818\"It's here...\"▽\n\nI breathe slowly and focus on completely erasing my presence.\nFrom here on out, any breath I take could easily be my last.□",
-      "en": "\u0007s3670023A dry branch snaps somewhere ahead.▽\n\n\u0007v1967818\"...It's here.\"▽\n\nI hold my breath and erase my presence completely. Until this is\nover, even a single breath could cost me my life.□"
+      "en": "\u0007s3670023A dry branch snaps somewhere ahead.▽\n\n\u0007v1967818\"...It's here.\"▽\n\nI hold my breath and erase my presence completely.\nUntil this is over, even a single breath could cost me my\nlife.□"
     },
     {
       "index": 2,
@@ -118,7 +118,7 @@
       ],
       "jp": "獣のような唸り声が聞こえる。\n私の存在に向こうはまだ気づいていないはずだ。\r▽\n\nもっと近くに……。\r▽\n焦らずに……。\r▽\n\n私は静かに刀を握り締めた。\r□",
       "en_original": "A beastly growl resonates from nearby. Fortunately, there's no\nindication that it's detected me yet.▽\n\nI have to move in closer...▽\n\nAnd try not to panic...▽\n\nI quietly tighten the grip on my sword once more.□",
-      "en": "A beastly growl reaches my ears. It shouldn't know I'm here\nyet.▽\n\nCloser...▽\n\nDon't rush...▽\n\nI silently tighten my grip on my sword.□"
+      "en": "A beastly growl reaches my ears. It shouldn't know I'm\nhere yet.▽\n\nCloser...▽\n\nDon't rush...▽\n\nI silently tighten my grip on my sword.□"
     },
     {
       "index": 4,
@@ -150,7 +150,7 @@
       ],
       "jp": "ふいに雄叫びが上がった。\r▽\n草むらから飛び出したのは狼……目が８つもある狼だった。▽\n\n\u0007v1967820焔「出たな！　はぐれ\u0007y011n02妖魔！」\r▽\n\n妖魔は牙を剥き出しにして、桁外れのスピードで襲いかかって\r\nくる。□",
       "en_original": "Another roar resonates through the woods. This one is much,\nmuch louder.▽\n\nA wolf leaps out of hiding, directly into my path. A wolf with\neight eyes.▽\n\n\u0007v1967820\"There you are, \u0007y011n04yōma bastard!\"▽\n\nThe yōma bears its fangs at me and runs in for the kill.□",
-      "en": "A roar suddenly splits the air.▽\n\nA wolf bursts from the brush... a wolf with eight eyes.▽\n\n\u0007v1967820\"There you are! A stray \u0007y011n04Youma!\"▽\n\nThe Youma bares its fangs and lunges at me with impossible speed.□"
+      "en": "A roar suddenly splits the air.▽\n\nA wolf bursts from the brush... a wolf with eight eyes.▽\n\n\u0007v1967820\"There you are! A stray \u0007y011n05Youma!\"▽\n\nThe Youma bares its fangs and lunges at me with\nimpossible speed.□"
     },
     {
       "index": 5,
@@ -182,7 +182,7 @@
       ],
       "jp": "私は後方に大きくジャンプしながら手裏剣を乱れ撃つ。\r\n\u0007s0065597的確に妖魔の目に手裏剣が突き刺さる。▽\r\n\r\n思わず妖魔の足が止まる。\r▽\n\n\u0007v1967821焔「今だ！」\r□",
       "en_original": "I jump back and throw a volley of shuriken. \u0007s0065597One of them\nstrikes an eye dead-center.▽\n\nThe beast stops in its tracks, stunned.▽\n\n\u0007v1967821\"Now!\" I yell.□",
-      "en": "I leap far backward, loosing a storm of shuriken as I go.\n\u0007s0065597They strike the Youma cleanly in its eyes.▽\n\nIt stops dead.▽\n\n\u0007v1967821\"Now!\"□"
+      "en": "I leap far backward, loosing a storm of \u0007y050n08shuriken as I go.\n\u0007s0065597They strike the Youma cleanly in its eyes.▽\n\nIt stops dead.▽\n\n\u0007v1967821\"Now!\"□"
     },
     {
       "index": 6,
@@ -224,7 +224,7 @@
       ],
       "jp": "\u0007v1967980春花「了解よ！」\r▽\n\n\u0007v1967077未来「おとなしくやられなさい！」\r▽\n\n私の合図をきっかけに、樹上で待機していた春花と未来が、\n\u0007y011n02妖魔に手裏剣と銃弾の雨を降らす。□",
       "en_original": "\u0007v1967980\"Roger!\"▽\n\n\u0007v1967077\"Be good, now, and die for us!\"▽\n\nOn my mark, Haruka and Mirai emerge from the trees above\nand rain a storm of bullets and shuriken down onto the \u0007y011n04yōma.□",
-      "en": "\u0007v1967980\"Understood!\"▽\n\n\u0007v1967077\"Just sit still and take it!\"▽\n\nAt my signal, Haruka and Mirai rain shuriken and bullets down\non the \u0007y011n04Youma from their positions in the trees.□"
+      "en": "\u0007v1967980\"Understood!\"▽\n\n\u0007v1967077\"Just sit still and take it!\"▽\n\nAt my signal, Haruka and Mirai rain \u0007y050n08shuriken and bullets\ndown on the \u0007y011n05Youma from their positions in the trees.□"
     },
     {
       "index": 7,
@@ -298,7 +298,7 @@
       ],
       "jp": "二方向からの奇襲で妖魔の動きが完全に止まった。▽\n私は\u0007y011n02妖魔に向かって突進し、渾身の一太刀を振り下ろした。\r▽\n\n\u0007v1967822焔「くらえ！」\r□",
       "en_original": "It's a classic pincer attack. The \u0007y011n04yōma is not only outnumbered,\nbut outhunted as well.▽\n\nI charge toward it and swing a hard blow.▽\n\n\u0007v1967822\"Eat this!\"□",
-      "en": "The two-pronged surprise attack stops the \u0007y011n04Youma cold.▽\n\nI charge in and bring my blade down with everything I have.▽\n\n\u0007v1967822\"Take this!\"□"
+      "en": "The two-pronged surprise attack stops the \u0007y011n05Youma cold.▽\n\nI charge in and bring my blade down with everything I\nhave.▽\n\n\u0007v1967822\"Take this!\"□"
     },
     {
       "index": 9,
@@ -320,7 +320,7 @@
       ],
       "jp": "断末魔の声が静かな森に響き渡った。\r▽\n\n\u0007y011n02妖魔が完全に死んだのを確認し、私は大きく息を吐いた。\r\n仲間の顔にも安堵の表情が浮かぶ。□",
       "en_original": "Its final scream echoes through the quiet forest.▽\n\nI confirm beyond a shadow of a doubt that the thing is dead,\nthen let out a sigh of relief. My companions' faces all mimic the\nsame expression.□",
-      "en": "Its death cry echoes through the silent forest.▽\n\nOnce I am certain the Youma is dead, I let out a deep breath.\nRelief spreads across my companions' faces as well.□"
+      "en": "Its death cry echoes through the silent forest.▽\n\nOnce I am certain the Youma is dead, I let out a deep\nbreath. Relief spreads across my companions' faces as\nwell.□"
     },
     {
       "index": 10,
@@ -371,7 +371,7 @@
       ],
       "jp": "\u0007v1967078未来「まさか修行中に妖魔と出くわすなんてね」\r▽\n\n\u0007v1967981春花「でも、たった一匹に五人がかりって、ちょっと酷いか\rも」▽\n\n\u0007v1967079未来「何言ってるのよ春花様！　相手は血も涙もない妖魔よ！\n　　　情けは無用！　問答も無用よ！」▽\n\nそう息巻く未来の頭を、日影が優しく撫でる。□",
       "en_original": "\u0007v1967078\"Who'd've thought a \u0007y011n04yōma would appear during our training?\"▽\n\n\u0007v1967981\"Five on one seems pretty unfair, though. I almost feel bad for\nit.\"▽\n\n\u0007v1967079\"What are you saying, Mistress Haruka?! Our opponent was a\nbloodthirsty yōma! You don't show mercy to one of them, you\njust kill it and move on!\"▽\n\nHikage smiles and pats Mirai on the head.□",
-      "en": "\u0007v1967078\"I can't believe we ran into a \u0007y011n04Youma in the middle of\ntraining.\"▽\n\n\u0007v1967981\"Still, five against one might be a little cruel.\"▽\n\n\u0007v1967079\"What are you saying, Haruka-sama?! Youma are heartless\nmonsters! No mercy! No questions asked!\"▽\n\nHikage gently pats the indignant Mirai on the head.□"
+      "en": "\u0007v1967078\"I can't believe we ran into a \u0007y011n05Youma in the middle of\ntraining.\"▽\n\n\u0007v1967981\"Still, five against one might be a little cruel.\"▽\n\n\u0007v1967079\"What are you saying, Haruka-sama?! Youma are\nheartless monsters! No mercy! No questions asked!\"▽\n\nHikage gently pats the indignant Mirai on the head.□"
     },
     {
       "index": 11,
@@ -445,7 +445,7 @@
       ],
       "jp": "しかし、その顔からはすぐに笑みが消えた。\r\nいつのまにか周囲に漂っていた腐臭に気がついたのだ。▽\r\n\r\n\u0007v1967823焔「……囲まれたか」\r□",
       "en_original": "But it doesn't take long for our smiles to fade as a rotten\nstench wafts toward us, from all sides.▽\n\n\u0007v1967823\"We're surrounded...\"□",
-      "en": "But our smiles quickly vanish when we notice the stench of rot\nhanging in the air around us.▽\n\n\u0007v1967823\"...We're surrounded.\"□"
+      "en": "But our smiles quickly vanish when we notice the stench\nof rot hanging in the air around us.▽\n\n\u0007v1967823\"...We're surrounded.\"□"
     },
     {
       "index": 13,
@@ -507,7 +507,7 @@
       ],
       "jp": "私たちはすぐに臨戦態勢をとった。\r▽\nいたるところから\u0007y011n02妖魔の気配が感じ取れる。\r\n奇襲をしかけたつもりが、完全に裏をとられるとは……。\r▽\n\n\u0007v1967081未来「……これ、大ピンチってこと？」\r▽\n\n\u0007v1967420日影「この数はさすがにやばいんとちゃうか？」\r▽\n\n\u0007v1967293詠「そうですね。でも泣き言は後で言うことにしましょう」\r▽\n\n\u0007v1967982春花「あとがあれば……だけどね」\r□",
       "en_original": "We each transition almost instantaneously back into full-on\nbattle mode.▽\n\nThere are \u0007y011n04yōma on all sides of us. Seems we may have\ncelebrated our successful ambush a bit prematurely, and now\nthe tables have turned.▽\n\n\u0007v1967081\"Well, this is bad.\"▽\n\n\u0007v1967420\"I can't say I like these odds.\"▽\n\n\u0007v1967293\"Let's save our quips for later, shall we?\"▽\n\n\u0007v1967982\"If there is a later...\"□",
-      "en": "We immediately take fighting stances.▽\n\nI can sense \u0007y011n04Youma everywhere. We thought we were ambushing\nthem, only to be completely outmaneuvered.▽\n\n\u0007v1967081\"...Does this mean we're in serious trouble?\"▽\n\n\u0007v1967420\"This many's gotta be bad, even for us, don't ya think?\"▽\n\n\u0007v1967293\"Indeed. But let us save our complaints for later.\"▽\n\n\u0007v1967982\"Assuming there is a later...\"□"
+      "en": "We immediately take fighting stances.▽\n\nI can sense \u0007y011n05Youma everywhere. We thought we were\nambushing them, only to be completely outmaneuvered.▽\n\n\u0007v1967081\"...Does this mean we're in serious trouble?\"▽\n\n\u0007v1967420\"This many's gotta be bad, even for us, don't ya think?\"▽\n\n\u0007v1967293\"Indeed. But let us save our complaints for later.\"▽\n\n\u0007v1967982\"Assuming there is a later...\"□"
     },
     {
       "index": 14,
@@ -539,7 +539,7 @@
       ],
       "jp": "複数の妖魔が雄叫びを上げ、一斉に飛び出してきた。\r▽\n\n\u0007v1967824焔「敵は多勢だ！　受けに回るな！」\r▽\n\n私は向かってくる\u0007y011n02妖魔の懐にあえて飛び込んだ。\r\n\u0007s0065545そのまま顎下から脳天へと刀を刺し貫く。\r▽\n\nまずは一匹。\r□",
       "en_original": "In the next instant, countless yōma roar and begin charging at\nus in a single, solid pack.▽\n\n\u0007v1967824\"We're well outnumbered! Ignore defense; concentrate on\noffense!\"▽\n\nI jump directly into one of the beasts' chests, \u0007s0065545stabbing and\nslashing upward.▽\n\nFortunately, I'm the quicker draw, so to speak. That's one\ndown.□",
-      "en": "Several Youma roar and burst out at once.▽\n\n\u0007v1967824\"They outnumber us! Don't let them force us onto the\ndefensive!\"▽\n\nI deliberately dive inside an approaching Youma's reach and\n\u0007s0065545drive my sword up through its jaw and into its skull.▽\n\nOne down.□"
+      "en": "Several Youma roar and burst out at once.▽\n\n\u0007v1967824\"They outnumber us! Don't let them force us onto the\ndefensive!\"▽\n\nI deliberately dive inside an approaching Youma's reach\nand \u0007s0065545drive my sword up through its jaw and into its skull.▽\n\nOne down.□"
     },
     {
       "index": 15,
@@ -581,7 +581,7 @@
       ],
       "jp": "\u0007s0065556妖魔を貫いた刀をそのままに、私は背中から新たに刀を抜く。\r▽\n\n\u0007v1967825焔「次だ！」\r▽\n\n\u0007v1967082未来「焔！　危ない！」\r□",
       "en_original": "\u0007s0065556I leave my sword in the fallen \u0007y011n04yōma's body and draw another.▽\n\n\u0007v1967825\"Next!\"▽\n\n\u0007v1967082\"Homura! Look out!\"□",
-      "en": "\u0007s0065556Leaving the sword buried in the \u0007y011n04Youma, I draw another from my\nback.▽\n\n\u0007v1967825\"Next!\"▽\n\n\u0007v1967082\"Homura! Look out!\"□"
+      "en": "\u0007s0065556Leaving the sword buried in the \u0007y011n05Youma, I draw another\nfrom my back.▽\n\n\u0007v1967825\"Next!\"▽\n\n\u0007v1967082\"Homura! Look out!\"□"
     },
     {
       "index": 16,
@@ -613,7 +613,7 @@
       ],
       "jp": "未来の呼びかけに気づいたときにはもう遅かった。\n妖魔の鋭い爪が私の背中を切り裂いていた。▽\n\n\u0007v1967983春花「みんな！　お互いの背を合わせるのよ！\n　　　死角をなくし\rて！」\r▽　\n\nみんなが春花の声に反応する。\r\nお互いの背を合わせ、円を組み、\u0007y011n02妖魔と対峙する。\r□",
       "en_original": "They're too quick. By the time I hear Mirai's voice, it's already\ntoo late. The yōma's razor sharp claws dig deep into my back.▽\n\n\u0007v1967983\"Everybody, backs together, now! No blind spots!\"▽\n\nWe're back in formation right away, forming a circle as we\ncontinue to fend off the \u0007y011n04yōma.□",
-      "en": "By the time Mirai's warning registers, it's too late. A Youma's\nsharp claws tear across my back.▽\n\n\u0007v1967983\"Everyone, backs together! Don't leave any blind spots!\"▽\n\nWe respond at once, pressing our backs together in a circle to\nface the \u0007y011n04Youma.□"
+      "en": "By the time Mirai's warning registers, it's too late. A\nYouma's sharp claws tear across my back.▽\n\n\u0007v1967983\"Everyone, backs together! Don't leave any blind spots!\"▽\n\nWe respond at once, pressing our backs together in a\ncircle to face the \u0007y011n05Youma.□"
     },
     {
       "index": 17,
@@ -675,7 +675,7 @@
       ],
       "jp": "\u0007v1967294詠「焔ちゃん！」\r▽\n\n\u0007v1967826焔「心配は無用だ。まだ動ける」\r▽\n\nとは言ったものの、激しい痛みで、今にも気絶しそうだった。\r▽\n\n\u0007v1967421日影「春花さんアカンで！\n　　　この陣形じゃ受けるだけで精一杯\rや！」\r▽\n\n\u0007v1967984春花「でも他に方法がないのよ！」\r□",
       "en_original": "\u0007v1967294\"Homura!\"▽\n\n\u0007v1967826\"Don't worry, I'm fine.\"▽\n\n...In truth, I'm actually on the verge of passing out from the\nintense pain.▽\n\n\u0007v1967421\"This is looking bad, Haruka! All we can do is hold our position!\"▽\n\n\u0007v1967984\"Do you have a better idea?\"□",
-      "en": "\u0007v1967294\"Homura-chan!\"▽\n\n\u0007v1967826\"Don't worry. I can still move.\"▽\n\nI say that, but the searing pain nearly knocks me unconscious.▽\n\n\u0007v1967421\"Haruka-san, this ain't good! In this formation, all we can do is\ndefend!\"▽\n\n\u0007v1967984\"But we don't have any other choice!\"□"
+      "en": "\u0007v1967294\"Homura-chan!\"▽\n\n\u0007v1967826\"Don't worry. I can still move.\"▽\n\nI say that, but the searing pain nearly knocks me\nunconscious.▽\n\n\u0007v1967421\"Haruka-san, this ain't good! In this formation, all we can\ndo is defend!\"▽\n\n\u0007v1967984\"But we don't have any other choice!\"□"
     },
     {
       "index": 18,
@@ -717,7 +717,7 @@
       ],
       "jp": "\u0007y011n02妖魔が一気に私たちに襲い掛かる。\r▽\n\u0007s0065592なんとか刀で妖魔の爪を受けた。\r\nしかし、あまりに重い一撃に、私は片膝をついてしまった。\r▽\n他のみんなも同様で、攻撃をしのぐので精一杯だった。\r▽\n\n\u0007v1967083未来「こんなのどうしろっていうの？」\r▽\n\n\u0007v1967295詠「ダメです！　もう受けきれない！」\r▽\n\n徐々に私たちの陣が乱れていく。\r\n誰か１人でも倒れたら、一気になし崩しになりそうだ。\r□",
       "en_original": "The \u0007y011n04yōma continue to attack as one.▽\n\n\u0007s0065592I'm able to fend off one of their claws with my sword, but the\nweight behind the attack forces me down to one knee.▽\n\nThe others are in the same basic state, just barely keeping\ntheir wits about them.▽\n\n\u0007v1967083\"What are we supposed to do?!\"▽\n\n\u0007v1967295\"This is bad! I can't keep this up for much longer!\"▽\n\nOur formation slowly begins to break. And if one person\nshould fall, the rest of us won't be far behind.□",
-      "en": "The \u0007y011n04Youma surge at us all at once.▽\n\n\u0007s0065592I barely catch one set of claws on my sword, but the blow is so\nheavy it drives me to one knee. The others are the same, barely\nholding off the assault.▽\n\n\u0007v1967083\"What are we supposed to do?!\"▽\n\n\u0007v1967295\"No! I cannot hold them back any longer!\"▽\n\nOur formation begins to crumble. If even one of us falls, the\nwhole formation could collapse at once.□"
+      "en": "The \u0007y011n05Youma surge at us all at once.▽\n\n\u0007s0065592I barely catch one set of claws on my sword, but the blow\nis so heavy it drives me to one knee. The others are the\nsame, barely holding off the assault.▽\n\n\u0007v1967083\"What are we supposed to do?!\"▽\n\n\u0007v1967295\"No! I cannot hold them back any longer!\"▽\n\nOur formation begins to crumble. If even one of us falls,\nthe whole formation could collapse at once.□"
     },
     {
       "index": 19,
@@ -781,7 +781,7 @@
       ],
       "jp": "\u0007v1967422日影「アカン！　もうダメや……！」\r▽\n\n\u0007y011n02妖魔の大群がトドメとばかりに、私たちに向かって爪を振り\n下\rろした。▽\n\n\u0007v1967827焔「くっ！？」□",
       "en_original": "\u0007v1967422\"Damn it! I can't...hold out...\"▽\n\nAs if aware they're about to deal a killing blow, the \u0007y011n04yōma all\nrush in at once, with claws poised to come down on top of us\nfor the last time.▽\n\n\u0007v1967827\"Ghh!\"□",
-      "en": "\u0007v1967422\"No! We can't hold out any longer...!\"▽\n\nThe horde of \u0007y011n04Youma raises its claws to deliver the finishing\nblow.▽\n\n\u0007v1967827\"Ghh?!\"□"
+      "en": "\u0007v1967422\"No! We can't hold out any longer...!\"▽\n\nThe horde of \u0007y011n05Youma raises its claws to deliver the\nfinishing blow.▽\n\n\u0007v1967827\"Ghh?!\"□"
     },
     {
       "index": 21,
@@ -873,7 +873,7 @@
       ],
       "jp": "\u0007v1967101雪泉「間一髪でしたね」\r▽\n\n\u0007v1967829焔「お前は……雪泉！」\r▽\n\n凍った\u0007y011n02妖魔の後ろから、月閃の雪泉が姿を現した。\r\n月閃の他の忍たちも全員集まっていた。\r▽\n\n\u0007v1967830焔「どうしてここに？」\r▽\n\n\u0007v1967102雪泉「あの方がここに妖魔がいると教えてくれたので……」\r□",
       "en_original": "\u0007v1967101\"Well. That could have been quite the messy ordeal.\"▽\n\n\u0007v1967829\"You're...Yumi!\"▽\n\nFrom the woods behind the icy beasts, a girl emerges. It's Yumi,\nfrom Gessen Academy. And the other Gessen shinobi are right\nbehind her.▽\n\n\u0007v1967830\"Why are you here?\"▽\n\n\u0007v1967102\"A certain someone informed us that there were yōma in this\nforest.\"□",
-      "en": "\u0007v1967101\"We made it just in time.\"▽\n\n\u0007v1967829\"You're... Yumi!\"▽\n\nYumi of Gessen steps out from behind the frozen Youma. The rest\nof Gessen are with her.▽\n\n\u0007v1967830\"Why are you here?\"▽\n\n\u0007v1967102\"A certain person told us there were Youma in this forest...\"□"
+      "en": "\u0007v1967101\"We made it just in time.\"▽\n\n\u0007v1967829\"You're... Yumi!\"▽\n\nYumi of Gessen steps out from behind the frozen Youma.\nThe rest of Gessen are with her.▽\n\n\u0007v1967830\"Why are you here?\"▽\n\n\u0007v1967102\"A certain person told us there were Youma in this\nforest...\"□"
     },
     {
       "index": 23,
@@ -915,7 +915,7 @@
       ],
       "jp": "\u0007s0065550凍っていた\u0007y011n02妖魔たちが、ガラスのように砕け散る。\r▽\n\nそこには燃える槍を振るう雅緋の姿があった。\r▽\n\n\u0007v1967488雅緋「焔、\u0007y012n03カグラになる前にともに戦うことになるとはな」\r▽\n\n\u0007v1967831焔「雅緋……」\r▽\n\n雅緋の側には蛇女の選抜チームも揃っていた。\r□",
       "en_original": "\u0007s0065550All at once, the frozen creatures shatter like glass.▽\n\nAnd there stands Miyabi, brandishing a burning spear.▽\n\n\u0007v1967488\"Who would've ever guessed we'd fight alongside one another\nbefore ever becoming \u0007y012n06Kagura?\"▽\n\n\u0007v1967831\"Miyabi...\"▽\n\nAt her side are the rest of Hebijo's Elite.□",
-      "en": "\u0007s0065550The frozen Youma shatter like glass.▽\n\nBeyond them stands Miyabi, brandishing a flaming spear.▽\n\n\u0007v1967488\"Homura, to think we would fight side by side before becoming\n\u0007y012n06Kagura.\"▽\n\n\u0007v1967831\"Miyabi...\"▽\n\nThe rest of Hebijo's Elite are gathered beside her.□"
+      "en": "\u0007s0065550The frozen Youma shatter like glass.▽\n\nBeyond them stands Miyabi, brandishing a flaming spear.▽\n\n\u0007v1967488\"Homura, to think we would fight side by side before\nbecoming \u0007y012n06Kagura.\"▽\n\n\u0007v1967831\"Miyabi...\"▽\n\nThe rest of Hebijo's Elite are gathered beside her.□"
     },
     {
       "index": 24,
@@ -976,7 +976,7 @@
       ],
       "jp": "\u0007v1967832焔「……ふん。勝手に私たちの楽しみを奪うな」▽\n\n\u0007v1967103雪泉「それは悪いことをいたしました」\r▽\n\n\u0007v1967489雅緋「ふっ。とても楽しんでいるようには見えなかったがな」\r▽\n\n\u0007v1967833焔「バカを言うな。これからがいいところだったんだ」\r▽\n\n好敵手との再会に私の体が熱くなる。\r\n背中の傷の痛みなど、どこかへ吹き飛んでいた。\r□",
       "en_original": "\u0007v1967832\"...Hmph. Hope you don't take ALL our fun from us!\"▽\n\n\u0007v1967103\"Sorry. Was that rude?\"▽\n\n\u0007v1967489\"Heh. It didn't look like you were having much fun at all, if you\nask me!\"▽\n\n\u0007v1967833\"Of course we were! It was just getting to the good part.\"▽\n\nThis reunion with old rivals lights a fire within me...and the\npain in my back is completely forgotten.□",
-      "en": "\u0007v1967832\"...Hmph. Don't go stealing our fun.\"▽\n\n\u0007v1967103\"My apologies.\"▽\n\n\u0007v1967489\"Hah. You hardly looked like you were having fun.\"▽\n\n\u0007v1967833\"Don't be ridiculous. We were just getting to the good part.\"▽\n\nSeeing my rivals again sets my blood racing. The pain in my back\nvanishes completely.□"
+      "en": "\u0007v1967832\"...Hmph. Don't go stealing our fun.\"▽\n\n\u0007v1967103\"My apologies.\"▽\n\n\u0007v1967489\"Hah. You hardly looked like you were having fun.\"▽\n\n\u0007v1967833\"Don't be ridiculous. We were just getting to the good\npart.\"▽\n\nSeeing my rivals again sets my blood racing. The pain in\nmy back vanishes completely.□"
     },
     {
       "index": 25,
@@ -998,7 +998,7 @@
       ],
       "jp": "いきなり激しい地鳴りがした。\r▽\n\n再会の喜びを打ち消すように、目の前の地面が隆起した。\r\nそれは岩の固まりの\u0007y011n02妖魔だった。▽\r\n\n怨楼血を思わせるほどに巨大で、地獄の針山を彷彿させる\nよう\rな姿をしている。▽\r\n巨大妖魔が大口を開けると、マグマが涎のようにたれた。\r□",
       "en_original": "...But only for a moment, of course, as the ground begins to\nshake violently.▽\n\nIn the next second, the ground opens up and another \u0007y011n04yōma\nappears before us — this one made up of boulders.▽\n\nIt's as large as Orochi, and looks like a demon straight out of\nhell.▽\n\nThe demonic creature opens its mouth. Magma spills out from it\nlike saliva.□",
-      "en": "A violent tremor suddenly shakes the ground.▽\n\nAs if to crush the joy of our reunion, the earth swells before\nus, forming a \u0007y011n04Youma made of solid rock.▽\n\nIt rivals Orochi in size, its body resembling a mountain of\nneedles in hell. When it opens its maw, magma drips from it like\nsaliva.□"
+      "en": "A violent tremor suddenly shakes the ground.▽\n\nAs if to crush the joy of our reunion, the earth swells\nbefore us, forming a \u0007y011n05Youma made of solid rock.▽\n\nIt rivals Orochi in size, its body resembling a mountain of\nneedles in hell. When it opens its maw, magma drips\nfrom it like saliva.□"
     },
     {
       "index": 26,
@@ -1101,7 +1101,7 @@
       ],
       "jp": "衝撃と轟音に全身が包まれる。\r\n周囲の木々もろともに、私たちは吹き飛んだ。\r▽\n\n\u0007v1967834焔「くっ！」\r▽\n\n\u0007v1967491雅緋「ちっ！」\r▽\n\n\u0007v1967105雪泉「なんという……強さ！」\r▽\n\n巨大妖魔は地面を這う私たちを見下ろし、\u0007s0065589更に大きなマグマの\r\n固まりを吐き出した。\r▽\n\n\u0007v1967835焔「ダメだ！　避けられない！」\r□",
       "en_original": "A barrage of impacts and deafening explosions surrounds us.\nEverything and everyone is knocked back into the distance.\nWhat little there was left of our surroundings is reduced even\nmore thoroughly to nothingness.▽\n\n\u0007v1967834\"Damn!\"▽\n\n\u0007v1967491\"Gahh!\"▽\n\n\u0007v1967105\"Such...power!\"▽\n\nThe giant yōma stares down at us on the ground and \u0007s0065589spits out\nanother wave of magma.▽\n\n\u0007v1967835\"We can't dodge it!\"□",
-      "en": "Impact and thunderous noise engulf me. We are hurled away along\nwith the surrounding trees.▽\n\n\u0007v1967834\"Ghh!\"▽\n\n\u0007v1967491\"Tch!\"▽\n\n\u0007v1967105\"Such... power!\"▽\n\nThe giant Youma looks down at us as we crawl across the ground,\nthen \u0007s0065589spits an even larger mass of magma.▽\n\n\u0007v1967835\"No! We can't dodge it!\"□"
+      "en": "Impact and thunderous noise engulf me. We are hurled\naway along with the surrounding trees.▽\n\n\u0007v1967834\"Ghh!\"▽\n\n\u0007v1967491\"Tch!\"▽\n\n\u0007v1967105\"Such... power!\"▽\n\nThe giant Youma looks down at us as we crawl across the\nground, then \u0007s0065589spits an even larger mass of magma.▽\n\n\u0007v1967835\"No! We can't dodge it!\"□"
     },
     {
       "index": 28,
@@ -1133,7 +1133,7 @@
       ],
       "jp": "そのときだった。\r\nマグマの弾丸の前に１つの影が重なった。\r▽\n\n\n\u0007s0065559\u0007v1966859飛鳥「秘伝忍法\u0007w010…\u0007w010…\u0007w010半蔵流乱れ咲き！」\r□",
       "en_original": "And then...a shadow appears right in front of the magma\nbullet.▽\n\n\u0007s0065559\u0007v1966859\"Secret Ninja Art\u0007w010...\u0007w010Hanzō Style...\u0007w010Full Bloom!\"□",
-      "en": "At that moment, a lone shadow appears in front of the magma\nprojectile.▽\n\n\u0007s0065559\u0007v1966859\"Secret Ninja Art\u0007w010...\u0007w010Hanzou Style...\u0007w010Full Bloom!\"□"
+      "en": "At that moment, a lone shadow appears in front of the\nmagma projectile.▽\n\n\u0007s0065559\u0007v1966859\"Secret Ninja Art\u0007w010...\u0007w010Hanzou Style...\u0007w010Full Bloom!\"□"
     },
     {
       "index": 29,
@@ -1165,7 +1165,7 @@
       ],
       "jp": "\u0007v1967836焔「飛鳥！」\r▽\n\n飛鳥が脇差しの連閃で、マグマの弾丸を粉々にした。\r□",
       "en_original": "\u0007v1967836\"Asuka!\"▽\n\nWith her wakizashi, Asuka swiftly turns the magma bullet into\ndust.□",
-      "en": "\u0007v1967836\"Asuka!\"▽\n\nAsuka's flurry of wakizashi strikes shatters the magma\nprojectile.□"
+      "en": "\u0007v1967836\"Asuka!\"▽\n\nAsuka's flurry of \u0007y028n09wakizashi strikes shatters the magma\nprojectile.□"
     },
     {
       "index": 30,
@@ -1207,7 +1207,7 @@
       ],
       "jp": "\u0007v1966860飛鳥「手強そうな相手だね。私たちも協力するよ！」\r▽\n\n\u0007v1967837焔「私たち？」\r▽\n\nこのやかましい声。\r\n半蔵の連中も欠けることなく全員いるようだ。\r□",
       "en_original": "\u0007v1966860\"You seem to be in a tough spot. How about we lend you a\nhand?\"▽\n\n\u0007v1967837\"...We?\"▽\n\nThere's annoying chatter all around me. It seems the entire\nHanzō group has also decided to show up.□",
-      "en": "\u0007v1966860\"Looks like a tough one. We'll help too!\"▽\n\n\u0007v1967837\"We?\"▽\n\nI'd know those noisy voices anywhere. Every member of Hanzou is\nhere.□"
+      "en": "\u0007v1966860\"Looks like a tough one. We'll help too!\"▽\n\n\u0007v1967837\"We?\"▽\n\nI'd know those noisy voices anywhere. Every member of\nHanzou is here.□"
     },
     {
       "index": 31,
@@ -1249,7 +1249,7 @@
       ],
       "jp": "飛鳥が倒れていた私に手を差し出す。\r\n私はその手をぎゅっと握り、しっかりと立ち上がった。\r▽\n\n\u0007v1967838焔「……仕方ない。協力することを許してやろう」\r▽\n\n\u0007v1966861飛鳥「じゃあ、私は協力することを許してあげることを許して\r\n　　　あげる」\r▽\n\nそう言うと飛鳥はニコッと笑った。\nいつもと変わることのない……最強の友の笑顔だった。\r▽\nついつられて私も笑ってしまう。\r□",
       "en_original": "True to her word, Asuka quite literally offers me her hand,\nwhich I graciously accept. I'm back up on my feet right away.▽\n\n\u0007v1967838\"...Fine. I'll let you help out...but just this once!\"▽\n\n\u0007v1966861\"Well, then I suppose I'll just have to allow you to allow me to\nhelp you out!\"▽\n\nAsuka seems to have amused herself with that retort, as she\nsuddenly starts giggling like an idiot. There's no doubt about\nit...the expression on her face is that of a true friend.▽\n\nAnd that stupid laugh of hers is awfully infectious.□",
-      "en": "Asuka holds out a hand to me where I have fallen. I grip it\ntightly and pull myself back to my feet.▽\n\n\u0007v1967838\"...Fine. I'll allow you to cooperate.\"▽\n\n\u0007v1966861\"Then I'll allow you to allow me to cooperate.\"▽\n\nAsuka beams at me, wearing the same smile she always does—the\nsmile of my greatest friend. I cannot help smiling back.□"
+      "en": "Asuka holds out a hand to me where I have fallen. I grip\nit tightly and pull myself back to my feet.▽\n\n\u0007v1967838\"...Fine. I'll allow you to cooperate.\"▽\n\n\u0007v1966861\"Then I'll allow you to allow me to cooperate.\"▽\n\nAsuka beams at me, wearing the same smile she always\ndoes—the smile of my greatest friend. I cannot help\nsmiling back.□"
     },
     {
       "index": 32,
@@ -1271,7 +1271,7 @@
       ],
       "jp": "巨大\u0007y011n02妖魔が憤怒の雄叫びを発した。\r▽\n\nその声に応えるように、新たに地面が隆起し、巨大妖魔が次々\rと\n出現する。\r\n私たちはまたも包囲されてしまった。\r□",
       "en_original": "The giant \u0007y011n04yōma lets out a furious roar.▽\n\nAs if in response, the ground erupts again in multiple spots and\ncountless other giant yōma appear. Once more, we find\nourselves completely surrounded.□",
-      "en": "The giant \u0007y011n04Youma roars in fury.▽\n\nAs if answering it, the ground rises again and more giant Youma\nemerge one after another. Once again, we are surrounded.□"
+      "en": "The giant \u0007y011n05Youma roars in fury.▽\n\nAs if answering it, the ground rises again and more giant\nYouma emerge one after another. Once again, we are\nsurrounded.□"
     },
     {
       "index": 33,
@@ -1333,7 +1333,7 @@
       ],
       "jp": "\u0007v1967106雪泉「すっかり取り囲まれてしまいましたね」\r▽\n\n\u0007v1967492雅緋「ふん。探し回る手間がはぶけて好都合だ」\r▽\n\n\u0007v1966862飛鳥「焔ちゃん、疲れてたら休んでていいからね」\r▽\n\n\u0007v1967839焔「何を言うか。\n　　こっちはちょうど体が温まってきたところ\rだ」\r□",
       "en_original": "\u0007v1967106\"Seems they've got us trapped.\"▽\n\n\u0007v1967492\"Hmph. Saves us from having to track them down.\"▽\n\n\u0007v1966862\"Feel free to sit this one out if you're tired, Homura.\"▽\n\n\u0007v1967839\"What the hell are you saying?! I just got done warming up!\"□",
-      "en": "\u0007v1967106\"They have us completely surrounded.\"▽\n\n\u0007v1967492\"Hmph. That saves us the trouble of hunting them down.\"▽\n\n\u0007v1966862\"Homura-chan, you can rest if you're tired.\"▽\n\n\u0007v1967839\"What are you talking about? I'm only just getting warmed up.\"□"
+      "en": "\u0007v1967106\"They have us completely surrounded.\"▽\n\n\u0007v1967492\"Hmph. That saves us the trouble of hunting them down.\"▽\n\n\u0007v1966862\"Homura-chan, you can rest if you're tired.\"▽\n\n\u0007v1967839\"What are you talking about? I'm only just getting\nwarmed up.\"□"
     },
     {
       "index": 34,
@@ -1355,7 +1355,7 @@
       ],
       "jp": "\u0007y011n02妖魔がどんな声で吠えようと、私たちの心が揺らぐことはな\rい。▽\nどれだけ巨大で強い妖魔がきても、私たちは何も恐れたり\n\rしない。\r▽\n\nなぜなら、今ここに頼れる仲間が集結したのだから。\r□",
       "en_original": "No matter how many times the yōma try to intimidate us, our\nhearts are never shaken.▽\n\nNo mater how many giant monstrosities show up to kill us, we\nhave nothing to fear.▽\n\nBecause we are among friends here. Beloved, trustworthy\nfriends.□",
-      "en": "No matter how the Youma roar, our resolve will not waver. No\nmatter how enormous or powerful they are, we have nothing to fear.▽\n\nNot with all these trusted companions gathered here.□"
+      "en": "No matter how the Youma roar, our resolve will not\nwaver. No matter how enormous or powerful they are,\nwe have nothing to fear.▽\n\nNot with all these trusted companions gathered here.□"
     },
     {
       "index": 35,
@@ -1439,7 +1439,7 @@
       ],
       "jp": "それぞれの武器を握り締め、巨大\u0007y011n02妖魔の群れを睨み付ける。\r▽\n\n私たちの本当の物語は、今ここから始まるのだ。\r□",
       "en_original": "We grip our weapons as the giant yōma stare us down.▽\n\nOur true tales begin here.□",
-      "en": "We grip our weapons and glare at the horde of giant Youma.▽\n\nOur true story begins here and now.□"
+      "en": "We grip our weapons and glare at the horde of giant\nYouma.▽\n\nOur true story begins here and now.□"
     },
     {
       "index": 37,
@@ -1461,7 +1461,7 @@
       ],
       "jp": "\n\n\n\n\n\n\n　　　　\u0007v1966864「い\u0007w005ざ\u0007w005！\u0007w005　\u0007w005我\u0007w005ら\u0007w005、\u0007w005忍\u0007w005の\u0007w005道\u0007w005を\u0007w005舞\u0007w005い\u0007w005突\u0007w005き\u0007w005進\u0007w005む\u0007w005！\u0007w005」□",
       "en_original": "\n\n\n\n\n\n\n            \u0007v1966864\"Come\u0007w005!\u0007w005 \u0007w005We\u0007w005 \u0007w005dance\u0007w005 \u0007w005to\u0007w005 \u0007w005honor\u0007w005 \u0007w005the\u0007w005 \u0007w005Path\u0007w005 \u0007w005of\u0007w005 \u0007w005the\u0007w005 \u0007w005Shinobi!\"□",
-      "en": "\n\n\n\n\n\n\n            \u0007v1966864\"Now\u0007w005!\u0007w005 \u0007w005We\u0007w005 \u0007w005dance\u0007w005 \u0007w005onward\u0007w005 \u0007w005along\u0007w005 \u0007w005the\u0007w005 \u0007w005Path\u0007w005 \u0007w005of\u0007w005 \u0007w005the\u0007w005 \u0007w005Shinobi!\"□"
+      "en": "\n\n\n\n\n\n\n            \u0007v1966864\"Now\u0007w005!\u0007w005 \u0007w005We\u0007w005 \u0007w005dance\u0007w005 \u0007w005onward\u0007w005\n            \u0007w005along\u0007w005 \u0007w005the\u0007w005 \u0007w005Path\u0007w005 \u0007w005of\u0007w005 \u0007w005the\u0007w005 \u0007w005Shinobi!\"□"
     }
   ]
 }

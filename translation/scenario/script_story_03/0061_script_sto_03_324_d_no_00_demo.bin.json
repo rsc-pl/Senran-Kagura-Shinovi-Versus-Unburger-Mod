@@ -42,7 +42,7 @@
       ],
       "jp": "\u0007s0065615天守閣の最上階に上がると、忍部屋が開け放たれていた。\r▽\nその最奥にスーツ姿の男が立っていた。\n長身でがっちりとした体格は、出資者というより忍という\n佇ま\rいだ。\r▽\n\nそうだ。\r\nこの男こそ、道元だ。▽\n\r\n\u0007v1967552道元「ようこそ、焔」\r□",
       "en_original": "\u0007s0065615I reach the top of the keep and find the door to the Ninja\nRoom wide open.▽\n\nA man in a suit stands deep within. He has a tall, sculpted\nstature that suggests he's more shinobi than mere investor.▽\n\nIt's him. It's Dōgen.▽\n\n\u0007v1967552\"Welcome, Homura.\"□",
-      "en": "\u0007s0065615I reach the top of the keep and find the Shinobi Room wide\nopen.▽\n\nAt the very back stands a man in a suit. Tall and powerfully\nbuilt, he looks more like a shinobi than an investor.▽\n\nIt's him.\nDougen.▽\n\n\u0007v1967552\"Welcome, Homura.\"□"
+      "en": "\u0007s0065615I reach the top of the keep and find the Shinobi Room\nwide open.▽\n\nAt the very back stands a man in a suit. Tall and\npowerfully built, he looks more like a shinobi than an\ninvestor.▽\n\nIt's him.\nDougen.▽\n\n\u0007v1967552\"Welcome, Homura.\"□"
     },
     {
       "index": 1,
@@ -84,7 +84,7 @@
       ],
       "jp": "私は忍部屋に１歩２歩と踏み入れた。\r▽\n\n\u0007v1967801焔「お前は確かに斬ったはずだ」\r▽\n\n\u0007v1967553道元「斬ったら私はここにいないし。蛇女もここまで再建は\n　　　していない」\r▽\n\n道元はさげすむような笑みを見せた。□",
       "en_original": "I take a step inside.▽\n\n\u0007v1967801\"You should be dead. I killed you!\"▽\n\n\u0007v1967553\"If that were true, I wouldn't be here right now. And Hebijo\nnever would've been rebuilt.\"▽\n\nA sly, disquieting grin washes over his face.□",
-      "en": "I take one step inside, then another.▽\n\n\u0007v1967801\"I know I cut you down.\"▽\n\n\u0007v1967553\"If you had, I would not be standing here. Nor would Hebijo\nhave been rebuilt this far.\"▽\n\nDougen gives me a contemptuous smirk.□"
+      "en": "I take one step inside, then another.▽\n\n\u0007v1967801\"I know I cut you down.\"▽\n\n\u0007v1967553\"If you had, I would not be standing here. Nor would\nHebijo have been rebuilt this far.\"▽\n\nDougen gives me a contemptuous smirk.□"
     },
     {
       "index": 2,
@@ -106,7 +106,7 @@
       ],
       "jp": "なるほど。\r\n蛇女の校舎が半年あまりで復旧した陰には、道元の金の存在が\r\nあったのか。\r▽\n\n道元の財産は底知れない。\r\n蛇女のスポンサーはほとんどが大企業だが、道元は個人で\n\u0007y010n02悪忍\r育成に多額の出資をしている。\r▽\n\nその目的は、\u0007y011n02妖魔の怨楼血を復活させ、自らの物にすること\nだ\rった。□",
       "en_original": "So that's it. Dōgen funded the lightning-fast reconstruction of\nHebijo. It was his money that resurrected this school within a\nmere half-year's time.▽\n\nThere seems to be no bottom to Dōgen's pockets. A lot of\nHebijo's sponsors are big corporations, but Dōgen — one man\n— is responsible for funding the lion's share of the \u0007y010n04evil\n\u0007y010n07shinobi training efforts.▽\n\nPreviously, it was established that his purpose in doing this\nwas to resurrect the \u0007y011n04yōma, Orochi, and use it to do his bidding.□",
-      "en": "So Dougen's money was behind Hebijo's restoration in little\nmore than six months.▽\n\nHis wealth seems bottomless. Most of Hebijo's sponsors are\nlarge corporations, yet Dougen alone has poured vast sums into\ntraining \u0007y010n04evil \u0007y010n07shinobi.▽\n\nHis goal was to resurrect Orochi, the \u0007y011n04Youma, and claim it\nfor himself.□"
+      "en": "So Dougen's money was behind Hebijo's restoration in\nlittle more than six months.▽\n\nHis wealth seems bottomless. Most of Hebijo's sponsors\nare large corporations, yet Dougen alone has poured vast\nsums into training \u0007y010n04evil \u0007y010n07shinobi.▽\n\nHis goal was to resurrect Orochi, the \u0007y011n05Youma, and claim it\nfor himself.□"
     },
     {
       "index": 3,
@@ -128,7 +128,7 @@
       ],
       "jp": "その歪んだ野望を阻止するために私は道元を斬った。\r▽\n\nあのとき確かに道元は真っ二つになり、\n丸太のように私の足下\rに転がった。\r□",
       "en_original": "And in order to prevent that kind of twisted ambition from\ncoming to pass, I killed him.▽\n\nMy blade split Dōgen in two, both halves of his body collapsing\nto the ground at my feet like dead weights.□",
-      "en": "I cut Dougen down to stop that twisted ambition.▽\n\nI know I split him in two that day, and both halves rolled to my\nfeet like logs.□"
+      "en": "I cut Dougen down to stop that twisted ambition.▽\n\nI know I split him in two that day, and both halves rolled\nto my feet like logs.□"
     },
     {
       "index": 4,
@@ -211,7 +211,7 @@
       ],
       "jp": "今度こそ間違いなく斬る。▽\n\u0007s0065556私は背中の六刀を抜いた。▽\n\n\u0007v1967555道元「ほう。また私を斬る気か」\r▽\n\n\u0007v1967802焔「\u0007y011n02妖魔を戦争の道具に使うなど正気の沙汰ではない」\r▽\n\nすると道元は大きな声で笑い出した。\r▽\n\n\u0007v1967556道元「忍の目的は妖魔を誘き出して倒すことではないか。\n　　　私の\rやっていることも結果的には同じことだ」□",
       "en_original": "I won't fail again. This time, I'll make sure he's really dead.▽\n\n\u0007s0065556I draw the six swords from my back.▽\n\n\u0007v1967555\"Oh? Planning to kill me again?\"▽\n\n\u0007v1967802\"Using \u0007y011n04yōma as a weapon of war is completely absurd.\"▽\n\nFor some reason, this triggers a huge, resounding laugh from\nDōgen.▽\n\n\u0007v1967556\"A shinobi's true purpose is to call out the yōma and defeat it.\nI'm simply doing what we all strive for!\"□",
-      "en": "This time, I'll cut him down for good.▽\n\n\u0007s0065556I draw the six swords from my back.▽\n\n\u0007v1967555\"Oh? Planning to kill me again?\"▽\n\n\u0007v1967802\"Using \u0007y011n04Youma as weapons of war is madness.\"▽\n\nDougen bursts into loud laughter.▽\n\n\u0007v1967556\"Isn't a shinobi's purpose to lure out Youma and destroy them?\nIn the end, what I am doing is no different.\"□"
+      "en": "This time, I'll cut him down for good.▽\n\n\u0007s0065556I draw the six swords from my back.▽\n\n\u0007v1967555\"Oh? Planning to kill me again?\"▽\n\n\u0007v1967802\"Using \u0007y011n05Youma as weapons of war is madness.\"▽\n\nDougen bursts into loud laughter.▽\n\n\u0007v1967556\"Isn't a shinobi's purpose to lure out Youma and destroy\nthem? In the end, what I am doing is no different.\"□"
     },
     {
       "index": 6,
@@ -252,7 +252,7 @@
       ],
       "jp": "\u0007v1967803焔「戯言を！\u0007y011n02妖魔を戦争の道具に使えば一般人にも被害が及\rぶ！\n　　お前はただの金の亡者だ！」\r▽\n\n私が怒鳴っても道元は笑い続けている。\r▽\n\n\u0007v1967804焔「笑うならあの世で笑え！」。□",
       "en_original": "\u0007v1967803\"Bullshit! If you use that \u0007y011n04yōma for war, countless innocents will\ndie! You're nothing but a greedy bastard, only out to line his\nown pockets!\"▽\n\nDōgen begins to laugh even harder.▽\n\n\u0007v1967804\"If you're going to laugh, why don't you laugh in hell?!\"□",
-      "en": "\u0007v1967803\"Nonsense! If you use \u0007y011n04Youma as weapons of war,\ncivilians will suffer too! You're nothing but a greedy bastard!\"▽\n\nDougen keeps laughing even as I shout.▽\n\n\u0007v1967804\"Then you can laugh in the afterlife!\"□"
+      "en": "\u0007v1967803\"Nonsense! If you use \u0007y011n05Youma as weapons of war, civilians\nwill suffer too! You're nothing but a greedy bastard!\"▽\n\nDougen keeps laughing even as I shout.▽\n\n\u0007v1967804\"Then you can laugh in the afterlife!\"□"
     },
     {
       "index": 7,
@@ -274,7 +274,7 @@
       ],
       "jp": "私は一瞬で間合いを詰めて、道元の首筋に刀を叩き込む。▽\n\n床に血だまりができ、頭がゴロンと転がった。□",
       "en_original": "Within an instant, I close in and plunge my blades through\nDōgen's throat.▽\n\nHis head separates from his body and rolls through the newly-\nformed pool of blood at his feet.□",
-      "en": "I close the distance in an instant and bring my sword down on\nDougen's neck.▽\n\nBlood pools across the floor as his head rolls away.□"
+      "en": "I close the distance in an instant and bring my sword\ndown on Dougen's neck.▽\n\nBlood pools across the floor as his head rolls away.□"
     },
     {
       "index": 8,
@@ -338,7 +338,7 @@
       ],
       "jp": "背後で道元の声がした。\r▽\n私が慌てて振り返ると、何事もなかったかのように道元が\n立っ\rていた。\r▽\n\n\u0007v1967805焔「……これは……もしや……」\r□",
       "en_original": "It's Dōgen's voice, from behind me.▽\n\nI spin around on my heel to see Dōgen standing there as if\nnothing had happened.▽\n\n\u0007v1967805\"...What...? Is...is this...?\"□",
-      "en": "Dougen's voice comes from behind me.▽\n\nI whirl around to find him standing there as though nothing had\nhappened.▽\n\n\u0007v1967805\"...This is... Could it be...?\"□"
+      "en": "Dougen's voice comes from behind me.▽\n\nI whirl around to find him standing there as though\nnothing had happened.▽\n\n\u0007v1967805\"...This is... Could it be...?\"□"
     },
     {
       "index": 10,
@@ -389,7 +389,7 @@
       ],
       "jp": "\u0007v1967558道元「察しの通り」\r▽\n\n\u0007s3670032道元はパチンと指を鳴らした。\r▽\nすると血の海や転がった頭が煙となって消えた。\r▽\n\n\u0007v1967806焔「くっ。幻術だったのか」\r▽\n\n\u0007v1967559道元「いや、これは催眠の術だ。そして、お前はもう私の術に\r\n　　　落ちている」\r□",
       "en_original": "\u0007v1967558\"It is.\"▽\n\n\u0007s3670032Dōgen snaps his fingers.▽\n\nThe pool of blood and the severed head disappear in a cloud of\nsmoke.▽\n\n\u0007v1967806\"Damn! An illusion!\"▽\n\n\u0007v1967559\"Not quite. It's actually a hypnosis technique. And I am already\nin complete control.\"□",
-      "en": "\u0007v1967558\"Just as you suspect.\"▽\n\n\u0007s3670032Dougen snaps his fingers.▽\n\nThe sea of blood and severed head vanish into smoke.▽\n\n\u0007v1967806\"Damn it. An illusion...\"▽\n\n\u0007v1967559\"No. This is hypnosis. And you have already fallen under my\nspell.\"□"
+      "en": "\u0007v1967558\"Just as you suspect.\"▽\n\n\u0007s3670032Dougen snaps his fingers.▽\n\nThe sea of blood and severed head vanish into smoke.▽\n\n\u0007v1967806\"Damn it. An illusion...\"▽\n\n\u0007v1967559\"No. This is hypnosis. And you have already fallen under\nmy spell.\"□"
     },
     {
       "index": 11,
@@ -421,7 +421,7 @@
       ],
       "jp": "急に視界が揺らぎ、足下がふらついた。\r▽\n\n\u0007v1967807焔「……くそ。いつの間に」\r▽\n\n催眠に関しては細心の注意はらっていた。\r\nそれなのに、いつ術をかけられたというのだ。\r□",
       "en_original": "My vision blurs without warning and my knees begin to quiver.▽\n\n\u0007v1967807\"...Shit... When did you...?\"▽\n\nI've been well aware of my surroundings this entire time.\nWhen was he able to strike me?□",
-      "en": "My vision suddenly swims, and I stagger.▽\n\n\u0007v1967807\"...Damn it. When...?\"▽\n\nI had been on constant guard against hypnosis. So when did he\nmanage to put me under?□"
+      "en": "My vision suddenly swims, and I stagger.▽\n\n\u0007v1967807\"...Damn it. When...?\"▽\n\nI had been on constant guard against hypnosis. So when\ndid he manage to put me under?□"
     },
     {
       "index": 12,
@@ -462,7 +462,7 @@
       ],
       "jp": "\u0007v1967560道元「会話の受け答えで、私は相手に催眠をかける。\n　　　焔よ、私と話をした時点でお前は詰んでいたのだ」\r▽\n\n道元が薄笑いを浮かべながら、ゆっくりと私に近付いてくる。\r▽\n\n\u0007v1967561道元「さあ、お前も雅緋たちのように私の傀儡になるがいい」\r□",
       "en_original": "\u0007v1967560\"Through the answers given in conversation, I am able to put\nanyone I wish under my control. You, Homura, were 'captured'\nduring our little chat just now.\"▽\n\nDōgen chuckles and begins slowly approaching.▽\n\n\u0007v1967561\"You will now become one of my puppets, just like Miyabi and\nthe others.\"□",
-      "en": "\u0007v1967560\"I use people's responses in conversation to hypnotize them.\nHomura, you were already trapped the moment you spoke to me.\"▽\n\nDougen slowly approaches, a thin smile on his lips.▽\n\n\u0007v1967561\"Now become my puppet, just like Miyabi and the others.\"□"
+      "en": "\u0007v1967560\"I use people's responses in conversation to hypnotize\nthem. Homura, you were already trapped the moment\nyou spoke to me.\"▽\n\nDougen slowly approaches, a thin smile on his lips.▽\n\n\u0007v1967561\"Now become my puppet, just like Miyabi and the\nothers.\"□"
     },
     {
       "index": 13,
@@ -514,7 +514,7 @@
       ],
       "jp": "\u0007v1967540旋風「させるか！　焔は私の獲物だ！」\r▽\n\n\u0007s0065553旋風が飛び出してきて、道元に忍者刀を振るった。\r▽\n道元は慌てることなく、簡単に切っ先をかわした。\r▽\n\n\u0007v1967562道元「誰だ？」\r▽\n\n\u0007v1967808焔「旋風。道元と話をするな」\r▽\n\n私が声を振り絞ると、旋風は小さく頷いた。\r□",
       "en_original": "\u0007v1967540\"The hell she will! Homura's mine!\"▽\n\n\u0007s0065553Out of nowhere, Tsumuji barges in and swings her ninja sword\nat Dōgen. Unsurprisingly, however, he's able to dodge her\nadvance swiftly and with little effort.▽\n\n\u0007v1967562\"Who are you?\"▽\n\n\u0007v1967808\"Tsumuji, don't answer him!\"▽\n\nTsumuji nods.□",
-      "en": "\u0007v1967540\"I won't let you! Homura is my prey!\"▽\n\n\u0007s0065553Tsumuji bursts in and swings her ninja sword at Dougen. He\ncalmly slips past the blade.▽\n\n\u0007v1967562\"Who are you?\"▽\n\n\u0007v1967808\"Tsumuji. Don't talk to Dougen.\"▽\n\nI force the words out. Tsumuji gives a slight nod.□"
+      "en": "\u0007v1967540\"I won't let you! Homura is my prey!\"▽\n\n\u0007s0065553Tsumuji bursts in and swings her ninja sword at Dougen.\nHe calmly slips past the blade.▽\n\n\u0007v1967562\"Who are you?\"▽\n\n\u0007v1967808\"Tsumuji. Don't talk to Dougen.\"▽\n\nI force the words out. Tsumuji gives a slight nod.□"
     },
     {
       "index": 14,
@@ -546,7 +546,7 @@
       ],
       "jp": "\u0007v1967563道元「ふん。お前程度、催眠など使わなくても……」\r▽\n\n\u0007s0065556道元は日本刀を抜いて構えた。\r\n一分の隙もない上忍の風格が漂う構えだった。\r▽\n\n私はすぐに察した。\r▽\n\n旋風が勝てる相手ではない。\r□",
       "en_original": "\u0007v1967563\"Hmph. I don't even need to use my hypnosis for the likes of\nyou.\"▽\n\n\u0007s0065556Dōgen draws his katana and readies himself. His stance is that\nof a greater shinobi, with no openings whatsoever for Tsumuji\nto exploit.▽\n\nIt's plainly obvious how this is going to turn out.▽\n\nShe's well out of her league here. She has no hope of winning.□",
-      "en": "\u0007v1967563\"Hmph. I do not even need hypnosis for the likes of you...\"▽\n\n\u0007s0065556Dougen draws his katana and takes up a stance without a single\nopening, every inch a veteran Jounin.▽\n\nI know immediately.▽\n\nTsumuji is no match for him.□"
+      "en": "\u0007v1967563\"Hmph. I do not even need hypnosis for the likes of\nyou...\"▽\n\n\u0007s0065556Dougen draws his katana and takes up a stance without a\nsingle opening, every inch a veteran \u0007y032n06Jounin.▽\n\nI know immediately.▽\n\nTsumuji is no match for him.□"
     },
     {
       "index": 15,
@@ -578,7 +578,7 @@
       ],
       "jp": "\u0007v1967809焔「旋風！　ダメだ！　ここは引け！」\r▽\n\n旋風は私の方をちらりと見ると小さく笑った。\r\nそれは覚悟を決めたかのような表情だった。\r□",
       "en_original": "\u0007v1967809\"Tsumuji! Stop! Get out of here!\"▽\n\nTsumuji looks over at me for a moment and flashes a genuine\nsmile. It's a look of pure determination. Her mind is made up.□",
-      "en": "\u0007v1967809\"Tsumuji! Stop! Get out of here!\"▽\n\nTsumuji glances my way and smiles faintly. Her expression tells\nme she has made up her mind.□"
+      "en": "\u0007v1967809\"Tsumuji! Stop! Get out of here!\"▽\n\nTsumuji glances my way and smiles faintly. Her\nexpression tells me she has made up her mind.□"
     },
     {
       "index": 16,
@@ -652,7 +652,7 @@
       ],
       "jp": "魂を込めた渾身の一振りだった。▽\nしかし、道元はその場から一歩も動くことなく、\n旋風の忍者刀\rを紙一重でかわした。\r▽\n\n\u0007v1967564道元「未熟すぎるな」\r▽\n\n\u0007v1967810焔「道元、やめろ！」\r□",
       "en_original": "She puts everything she has into that swing.▽\n\nBut Dōgen doesn't even flinch. He dodges Tsumuji's attack\nperfectly and effortlessly.▽\n\n\u0007v1967564\"Is that really the best you can do?\"▽\n\n\u0007v1967810\"Dōgen, stop!\"□",
-      "en": "She pours her soul into one full-force swing.▽\n\nBut without taking a single step, Dougen evades Tsumuji's blade\nby a hair.▽\n\n\u0007v1967564\"Far too inexperienced.\"▽\n\n\u0007v1967810\"Dougen, stop!\"□"
+      "en": "She pours her soul into one full-force swing.▽\n\nBut without taking a single step, Dougen evades\nTsumuji's blade by a hair.▽\n\n\u0007v1967564\"Far too inexperienced.\"▽\n\n\u0007v1967810\"Dougen, stop!\"□"
     },
     {
       "index": 18,
@@ -684,7 +684,7 @@
       ],
       "jp": "\u0007s3670046道元は手にしていた日本刀を軽く突き出した。\r▽\n刀は簡単に旋風の腹を貫き、背中から切っ先が飛び出した。\r▽\n\n\u0007v1967811焔「旋風！」\r▽\n\n道元が日本刀を引くと、\u0007s0065659その場に旋風は倒れた。▽\r\n思うように動かない体で、私は必死に駆け寄った。\r□",
       "en_original": "\u0007s3670046Dōgen swiftly brandishes his katana.▽\n\nIn a single motion, it completely impales Tsumuji through her\nabdomen.▽\n\n\u0007v1967811\"Tsumuji...!\"▽\n\nDōgen withdraws his katana. \u0007s0065659Tsumuji collapses.▽\n\nI frantically run to her side and drop down to my knees.□",
-      "en": "\u0007s3670046Dougen casually thrusts his katana forward.▽\n\nThe blade passes straight through Tsumuji's stomach, its tip\nprotruding from her back.▽\n\n\u0007v1967811\"Tsumuji!\"▽\n\nWhen Dougen pulls the blade free, \u0007s0065659Tsumuji collapses. Though my\nbody barely responds, I force myself to rush to her side.□"
+      "en": "\u0007s3670046Dougen casually thrusts his katana forward.▽\n\nThe blade passes straight through Tsumuji's stomach, its\ntip protruding from her back.▽\n\n\u0007v1967811\"Tsumuji!\"▽\n\nWhen Dougen pulls the blade free, \u0007s0065659Tsumuji collapses.\nThough my body barely responds, I force myself to rush\nto her side.□"
     },
     {
       "index": 19,
@@ -726,7 +726,7 @@
       ],
       "jp": "\u0007v1967812焔「しっかりしろ！　旋風！」\r▽\n\n\u0007v1967542旋風「はは、弱いなあ……私……」\r▽\n\n旋風は蚊の鳴くような声で言った。\r\n日本刀で刺された腹からは大量の血が流れ続ける。\r□",
       "en_original": "\u0007v1967812\"Tsumuji! No! Hang in there! Please!\"▽\n\n\u0007v1967542\"Ha ha, I'm...so...weak...\"▽\n\nTsumuji can barely talk. Blood is gushing out from the katana\nwound.□",
-      "en": "\u0007v1967812\"Stay with me, Tsumuji!\"▽\n\n\u0007v1967542\"Ha ha... I'm so weak...\"▽\n\nHer voice is barely louder than a mosquito's. Blood continues\npouring from the wound in her stomach.□"
+      "en": "\u0007v1967812\"Stay with me, Tsumuji!\"▽\n\n\u0007v1967542\"Ha ha... I'm so weak...\"▽\n\nHer voice is barely louder than a mosquito's. Blood\ncontinues pouring from the wound in her stomach.□"
     },
     {
       "index": 20,
@@ -767,7 +767,7 @@
       ],
       "jp": "\u0007v1967543旋風「でも、こんな私に……焔は真っ正面から……\n　　　向き合って\rくれた……」▽\n\n旋風の目に薄っすらと涙が浮かぶ。\r▽\n\n\u0007v1967544旋風「焔……兄さんのことなんか関係なく、あんたと会い\n　　　たか\rった……そうしたら……私は……きっと……」□",
       "en_original": "\u0007v1967543\"But...you were...still willing...to look...a person...like me...in\nthe eyes...\"▽\n\nThose very eyes fill with tears.▽\n\n\u0007v1967544\"Homura...I wish...we could've...met...without...my\nhatred...clouding...my judgment... Then maybe...we...could've\nbeen...\"□",
-      "en": "\u0007v1967543\"But even someone like me... You still faced me head-on...\"▽\n\nTears glimmer faintly in Tsumuji's eyes.▽\n\n\u0007v1967544\"Homura... I wanted to meet you without Nii-san having\nanything to do with it... If I had... then maybe I...\"□"
+      "en": "\u0007v1967543\"But even someone like me... You still faced me\nhead-on...\"▽\n\nTears glimmer faintly in Tsumuji's eyes.▽\n\n\u0007v1967544\"Homura... I wanted to meet you without Nii-san having\nanything to do with it... If I had... then maybe I...\"□"
     },
     {
       "index": 21,
@@ -863,7 +863,7 @@
       ],
       "jp": "\u0007v1967566道元「ほう。動けるようになったか。だが、それでどうする？\r\n　　　お前が斬ることができるのは私の幻だけだ」\r▽\n\n道元が勝ち誇ったように笑う。\r▽\n\nその笑い声を聞けば聞くほど、\n私の心は紅蓮の炎で満ちてい\rく。\r□",
       "en_original": "\u0007v1967566\"Oh, you're ready to move now? Good, good. Though all you've\nbeen able to do is cut down my illusions, so what do you hope\nto accomplish?\"▽\n\nDōgen laughs again with everything he's got. He laughs as if\nhe's already won.▽\n\nAnd the more I hear of his sick laughter, the stronger the\ncrimson fire burns in my heart.□",
-      "en": "\u0007v1967566\"Oh? You can move again. But what will that accomplish? All\nyou can cut are my illusions.\"▽\n\nDougen laughs triumphantly.▽\n\nThe longer I listen, the more my heart fills with crimson flame.□"
+      "en": "\u0007v1967566\"Oh? You can move again. But what will that accomplish?\nAll you can cut are my illusions.\"▽\n\nDougen laughs triumphantly.▽\n\nThe longer I listen, the more my heart fills with crimson\nflame.□"
     },
     {
       "index": 24,
@@ -977,7 +977,7 @@
       ],
       "jp": "私は七本目の刀で忍部屋中の空間を斬った。\r\n数え切れないほどの高速の斬撃で部屋の中が満たされる。\r▽\n\nこれなら幻影を見ていても関係ない。\r\n道元が忍部屋にいる以上、必ず、私の刀が当たるはずだ。\r□",
       "en_original": "I begin slicing up the very atmosphere of the Ninja Room with\nmy seventh sword.▽\n\nIt doesn't matter how much of what I'm seeing is illusion. As\nlong as Dōgen is in this room, my sword will definitely hit him.□",
-      "en": "With my seventh sword, I slash through every inch of space\ninside the Shinobi Room. Countless high-speed strikes fill the\nroom.▽\n\nIllusions no longer matter. As long as Dougen is inside this\nroom, one of my blades will find him.□"
+      "en": "With my seventh sword, I slash through every inch of\nspace inside the Shinobi Room. Countless high-speed\nstrikes fill the room.▽\n\nIllusions no longer matter. As long as Dougen is inside\nthis room, one of my blades will find him.□"
     },
     {
       "index": 27,
@@ -1009,7 +1009,7 @@
       ],
       "jp": "\u0007v1967569道元「うがっ……ああぁ……」\r▽\n\n\u0007s0065659忍部屋の隅で道元の断末魔の声が聞こえた。\r\n今度こそ間違いなく仕留めたはずだ。\r□",
       "en_original": "\u0007v1967569\"UGAAAHH...AAAAH...!!\"▽\n\n\u0007s0065659I hear Dōgen's death knell from the corner. I got him...for sure\nthis time.□",
-      "en": "\u0007v1967569\"UGAAAHH... AAAAH...!!\"▽\n\n\u0007s0065659Dougen's dying scream rings out from a corner of the room. This\ntime, I know I've finished him.□"
+      "en": "\u0007v1967569\"UGAAAHH... AAAAH...!!\"▽\n\n\u0007s0065659Dougen's dying scream rings out from a corner of the\nroom. This time, I know I've finished him.□"
     },
     {
       "index": 28,
@@ -1031,7 +1031,7 @@
       ],
       "jp": "数十回は刀に確かな手応えがあった。\r▽\n\n\u0007s0065569私が刀を鞘に収めると、忍部屋は道元の血と肉片で染まって\nい\rた。\r□",
       "en_original": "As I perform the maneuver, I can feel the resistance in my\nblade.▽\n\n\u0007s0065569Finally, I place the sword back in its sheath. The Ninja Room is\nnow completely splattered with Dōgen's blood and viscera.□",
-      "en": "My blade connects dozens of times.▽\n\n\u0007s0065569When I sheath it, the Shinobi Room is painted with Dougen's\nblood and flesh.□"
+      "en": "My blade connects dozens of times.▽\n\n\u0007s0065569When I sheath it, the Shinobi Room is painted with\nDougen's blood and flesh.□"
     },
     {
       "index": 29,
@@ -1063,7 +1063,7 @@
       ],
       "jp": "私は旋風の亡骸を床に静かに置いた。\r▽\n\n\u0007v1967817焔「旋風、あの世で会おう。今度は兄貴のことなど抜きで」\r▽\n\n道元を倒したことで雅緋たちの催眠も解けたかもしれない。\r▽\n私は雅緋の元へと向かうことにした。\r▽\n\n\nこの戦いを全て終わらせるために。□",
       "en_original": "I quietly lay Tsumuji's body onto the ground.▽\n\n\u0007v1967817\"We'll meet on the other side, Tsumuji. And when we do, let's\nleave your brother out of it this time, shall we?\"▽\n\nWith Dōgen felled, Miyabi and the others should be released\nfrom his spell.▽\n\nIt's time to face them.▽\n\nIn order to finish this battle once and for all.□",
-      "en": "I gently lay Tsumuji's body on the floor.▽\n\n\u0007v1967817\"We'll meet again in the afterlife, Tsumuji. Next time, let's\nleave your brother out of it.\"▽\n\nNow that Dougen is dead, Miyabi and the others may be free from\nhis hypnosis.▽\n\nI head toward Miyabi.▽\n\nTo bring this battle to an end.□"
+      "en": "I gently lay Tsumuji's body on the floor.▽\n\n\u0007v1967817\"We'll meet again in the afterlife, Tsumuji. Next time,\nlet's leave your brother out of it.\"▽\n\nNow that Dougen is dead, Miyabi and the others may be\nfree from his hypnosis.▽\n\nI head toward Miyabi.▽\n\nTo bring this battle to an end.□"
     }
   ]
 }

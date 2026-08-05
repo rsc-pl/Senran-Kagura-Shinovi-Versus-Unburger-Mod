@@ -23,7 +23,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterable
 
-TOOL_VERSION = "0.6.0"
+TOOL_VERSION = "0.6.1"
 MANIFEST_NAME = "manifest.json"
 
 
@@ -622,6 +622,10 @@ def command_pack_tree(args: argparse.Namespace) -> int:
         extracted = workspace / item["extracted_dir"]
         output = output_root / item["path"]
         result = pack_cat(extracted, output, force=True)
+        # Public build reports must never serialize machine-specific absolute
+        # paths. Keep the existing output field for schema compatibility, but
+        # express it relative to the selected output tree using POSIX separators.
+        result["output"] = output.relative_to(output_root).as_posix()
         results.append({"path": item["path"], **result})
         print(f"Packed: {item['path']} (byte-identical: {'YES' if result['byte_identical_to_source'] else 'NO'})")
 

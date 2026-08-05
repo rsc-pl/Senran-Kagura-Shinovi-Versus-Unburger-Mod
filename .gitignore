@@ -10,6 +10,7 @@
 patches/
 /docs/
 **/*.md
+!/README.md
 /.gitignore.private
 
 # Local ASR runtimes and generated audio (runtime may also live elsewhere)

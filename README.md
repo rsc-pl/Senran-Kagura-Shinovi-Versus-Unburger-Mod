@@ -339,6 +339,15 @@ UNBURGER is a text patch. It does not alter character models, costumes, textures
 
 The English follows normal English syntax. Sentences were restructured where needed, but the adaptation stops before it changes the meaning, tone or characterization.
 
+## Added Glossary
+
+The game has a built-in glossary system. It contains explanations for game terms, lore, etc. I thought this would be the perfect mechanic to use for TL notes. The game has over 400 free slots in its files, so it didn’t take much effort to make use of them. Once I found where they were stored and how to reference them, the rest was easy.
+
+As a result, many terms could be left in the original, preserving the game’s very Japanese feel. Less familiar words are accompanied by explanations.
+
+## Installation
+Extract the patch release files to the game's main folder. When asked if you want to overwrite existing files, click "Yes."
+
 ## Technical work
 
 *SHINOVI VERSUS* stores its text in several different formats inside CAT archives. The tools extract those archives, export translator-facing JSON files and rebuild only the files needed by the game.

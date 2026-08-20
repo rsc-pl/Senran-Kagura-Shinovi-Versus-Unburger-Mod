@@ -7,7 +7,7 @@
 /audio_research/
 /.local/
 /logs/
-patches/
+/patches/
 /docs/
 **/*.md
 !/README.md
@@ -60,4 +60,3 @@ __pycache__/
 
 # Game executable safety (UNBURGER optional EXE patch)
 *.exe
-*.exe.*

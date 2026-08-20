@@ -57,3 +57,7 @@ __pycache__/
 .env
 .env.*
 *.local
+
+# Game executable safety (UNBURGER optional EXE patch)
+*.exe
+*.exe.*

@@ -11,6 +11,7 @@ has_speaker_schema=0
 has_runtime=0
 has_build=0
 has_title_source=0
+has_skip_logos=0
 [[ -f "$SCRIPT_DIR/workspace/tree_manifest.json" ]] && has_workspace=1
 manifest="$SCRIPT_DIR/translation/translation_manifest.json"
 if [[ -f "$manifest" ]]; then
@@ -27,6 +28,7 @@ fi
 [[ -f "$SCRIPT_DIR/.local/jimaku_asr_runtime.env" ]] && has_runtime=1
 [[ -d "$SCRIPT_DIR/build/rebuilt_game_tree" ]] && has_build=1
 [[ -f "$SCRIPT_DIR/workspace/original_assets/2D/title_2d_tex.cat" ]] && has_title_source=1
+[[ -f "$SCRIPT_DIR/optional/skip_startup_logos/skip_startup_logos_manifest.json" ]] && has_skip_logos=1
 
 printf '\nSENRAN KAGURA SHINOVI VERSUS — project workflow\n\n'
 if [[ -f "$SCRIPT_DIR/UNBURGER_VERSION" ]]; then
@@ -45,6 +47,21 @@ else
 fi
 (( has_runtime ))     && printf '  %s Jimaku ASR runtime configured\n' "$ok" || printf '  %s Jimaku ASR runtime not configured\n' "$no"
 (( has_build ))       && printf '  %s Rebuilt output exists in build/rebuilt_game_tree/\n' "$ok" || printf '  %s No rebuilt output yet\n' "$no"
+(( has_skip_logos ))  && printf '  %s Optional self-contained Steam/GOG No Intro component is present\n' "$ok" || printf '  [!!] Optional skip-startup-logos component is missing\n'
+if (( has_skip_logos )) && command -v python3 >/dev/null 2>&1; then
+  python3 - "$SCRIPT_DIR/optional/skip_startup_logos/skip_startup_logos_manifest.json" <<'PY_STATUS' || true
+import json, pathlib, sys
+try:
+    p=pathlib.Path(sys.argv[1]); root=p.parent; data=json.load(open(p,encoding='utf-8'))
+    steam=(root/'patches/steam/SKSV-NoIntro.patch').is_file()
+    gog_direct=(data.get('gog_engine')=='direct_exact_bytes' and bool(data.get('gog_keep_op')))
+    linux=(root/'bin/linux/xdelta3').is_file()
+    windows=(root/'bin/windows/xdelta3.exe').is_file()
+    print(f"  [--] No Intro: Steam delta={steam}, GOG direct keep-OP={gog_direct}, Linux xdelta3={linux}, Windows xdelta3={windows}, edition prompt first={bool(data.get('edition_prompt_before_detection'))}")
+except Exception as exc:
+    print(f"  [!!] Could not read No Intro manifest: {exc}")
+PY_STATUS
+fi
 
 report="$SCRIPT_DIR/logs/JIMAKU_ASR_REPORT.json"
 asr_complete=0
@@ -127,4 +144,5 @@ printf '  05  Build translated game files\n'
 printf '  06  Export public diff-only patch\n'
 printf '  07  Apply public patch locally (includes the generated title footer)\n'
 printf '  08  Validate release build and record persistent in-game QA results\n'
+printf '  09  Build the end-user release ZIP (includes self-contained optional Steam/GOG No Intro)\n'
 printf '      Title footer generation is integrated into 05/06; no separate marker step.\n\n'

@@ -1,0 +1,52 @@
+{
+  "type": "sv_no_intro_hybrid_component",
+  "format_version": 3,
+  "translation_version": "0.1.60",
+  "supported_editions": [
+    "steam",
+    "gog"
+  ],
+  "steam_engine": "xdelta3",
+  "steam_patch": "patches/steam/SKSV-NoIntro.patch",
+  "gog_engine": "direct_exact_bytes",
+  "gog_keep_op": true,
+  "gog_clean_sha256": "eee55ff31fdba544b785df41751a245c603688aa3153ac4fd492717dbe8e3bde",
+  "gog_legacy_qa6_sha256": "37f6a4eaeebf590a25abfd075b42a0479db4126177a77c931beeb8018a6189c0",
+  "bundled_linux_engine": "bin/linux/xdelta3",
+  "bundled_windows_engine": "bin/windows/xdelta3.exe",
+  "edition_prompt_before_detection": true,
+  "path_prompt_only_after_selected_edition_autodetect_failure": true,
+  "backup_suffix": ".UNBURGER_NOINTRO_ORIGINAL",
+  "files": [
+    {
+      "path": "bin/linux/xdelta3",
+      "sha256": "0d38d86de5ab6bbc1adae531331d64585b5a09ce3604a5f090c27f71b6a64b23",
+      "size": 494384
+    },
+    {
+      "path": "bin/windows/xdelta3.exe",
+      "sha256": "53d90226615f217d3380c39892833311b4e24acd863e1ca01f14b5e772e2e6d0",
+      "size": 336896
+    },
+    {
+      "path": "no_intro.bat",
+      "sha256": "fb11934851d724ded7bccaefbd6c57b6c89f16a72c8b6fbeb2da0a083810aab2",
+      "size": 16105
+    },
+    {
+      "path": "no_intro.sh",
+      "sha256": "7cfc6bb4c5bcd27933af5fa58f80505ef3d9b38c58d817832b4835e9bbbea2a3",
+      "size": 14271
+    },
+    {
+      "path": "patches/steam/SKSV-NoIntro.patch",
+      "sha256": "3d2559b34eee7121c4bf565b5300b06c9524a969da8e974d16347a36dfc7f44b",
+      "size": 1740264
+    },
+    {
+      "path": "patches/steam/source.sha256",
+      "sha256": "1710af52b2c50eb3ed2c9d574a796b86b2ed2596e22934d783370781837f8b31",
+      "size": 65
+    }
+  ]
+}

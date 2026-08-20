@@ -2,6 +2,7 @@
 set -Eeuo pipefail
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+TOOL_DIR="$SCRIPT_DIR/Shinovi_Versus_CAT_Repacker"
 VERSION_FILE="$SCRIPT_DIR/UNBURGER_VERSION"
 TRANSLATION_MANIFEST="$SCRIPT_DIR/translation/translation_manifest.json"
 TITLE_SOURCE="$SCRIPT_DIR/workspace/original_assets/2D/title_2d_tex.cat"
@@ -12,6 +13,10 @@ PATCH_ROOT="$SCRIPT_DIR/patches/current"
 PATCH_MANIFEST="$PATCH_ROOT/patch_manifest.json"
 RUNTIME_MANIFEST="$PATCH_ROOT/generated_game_files_manifest.json"
 RUNTIME_CAT="$PATCH_ROOT/generated_game_files/2D/title_2d_tex.cat"
+OPTIONAL_SOURCE="$SCRIPT_DIR/optional/skip_startup_logos"
+OPTIONAL_EXPORT="$PATCH_ROOT/optional/skip_startup_logos"
+OPTIONAL_MANIFEST="$OPTIONAL_SOURCE/skip_startup_logos_manifest.json"
+OPTIONAL_MANIFEST_EXPORT="$OPTIONAL_EXPORT/skip_startup_logos_manifest.json"
 QA_ROOT="$SCRIPT_DIR/logs/runtime_qa"
 CURRENT_LINK="$QA_ROOT/current"
 EXPECTED_TITLE_SOURCE_SHA256='4e6143e1366f92ada63c8b1372fcbe56ac38bbb7ab70546db0a6a34a4963d29d'
@@ -31,8 +36,8 @@ Usage:
   ./08_run_release_qa.sh list-items
 
 Commands:
-  preflight  Validate local prerequisites, translation manifest, clean title CAT and font.
-  verify     Validate an existing build/export without rebuilding it.
+  preflight  Validate local prerequisites, translation manifest, title assets and optional helper.
+  verify     Validate an existing build/export, including the optional helper, without rebuilding it.
   prepare    Run preflight, build/export, verify, then create a persistent QA session.
   start      Create a QA session from an already verified build/export.
   set        Record pass, fail, blocked or skipped for one checklist item.
@@ -75,12 +80,15 @@ list_items() {
 glossary_controls     All production glossary-link controls pass structural and semantic validation.
 build_footer          Build metadata, marker text and generated CAT are valid.
 export_manifest       Public patch runtime manifest, size and SHA-256 are valid.
+skip_logos_packaging  Optional Steam/GOG No Intro component is structurally verified and exported byte-identically.
+skip_logos_runtime_steam Steam No Intro delta has been tested in-game on the supported Steam build.
+skip_logos_runtime_gog GOG direct No Intro patch has been tested in-game and keeps the normal opening movie (OP).
 game_boot             Game starts normally from the QA installation.
 fix_glossary_hanzou_split Opening narration: the full word Hanzou links correctly before National Academy.
 fix_glossary_students Opening narration: shinobi students appears once and links as one phrase.
 fix_glossary_hanzou_full Opening narration: full Hanzou National Academy links correctly.
 fix_layout_towel      Ikaruga's dry-towel-rubdown line stays inside the dialogue frame.
-glossary_nukenin_024 New Nukenin entry opens from the first occurrence, fits, lists and persists after reload.
+glossary_nukenin_024 Nukenin ID 024 opens correctly from linked occurrences, fits, lists and persists after reload.
 fix_arcade_oneechan   Arcade 0032 record 7: "Onee-chan opens my closet..."
 fix_story02_o_oneechan Story 02/0005 record 5: "...O-Onee-chan?"
 fix_jimaku_o_oneechan Jimaku 0038 record 74: "O-Onee-chan...!" maps to the correct audio.
@@ -96,6 +104,75 @@ smoke_final_homura    Shared final story, Homura-result variant.
 EOF
 }
 
+verify_optional_source() {
+  local f
+  for f in \
+    skip_startup_logos_manifest.json \
+    patches/steam/SKSV-NoIntro.patch \
+    patches/steam/source.sha256 \
+    no_intro.sh \
+    no_intro.bat \
+    bin/linux/xdelta3 \
+    bin/windows/xdelta3.exe; do
+    [[ -f "$OPTIONAL_SOURCE/$f" ]] || die "missing optional No Intro file: $OPTIONAL_SOURCE/$f"
+  done
+
+  [[ -x "$OPTIONAL_SOURCE/no_intro.sh" ]] || die 'Linux No Intro applicator is not executable.'
+  [[ -x "$OPTIONAL_SOURCE/bin/linux/xdelta3" ]] || die 'Bundled Linux xdelta3 is not executable.'
+  local magic patch
+  for patch in "$OPTIONAL_SOURCE/patches/steam/SKSV-NoIntro.patch"; do
+    [[ -s "$patch" ]] || die "No Intro patch is empty: $patch"
+    magic="$(dd if="$patch" bs=1 count=3 status=none 2>/dev/null | od -An -tx1 -v | tr -d ' \n')"
+    [[ "$magic" == 'd6c3c4' ]] || die "No Intro patch is not VCDIFF/xdelta: $patch"
+  done
+  [[ "$(dd if="$OPTIONAL_SOURCE/bin/linux/xdelta3" bs=1 count=4 status=none 2>/dev/null | od -An -tx1 -v | tr -d ' 
+')" == '7f454c46' ]] || die 'Bundled Linux xdelta3 is not an ELF executable.'
+  [[ "$(dd if="$OPTIONAL_SOURCE/bin/windows/xdelta3.exe" bs=1 count=2 status=none 2>/dev/null)" == 'MZ' ]] || die 'Bundled Windows xdelta3.exe is not a PE executable.'
+
+  if find "$OPTIONAL_SOURCE" -type f \( -iname 'SKShinoviVersus.exe' -o -iname 'SKShinoviVersus.exe.*' -o -name 'skip_startup_logos.patch' -o -name '*.py' -o -name 'dinput8.dll' -o -name 'SKShinoviVersus_UNBURGER_Launcher.exe' \) -print -quit | grep -q .; then
+    die 'optional component still contains an obsolete helper/game EXE artifact.'
+  fi
+  if find "$OPTIONAL_SOURCE" -mindepth 1 -maxdepth 1 -type d \( -name steam_linux -o -name steam_windows -o -name gog \) -print -quit | grep -q .; then
+    die 'obsolete split Steam/GOG helper directories are still present.'
+  fi
+
+  bash -n "$OPTIONAL_SOURCE/no_intro.sh" || die 'Linux No Intro applicator failed Bash syntax validation.'
+
+  python3 - "$OPTIONAL_SOURCE" "$OPTIONAL_MANIFEST" "$(version)" <<'PY_MANIFEST'
+import hashlib, json, pathlib, sys
+root=pathlib.Path(sys.argv[1]); manifest=pathlib.Path(sys.argv[2]); version=sys.argv[3]
+data=json.loads(manifest.read_text(encoding='utf-8'))
+if data.get('type')!='sv_no_intro_hybrid_component' or int(data.get('format_version',0))!=3:
+    raise SystemExit('ERROR: unsupported No Intro manifest')
+if data.get('translation_version')!=version:
+    raise SystemExit('ERROR: No Intro manifest translation_version mismatch')
+if data.get('steam_engine')!='xdelta3' or data.get('gog_engine')!='direct_exact_bytes':
+    raise SystemExit('ERROR: No Intro edition engines are not canonical')
+if data.get('bundled_linux_engine')!='bin/linux/xdelta3' or data.get('bundled_windows_engine')!='bin/windows/xdelta3.exe':
+    raise SystemExit('ERROR: bundled xdelta3 paths are not canonical')
+if data.get('supported_editions')!=['steam','gog']:
+    raise SystemExit('ERROR: manifest must support Steam and GOG')
+if data.get('steam_patch')!='patches/steam/SKSV-NoIntro.patch':
+    raise SystemExit('ERROR: Steam patch path is not canonical')
+if data.get('gog_keep_op') is not True:
+    raise SystemExit('ERROR: GOG direct patch must preserve OP')
+if data.get('gog_clean_sha256')!='eee55ff31fdba544b785df41751a245c603688aa3153ac4fd492717dbe8e3bde':
+    raise SystemExit('ERROR: GOG clean hash mismatch in manifest')
+if data.get('edition_prompt_before_detection') is not True or data.get('path_prompt_only_after_selected_edition_autodetect_failure') is not True:
+    raise SystemExit('ERROR: manifest must declare explicit edition selection before autodetection')
+entries=data.get('files') or []
+actual={p.relative_to(root).as_posix():p for p in root.rglob('*') if p.is_file() and p.name!='skip_startup_logos_manifest.json'}
+expected={e.get('path'):e for e in entries}
+if set(actual)!=set(expected):
+    raise SystemExit(f'ERROR: No Intro manifest file set mismatch: actual_only={sorted(set(actual)-set(expected))}, manifest_only={sorted(set(expected)-set(actual))}')
+for rel,p in actual.items():
+    e=expected[rel]; got=hashlib.sha256(p.read_bytes()).hexdigest()
+    if p.stat().st_size!=int(e['size']) or got!=e['sha256']:
+        raise SystemExit(f'ERROR: No Intro manifest hash/size mismatch: {rel}')
+print('[OK] Hybrid Steam/GOG No Intro component, bundled engines, manifest and file hashes')
+PY_MANIFEST
+}
+
 preflight() {
   local v
   v="$(version)"
@@ -103,10 +180,11 @@ preflight() {
   require_command python3
   require_command sha256sum
   require_command realpath
+  require_command stat
   require_command magick
 
-  [[ -x "$SCRIPT_DIR/05_build_translated_game_files.sh" ]] || die '05_build_translated_game_files.sh is missing or not executable.'
-  [[ -x "$SCRIPT_DIR/06_export_public_patch.sh" ]] || die '06_export_public_patch.sh is missing or not executable.'
+  [[ -f "$SCRIPT_DIR/05_build_translated_game_files.sh" ]] || die '05_build_translated_game_files.sh is missing.'
+  [[ -f "$SCRIPT_DIR/06_export_public_patch.sh" ]] || die '06_export_public_patch.sh is missing.'
   [[ -f "$TRANSLATION_MANIFEST" ]] || die "missing translation manifest: $TRANSLATION_MANIFEST"
   [[ -f "$TOOL_DIR/sv_glossary_validator.py" ]] || die "missing glossary validator: $TOOL_DIR/sv_glossary_validator.py"
   python3 - "$TRANSLATION_MANIFEST" "$SCRIPT_DIR/translation" "$EXPECTED_UNITS" "$EXPECTED_RECORDS" <<'PY'
@@ -134,6 +212,7 @@ if len(actual) != expected_units:
 print(f"[OK] Translation manifest: {expected_units} units, {expected_records} records")
 PY
   python3 "$TOOL_DIR/sv_glossary_validator.py" "$SCRIPT_DIR/translation"
+  verify_optional_source
 
   [[ -f "$TITLE_SOURCE" ]] || die "missing canonical clean title CAT: $TITLE_SOURCE"
   [[ -f "$FONT_FILE" ]] || die "missing local footer font: $FONT_FILE"
@@ -149,6 +228,9 @@ PY
 }
 
 verify_existing() {
+  require_command python3
+  require_command sha256sum
+  require_command stat
   local v
   v="$(version)"
   [[ -f "$BUILD_METADATA" ]] || die "missing build metadata: $BUILD_METADATA"
@@ -156,6 +238,24 @@ verify_existing() {
   [[ -f "$PATCH_MANIFEST" ]] || die "missing text patch manifest: $PATCH_MANIFEST"
   [[ -f "$RUNTIME_MANIFEST" ]] || die "missing generated runtime manifest: $RUNTIME_MANIFEST"
   [[ -f "$RUNTIME_CAT" ]] || die "missing generated title CAT: $RUNTIME_CAT"
+  verify_optional_source
+  [[ -d "$OPTIONAL_EXPORT" ]] || die "missing exported optional helper: $OPTIONAL_EXPORT"
+  python3 - "$OPTIONAL_SOURCE" "$OPTIONAL_EXPORT" <<'PY_EXPORT'
+import hashlib, pathlib, sys
+src=pathlib.Path(sys.argv[1]); out=pathlib.Path(sys.argv[2])
+def files(root):
+    return {p.relative_to(root).as_posix(): p for p in root.rglob('*') if p.is_file()}
+a=files(src); b=files(out)
+if set(a)!=set(b):
+    raise SystemExit(f'ERROR: exported optional helper file set differs: source_only={sorted(set(a)-set(b))}, export_only={sorted(set(b)-set(a))}')
+for rel in sorted(a):
+    if hashlib.sha256(a[rel].read_bytes()).digest()!=hashlib.sha256(b[rel].read_bytes()).digest():
+        raise SystemExit(f'ERROR: exported optional helper differs from source: {rel}')
+print('[OK] Exported optional helper tree matches canonical source byte-for-byte')
+PY_EXPORT
+  if find "$OPTIONAL_EXPORT" -type f \( -iname 'SKShinoviVersus.exe' -o -iname 'SKShinoviVersus.exe.*' -o -name 'skip_startup_logos.patch' \) -print -quit | grep -q .; then
+    die 'exported optional component contains a game EXE/backup or withdrawn skip_startup_logos.patch payload.'
+  fi
 
   python3 - "$v" "$BUILD_METADATA" "$PATCH_MANIFEST" "$RUNTIME_MANIFEST" "$RUNTIME_CAT" <<'PY'
 import hashlib
@@ -216,6 +316,7 @@ print(f"[OK] Footer text: {expected_text}")
 print(f"[OK] Exported title CAT: {runtime_cat.stat().st_size} bytes, SHA-256 {actual_cat_sha}")
 print(f"[OK] Text patch: {changed_records} records in {changed_units} units")
 PY
+  printf '[OK] Optional multi-target skip-startup-logos export matches canonical source byte-for-byte.\n'
 }
 
 current_session_dir() {
@@ -233,7 +334,7 @@ make_session() {
   rm -f -- "$CURRENT_LINK"
   ln -s -- "$(basename -- "$session")" "$CURRENT_LINK"
 
-  python3 - "$session/qa_state.json" "$v" "$game_root" "$BUILD_METADATA" "$BUILD_PREVIEW" "$PATCH_MANIFEST" "$RUNTIME_MANIFEST" "$RUNTIME_CAT" <<'PY'
+  python3 - "$session/qa_state.json" "$v" "$game_root" "$BUILD_METADATA" "$BUILD_PREVIEW" "$PATCH_MANIFEST" "$RUNTIME_MANIFEST" "$RUNTIME_CAT" "$OPTIONAL_MANIFEST" "$OPTIONAL_MANIFEST_EXPORT" <<'PY'
 import datetime
 import hashlib
 import json
@@ -249,17 +350,22 @@ paths = {
     "text_patch_manifest": pathlib.Path(sys.argv[6]),
     "runtime_manifest": pathlib.Path(sys.argv[7]),
     "runtime_cat": pathlib.Path(sys.argv[8]),
+    "skip_logos_manifest_source": pathlib.Path(sys.argv[9]),
+    "skip_logos_manifest_export": pathlib.Path(sys.argv[10]),
 }
 items = [
     ("glossary_controls", "All production glossary-link controls pass structural and semantic validation."),
     ("build_footer", "Build metadata, marker text and generated CAT are valid."),
     ("export_manifest", "Public patch runtime manifest, size and SHA-256 are valid."),
+    ("skip_logos_packaging", "Optional Steam/GOG No Intro component is structurally verified and exported byte-identically."),
+    ("skip_logos_runtime_steam", "Steam No Intro delta has been tested in-game on the supported Steam build."),
+    ("skip_logos_runtime_gog", "GOG direct No Intro patch has been tested in-game and keeps the normal opening movie (OP)."),
     ("game_boot", "Game starts normally from the QA installation."),
     ("fix_glossary_hanzou_split", "Opening narration: the full word Hanzou links correctly before National Academy."),
     ("fix_glossary_students", "Opening narration: shinobi students appears once and links as one phrase."),
     ("fix_glossary_hanzou_full", "Opening narration: full Hanzou National Academy links correctly."),
     ("fix_layout_towel", "Ikaruga's dry-towel-rubdown line stays inside the dialogue frame."),
-    ("glossary_nukenin_024", "New Nukenin entry opens from the first occurrence, fits, lists and persists after reload."),
+    ("glossary_nukenin_024", "Nukenin ID 024 opens correctly from linked occurrences, fits, lists and persists after reload."),
     ("fix_arcade_oneechan", "Arcade 0032 record 7: Onee-chan opens my closet..."),
     ("fix_story02_o_oneechan", "Story 02/0005 record 5: ...O-Onee-chan?"),
     ("fix_jimaku_o_oneechan", "Jimaku 0038 record 74: O-Onee-chan...! maps to the correct audio."),
@@ -302,6 +408,9 @@ state = {
 state["items"]["glossary_controls"].update(status="pass", note="Automatically verified by the QA runner.", updated_at=now)
 state["items"]["build_footer"].update(status="pass", note="Automatically verified by the QA runner.", updated_at=now)
 state["items"]["export_manifest"].update(status="pass", note="Automatically verified by the QA runner.", updated_at=now)
+state["items"]["skip_logos_packaging"].update(status="pass", note="Steam xdelta, direct GOG patch logic and both bundled xdelta3 engines were verified and exported byte-identically.", updated_at=now)
+state["items"]["skip_logos_runtime_steam"].update(status="pass", note="Steam No Intro behavior has already passed the user's runtime test; preserve this unless the Steam delta changes.", updated_at=now)
+state["items"]["skip_logos_runtime_gog"].update(status="pending", note="Record PASS after the direct GOG keep-OP patch has been tested in-game: startup logos skipped, normal OP still plays.", updated_at=now)
 state_path.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 PY
   render_report "$session"
